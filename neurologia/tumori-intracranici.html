@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tumori intracranici · NeuroStudio</title>
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/search-index.js" defer></script>
+<script src="../assets/app.js" defer></script>
+<script src="../assets/cerca.js" defer></script>
+<script src="../assets/study.js" defer></script>
+<script src="../assets/schemi.js" defer></script>
+<script src="../assets/visite.js" defer></script>
+<script src="../assets/backup.js" defer></script>
+<script src="../assets/pdf.js" defer></script>
+</head>
+<body data-root="../" data-page="neurologia/tumori-intracranici.html">
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+<header class="topbar">
+  <button class="menu-btn" aria-expanded="false" aria-controls="sidebar">Menu</button>
+  <a class="brand" href="../index.html">NeuroStudio</a>
+  <div class="search">
+    <label for="q" class="sr-only">Cerca un argomento</label>
+    <input id="q" type="search" placeholder="Cerca… (es. Wernicke, SLA, litio)" autocomplete="off" spellcheck="false" aria-controls="risultati">
+    <ul id="risultati" class="results" hidden></ul>
+  </div>
+</header>
+<div class="shell">
+  <nav id="sidebar" class="sidebar" aria-label="Argomenti"><a class="nav-sim" href="../simulazione.html">Simulazione d'esame scritto</a><a class="nav-sim" href="../ripasso.html">Ripasso di oggi<span class="st-count"></span></a><a class="nav-sim" href="../ripasso-rapido.html">Ripasso rapido: mnemoniche</a><a class="nav-sim" href="../piano.html">Piano di studio</a><p class="nav-sec">Strumenti</p><ul><li><a href="../professori-eo.html">Professori ed E.O.</a></li><li><a href="../casi-clinici.html">Casi clinici</a></li><li><a href="../confronti.html">Tabelle di confronto</a></li><li><a href="../farmaci.html">Schede farmaci</a></li><li><a href="../fornarate.html">Fornarate</a></li><li><a href="../animazioni.html">Animazioni</a></li></ul><p class="nav-sec">Neurologia</p><ul><li><a href="../neurologia/sensibilita.html">Sensibilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/motilita.html">Motilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/sistema-nervoso-autonomo.html">Sistema nervoso autonomo</a></li><li><a href="../neurologia/funzioni-cognitive.html">Funzioni cognitive: afasie, aprassie, agnosie, memoria</a></li><li><a href="../neurologia/nervi-cranici-olfattivo-ottico.html">Nervi cranici I e II: olfatto e vista</a></li><li><a href="../neurologia/nervi-oculomotori-pupilla.html">Nervi oculomotori (III, IV, VI), pupilla e sguardo coniugato</a></li><li><a href="../neurologia/trigemino-faciale.html">Trigemino (V) e faciale (VII)</a></li><li><a href="../neurologia/nervo-stato-acustico.html">Nervo stato-acustico (VIII): udito, vertigine e nistagmo</a></li><li><a href="../neurologia/nervi-bulbari-sindromi-tronco.html">Nervi bulbari (IX-XII) e sindromi del tronco encefalico</a></li><li><a href="../neurologia/midollo-spinale.html">Midollo spinale e patologie correlate</a></li><li><a href="../neurologia/atassie.html">Atassie</a></li><li><a href="../neurologia/epilessie.html">Epilessie</a></li><li><a href="../neurologia/cefalee.html">Cefalee</a></li><li><a href="../neurologia/traumi-cranici.html">Traumi cranici</a></li><li><a href="../neurologia/coma-coscienza.html">Coma e alterazioni della coscienza</a></li><li><a href="../neurologia/patologia-cerebrovascolare.html">Patologia cerebrovascolare</a></li><li><a href="../neurologia/tumori-intracranici.html" aria-current="page">Tumori intracranici</a></li><li><a href="../neurologia/liquor-ipertensione-idrocefalo.html">Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../neurologia/infezioni-snc.html">Infezioni del sistema nervoso centrale</a></li><li><a href="../neurologia/demenze.html">Demenze</a></li><li><a href="../neurologia/malattie-extrapiramidali.html">Malattie extrapiramidali</a></li><li><a href="../neurologia/malattie-motoneurone.html">Malattie del motoneurone</a></li><li><a href="../neurologia/malattie-demielinizzanti.html">Malattie demielinizzanti</a></li><li><a href="../neurologia/malformazioni-cranio-spinali.html">Malformazioni cranio-spinali</a></li><li><a href="../neurologia/neuropatie-periferiche.html">Neuropatie periferiche</a></li><li><a href="../neurologia/miopatie.html">Miopatie</a></li><li><a href="../neurologia/giunzione-neuromuscolare.html">Malattie della giunzione neuromuscolare</a></li><li><a href="../neurologia/sonno.html">Sonno e disturbi del sonno</a></li></ul><p class="nav-sec">Psichiatria</p><ul><li><a href="../psichiatria/esame-stato-mentale.html">Introduzione ed esame di stato mentale</a></li><li><a href="../psichiatria/difese-psicoterapia-tso.html">Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../psichiatria/schizofrenia-psicosi.html">Schizofrenia e altri disturbi psicotici</a></li><li><a href="../psichiatria/disturbi-depressivi.html">Disturbi depressivi</a></li><li><a href="../psichiatria/disturbo-bipolare-catatonia.html">Disturbo bipolare e catatonia</a></li><li><a href="../psichiatria/disturbi-ansia.html">Disturbi d'ansia</a></li><li><a href="../psichiatria/psicofarmaci.html">Psicofarmaci</a></li><li><a href="../psichiatria/doc-correlati.html">Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../psichiatria/trauma-stress.html">Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../psichiatria/disturbi-dissociativi.html">Disturbi dissociativi</a></li><li><a href="../psichiatria/sintomi-somatici.html">Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../psichiatria/disturbi-alimentari.html">Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../psichiatria/disforia-genere.html">Disforia di genere</a></li><li><a href="../psichiatria/impulsi-condotta.html">Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../psichiatria/disturbi-sostanze.html">Disturbi correlati a sostanze</a></li><li><a href="../psichiatria/disturbi-neurocognitivi.html">Disturbi neurocognitivi: delirium</a></li><li><a href="../psichiatria/disturbi-personalita.html">Disturbi di personalità</a></li><li><a href="../psichiatria/disturbi-neurosviluppo.html">Disturbi del neurosviluppo: disabilità intellettiva, autismo, ADHD</a></li></ul><p class="nav-sec">Domande · Scritti d'esame 2020-2026</p><ul><li><a href="../domande/scritti/semeiotica-motoria-tono-riflessi-movimenti-anomali.html">Semeiotica motoria: tono, riflessi, movimenti anomali</a></li><li><a href="../domande/scritti/sensibilita-e-dolore.html">Sensibilità e dolore</a></li><li><a href="../domande/scritti/nervi-cranici.html">Nervi cranici</a></li><li><a href="../domande/scritti/vista-e-campo-visivo.html">Vista e campo visivo</a></li><li><a href="../domande/scritti/epilessia-e-crisi.html">Epilessia e crisi</a></li><li><a href="../domande/scritti/cefalee.html">Cefalee</a></li><li><a href="../domande/scritti/malattie-cerebrovascolari.html">Malattie cerebrovascolari</a></li><li><a href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html">Tumori, ipertensione endocranica, idrocefalo</a></li><li><a href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html">Traumi cranici e vertebro-midollari</a></li><li><a href="../domande/scritti/midollo-spinale-radici-e-plessi.html">Midollo spinale, radici e plessi</a></li><li><a href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html">Nervi periferici, muscolo e placca neuromuscolare</a></li><li><a href="../domande/scritti/infezioni-e-malattie-demielinizzanti.html">Infezioni e malattie demielinizzanti</a></li><li><a href="../domande/scritti/disturbi-del-movimento-malattie-degenerative-e-demenze.html">Disturbi del movimento, malattie degenerative e demenze</a></li><li><a href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html">Coscienza, sonno, funzioni corticali e neuroanatomia</a></li><li><a href="../domande/scritti/psicopatologia-generale-e-diagnosi-dsm-5.html">Psicopatologia generale e diagnosi (DSM-5)</a></li><li><a href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html">Schizofrenia, psicosi e antipsicotici</a></li><li><a href="../domande/scritti/disturbi-dell-umore.html">Disturbi dell'umore</a></li><li><a href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html">Ansia, DOC, trauma e disturbi somatici</a></li><li><a href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html">Personalità, disturbi alimentari e neurosviluppo</a></li><li><a href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html">Sostanze, delirium e psicofarmacologia</a></li></ul><p class="nav-sec">Domande · Autoverifica per capitolo</p><ul><li><a href="../domande/autoverifica/sensibilita.html">Autoverifica · Sensibilità</a></li><li><a href="../domande/autoverifica/motilita.html">Autoverifica · Motilità</a></li><li><a href="../domande/autoverifica/sistema-nervoso-autonomo.html">Autoverifica · Sistema nervoso autonomo</a></li><li><a href="../domande/autoverifica/funzioni-cognitive.html">Autoverifica · Funzioni cognitive</a></li><li><a href="../domande/autoverifica/nervi-cranici-olfattivo-ottico.html">Autoverifica · Nervi cranici I e II</a></li><li><a href="../domande/autoverifica/nervi-oculomotori-pupilla.html">Autoverifica · Nervi oculomotori e pupilla</a></li><li><a href="../domande/autoverifica/trigemino-faciale.html">Autoverifica · Trigemino e faciale</a></li><li><a href="../domande/autoverifica/nervo-stato-acustico.html">Autoverifica · Nervo VIII</a></li><li><a href="../domande/autoverifica/nervi-bulbari-sindromi-tronco.html">Autoverifica · Nervi bulbari e sindromi del tronco</a></li><li><a href="../domande/autoverifica/midollo-spinale.html">Autoverifica · Midollo spinale</a></li><li><a href="../domande/autoverifica/atassie.html">Autoverifica · Atassie</a></li><li><a href="../domande/autoverifica/epilessie.html">Autoverifica · Epilessie</a></li><li><a href="../domande/autoverifica/cefalee.html">Autoverifica · Cefalee</a></li><li><a href="../domande/autoverifica/traumi-cranici.html">Autoverifica · Traumi cranici</a></li><li><a href="../domande/autoverifica/coma-coscienza.html">Autoverifica · Coma e coscienza</a></li><li><a href="../domande/autoverifica/patologia-cerebrovascolare.html">Autoverifica · Patologia cerebrovascolare</a></li><li><a href="../domande/autoverifica/tumori-intracranici.html">Autoverifica · Tumori intracranici</a></li><li><a href="../domande/autoverifica/liquor-ipertensione-idrocefalo.html">Autoverifica · Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../domande/autoverifica/infezioni-snc.html">Autoverifica · Infezioni del sistema nervoso</a></li><li><a href="../domande/autoverifica/demenze.html">Autoverifica · Demenze</a></li><li><a href="../domande/autoverifica/malattie-extrapiramidali.html">Autoverifica · Malattie extrapiramidali</a></li><li><a href="../domande/autoverifica/malattie-motoneurone.html">Autoverifica · Malattie del motoneurone</a></li><li><a href="../domande/autoverifica/malattie-demielinizzanti.html">Autoverifica · Malattie demielinizzanti</a></li><li><a href="../domande/autoverifica/malformazioni-cranio-spinali.html">Autoverifica · Malformazioni cranio-spinali</a></li><li><a href="../domande/autoverifica/neuropatie-periferiche.html">Autoverifica · Neuropatie periferiche</a></li><li><a href="../domande/autoverifica/miopatie.html">Autoverifica · Miopatie</a></li><li><a href="../domande/autoverifica/giunzione-neuromuscolare.html">Autoverifica · Malattie della giunzione neuromuscolare</a></li><li><a href="../domande/autoverifica/esame-stato-mentale.html">Autoverifica · Introduzione ed esame di stato mentale</a></li><li><a href="../domande/autoverifica/difese-psicoterapia-tso.html">Autoverifica · Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../domande/autoverifica/schizofrenia-psicosi.html">Autoverifica · Schizofrenia e altri disturbi psicotici</a></li><li><a href="../domande/autoverifica/disturbi-depressivi.html">Autoverifica · Disturbi depressivi</a></li><li><a href="../domande/autoverifica/disturbo-bipolare-catatonia.html">Autoverifica · Disturbo bipolare e catatonia</a></li><li><a href="../domande/autoverifica/disturbi-ansia.html">Autoverifica · Disturbi d'ansia</a></li><li><a href="../domande/autoverifica/psicofarmaci.html">Autoverifica · Psicofarmaci</a></li><li><a href="../domande/autoverifica/doc-correlati.html">Autoverifica · Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../domande/autoverifica/trauma-stress.html">Autoverifica · Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../domande/autoverifica/disturbi-dissociativi.html">Autoverifica · Disturbi dissociativi</a></li><li><a href="../domande/autoverifica/sintomi-somatici.html">Autoverifica · Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../domande/autoverifica/disturbi-alimentari.html">Autoverifica · Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../domande/autoverifica/disforia-genere.html">Autoverifica · Disforia di genere</a></li><li><a href="../domande/autoverifica/impulsi-condotta.html">Autoverifica · Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../domande/autoverifica/disturbi-sostanze.html">Autoverifica · Disturbi correlati a sostanze</a></li><li><a href="../domande/autoverifica/disturbi-neurocognitivi.html">Autoverifica · Disturbi neurocognitivi: delirium</a></li><li><a href="../domande/autoverifica/disturbi-personalita.html">Autoverifica · Disturbi di personalità</a></li></ul></nav>
+  <main id="contenuto" tabindex="-1"><p class="crumb"><a href="../index.html">Home</a> › <a href="../index.html#neurologia">Neurologia</a> <a class="crumb-jump" href="#domande-correlate">Vai alle domande ↓</a></p><article id="testo"><h1 id="tumori-intracranici">Tumori intracranici</h1>
+<h2 id="generalita">Generalità</h2>
+<ul>
+<li>I tumori primitivi del SNC sono ~2% di tutti i tumori dell&#39;adulto ma la <strong>seconda neoplasia più frequente nel bambino</strong> (dopo le leucemie) e la prima causa di morte per tumore solido in età pediatrica.</li>
+<li><strong>Adulto</strong>: ~70% <strong><a class="qref" id="qr1" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q380" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q380" title="Chiesto allo scritto: 1 quesito">sopratentoriali</a></strong> (gliomi, meningiomi, metastasi, adenomi ipofisari). <strong>Bambino</strong>: ~60-70% <strong>sottotentoriali</strong> (fossa cranica posteriore: medulloblastoma, astrocitoma pilocitico, ependimoma, gliomi del tronco), quasi tutti di origine neuroectodermica.</li>
+<li>I tumori più frequenti in assoluto nell&#39;adulto sono le <strong><a class="qref" id="qr2" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q375" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q375 domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q413" title="Chiesto allo scritto: 2 quesiti">metastasi</a></strong>; tra i primitivi: <strong><a class="qref" id="qr3" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q417" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q417" title="Chiesto allo scritto: 1 quesito">meningiomi</a></strong> (i più frequenti, benigni) e <strong><a class="qref" id="qr4" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q388" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q388 domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q406" title="Chiesto allo scritto: 2 quesiti">glioblastoma</a></strong> (il maligno primitivo più frequente).</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Sede ed età: &quot;il bambino ha la testa pesante dietro&quot;</p><p>Nel <strong>bambino</strong> i tumori stanno <strong>sotto il tentorio</strong> (fossa posteriore), nell&#39;<strong>adulto</strong> <strong>sopra</strong>. Eccezione nel primo anno di vita e nei craniofaringiomi.</p>
+</aside>
+<h3 id="classificazione-who-cns5-2021">Classificazione WHO (CNS5, 2021)</h3><p class="qref-h"><a class="qref" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q368" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q368 domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q369" title="Chiesto allo scritto: 2 quesiti">Allo scritto su questo argomento: 2 quesiti</a></p>
+<ul>
+<li>Integra <strong>istologia</strong> e <strong>alterazioni molecolari</strong> (diagnosi &quot;integrata&quot;); il grado (1-4, in numeri arabi) è attribuito <strong>all&#39;interno di ciascun tipo</strong>.</li>
+<li><strong>Grado 1</strong> = crescita lenta, potenzialmente curabile con l&#39;asportazione completa; <strong>2</strong> = basso grado infiltrante, recidiva; <strong>3</strong> = anaplastico; <strong>4</strong> = altamente maligno.</li>
+<li>Nella classificazione 2021 il <strong>glioblastoma</strong> è per definizione <strong>IDH-wildtype</strong>; i tumori astrocitari <strong>IDH-mutati</strong> sono &quot;<strong>astrocitomi IDH-mutati</strong>&quot; di grado 2, 3 o 4 (il vecchio &quot;glioblastoma secondario&quot; è un astrocitoma IDH-mutato di grado 4); l&#39;<strong>oligodendroglioma</strong> richiede <strong>IDH mutato + codelezione 1p/19q</strong>.</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Gli appunti usano ancora la classificazione WHO 2007/2016 (glioblastoma &quot;primario&quot; e &quot;secondario&quot;, gradi in numeri romani). Secondo la <strong>WHO CNS5 (2021)</strong>: glioblastoma = astrocitoma diffuso <strong>IDH-wildtype</strong> dell&#39;adulto (con necrosi/proliferazione microvascolare o alterazioni molecolari specifiche come amplificazione di EGFR, mutazione del promotore di TERT, +7/-10); gli ex glioblastomi secondari sono <strong>astrocitomi IDH-mutati grado 4</strong>.</p>
+</aside>
+<h3 id="caratteristiche-generali">Caratteristiche generali</h3>
+<p><strong>Modalità di crescita</strong>:</p>
+<ul>
+<li><strong>espansiva</strong> (spinge senza infiltrare): meningiomi, astrocitoma pilocitico, neurinomi;</li>
+<li><strong>infiltrativa</strong>: gliomi diffusi (cellule tumorali oltre i margini visibili);</li>
+<li><strong>mista</strong>: glioblastoma;</li>
+<li><strong>diffusa</strong> (più lobi senza massa definita) e <strong>multicentrica</strong> (noduli multipli: metastasi, linfomi, alcuni gliomi e meningiomi).</li>
+<li>Aumenti improvvisi di volume per <strong>emorragia</strong> intratumorale o <strong>cisti</strong>; l&#39;<strong>edema vasogenico</strong> perilesionale (alterazione della barriera emato-encefalica) contribuisce all&#39;effetto massa e risponde agli <strong>steroidi</strong>.</li>
+</ul>
+<p><strong>Edema vasogenico peritumorale – la catena causale</strong>: le cellule tumorali secernono <strong>VEGF</strong> → i capillari perdono le <strong>giunzioni strette</strong> (claudina-5, occludina) e la barriera si apre → il plasma filtra nell&#39;interstizio, con distribuzione prevalente nella <strong>sostanza bianca</strong> (estensione &quot;a dita di guanto&quot; in T2/FLAIR, <strong>senza</strong> restrizione di diffusione, con la differenziazione grigio-bianco conservata) → aumento del volume intracranico <strong>aggiunto</strong> a quello della massa → ipertensione endocranica e deficit focali sproporzionati rispetto alle dimensioni del tumore. Il <strong><a class="qref" id="qr5" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q407" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q407" title="Chiesto allo scritto: 1 quesito">desametasone</a></strong> agisce proprio su questo anello (riduce la permeabilità dei capillari tumorali e l&#39;espressione di VEGF): i sintomi migliorano in 24-48 ore <strong>senza</strong> che il tumore si riduca; è invece inefficace nell&#39;edema <strong>citotossico</strong> dell&#39;ischemia, dove la barriera all&#39;inizio è integra e l&#39;acqua è già <strong>dentro</strong> le cellule (DWI ristretta).</p>
+<p><strong>Recidiva</strong>: dopo asportazione completa i tumori di grado 1 di solito non recidivano; nei gradi 2-4 la recidiva è la regola (cellule infiltranti oltre i margini).</p>
+<p><strong>Metastasi</strong>: i tumori cerebrali primitivi <strong>quasi mai metastatizzano fuori dal SNC</strong> (barriera emato-encefalica, assenza di linfatici) → <strong>non</strong> serve la stadiazione total body; possono però <strong>disseminarsi per via liquorale</strong> (<strong><a class="qref" id="qr6" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q381" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q381" title="Chiesto allo scritto: 1 quesito">medulloblastoma</a></strong>, germinomi, ependimomi, gliomi maligni, linfomi) → studiare anche il <strong>rachide</strong> con RM.</p>
+<h3 id="clinica-generale">Clinica generale</h3><p class="qref-h"><a class="qref" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q403" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q403" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<ol>
+<li><strong><a class="qref" id="qr7" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q400" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q400" title="Chiesto allo scritto: 1 quesito">Sindrome da ipertensione endocranica</a></strong> (masse grandi, edema, idrocefalo): <strong>cefalea</strong> (mattutina, peggiora con il decubito, la tosse e la Valsalva), <strong>vomito</strong> (anche &quot;a getto&quot;, senza nausea, soprattutto nei bambini con tumori della fossa posteriore), <strong>papilledema</strong>, diplopia da <strong>VI</strong> (falso segno localizzatore), sonnolenza, rallentamento ideomotorio; vedi <em>Patologia liquorale</em>.</li>
+<li><strong>Crisi epilettiche</strong>: frequenti nei tumori <strong>corticali a crescita lenta</strong> (gliomi di basso grado, soprattutto <strong>oligodendrogliomi</strong>, gangliogliomi, DNET, meningiomi); spesso il primo sintomo.</li>
+<li><strong>Deficit neurologici focali progressivi</strong> (in settimane-mesi): emiparesi, afasia, emianopsia, atassia, deficit dei nervi cranici; disturbi cognitivi e di personalità (frontali), confusione.</li>
+<li><strong>Sintomi endocrini</strong> (regione sellare e pineale).</li>
+</ol>
+<aside class="callout c-clinica"><p class="callout-title">Perla clinica: La velocità della storia orienta la diagnosi</p><p><strong>Mesi-anni</strong>, esordio con <strong>crisi</strong> → glioma di basso grado, meningioma.
+<strong>Settimane</strong>, deficit progressivi e ipertensione endocranica, edema marcato → <strong>glioblastoma</strong>, <strong>metastasi</strong>, linfoma, ascesso.
+<strong>Improvviso</strong> (ictale) → emorragia intratumorale (metastasi di melanoma, coriocarcinoma, rene, tiroide; glioblastoma).</p>
+</aside>
+<h3 id="diagnostica">Diagnostica</h3>
+<ul>
+<li><strong>RM encefalo con e senza mdc</strong> (gold standard); TC per calcificazioni, osso, emorragie, urgenze.</li>
+<li>Tecniche avanzate:<ul>
+<li><strong><a class="qref" id="qr8" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q414" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q414" title="Chiesto allo scritto: 1 quesito">perfusione</a></strong> (rCBV aumentato nei tumori ad alto grado, guida la biopsia, distingue recidiva da radionecrosi);</li>
+<li><strong>diffusione</strong> (DWI/ADC: i tumori molto <strong>cellulati</strong> – alto grado, linfoma, medulloblastoma – hanno <strong>diffusione ristretta</strong>: DWI iperintensa, ADC basso) e <strong>trattografia</strong> (DTI: rapporto con i fasci di sostanza bianca per la chirurgia);</li>
+<li><strong>spettroscopia</strong> (aumento della <strong>colina</strong> = proliferazione di membrane; riduzione dell&#39;<strong>N-acetil-aspartato</strong> = perdita neuronale; <strong>lattato</strong> e <strong>lipidi</strong> = necrosi/anaerobiosi; utile nella DD con lesioni non tumorali e per l&#39;edema: infiltrato da cellule nel glioblastoma, &quot;puro&quot; nelle metastasi);</li>
+<li><strong>RM funzionale</strong> (mappatura di aree motorie, del linguaggio, visive prima della chirurgia);</li>
+<li><strong>PET con aminoacidi</strong> (metionina, FET).</li>
+</ul>
+</li>
+<li><strong>Istologia + biologia molecolare</strong> (biopsia stereotassica o chirurgica) per la diagnosi integrata.</li>
+</ul>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Classificazione dei tumori</p><p><strong>Frequenza all&#39;orale</strong>: <strong>frequente</strong> (tumori e imaging, 4+ in neuroradiologia). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li>Un neuroradiologo vuole la classificazione <strong>intrassiali/extrassiali</strong>. <strong>Tedeschi</strong>: di&#39; &quot;<strong>impregnazione</strong>&quot; del contrasto, non &quot;captazione&quot;. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<h2 id="gliomi">Gliomi</h2>
+<h3 id="biologia-molecolare-da-conoscere">Biologia molecolare (da conoscere)</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Marcatore</th>
+<th>Significato</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>IDH1/IDH2 mutato</strong> (IDH1 R132H, rilevabile in immunoistochimica)</td>
+<td><strong><a class="qref" id="qr9" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q389" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q389" title="Chiesto allo scritto: 1 quesito">prognosi favorevole</a></strong>; caratterizza <strong>astrocitomi IDH-mutati</strong> e <strong>oligodendrogliomi</strong> (giovani adulti); il <strong>glioblastoma</strong> è IDH-wildtype</td>
+</tr>
+<tr>
+<td><strong>Codelezione 1p/19q</strong> (dell&#39;intero braccio)</td>
+<td>definisce l&#39;<strong>oligodendroglioma</strong> (con IDH mutato); prognosi <strong>favorevole</strong> e maggiore chemiosensibilità</td>
+</tr>
+<tr>
+<td><strong>Metilazione del promotore di MGMT</strong></td>
+<td>il gene <strong>MGMT</strong> codifica un enzima che <strong>ripara</strong> il danno da agenti alchilanti (rimuove i gruppi alchilici dalla guanina); se il promotore è <strong>metilato</strong>, il gene è <strong>silenziato</strong>, l&#39;enzima non viene prodotto → il tumore è <strong>più sensibile alla temozolomide</strong> e la prognosi è migliore (glioblastoma)</td>
+</tr>
+<tr>
+<td><strong>ATRX</strong> perso, <strong>TP53</strong> mutato</td>
+<td>astrocitomi IDH-mutati</td>
+</tr>
+<tr>
+<td><strong>BRAF</strong> (fusione KIAA1549-BRAF; V600E)</td>
+<td><strong><a class="qref" id="qr10" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q389" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q389" title="Chiesto allo scritto: 1 quesito">astrocitoma pilocitico</a></strong> (fusione), xantoastrocitoma pleomorfo, gangliogliomi (V600E): bersaglio terapeutico</td>
+</tr>
+<tr>
+<td><strong>H3 K27M</strong></td>
+<td><strong>glioma diffuso della linea mediana</strong> (tronco/DIPG nel bambino, talamo): grado 4, prognosi infausta</td>
+</tr>
+<tr>
+<td><strong>EGFR amplificato, TERT, +7/-10</strong></td>
+<td>glioblastoma IDH-wildtype</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: &quot;IDH = I Do Hope&quot;</p><p><strong>IDH mutato = buona notizia</strong> (prognosi migliore). <strong>1p/19q codeleto = oligodendroglioma</strong> (&quot;<strong>O</strong>ne-<strong>p</strong> nineteen-<strong>q</strong> = <strong>O</strong>ligo&quot;). <strong>MGMT metilato = &quot;Metilato = Meglio&quot;</strong> (risponde alla temozolomide).</p>
+</aside>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti si dice che la metilazione del promotore di MGMT produce &quot;una proteina aberrante&quot;: in realtà la metilazione <strong>silenzia</strong> il gene, che <strong>non viene trascritto</strong>, per cui l&#39;enzima di riparazione è assente.</p>
+</aside>
+<h3 id="tipi-principali">Tipi principali</h3><p class="qref-h"><a class="qref" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q410" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q410" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tumore</th>
+<th>Grado</th>
+<th>Età e sede</th>
+<th>Caratteristiche</th>
+<th>RM</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Astrocitoma pilocitico</strong></td>
+<td>1</td>
+<td><strong>bambini e giovani</strong>; <strong>cervelletto</strong> (il più comune tumore cerebellare pediatrico), nervo ottico/chiasma (<strong>NF1</strong>), ipotalamo, tronco</td>
+<td>crescita lenta ed espansiva; fusione <strong>BRAF</strong>; curabile con l&#39;asportazione completa</td>
+<td><strong>cisti con nodulo murale</strong> che <strong>capta</strong> il contrasto (la parete della cisti di solito no); forme solide con enhancement</td>
+</tr>
+<tr>
+<td><strong>Astrocitoma subependimale a cellule giganti (SEGA)</strong></td>
+<td>1</td>
+<td><strong><a class="qref" id="qr11" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q411" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q411" title="Chiesto allo scritto: 1 quesito">sclerosi tuberosa</a></strong>, vicino ai forami di Monro</td>
+<td>idrocefalo</td>
+<td>nodulo intraventricolare che capta; terapia anche con <strong>everolimus</strong> (inibitore di mTOR)</td>
+</tr>
+<tr>
+<td><strong>Astrocitoma IDH-mutato</strong></td>
+<td>2, 3, 4</td>
+<td><strong>giovani adulti</strong> (30-40 anni), lobi frontali/temporali</td>
+<td>infiltrante; esordio con <strong>crisi</strong>; tende a progredire a gradi superiori</td>
+<td>grado 2: lesione <strong>iperintensa in T2/FLAIR</strong>, margini sfumati, <strong>senza enhancement</strong> né edema significativo; segno del <strong>mismatch T2-FLAIR</strong> (omogeneamente iperintenso in T2, relativamente ipointenso in FLAIR con orletto iperintenso) molto specifico per astrocitoma IDH-mutato senza codelezione 1p/19q; gradi superiori: enhancement, necrosi</td>
+</tr>
+<tr>
+<td><strong>Oligodendroglioma (IDH-mutato, 1p/19q codeleto)</strong></td>
+<td>2, 3</td>
+<td>adulti 35-45 anni; <strong>lobi frontali</strong>, corteccia</td>
+<td><strong>crisi epilettiche</strong> frequenti; <strong>calcificazioni</strong>; prognosi relativamente <strong>buona</strong> (sopravvivenze lunghe), chemiosensibile</td>
+<td>lesione cortico-sottocorticale, <strong>calcificazioni</strong> (meglio alla TC o SWI), enhancement variabile, rimodellamento della teca</td>
+</tr>
+<tr>
+<td><strong>Glioblastoma (IDH-wildtype)</strong></td>
+<td>4</td>
+<td><strong>anziani</strong> (&gt;55-60 anni), sostanza bianca emisferica; può attraversare il <strong>corpo calloso</strong> (&quot;<strong>a farfalla</strong>&quot;)</td>
+<td>il più frequente e aggressivo tumore cerebrale primitivo; storia <strong>breve</strong> (settimane): deficit progressivi, ipertensione endocranica, confusione; crisi meno frequenti; <strong>necrosi</strong> e <strong>proliferazione microvascolare</strong></td>
+<td>massa eterogenea con <strong>enhancement ad anello irregolare</strong>, <strong>necrosi centrale</strong>, emorragie, <strong><a class="qref" id="qr12" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q374" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q374" title="Chiesto allo scritto: 1 quesito">edema</a></strong> esteso, effetto massa</td>
+</tr>
+<tr>
+<td><strong>Glioma diffuso della linea mediana H3 K27-alterato</strong></td>
+<td>4</td>
+<td><strong>bambini</strong> (ponte: DIPG), talamo, midollo</td>
+<td>non resecabile; sopravvivenza &lt; 1 anno</td>
+<td>lesione espansiva del ponte che lo &quot;gonfia&quot;, poco enhancement</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Glioblastoma</p><p>&quot;<strong>Butterfly</strong>, <strong>Bleeding</strong>, <strong>Big edema</strong>, <strong>Boundary irregular</strong>, <strong>Bad prognosis</strong>&quot; → farfalla sul corpo calloso, emorragie, edema, margini irregolari, prognosi pessima.</p>
+</aside>
+<p><strong>Perché il glioblastoma ha quell&#39;aspetto in RM (e quella clinica)</strong>: proliferazione rapidissima → il consumo di ossigeno supera l&#39;apporto e le <strong>trombosi intravascolari</strong> chiudono i capillari → <strong>necrosi centrale</strong>, con le cellule ipossiche che migrano verso la periferia disponendosi a palizzata (<strong>pseudopalizzate</strong>) → le stesse cellule liberano <strong>VEGF e IL-8</strong> → <strong>neovasi abnormi e molto permeabili</strong> nella corona attorno alla necrosi → <strong>anello di impregnazione irregolare</strong> (il contrasto esce dai neovasi) con centro <strong>non captante</strong> ed <strong>edema vasogenico</strong> esteso. Il ciclo si ripete verso l&#39;esterno: di qui la crescita in poche settimane, le <strong>emorragie</strong> (vasi fragili) e una storia clinica dominata da deficit progressivi e ipertensione endocranica più che da crisi (la corteccia è coinvolta tardi).</p>
+<p><strong>Sopravvivenza indicativa</strong>: glioblastoma ~<strong>15 mesi</strong> con terapia standard (meno se MGMT non metilato, nell&#39;anziano o se non operabile); astrocitoma IDH-mutato grado 2-3: diversi anni; oligodendroglioma: spesso &gt; 10-15 anni.</p>
+<aside class="callout c-argeo"><p class="callout-title">Argomento da E.O.: Glioblastoma: clinica per sede</p><ul>
+<li><strong>Corpo calloso &quot;a farfalla&quot;</strong>: infiltra genu e/o splenio ed entrambi gli emisferi. Esordio spesso con alterazioni cognitivo-comportamentali (apatia, deficit di attenzione e memoria, cambio di personalità), cefalea, crisi. Sindromi da disconnessione, tra cui l&#39;<strong>aprassia ideomotoria dell&#39;arto sinistro</strong> per i gesti simbolici su comando o imitazione; i gesti automatici sono conservati, quindi il deficit passa inosservato e la diagnosi arriva tardi, con l&#39;ipertensione endocranica. <strong>Non resecabile</strong>: biopsia stereotassica, poi radioterapia e temozolomide (Stupp).</li>
+<li><strong>Frontale</strong>: disinibizione (anche sessuale), apatia e abulia, perseverazione, moria, iperfagia e alterazioni del comportamento alimentare, deficit attentivi ed esecutivi; emiparesi controlaterale, afasia di Broca se dominante, crisi, segni di liberazione frontale (prensione, suzione); anosmia se orbitofrontale.</li>
+<li><strong>Temporale</strong>: anteriore e <strong>mesiale</strong> → epilessia temporale (aura epigastrica, déjà vu, allucinazioni olfattive o gustative, automatismi oro-alimentari); anteriore-medio → <strong>quadrantopsia omonima superiore</strong> controlaterale (&quot;torta nel cielo&quot;) per l&#39;<strong>ansa di Meyer</strong>; posteriore dominante → <strong>afasia di Wernicke</strong> e, se raggiunge le radiazioni ottiche, emianopsia omonima o deficit del quadrante inferiore. Lesioni temporali bilaterali: sindrome di Klüver-Bucy (iperoralità, ipersessualità, agnosia visiva, placidità).</li>
+</ul>
+</aside>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Glioblastoma temporale e deficit campimetrici</p><p><strong>Nel sito</strong>: Mariniello (E.O.) associa il glioblastoma temporale <strong>posteriore</strong> ai deficit campimetrici.</p>
+<p><strong>Nel file</strong>: la quadrantopsia superiore deriva dall&#39;<strong>ansa di Meyer</strong>, nel lobo temporale <strong>anteriore-medio</strong>; le lesioni posteriori dominanti danno soprattutto afasia di Wernicke e, se raggiungono le radiazioni ottiche, deficit campimetrici più estesi.</p>
+<p><strong>Cosa fare</strong>: di&#39; quadrantopsia superiore per il temporale anteriore-medio (ansa di Meyer), afasia ed eventuale emianopsia per il posteriore.</p>
+</aside>
+<aside class="callout c-argeo"><p class="callout-title">Argomento da E.O.: Glioma del nervo ottico</p><ul>
+<li>Tumore raro degli astrociti del nervo ottico o del chiasma, quasi sempre <strong>astrocitoma pilocitico</strong> (grado 1): crescita lenta. Per la sede rientra nella regione <strong>sellare e soprasellare</strong> (DD con craniofaringioma e adenoma).</li>
+<li><strong>Età pediatrica</strong> (diagnosi di solito entro i 7-10 anni); un terzo-metà dei casi è associato alla <strong>NF1</strong>, con decorso spesso più indolente.</li>
+<li><strong>Clinica</strong>: calo del visus progressivo fino alla cecità, difetti del campo visivo, difetto pupillare afferente relativo, pallore e atrofia del disco; <strong>proptosi</strong> assiale indolore se intraorbitario; <strong>strabismo</strong> e <strong>nistagmo</strong> nel bambino piccolo; <strong>discromatopsia</strong> come segno precoce. I bambini piccoli di rado riferiscono sintomi: spesso lo si scopre con lo screening della NF1 o perché i genitori notano strabismo, nistagmo, proptosi. Se si estende a chiasma e ipotalamo: <strong><a class="qref" id="qr13" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q364" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q364" title="Chiesto allo scritto: 1 quesito">pubertà precoce</a></strong>, sindrome diencefalica, idrocefalo.</li>
+<li><strong>Diagnosi</strong>: RM di encefalo e orbite con contrasto: ispessimento fusiforme o tortuoso del nervo. La biopsia di solito non serve se il quadro è tipico (soprattutto nella NF1).</li>
+<li><strong>Terapia</strong> conservativa per salvare la vista: osservazione nei casi stabili; se cresce o la vista peggiora <strong>chemioterapia</strong> (carboplatino e vincristina) o farmaci mirati (inibitori di MEK e BRAF: selumetinib, dabrafenib con trametinib, tovorafenib); chirurgia solo per tumori intraorbitari con cecità completa e proptosi deturpante; radioterapia evitata nel bambino piccolo (tossicità cognitiva ed endocrina, tumori secondari, vasculopatia moyamoya, soprattutto nella NF1).</li>
+</ul>
+</aside>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Glioma del nervo ottico: primi sintomi</p><p><strong>Nel sito</strong>: per Mariniello (E.O.) i primi sintomi riferiti dal bambino sono <strong>discromatopsie, macchie, scintille</strong>, e si tratta solo quando la vista è quasi persa.</p>
+<p><strong>Nel file</strong>: la discromatopsia è un segno precoce, ma i bambini piccoli di solito <strong>non riferiscono sintomi</strong> e le &quot;scintille&quot; (fotopsie) non sono tipiche; la diagnosi nasce dallo screening della NF1 o da strabismo, nistagmo, proptosi. Si tratta quando il tumore cresce o la vista peggiora.</p>
+<p><strong>Cosa fare</strong>: con Mariniello usa la sua formula, poi aggiungi che nel bambino piccolo spesso i segni li notano i genitori.</p>
+</aside>
+<aside class="callout c-argeo"><p class="callout-title">Argomento da E.O.: Tumori del tronco encefalico</p><ul>
+<li>Oltre l&#39;80% sono <strong><a class="qref" id="qr14" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q354" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q354 domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q364" title="Chiesto allo scritto: 2 quesiti">gliomi</a></strong>; 10-15% dei tumori cerebrali pediatrici (picco 5-10 anni), rari nell&#39;adulto.</li>
+<li><strong>Diffusi (DIPG)</strong>: oggi <strong>glioma diffuso della linea mediana H3 K27-alterato</strong>, grado 4 (più spesso mutazione H3 K27M, anche forme con perdita di H3 K27me3); infiltra il ponte, cresce in fretta, sopravvivenza mediana circa 9-12 mesi. <strong>Focali</strong>: spesso mesencefalici (tetto) o bulbo-cervicali, di solito pilocitici, lenti e ben delimitati.</li>
+<li><strong>Triade del DIPG</strong> (storia breve, sotto i 3 mesi): <strong>nervi cranici</strong> (VI, VII, IX-X), <strong>vie lunghe</strong> (emi- o tetraparesi, iperreflessia, Babinski), <strong>segni cerebellari</strong> (atassia, dismetria). L&#39;ipertensione endocranica <strong>non</strong> fa parte della triade ed è tardiva (idrocefalo da compressione del IV ventricolo o dell&#39;acquedotto).</li>
+<li><strong>RM</strong>: <strong>ponte &quot;a botte&quot;</strong>, ingrandito in modo diffuso per oltre metà (spesso due terzi) della sezione; IV ventricolo appiattito; <strong>arteria basilare inglobata</strong> contro il clivus (sfenoide e occipitale); T1 ipointenso, T2/FLAIR iperintenso; impregnazione assente o minima all&#39;esordio (ad anello nella progressione). Oggi si biopsia più spesso per la profilazione molecolare.</li>
+<li><strong>Terapia</strong>: chirurgia solo nelle forme focali ed esofitiche; nelle diffuse la resezione è controindicata. <strong>Radioterapia</strong> focale (54-60 Gy): standard ma palliativa; la chemioterapia convenzionale non allunga la sopravvivenza. Idrocefalo: derivazione o terzoventricolostomia. Nel 2025 la FDA ha approvato in modo accelerato il <strong>dordaviprone</strong> (ONC201) per il glioma H3 K27M in progressione.</li>
+</ul>
+</aside>
+<h3 id="terapia-dei-gliomi">Terapia dei gliomi</h3>
+<ul>
+<li><strong>Chirurgia</strong>: <strong>resezione massima sicura</strong> (la radicalità migliora la sopravvivenza), con <strong>neuronavigazione</strong>, <strong>fluorescenza</strong> con acido 5-aminolevulinico (5-ALA) nel glioblastoma, <strong>monitoraggio neurofisiologico</strong> e <strong>chirurgia da sveglio</strong> (<em>awake surgery</em>, mappatura del linguaggio) nelle aree eloquenti; <strong>biopsia stereotassica</strong> per le lesioni profonde (talamo, gangli della base), multiple o in pazienti non operabili.</li>
+<li><strong>Glioblastoma – protocollo di Stupp</strong>: chirurgia → <strong>radioterapia</strong> frazionata (60 Gy in 30 frazioni sul letto tumorale con margine) <strong>+ temozolomide</strong> concomitante → 6 cicli di <strong>temozolomide adiuvante</strong>; campi elettrici alternati (<strong>TTFields</strong>) come aggiunta; alla recidiva: re-intervento, lomustina, bevacizumab (antiangiogenico, riduce l&#39;edema), nuove terapie in studio. Negli anziani fragili: radioterapia ipofrazionata ± temozolomide.</li>
+<li><strong>Gliomi di grado 2-3 IDH-mutati</strong>: chirurgia; radioterapia + chemioterapia (<strong>PCV</strong>: procarbazina, lomustina/CCNU, vincristina; o temozolomide) secondo età, residuo e rischio; <strong>vorasidenib</strong> (inibitore di IDH1/2) nei gradi 2 dopo chirurgia per ritardare la progressione.</li>
+<li><strong>Astrocitoma pilocitico</strong>: <strong>chirurgia</strong> (spesso curativa); inibitori di BRAF/MEK nelle forme inoperabili.</li>
+<li><strong>Terapia di supporto</strong>: <strong>desametasone</strong> per l&#39;edema sintomatico (alla dose minima efficace), antiepilettici <strong>solo se ci sono state crisi</strong> (levetiracetam: poche interazioni con i chemioterapici), profilassi della TVP, riabilitazione, cure palliative.</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti la radioterapia postoperatoria dei gliomi di alto grado è descritta come &quot;stereotassica a campo chirurgico nei 2 cm circostanti&quot;: lo standard è la <strong>radioterapia conformazionale frazionata</strong> (60 Gy in 30 frazioni) sul volume tumorale con un margine di 1-2 cm, <strong>associata a temozolomide</strong> (protocollo di Stupp). La radiochirurgia stereotassica si usa soprattutto per <strong>metastasi</strong>, neurinomi, meningiomi piccoli e MAV.</p>
+</aside>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Gliomi e glioblastoma</p><p><strong>Frequenza all&#39;orale</strong>: <strong>raro</strong> (glioma del nervo ottico 1). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li><strong>Solari</strong>: vuole il glioblastoma, non una panoramica; WHO, IDH (peggio wild-type); di&#39; &quot;<strong>diffusione liquorale</strong>&quot;.</li>
+<li><strong>Mariniello</strong>: temporale (campimetria, crisi psicomotorie), corpo calloso (aprassia ideomotoria sinistra, solo radio-chemio), protocollo <strong>Stupp</strong>. Glioma del nervo ottico: primi sintomi <strong>discromatopsie</strong>. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<h2 id="tumori-ependimali">Tumori ependimali</h2>
+<p>Dall&#39;epitelio <strong><a class="qref" id="qr15" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q420" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q420" title="Chiesto allo scritto: 1 quesito">ependimale</a></strong> che riveste ventricoli e canale centrale; sono più frequenti nei <strong>bambini</strong> (soprattutto nel <strong><a class="qref" id="qr16" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q378" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q378" title="Chiesto allo scritto: 1 quesito">IV ventricolo</a></strong>), negli adulti più spesso spinali.</p>
+<ul>
+<li><strong>Subependimoma</strong> (grado 1): adulti, IV ventricolo o ventricoli laterali, crescita lentissima, spesso asintomatico; si opera solo se ostruisce il liquor.</li>
+<li><strong>Ependimoma mixopapillare</strong> (grado 2): cono midollare/filum terminale (vedi <em>Midollo spinale</em>).</li>
+<li><strong><a class="qref" id="qr17" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q380" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q380 domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q390" title="Chiesto allo scritto: 2 quesiti">Ependimoma</a></strong> (grado 2-3; oggi classificati per <strong>sede e gruppo molecolare</strong>: es. ependimoma della fossa posteriore PFA/PFB, sopratentoriale con fusione ZFTA o YAP1): nel IV ventricolo nasce dal <strong>pavimento</strong> e può estendersi attraverso i forami di Luschka e Magendie verso la cisterna magna e il canale cervicale (&quot;<strong>plastico</strong>&quot;, modellato sugli spazi).</li>
+<li><strong>Clinica</strong>: <strong>idrocefalo</strong> ostruttivo e <strong>ipertensione endocranica</strong> (cefalea occipitale, vomito), atassia; infiltrazione del pavimento del IV ventricolo con deficit dei nervi <strong>VI, VII, VIII, IX, X</strong>.</li>
+<li><strong>Terapia</strong>: <strong>resezione completa</strong> (il fattore prognostico principale) + <strong>radioterapia</strong> focale; rischio di disseminazione liquorale (RM del rachide).</li>
+</ul>
+<h2 id="tumori-delle-meningi-meningiomi">Tumori delle meningi: meningiomi</h2><p class="qref-h"><a class="qref" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q421" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q421" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<ul>
+<li>Originano dalle <strong>cellule meningoteliali (aracnoidali)</strong>, con impianto sulla <strong>dura</strong>; <strong><a class="qref" id="qr18" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q417" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q417" title="Chiesto allo scritto: 1 quesito">extra-assiali</a></strong>, separati dal cervello da un <strong>piano aracnoideo</strong> con un sottile strato di liquor (cleft).</li>
+<li>Il più frequente tumore intracranico primitivo (~35%); picco <strong>40-60 anni</strong>; <strong>F:M ~2:1</strong> (recettori per progesterone; associazione con radioterapia pregressa e <strong>NF2</strong>).</li>
+<li><strong>Grado 1</strong> (~80%), <strong>grado 2 / atipico</strong> (~15-20%), <strong>grado 3 / anaplastico</strong> (~1-3%, prognosi sfavorevole). Il grado si basa su <strong>conta mitotica, invasione cerebrale</strong> e istologia (non sul Ki-67); la WHO CNS5 assegna il <strong>grado 3</strong> anche per mutazione del promotore <strong>TERT</strong> o delezione omozigote di <strong>CDKN2A/B</strong>.</li>
+<li><strong>Clinica</strong>: crescita <strong><a class="qref" id="qr19" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q354" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q354" title="Chiesto allo scritto: 1 quesito">lenta</a></strong> (1-3 mm/anno), spesso <strong>asintomatici</strong> (incidentalomi), anche grandi in aree &quot;silenti&quot; (frontali) perché il cervello si adatta alla compressione lenta; sintomi a seconda della sede: crisi, deficit focali, cefalea, ipertensione endocranica.</li>
+</ul>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Sede</th>
+<th>Clinica tipica</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong><a class="qref" id="qr20" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q417" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q417" title="Chiesto allo scritto: 1 quesito">Convessità</a></strong> (la più frequente)</td>
+<td>crisi, deficit focali secondo la sede</td>
+</tr>
+<tr>
+<td><strong>Parasagittali e della falce</strong> (seno sagittale superiore)</td>
+<td><strong>terzo anteriore</strong>: spesso asintomatici o disturbi frontali; <strong>terzo medio</strong> (area rolandica): <strong>crisi jacksoniane</strong>, deficit sensitivo-motori dell&#39;<strong>arto inferiore</strong>, <strong>paraparesi</strong> se bilaterali (falce); <strong>terzo posteriore</strong>: <strong>emianopsia</strong>; l&#39;occlusione lenta del seno è ben tollerata (circoli collaterali)</td>
+</tr>
+<tr>
+<td><strong>Doccia olfattiva</strong> (fossa anteriore)</td>
+<td><strong><a class="qref" id="qr21" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q363" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q363" title="Chiesto allo scritto: 1 quesito">anosmia</a></strong> (mono- o bilaterale), <strong>sindrome frontale</strong> (alterazioni della personalità, apatia, &quot;<strong>moria</strong>&quot;: euforia puerile, disinibizione), tardivamente deficit visivi; <strong>sindrome di Foster Kennedy</strong></td>
+</tr>
+<tr>
+<td><strong>Tubercolo della sella</strong></td>
+<td><strong><a class="qref" id="qr22" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q370" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q370 domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q391" title="Chiesto allo scritto: 2 quesiti">emianopsia bitemporale</a></strong> precoce (anche con acuità conservata: &quot;urta le porte&quot;), poi calo del visus</td>
+</tr>
+<tr>
+<td><strong>Ala dello sfenoide – terzo esterno</strong></td>
+<td>spesso asintomatico finché grande; crisi, deficit fronto-temporali; iperostosi della teca</td>
+</tr>
+<tr>
+<td><strong>Ala dello sfenoide – terzo interno (clinoideo)</strong></td>
+<td><strong>calo visivo monolaterale</strong> progressivo (nervo ottico), <strong>sindrome della fessura orbitaria superiore</strong> (diplopia, proptosi), seno cavernoso</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr23" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q378" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q378 domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q381" title="Chiesto allo scritto: 2 quesiti">Fossa posteriore</a></strong> (tentorio, rocca, clivus, forame magno)</td>
+<td>atassia, vertigini, deficit dei nervi cranici V-XII, ipertensione endocranica; <strong>angolo ponto-cerebellare</strong> (vedi sotto); forame magno: deficit &quot;a giro&quot; degli arti, dolore cervicale</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti l&#39;anosmia del meningioma olfattivo è descritta come &quot;non il primo sintomo&quot; (secondo un docente sarebbe la sindrome frontale). Il paziente spesso <strong>non si accorge</strong> dell&#39;anosmia (soprattutto monolaterale): per questo il motivo di consultazione è frequentemente il <strong>cambiamento di personalità</strong>. All&#39;esame obiettivo l&#39;anosmia va sempre ricercata.</p>
+</aside>
+<ul>
+<li><strong>Diagnosi</strong>: <strong>RM</strong>: massa extra-assiale, <strong>iso-intensa</strong> al parenchima in T1, che <strong>capta intensamente e omogeneamente</strong> il contrasto, con <strong>coda durale</strong> (<em>dural tail</em>), piano liquorale di separazione, a volte edema; <strong>TC</strong>: <strong>calcificazioni</strong> (forme psammomatose), <strong><a class="qref" id="qr24" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q416" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q416 domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q419" title="Chiesto allo scritto: 2 quesiti">iperostosi</a></strong> dell&#39;osso adiacente; angio-RM per i rapporti con i seni venosi.</li>
+<li><strong>Terapia</strong>:<ul>
+<li><strong>asintomatici</strong> piccoli: <strong>osservazione</strong> con RM seriate (linee guida EANO 2021); trattamento se crescono, se &gt; 2-3 cm con edema o se diventano sintomatici;</li>
+<li>sintomatici o in crescita: <strong>asportazione chirurgica</strong> del tumore <strong>e del suo impianto durale</strong> (± osso iperostosico); il grado di resezione secondo <strong>Simpson</strong> (I-V) predice la recidiva; nelle sedi difficili (seno cavernoso, clivus, rocca) si lascia un residuo per non lesionare nervi e vasi;</li>
+<li><strong>radiochirurgia/radioterapia</strong> per residui, recidive, meningiomi piccoli in sedi a rischio, gradi 2-3.</li>
+</ul>
+</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Meningioma: le 3 C</p><p><strong>C</strong>oda durale, <strong>C</strong>alcificazioni, <strong>C</strong>aptazione intensa e omogenea (+ iperostosi).</p>
+</aside>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Meningiomi</p><p><strong>Frequenza all&#39;orale</strong>: <strong>occasionale</strong> (3 racconti). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li><strong>Mariniello</strong>: ala dello sfenoide laterale = proptosi, diplopia, dolore retro-orbitario; mediale = compressione del nervo ottico; della falce = crisi jacksoniane; anche il meningioma del seno cavernoso.</li>
+<li><strong>Solari</strong>: tubercolo della sella con iperprolattinemia. <strong>De Divitiis</strong>: sede, istologia, RM, scelta chirurgica. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<h2 id="tumori-della-regione-sellare">Tumori della regione sellare</h2><p class="qref-h"><a class="qref" href="../domande/scritti/vista-e-campo-visivo.html#q189" data-q="domande/scritti/vista-e-campo-visivo.html#q189 domande/scritti/vista-e-campo-visivo.html#q219" title="Chiesto allo scritto: 2 quesiti">Allo scritto su questo argomento: 2 quesiti</a></p>
+<p><strong>Anatomia</strong>: sopra → <strong>chiasma ottico</strong> e nervi ottici, peduncolo ipofisario, ipotalamo, III ventricolo; ai lati → <strong>seni cavernosi</strong> (ACI, III, IV, V1, V2, VI); sotto → seno sfenoidale.</p>
+<h3 id="adenomi-ipofisari-tumori-neuroendocrini-ipofisari">Adenomi ipofisari (tumori neuroendocrini ipofisari)</h3>
+<p>Nella classificazione <strong>WHO 2022</strong> si chiamano <strong>tumori neuroendocrini ipofisari (PitNET)</strong> e si classificano in base ai fattori di trascrizione (<strong>PIT1, TPIT, SF1</strong>). Gli adenomi <strong>gonadotropi</strong> sono quasi sempre clinicamente <strong>non funzionanti</strong>.</p>
+<ul>
+<li>Il tumore più frequente della regione (~80% delle lesioni sellari, ~10-15% dei tumori intracranici); benigni (istologicamente) ma possono invadere i seni cavernosi e l&#39;osso.</li>
+<li><strong>Microadenomi</strong> (&lt; 1 cm), **macroadenomi** (≥ 1 cm), giganti (&gt; 4 cm).</li>
+<li><strong>Funzionanti</strong> (~2/3):<ul>
+<li><strong>prolattinoma</strong> (il più frequente): <strong>amenorrea-galattorrea</strong>, infertilità, calo della libido e <strong><a class="qref" id="qr25" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q405" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q405" title="Chiesto allo scritto: 1 quesito">impotenza</a></strong> nell&#39;uomo (che arriva più spesso con macroadenomi e sintomi compressivi); PRL di solito molto elevata (&gt; 150-200 ng/mL nei macroprolattinomi; una iperprolattinemia lieve può derivare dalla compressione del peduncolo da parte di qualsiasi massa: &quot;<strong>effetto peduncolo</strong>&quot;);</li>
+<li><strong>GH</strong> → <strong>acromegalia</strong> (adulto: crescita di mani e piedi – il paziente non riesce più a portare <strong>anelli e scarpe</strong> –, lineamenti grossolani, bozze frontali, <strong>prognatismo</strong>, macroglossia, diastasi dentale, sudorazione, artropatia, ipertensione, diabete, apnee, cardiomiopatia, polipi del colon) o <strong>gigantismo</strong> (bambino, prima della chiusura delle cartilagini); diagnosi: <strong>IGF-1</strong> elevato e <strong>mancata soppressione del GH</strong> dopo carico orale di glucosio (OGTT);</li>
+<li><strong>ACTH</strong> → <strong>malattia di Cushing</strong> (obesità centrale, facies lunare, gibbo, strie rubre, miopatia prossimale, osteoporosi, ipertensione, diabete, irsutismo, disturbi psichiatrici); diagnosi: cortisolo libero urinario delle 24 h, cortisolo salivare notturno, test di soppressione con desametasone 1 mg; ACTH non soppresso; test con desametasone ad alte dosi/CRH; <strong>cateterismo dei seni petrosi inferiori</strong> se l&#39;imaging non è dirimente;</li>
+<li><strong>TSH</strong> (ipertiroidismo con TSH inappropriatamente normale/alto), gonadotropine (raramente sintomatici).</li>
+</ul>
+</li>
+<li><strong>Non funzionanti</strong> (spesso gonadotropi silenti): si presentano da <strong>macroadenomi</strong> con sintomi da <strong>massa</strong>:<ul>
+<li><strong><a class="qref" id="qr26" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q385" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q385" title="Chiesto allo scritto: 1 quesito">disturbi visivi</a></strong>: <strong>emianopsia bitemporale</strong> (che inizia dai quadranti <strong>superiori</strong>) per compressione del chiasma dal basso, spesso <strong>non percepita</strong> dal paziente (acuità conservata); poi calo del visus;</li>
+<li><strong>cefalea</strong> (stiramento della dura);</li>
+<li><strong><a class="qref" id="qr27" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q391" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q391" title="Chiesto allo scritto: 1 quesito">ipopituitarismo</a></strong> (in ordine di perdita tipico: <strong>GH → LH/FSH → TSH → ACTH</strong>; la prolattina invece <strong><a class="qref" id="qr28" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q353" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q353" title="Chiesto allo scritto: 1 quesito">aumenta</a></strong> lievemente per l&#39;effetto peduncolo);</li>
+<li>invasione del <strong>seno cavernoso</strong> (paralisi di III, IV, VI, V1), idrocefalo (raro), rinoliquorrea (crescita verso il basso).</li>
+</ul>
+</li>
+<li><strong>Apoplessia ipofisaria</strong>: emorragia/infarto improvviso di un adenoma → <strong>cefalea esplosiva</strong>, <strong>calo visivo</strong>, <strong>oftalmoplegia</strong>, alterazione della coscienza, <strong>insufficienza surrenalica acuta</strong> (ipotensione) → <strong>idrocortisone e.v.</strong> urgente e valutazione neurochirurgica.</li>
+<li><strong>Diagnosi</strong>: <strong>RM della sella</strong> con mdc e sequenze dinamiche (il microadenoma capta il contrasto <strong>più lentamente</strong> dell&#39;ipofisi normale: appare ipointenso nelle fasi precoci); <strong>dosaggi ormonali completi</strong>; <strong><a class="qref" id="qr29" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q415" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q415" title="Chiesto allo scritto: 1 quesito">campo visivo</a></strong> e visita oculistica; TC per l&#39;anatomia dei seni paranasali prima della chirurgia.</li>
+<li><strong>Terapia</strong>:<ul>
+<li><strong>prolattinoma</strong> → <strong>terapia medica</strong> con <strong>dopaminoagonisti</strong> (<strong>cabergolina</strong>, bromocriptina) come <strong>prima scelta</strong>, anche nei macroadenomi con deficit visivo (riduzione rapida della massa); chirurgia solo se resistenza o intolleranza;</li>
+<li>tutti gli altri adenomi sintomatici → <strong>chirurgia transsfenoidale endoscopica endonasale</strong> (corridoio tra setto e turbinato medio → ostio e seno sfenoidale → apertura del pavimento sellare → asportazione con curette → chiusura della dura); approcci transcranici solo per estensioni particolari;</li>
+<li><strong>acromegalia</strong> non curata dalla chirurgia → analoghi della somatostatina (octreotide, lanreotide, pasireotide), <strong>pegvisomant</strong> (antagonista del recettore del GH), cabergolina; <strong><a class="qref" id="qr30" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q356" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q356" title="Chiesto allo scritto: 1 quesito">Cushing</a></strong> → farmaci anticortisolici (osilodrostat, metirapone, ketoconazolo), pasireotide;</li>
+<li><strong>radioterapia/radiochirurgia</strong> per residui o recidive aggressive (attenzione alla tolleranza delle vie ottiche);</li>
+<li><strong>osservazione</strong> dei microadenomi non funzionanti incidentali;</li>
+<li>terapia <strong>sostitutiva</strong> degli ormoni carenti (prima il <strong>cortisolo</strong>, poi la tiroxina).</li>
+</ul>
+</li>
+<li><strong>Sindrome della sella vuota</strong>: reperto radiologico di sella &quot;vuota&quot; (occupata da liquor, ipofisi schiacciata sul fondo) per erniazione dello spazio subaracnoideo attraverso un diaframma incompetente; spesso asintomatica, associata a <strong><a class="qref" id="qr31" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q355" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q355" title="Chiesto allo scritto: 1 quesito">ipertensione endocranica idiopatica</a></strong>, a volte con lieve ipopituitarismo.</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti nella clinica degli adenomi non secernenti compare la &quot;sindrome di Tolosa-Hunt&quot;: è un&#39;<strong>infiammazione granulomatosa idiopatica</strong> del seno cavernoso (oftalmoplegia dolorosa che risponde agli steroidi), <strong>non</strong> una complicanza degli adenomi. Un macroadenoma che invade il seno cavernoso causa invece paralisi di III, IV, VI per <strong>compressione</strong> (e, se sanguina, apoplessia ipofisaria).</p>
+</aside>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Prolattinoma: &quot;il solo che si cura con le pillole&quot;</p><p><strong>Prolattinoma → Pastiglie</strong> (cabergolina). Tutti gli altri adenomi → <strong>chirurgia transsfenoidale</strong>.</p>
+</aside>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Adenomi ipofisari</p><p><strong>Frequenza all&#39;orale</strong>: <strong>frequente</strong> (7 racconti tra neurochirurgia e neuroradiologia). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li><strong>Solari</strong>: non secernente, apoplessia, prolattinoma, Cushing con cateterismo dei seni petrosi; nel seno cavernoso il VI passa per intero. <strong>De Divitiis</strong>: galattorrea anche nell&#39;uomo.</li>
+<li>Neuroradiologia: l&#39;adenoma impregna più lentamente; macroadenoma con emianopsia bitemporale. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<h3 id="craniofaringioma">Craniofaringioma</h3>
+<ul>
+<li>Tumore <strong>epiteliale</strong> (grado 1) dai residui della <strong>tasca di Rathke</strong> (dotto cranio-faringeo), di solito <strong><a class="qref" id="qr32" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q370" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q370" title="Chiesto allo scritto: 1 quesito">soprasellare</a></strong>; benigno ma <strong>localmente aggressivo</strong>, aderente a ipotalamo, chiasma e vasi → resezione completa difficile, recidive.</li>
+<li><strong>Due picchi</strong>: <strong>bambini</strong> (5-14 anni, tipo <strong>adamantinomatoso</strong>: cistico, <strong>calcificato</strong>, mutazione <strong>CTNNB1</strong>/β-catenina, contenuto &quot;a olio di motore&quot;) e <strong><a class="qref" id="qr33" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q405" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q405" title="Chiesto allo scritto: 1 quesito">adulti</a></strong> 50-75 anni (tipo <strong>papillare</strong>: solido, poco calcificato, mutazione <strong>BRAF V600E</strong>).</li>
+<li><strong>Clinica</strong>: <strong>bambino</strong> → ipertensione endocranica (cefalea, vomito, idrocefalo da compressione del III ventricolo), <strong>ritardo di crescita</strong> (deficit di GH), ritardo puberale, <strong>diabete insipido</strong>, obesità ipotalamica, disturbi visivi; <strong>adulto</strong> → <strong>deficit visivi</strong> (emianopsia <strong><a class="qref" id="qr34" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q370" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q370" title="Chiesto allo scritto: 1 quesito">bitemporale</a></strong>, che spesso inizia dai quadranti <strong>inferiori</strong> perché il tumore preme dall&#39;alto), ipopituitarismo, diabete insipido, disturbi cognitivi e del comportamento.</li>
+<li><strong>Diagnosi</strong>: <strong>TC</strong> (calcificazioni nel bambino), <strong>RM</strong> (lesione solido-cistica, la parete delle cisti capta il contrasto: DD con la <strong>cisti della tasca di Rathke</strong>, che non capta e non calcifica).</li>
+<li><strong>Terapia</strong>: <strong>chirurgia</strong> (endoscopica endonasale o transcranica), resezione completa quando sicura, altrimenti resezione parziale + <strong>radioterapia</strong>; drenaggio delle cisti; inibitori di BRAF/MEK nella forma papillare; trattamento endocrinologico a vita.</li>
+</ul>
+<p><strong>Altri</strong>: <strong>cisti della tasca di Rathke</strong> (benigna, non capta, spesso incidentale), meningiomi del tubercolo e del diaframma sellare, cordomi del clivus, <strong>gliomi delle vie ottiche</strong> (bambini con <strong>NF1</strong>), germinomi soprasellari (diabete insipido), <strong>amartoma ipotalamico</strong> (crisi gelastiche, pubertà precoce), metastasi, ipofisite.</p>
+<h2 id="tumori-della-regione-pineale">Tumori della regione pineale</h2>
+<p>Rari (&lt; 1% nell&#39;adulto, 3-8% nel bambino), più frequenti nei <strong>maschi</strong> giovani (2ª decade) e nelle popolazioni asiatiche.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Gruppo</th>
+<th>Tumori</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Tumori a cellule germinali</strong> (i più frequenti)</td>
+<td><strong>germinoma</strong> (~50%); non germinomatosi: carcinoma embrionale, tumore del sacco vitellino (seno endodermico), <strong>coriocarcinoma</strong>, <strong>teratoma</strong> (maturo/immaturo), misti</td>
+<td>germinoma molto <strong>radio- e chemiosensibile</strong>; possibile disseminazione liquorale e sede <strong>soprasellare</strong> sincrona</td>
+</tr>
+<tr>
+<td><strong>Tumori del parenchima pineale</strong></td>
+<td><strong>pineocitoma</strong> (grado 1, lento), tumore del parenchima pineale a differenziazione intermedia, <strong>pineoblastoma</strong> (grado 4, simile al medulloblastoma, disseminazione liquorale, associato a retinoblastoma bilaterale: &quot;retinoblastoma trilaterale&quot;)</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Altri</strong></td>
+<td>gliomi, meningiomi del tentorio, <strong>cisti pineali</strong> (frequenti, benigne, di solito incidentali), dermoidi, epidermoidi</td>
+<td></td>
+</tr>
+</tbody></table>
+</div>
+<ul>
+<li><strong>Clinica</strong>: storia breve; <strong>idrocefalo</strong> ostruttivo da compressione dell&#39;<strong>acquedotto di Silvio</strong> (cefalea, vomito, papilledema, sonnolenza); <strong>sindrome di Parinaud</strong> (paralisi dello sguardo verso l&#39;alto, dissociazione luce-vicino, nistagmo di convergenza-retrazione, retrazione palpebrale); atassia (peduncoli cerebellari superiori), segni piramidali; <strong><a class="qref" id="qr35" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q391" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q391 domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q415" title="Chiesto allo scritto: 2 quesiti">endocrini</a></strong>: <strong>diabete insipido</strong>, <strong>pubertà precoce</strong> (soprattutto nei maschi con tumori secernenti <strong>β-hCG</strong>), ipogonadismo.</li>
+<li><strong>Marcatori</strong> (siero e liquor): <strong>β-hCG</strong> (coriocarcinoma, molto alta; germinomi con sinciziotrofoblasti, lieve), <strong>α-fetoproteina</strong> (tumore del sacco vitellino, carcinoma embrionale); teratomi maturi e pineocitomi non secernono marcatori. Un marcatore molto elevato può permettere la diagnosi senza biopsia.</li>
+<li><strong>Diagnosi</strong>: <strong>RM</strong> encefalo e rachide; marcatori; <strong>biopsia endoscopica</strong> (spesso durante la <strong>terzoventricolocisternostomia</strong> per l&#39;idrocefalo) o stereotassica.</li>
+<li><strong>Terapia</strong>: idrocefalo → <strong>terzoventricolostomia endoscopica</strong> o derivazione; <strong>germinoma</strong> → <strong>radioterapia</strong> (± chemioterapia) senza resezione; tumori germinali non germinomatosi → <strong>chemioterapia</strong> (platino-etoposide) + radioterapia ± chirurgia del residuo; teratomi, pineocitomi, meningiomi → <strong>chirurgia</strong>; pineoblastoma → chirurgia + radioterapia craniospinale + chemioterapia.</li>
+</ul>
+<aside class="callout c-esame"><p class="callout-title">All'esame</p><p>I tumori della regione pineale vanno ricordati soprattutto come <strong>la causa più frequente della sindrome di Parinaud</strong>.</p>
+</aside>
+<figure class="schema"><svg role="img" aria-label="Tumori intracranici per sede (sopra o sotto il tentorio) ed età." viewBox="0 0 680 187" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<rect x="91" y="4" width="293" height="30" rx="5" class="soft"/>
+<text x="237.5" y="23" font-weight="700" text-anchor="middle">Sopratentoriali</text>
+<rect x="386" y="4" width="293" height="30" rx="5" class="soft"/>
+<text x="532.5" y="23" font-weight="700" text-anchor="middle">Fossa posteriore (sottotentoriali)</text>
+<rect x="1" y="37" width="88" height="53.5" rx="5" class="box"/>
+<text x="8" y="54" font-weight="700">Adulto</text>
+<rect x="91" y="37" width="293" height="53.5" rx="5" class="box"/>
+<text x="98" y="54" class="acc-t" font-size="11.5">~70% dei tumori dell'adulto</text>
+<text x="98" y="68.5" font-size="11.5">metastasi (le più frequenti), glioblastoma</text>
+<text x="98" y="83" font-size="11.5">e altri gliomi, meningioma, adenoma ipofisario</text>
+<rect x="386" y="37" width="293" height="53.5" rx="5" class="box"/>
+<text x="393" y="54" font-size="11.5">metastasi, emangioblastoma (primitivo</text>
+<text x="393" y="68.5" font-size="11.5">intra-assiale più frequente); angolo ponto-</text>
+<text x="393" y="83" font-size="11.5">cerebellare: schwannoma vestibolare, meningioma</text>
+<rect x="1" y="93.5" width="88" height="53.5" rx="5" class="box"/>
+<text x="8" y="110.5" font-weight="700">Bambino</text>
+<rect x="91" y="93.5" width="293" height="53.5" rx="5" class="box"/>
+<text x="98" y="110.5" font-size="11.5">craniofaringioma (sella), germinoma</text>
+<text x="98" y="125" font-size="11.5">(regione pineale), gliomi</text>
+<rect x="386" y="93.5" width="293" height="53.5" rx="5" class="box"/>
+<text x="393" y="110.5" class="red-t" font-size="11.5">~60-70% dei tumori del bambino</text>
+<text x="393" y="125" font-size="11.5">medulloblastoma, astrocitoma pilocitico,</text>
+<text x="393" y="139.5" font-size="11.5">ependimoma, glioma della linea mediana (tronco)</text>
+<text x="4" y="164" font-weight="700" font-size="11.5">Fossa posteriore del bambino: "MAPE" (Medulloblastoma, Astrocitoma Pilocitico, Ependimoma).</text>
+<text x="4" y="178.5" font-size="11.5">Extra-assiali (meningioma, schwannoma) spingono senza infiltrare; i gliomi diffusi infiltrano oltre i margini.</text>
+</svg><figcaption>Tumori intracranici per sede (sopra o sotto il tentorio) ed età.</figcaption></figure>
+
+
+<h2 id="tumori-della-fossa-cranica-posteriore">Tumori della fossa cranica posteriore</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Età</th>
+<th>Tumori più frequenti</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Bambino</strong></td>
+<td><strong>medulloblastoma</strong> (verme, IV ventricolo), <strong>astrocitoma pilocitico</strong> (emisferi cerebellari, cisti con nodulo), <strong>ependimoma</strong> (IV ventricolo), <strong>glioma diffuso della linea mediana (tronco)</strong></td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr36" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q380" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q380 domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q406" title="Chiesto allo scritto: 2 quesiti">Adulto</a></strong></td>
+<td><strong>metastasi</strong> (le più frequenti), <strong><a class="qref" id="qr37" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q357" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q357 domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q387" title="Chiesto allo scritto: 2 quesiti">emangioblastoma</a></strong> (il più frequente tumore primitivo intra-assiale cerebellare dell&#39;adulto), neurinoma dell&#39;acustico e meningioma (extra-assiali, angolo ponto-cerebellare)</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti l&#39;emangioblastoma è inserito tra i tumori della fossa posteriore del <strong>bambino</strong> e l&#39;&quot;astrocitoma fibrillare&quot; tra quelli dell&#39;adulto: l&#39;<strong>emangioblastoma</strong> è tipico dell&#39;<strong>adulto</strong> (20-50 anni); nei bambini prevalgono <strong>medulloblastoma, astrocitoma pilocitico ed ependimoma</strong>; nell&#39;adulto <strong>metastasi</strong> ed <strong>emangioblastoma</strong>.</p>
+</aside>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Fossa posteriore del bambino: &quot;MAPE&quot;</p><p><strong>M</strong>edulloblastoma · <strong>A</strong>strocitoma <strong>P</strong>ilocitico · <strong>E</strong>pendimoma (+ glioma del tronco).</p>
+</aside>
+<h3 id="medulloblastoma">Medulloblastoma</h3>
+<ul>
+<li><strong>Tumore embrionale maligno</strong> (grado 4), il più frequente tumore <strong><a class="qref" id="qr38" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q389" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q389" title="Chiesto allo scritto: 1 quesito">maligno</a></strong> cerebrale del <strong>bambino</strong> (picco 5-9 anni, M &gt; F); nel bambino nasce dal <strong>verme</strong> (linea mediana) e invade il <strong>IV ventricolo</strong>; negli adulti più spesso emisferico.</li>
+<li>Gruppi molecolari con prognosi diversa: <strong>WNT</strong> (prognosi eccellente), <strong>SHH</strong>, <strong>gruppo 3</strong> (peggiore, spesso metastatico), <strong>gruppo 4</strong>.</li>
+<li><strong>Disseminazione liquorale</strong> frequente (<strong><a class="qref" id="qr39" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q390" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q390" title="Chiesto allo scritto: 1 quesito">metastasi &quot;a goccia&quot;</a></strong> nel canale spinale e nella cauda); rare metastasi extracraniche (ossa).</li>
+<li><strong>Clinica</strong>: <strong>idrocefalo</strong> precoce: <strong>vomito mattutino</strong> (spesso il primo sintomo, a volte con calo ponderale e scambiato per un disturbo gastrointestinale), <strong>cefalea</strong> occipitale, papilledema, diplopia da VI; poi segni <strong>vermiani</strong> (<strong>atassia del tronco</strong> e della marcia, nistagmo, disartria); torcicollo (erniazione tonsillare).</li>
+<li><strong>RM</strong>: massa mediana nel IV ventricolo, iperdensa alla TC (cellulata), <strong>diffusione ristretta</strong>, enhancement; <strong>RM di tutto il neurasse</strong> e citologia liquorale.</li>
+<li><strong>Terapia</strong>: <strong>chirurgia</strong> (resezione più ampia possibile; derivazione per l&#39;idrocefalo) + <strong>radioterapia craniospinale</strong> (con sovradosaggio sulla fossa posteriore; evitata/ridotta sotto i 3-4 anni) + <strong>chemioterapia</strong>; sopravvivenza a 5 anni ~70-80% (peggiore se metastatico); esiti cognitivi ed endocrini della radioterapia.</li>
+</ul>
+<aside class="callout c-esame"><p class="callout-title">All'esame</p><p>Quando chiedono il medulloblastoma, il primo sintomo da citare è il <strong>vomito</strong> (mattutino, a getto) del bambino.</p>
+</aside>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Medulloblastoma</p><p><strong>Frequenza all&#39;orale</strong>: <strong>raro</strong> (non riportato). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li><strong>Solari</strong>: primo sintomo il <strong>vomito</strong> (area del vomito nel IV ventricolo); radioterapia su massa e rachide; rischio di meningioma radioindotto. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<h3 id="astrocitoma-pilocitico-cerebellare">Astrocitoma pilocitico cerebellare</h3>
+<p>Bambini e giovani; emisferi cerebellari; <strong>cisti con nodulo murale</strong> captante; crescita lenta; esordio con ipertensione endocranica e <strong>atassia emisferica</strong> (arti omolaterali); <strong>asportazione del nodulo</strong> (la parete cistica non tumorale può restare) = guarigione nella maggior parte dei casi.</p>
+<h3 id="emangioblastoma">Emangioblastoma</h3>
+<ul>
+<li>Tumore <strong>vascolare benigno</strong> (grado 1), <strong>adulti</strong> (2ª-4ª decade), <strong><a class="qref" id="qr40" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q357" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q357" title="Chiesto allo scritto: 1 quesito">cervelletto</a></strong> (anche tronco, midollo, retina).</li>
+<li>~25% associato alla <strong><a class="qref" id="qr41" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q387" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q387" title="Chiesto allo scritto: 1 quesito">malattia di von Hippel-Lindau</a></strong> (AD, gene <strong>VHL</strong> sul cromosoma 3: emangioblastomi multipli di SNC e <strong><a class="qref" id="qr42" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q387" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q387" title="Chiesto allo scritto: 1 quesito">retina</a></strong>, <strong><a class="qref" id="qr43" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q387" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q387" title="Chiesto allo scritto: 1 quesito">carcinoma renale a cellule chiare</a></strong>, <strong><a class="qref" id="qr44" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q372" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q372 domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q387" title="Chiesto allo scritto: 2 quesiti">feocromocitoma</a></strong>, cisti/tumori pancreatici, tumori del sacco endolinfatico).</li>
+<li>Può secernere <strong><a class="qref" id="qr45" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q357" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q357" title="Chiesto allo scritto: 1 quesito">eritropoietina</a></strong> → <strong><a class="qref" id="qr46" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q357" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q357" title="Chiesto allo scritto: 1 quesito">policitemia</a></strong>.</li>
+<li><strong>RM</strong>: <strong>cisti con nodulo murale</strong> intensamente captante, con vuoti di flusso (vasi).</li>
+<li><strong>Terapia</strong>: <strong>chirurgia</strong> (asportazione del nodulo); radiochirurgia per lesioni multiple; <strong>belzutifan</strong> (inibitore di HIF-2α) nella VHL.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: &quot;Cisti + nodulo&quot; nella fossa posteriore</p><p><strong>Bambino</strong> → astrocitoma <strong><a class="qref" id="qr47" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q389" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q389" title="Chiesto allo scritto: 1 quesito">pilocitico</a></strong>. <strong>Adulto</strong> → <strong>emangioblastoma</strong> (cerca la <strong>VHL</strong> e la <strong>policitemia</strong>).</p>
+</aside>
+<h2 id="tumori-dell-angolo-ponto-cerebellare-apc">Tumori dell&#39;angolo ponto-cerebellare (APC)</h2>
+<p><strong>Anatomia</strong>: spazio tra <strong>cervelletto</strong>, <strong>ponte</strong> e <strong>rocca petrosa</strong>; contiene i nervi <strong>V, VII, VIII</strong> (più in basso IX, X, XI), l&#39;AICA e la vena petrosa.</p>
+<h3 id="schwannoma-vestibolare-neurinoma-dell-acustico">Schwannoma vestibolare (&quot;neurinoma dell&#39;acustico&quot;)</h3>
+<ul>
+<li>~<strong>80%</strong> dei tumori dell&#39;APC; benigno, dalle <strong><a class="qref" id="qr48" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q384" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q384" title="Chiesto allo scritto: 1 quesito">cellule di Schwann</a></strong> della porzione <strong><a class="qref" id="qr49" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q384" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q384 domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q416" title="Chiesto allo scritto: 2 quesiti">vestibolare</a></strong> dell&#39;VIII nel <strong><a class="qref" id="qr50" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q416" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q416" title="Chiesto allo scritto: 1 quesito">meato acustico interno</a></strong> (che progressivamente si allarga); adulti 40-60 anni.</li>
+<li><strong>Bilaterale</strong> nella <strong>neurofibromatosi di tipo 2 (NF2)</strong>: AD, gene <strong>NF2</strong> sul <strong>cromosoma 22</strong> (merlina); anche meningiomi multipli, ependimomi, cataratta giovanile.</li>
+<li><strong>Clinica</strong> (in ordine):<ol>
+<li><strong>ipoacusia neurosensoriale monolaterale progressiva</strong> (soprattutto <strong>toni acuti</strong>, con discriminazione verbale sproporzionatamente scarsa) e <strong>acufene</strong> monolaterale: il sintomo d&#39;esordio quasi costante;</li>
+<li>disturbi dell&#39;equilibrio/instabilità (la vertigine vera è rara perché la crescita lenta permette il compenso);</li>
+<li><strong>V</strong>: riduzione del <strong>riflesso corneale</strong> (segno precoce), ipoestesia facciale;</li>
+<li><strong>VII</strong>: raramente paresi faciale prima dell&#39;intervento (il nervo è molto resistente allo stiramento);</li>
+<li>tumori grandi: <strong>atassia</strong> omolaterale (cervelletto), compressione del tronco, <strong>idrocefalo</strong>, IX-X.</li>
+</ol>
+</li>
+<li><strong>Diagnosi</strong>: <strong>audiometria</strong> (neurosensoriale retrococleare, ABR con latenze aumentate); <strong>RM con gadolinio</strong> (gold standard, anche lesioni &lt; 5 mm): massa intracanalare/APC che <strong>capta intensamente</strong>, a &quot;<strong>cono gelato</strong>&quot; (componente nel canale + componente nell&#39;angolo), angolo acuto con la rocca; TC (allargamento del meato).</li>
+<li><strong>Terapia</strong>: piccoli tumori (&lt; 1,5 cm), anziani, udito utile → <strong>osservazione</strong> con RM seriate o <strong>radiochirurgia</strong> (fino a ~3 cm); tumori medi-grandi o in crescita → <strong>microchirurgia</strong> (via <strong>retrosigmoidea</strong>, <strong>translabirintica</strong> – sacrifica l&#39;udito –, fossa media) con <strong>monitoraggio del VII</strong> (faciale preservato nella maggior parte dei casi); conservazione dell&#39;udito possibile solo nei tumori piccoli.</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti la neurofibromatosi associata agli schwannomi bilaterali è indicata come &quot;NF2 (malattia di von Recklinghausen)&quot;: la <strong>malattia di von Recklinghausen</strong> è la <strong>NF1</strong> (cromosoma 17, neurofibromina: macchie caffè-latte, neurofibromi, noduli di Lisch, gliomi ottici). Gli schwannomi <strong><a class="qref" id="qr51" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q360" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q360 domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q367" title="Chiesto allo scritto: 2 quesiti">vestibolari bilaterali</a></strong> sono il segno della <strong>NF2</strong> (cromosoma <strong>22</strong>).</p>
+</aside>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: NF1 vs NF2</p><p><strong>NF1 = cromosoma 17</strong> (&quot;<strong>neurofibromatosis</strong>&quot; ha <strong>17 lettere</strong>): pelle e occhi (caffè-latte, neurofibromi, Lisch, glioma ottico).
+<strong>NF2 = cromosoma 22</strong> → &quot;<strong>2 orecchie</strong>&quot;: schwannomi <strong>vestibolari bilaterali</strong> (+ meningiomi, ependimomi).</p>
+</aside>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Angolo pontocerebellare</p><p><strong>Frequenza all&#39;orale</strong>: <strong>occasionale</strong> (2-3 racconti). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li><strong>Mariniello</strong>: sintomi in <strong>ordine cronologico</strong> e come li racconta il paziente; verso il tronco idrocefalo <strong>triventricolare</strong>, verso il cervelletto sintomi cerebellari; prove acumetriche. <strong>De Divitiis</strong>: chiamalo <strong><a class="qref" id="qr52" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q384" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q384 domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q416" title="Chiesto allo scritto: 2 quesiti">schwannoma</a></strong>. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<h3 id="altri-tumori-dell-apc">Altri tumori dell&#39;APC</h3>
+<ul>
+<li><strong>Meningioma della rocca/APC</strong>: base d&#39;impianto ampia, <strong>ipoacusia tardiva o assente</strong>; esordio con <strong>nevralgia trigeminale atipica</strong>, parestesie del volto, paresi o spasmo del faciale, sindrome vestibolare; RM: massa emisferica con coda durale, iperostosi; chirurgia.</li>
+<li><strong>Cisti epidermoide (colesteatoma intracranico)</strong>: congenita, contenuto di cheratina (&quot;tumore perlaceo&quot;), cresce <strong>insinuandosi</strong> tra nervi e vasi; esordio con <strong>nevralgia trigeminale atipica</strong> o <strong>spasmo emifacciale</strong>; RM: segnale simile al liquor, <strong>non capta</strong>, ma <strong>diffusione ristretta (DWI iperintensa)</strong> → DD con la <strong>cisti aracnoidea</strong> (DWI negativa); chirurgia (svuotamento e asportazione della capsula; residui frequenti).</li>
+<li><strong>Schwannoma del trigemino</strong> (ganglio di Gasser, radice, &quot;a clessidra&quot; tra fossa media e posteriore): nevralgia atipica con dolore di fondo, ipoestesia; <strong>schwannomi dei nervi misti</strong> (IX, X: forame giugulare): disfagia, disfonia.</li>
+</ul>
+<h2 id="tumori-intraventricolari">Tumori intraventricolari</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Sede</th>
+<th>Tumori</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Ventricoli laterali</strong></td>
+<td><strong><a class="qref" id="qr53" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q353" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q353 domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q420" title="Chiesto allo scritto: 2 quesiti">papilloma dei plessi corioidei</a></strong> (primo anno di vita, trigono; iperproduzione di liquor → idrocefalo), <strong>SEGA</strong> (sclerosi tuberosa, forame di Monro), <strong>neurocitoma centrale</strong> (giovani adulti 20-40 anni, setto pellucido, &quot;a bolle di sapone&quot;), <strong>subependimoma</strong>, <strong>meningioma del trigono</strong> (adulti, donne), ependimoma</td>
+</tr>
+<tr>
+<td><strong>III ventricolo</strong></td>
+<td><strong>cisti colloide</strong> (porzione anteriore, <strong>forame di Monro</strong>), gliomi ipotalamici/chiasmatici, craniofaringioma, germinomi, ependimomi</td>
+</tr>
+<tr>
+<td><strong>IV ventricolo</strong></td>
+<td><strong>ependimoma</strong>, <strong>medulloblastoma</strong>, papilloma dei plessi (nell&#39;adulto), subependimoma</td>
+</tr>
+</tbody></table>
+</div>
+<ul>
+<li><strong>Clinica</strong>: spesso asintomatici finché non <strong>ostruiscono il liquor</strong> → <strong>idrocefalo</strong> con cefalea e vomito, a volte <strong>intermittenti e posizionali</strong> (blocco &quot;a valvola&quot; del forame di Monro con i movimenti del capo); deficit da compressione (emianopsia, afasia per i tumori del trigono dominante); sindrome diencefalica per i tumori ipotalamici (diabete insipido, disturbi di fame/sete/temperatura, sonno, pubertà, disturbi cognitivi).</li>
+<li><strong>Cisti colloide</strong>: cefalee parossistiche posizionali, drop attack; rischio di <strong>idrocefalo acuto e morte improvvisa</strong>; RM: lesione rotonda al forame di Monro, spesso <strong>iperintensa in T1</strong>, non captante; <strong>asportazione</strong> microchirurgica o endoscopica nelle forme sintomatiche.</li>
+<li><strong>Terapia</strong>: chirurgia (vie transcallosa o transcorticale-transventricolare, endoscopia; per il IV ventricolo craniectomia suboccipitale con via telo-velare), trattamento dell&#39;idrocefalo; osservazione delle lesioni piccole asintomatiche.</li>
+</ul>
+<h2 id="metastasi-cerebrali">Metastasi cerebrali</h2>
+<ul>
+<li>I <strong>tumori intracranici più frequenti dell&#39;adulto</strong> (fino al 20-40% dei pazienti oncologici); in aumento per la maggiore sopravvivenza e la diagnosi più precoce con la RM.</li>
+<li><strong>Origine</strong> (in ordine): <strong><a class="qref" id="qr54" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q375" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q375" title="Chiesto allo scritto: 1 quesito">polmone</a></strong> (~50%, soprattutto microcitoma e adenocarcinoma), <strong><a class="qref" id="qr55" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q375" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q375" title="Chiesto allo scritto: 1 quesito">mammella</a></strong> (soprattutto HER2+ e triplo negativo), <strong><a class="qref" id="qr56" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q375" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q375" title="Chiesto allo scritto: 1 quesito">melanoma</a></strong> (la maggiore propensione), <strong>rene</strong>, <strong>colon-retto</strong>; la <strong>prostata</strong> dà raramente metastasi parenchimali (piuttosto alla teca e alla dura).</li>
+<li><strong>Tempi</strong>: <strong>metacrone</strong> (la maggior parte, mesi-anni dopo la diagnosi del primitivo: lunghe per mammella, rene, melanoma), <strong>sincrone</strong> (polmone), a <strong>primitivo sconosciuto</strong> (~10%).</li>
+<li><strong>Sedi</strong>: <strong>parenchimali</strong> (~80% sopratentoriali, alla <strong>giunzione cortico-sottocorticale</strong> e nei <strong>territori spartiacque</strong>, dove i vasi si restringono; ~15% cervelletto: tumori GI e pelvici), <strong>cranio-durali</strong> (mammella, prostata, linfomi, mieloma), <strong>leptomeningee</strong> (carcinomatosi meningea: mammella, polmone, melanoma, linfomi, leucemie).</li>
+<li><strong>Clinica</strong>: evoluzione <strong>rapida</strong> per il marcato <strong>edema</strong> vasogenico; cefalea (~50%), deficit focali, alterazioni cognitive, crisi (~15-20%), atassia; esordio <strong>ictale</strong> per emorragia (melanoma, rene, tiroide, coriocarcinoma). <strong>Carcinomatosi meningea</strong>: quadro polimorfo con cefalea, <strong>paralisi multiple di nervi cranici</strong>, radicolopatie (sindrome della cauda), confusione, idrocefalo.</li>
+<li><strong>Diagnosi</strong>: <strong>RM con mdc</strong> (più sensibile della TC): lesioni spesso <strong><a class="qref" id="qr57" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q375" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q375" title="Chiesto allo scritto: 1 quesito">multiple</a></strong>, rotondeggianti, con <strong>enhancement nodulare o ad anello</strong> ed <strong>edema sproporzionato</strong>; RM e <strong><a class="qref" id="qr58" href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q376" data-q="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html#q376" title="Chiesto allo scritto: 1 quesito">puntura lombare</a></strong> (citologia ripetuta) nella carcinomatosi; <strong>stadiazione</strong> (TC total body, PET-TC) e, se non c&#39;è un primitivo noto, ricerca del primitivo e biopsia/chirurgia.</li>
+<li><strong>DD delle lesioni ad anello</strong>: metastasi, <strong>glioblastoma</strong>, <strong>ascesso</strong> (DWI ristretta nel contenuto, parete sottile e regolare), linfoma (nell&#39;immunodepresso), malattia demielinizzante tumefattiva (anello <strong>incompleto</strong>), ematoma in riassorbimento, radionecrosi.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Lesione ad anello: &quot;MAGIC DR&quot;</p><p><strong>M</strong>etastasi · <strong>A</strong>scesso · <strong>G</strong>lioblastoma · <strong>I</strong>nfarto in fase subacuta · <strong>C</strong>ontusione · <strong>D</strong>emielinizzazione (anello aperto) · <strong>R</strong>adionecrosi / ematoma in <strong>R</strong>iassorbimento.</p>
+</aside>
+<p><strong>Terapia</strong> (decisione multidisciplinare: stato di salute – <strong>Karnofsky/ECOG</strong> –, controllo della malattia sistemica, numero e sede delle lesioni, istologia e bersagli molecolari):</p>
+<ul>
+<li><strong>chirurgia</strong>: metastasi <strong>singola</strong> (o poche) accessibile, voluminosa o con effetto massa, in paziente in buone condizioni con malattia sistemica controllata, o quando serve la diagnosi; seguita da <strong>radiochirurgia/radioterapia sul letto chirurgico</strong>;</li>
+<li><strong>radiochirurgia stereotassica</strong>: metastasi piccole (&lt; 3 cm), anche **multiple** (oggi anche &gt; 4-5 lesioni in casi selezionati);</li>
+<li><strong>radioterapia panencefalica (whole brain)</strong>: meno usata (tossicità cognitiva: si risparmia l&#39;ippocampo e si associa memantina); per metastasi molto numerose, carcinomatosi;</li>
+<li><strong>terapie sistemiche</strong> attive nel SNC: farmaci a bersaglio (inibitori di EGFR, ALK nel polmone; anti-HER2 nella mammella; BRAF/MEK nel melanoma), <strong>immunoterapia</strong> (melanoma, polmone);</li>
+<li><strong>desametasone</strong> (es. 4-8 mg/die) nell&#39;edema <strong>sintomatico</strong>, a scalare; antiepilettici solo dopo crisi; mannitolo nelle emergenze;</li>
+<li>prognosi variabile (da pochi mesi ad anni): migliorata dalle terapie moderne, anche nel melanoma.</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti la prognosi delle metastasi da <strong>melanoma</strong> è indicata come &quot;pessima&quot; e la sopravvivenza media &quot;intorno a un anno&quot;: con l&#39;<strong>immunoterapia</strong> e le terapie a bersaglio molti pazienti con metastasi cerebrali da melanoma, polmone (EGFR/ALK) e mammella (HER2) hanno oggi sopravvivenze di anni. Inoltre la radiochirurgia non è più limitata a 2-3 lesioni.</p>
+</aside>
+<h2 id="linfoma-primitivo-del-snc-cenni">Linfoma primitivo del SNC (cenni)</h2>
+<p>Non trattato negli appunti, ma da conoscere: linfoma diffuso a grandi cellule B confinato al SNC (anche occhi); immunodepressi (HIV, trapianti) e anziani immunocompetenti; lesioni <strong>periventricolari</strong>, spesso multiple, <strong>omogeneamente captanti</strong>, molto cellulate (<strong>diffusione ristretta</strong>); <strong>regressione con gli steroidi</strong> (evitare gli steroidi prima della biopsia, se possibile); diagnosi con <strong>biopsia stereotassica</strong> (non chirurgia), esame oftalmologico e liquor; terapia con <strong>metotrexato ad alte dosi</strong> ± rituximab, consolidamento.</p>
+</article><aside class="related" id="domande-correlate" aria-labelledby="rel-16">
+<p class="related-title" id="rel-16">Mettiti alla prova</p><ul><li><a href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html"><span>Scritti d'esame 2020-2026 (dal PDF)</span>Tumori, ipertensione endocranica, idrocefalo <em>(75 domande)</em></a></li><li><a href="../domande/autoverifica/tumori-intracranici.html"><span>Autoverifica per capitolo</span>Tumori intracranici <em>(39 domande)</em></a></li></ul></aside><nav class="pager" aria-label="Capitoli">
+<a rel="prev" href="../neurologia/patologia-cerebrovascolare.html"><span>← Precedente</span>Patologia cerebrovascolare</a>
+<a rel="next" href="../neurologia/liquor-ipertensione-idrocefalo.html"><span>Successivo →</span>Liquor, ipertensione endocranica e idrocefalo</a>
+</nav><script src="../assets/explain.js" defer></script></main>
+  <nav class="toc" aria-label="In questa pagina"><p>In questa pagina</p><ul><li><a href="#generalita">Generalità</a></li><li><a href="#gliomi">Gliomi</a></li><li><a href="#tumori-ependimali">Tumori ependimali</a></li><li><a href="#tumori-delle-meningi-meningiomi">Tumori delle meningi: meningiomi</a></li><li><a href="#tumori-della-regione-sellare">Tumori della regione sellare</a></li><li><a href="#tumori-della-regione-pineale">Tumori della regione pineale</a></li><li><a href="#tumori-della-fossa-cranica-posteriore">Tumori della fossa cranica posteriore</a></li><li><a href="#tumori-dell-angolo-ponto-cerebellare-apc">Tumori dell'angolo ponto-cerebellare (APC)</a></li><li><a href="#tumori-intraventricolari">Tumori intraventricolari</a></li><li><a href="#metastasi-cerebrali">Metastasi cerebrali</a></li><li><a href="#linfoma-primitivo-del-snc-cenni">Linfoma primitivo del SNC (cenni)</a></li></ul></nav>
+</div>
+<footer class="site-footer"><p>Materiale di studio rielaborato da appunti universitari (Neurobreak, Neuro 2Plus, Psyconion, Psichia 2Plus). Non è un consiglio clinico: verifica sempre su testi, linee guida e materiale della cattedra.</p></footer>
+</body>
+</html>

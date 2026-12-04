@@ -1,0 +1,851 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Epilessie · NeuroStudio</title>
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/search-index.js" defer></script>
+<script src="../assets/app.js" defer></script>
+<script src="../assets/cerca.js" defer></script>
+<script src="../assets/study.js" defer></script>
+<script src="../assets/schemi.js" defer></script>
+<script src="../assets/visite.js" defer></script>
+<script src="../assets/backup.js" defer></script>
+<script src="../assets/pdf.js" defer></script>
+</head>
+<body data-root="../" data-page="neurologia/epilessie.html">
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+<header class="topbar">
+  <button class="menu-btn" aria-expanded="false" aria-controls="sidebar">Menu</button>
+  <a class="brand" href="../index.html">NeuroStudio</a>
+  <div class="search">
+    <label for="q" class="sr-only">Cerca un argomento</label>
+    <input id="q" type="search" placeholder="Cerca… (es. Wernicke, SLA, litio)" autocomplete="off" spellcheck="false" aria-controls="risultati">
+    <ul id="risultati" class="results" hidden></ul>
+  </div>
+</header>
+<div class="shell">
+  <nav id="sidebar" class="sidebar" aria-label="Argomenti"><a class="nav-sim" href="../simulazione.html">Simulazione d'esame scritto</a><a class="nav-sim" href="../ripasso.html">Ripasso di oggi<span class="st-count"></span></a><a class="nav-sim" href="../ripasso-rapido.html">Ripasso rapido: mnemoniche</a><a class="nav-sim" href="../piano.html">Piano di studio</a><p class="nav-sec">Strumenti</p><ul><li><a href="../professori-eo.html">Professori ed E.O.</a></li><li><a href="../casi-clinici.html">Casi clinici</a></li><li><a href="../confronti.html">Tabelle di confronto</a></li><li><a href="../farmaci.html">Schede farmaci</a></li><li><a href="../fornarate.html">Fornarate</a></li><li><a href="../animazioni.html">Animazioni</a></li></ul><p class="nav-sec">Neurologia</p><ul><li><a href="../neurologia/sensibilita.html">Sensibilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/motilita.html">Motilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/sistema-nervoso-autonomo.html">Sistema nervoso autonomo</a></li><li><a href="../neurologia/funzioni-cognitive.html">Funzioni cognitive: afasie, aprassie, agnosie, memoria</a></li><li><a href="../neurologia/nervi-cranici-olfattivo-ottico.html">Nervi cranici I e II: olfatto e vista</a></li><li><a href="../neurologia/nervi-oculomotori-pupilla.html">Nervi oculomotori (III, IV, VI), pupilla e sguardo coniugato</a></li><li><a href="../neurologia/trigemino-faciale.html">Trigemino (V) e faciale (VII)</a></li><li><a href="../neurologia/nervo-stato-acustico.html">Nervo stato-acustico (VIII): udito, vertigine e nistagmo</a></li><li><a href="../neurologia/nervi-bulbari-sindromi-tronco.html">Nervi bulbari (IX-XII) e sindromi del tronco encefalico</a></li><li><a href="../neurologia/midollo-spinale.html">Midollo spinale e patologie correlate</a></li><li><a href="../neurologia/atassie.html">Atassie</a></li><li><a href="../neurologia/epilessie.html" aria-current="page">Epilessie</a></li><li><a href="../neurologia/cefalee.html">Cefalee</a></li><li><a href="../neurologia/traumi-cranici.html">Traumi cranici</a></li><li><a href="../neurologia/coma-coscienza.html">Coma e alterazioni della coscienza</a></li><li><a href="../neurologia/patologia-cerebrovascolare.html">Patologia cerebrovascolare</a></li><li><a href="../neurologia/tumori-intracranici.html">Tumori intracranici</a></li><li><a href="../neurologia/liquor-ipertensione-idrocefalo.html">Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../neurologia/infezioni-snc.html">Infezioni del sistema nervoso centrale</a></li><li><a href="../neurologia/demenze.html">Demenze</a></li><li><a href="../neurologia/malattie-extrapiramidali.html">Malattie extrapiramidali</a></li><li><a href="../neurologia/malattie-motoneurone.html">Malattie del motoneurone</a></li><li><a href="../neurologia/malattie-demielinizzanti.html">Malattie demielinizzanti</a></li><li><a href="../neurologia/malformazioni-cranio-spinali.html">Malformazioni cranio-spinali</a></li><li><a href="../neurologia/neuropatie-periferiche.html">Neuropatie periferiche</a></li><li><a href="../neurologia/miopatie.html">Miopatie</a></li><li><a href="../neurologia/giunzione-neuromuscolare.html">Malattie della giunzione neuromuscolare</a></li><li><a href="../neurologia/sonno.html">Sonno e disturbi del sonno</a></li></ul><p class="nav-sec">Psichiatria</p><ul><li><a href="../psichiatria/esame-stato-mentale.html">Introduzione ed esame di stato mentale</a></li><li><a href="../psichiatria/difese-psicoterapia-tso.html">Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../psichiatria/schizofrenia-psicosi.html">Schizofrenia e altri disturbi psicotici</a></li><li><a href="../psichiatria/disturbi-depressivi.html">Disturbi depressivi</a></li><li><a href="../psichiatria/disturbo-bipolare-catatonia.html">Disturbo bipolare e catatonia</a></li><li><a href="../psichiatria/disturbi-ansia.html">Disturbi d'ansia</a></li><li><a href="../psichiatria/psicofarmaci.html">Psicofarmaci</a></li><li><a href="../psichiatria/doc-correlati.html">Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../psichiatria/trauma-stress.html">Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../psichiatria/disturbi-dissociativi.html">Disturbi dissociativi</a></li><li><a href="../psichiatria/sintomi-somatici.html">Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../psichiatria/disturbi-alimentari.html">Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../psichiatria/disforia-genere.html">Disforia di genere</a></li><li><a href="../psichiatria/impulsi-condotta.html">Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../psichiatria/disturbi-sostanze.html">Disturbi correlati a sostanze</a></li><li><a href="../psichiatria/disturbi-neurocognitivi.html">Disturbi neurocognitivi: delirium</a></li><li><a href="../psichiatria/disturbi-personalita.html">Disturbi di personalità</a></li><li><a href="../psichiatria/disturbi-neurosviluppo.html">Disturbi del neurosviluppo: disabilità intellettiva, autismo, ADHD</a></li></ul><p class="nav-sec">Domande · Scritti d'esame 2020-2026</p><ul><li><a href="../domande/scritti/semeiotica-motoria-tono-riflessi-movimenti-anomali.html">Semeiotica motoria: tono, riflessi, movimenti anomali</a></li><li><a href="../domande/scritti/sensibilita-e-dolore.html">Sensibilità e dolore</a></li><li><a href="../domande/scritti/nervi-cranici.html">Nervi cranici</a></li><li><a href="../domande/scritti/vista-e-campo-visivo.html">Vista e campo visivo</a></li><li><a href="../domande/scritti/epilessia-e-crisi.html">Epilessia e crisi</a></li><li><a href="../domande/scritti/cefalee.html">Cefalee</a></li><li><a href="../domande/scritti/malattie-cerebrovascolari.html">Malattie cerebrovascolari</a></li><li><a href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html">Tumori, ipertensione endocranica, idrocefalo</a></li><li><a href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html">Traumi cranici e vertebro-midollari</a></li><li><a href="../domande/scritti/midollo-spinale-radici-e-plessi.html">Midollo spinale, radici e plessi</a></li><li><a href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html">Nervi periferici, muscolo e placca neuromuscolare</a></li><li><a href="../domande/scritti/infezioni-e-malattie-demielinizzanti.html">Infezioni e malattie demielinizzanti</a></li><li><a href="../domande/scritti/disturbi-del-movimento-malattie-degenerative-e-demenze.html">Disturbi del movimento, malattie degenerative e demenze</a></li><li><a href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html">Coscienza, sonno, funzioni corticali e neuroanatomia</a></li><li><a href="../domande/scritti/psicopatologia-generale-e-diagnosi-dsm-5.html">Psicopatologia generale e diagnosi (DSM-5)</a></li><li><a href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html">Schizofrenia, psicosi e antipsicotici</a></li><li><a href="../domande/scritti/disturbi-dell-umore.html">Disturbi dell'umore</a></li><li><a href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html">Ansia, DOC, trauma e disturbi somatici</a></li><li><a href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html">Personalità, disturbi alimentari e neurosviluppo</a></li><li><a href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html">Sostanze, delirium e psicofarmacologia</a></li></ul><p class="nav-sec">Domande · Autoverifica per capitolo</p><ul><li><a href="../domande/autoverifica/sensibilita.html">Autoverifica · Sensibilità</a></li><li><a href="../domande/autoverifica/motilita.html">Autoverifica · Motilità</a></li><li><a href="../domande/autoverifica/sistema-nervoso-autonomo.html">Autoverifica · Sistema nervoso autonomo</a></li><li><a href="../domande/autoverifica/funzioni-cognitive.html">Autoverifica · Funzioni cognitive</a></li><li><a href="../domande/autoverifica/nervi-cranici-olfattivo-ottico.html">Autoverifica · Nervi cranici I e II</a></li><li><a href="../domande/autoverifica/nervi-oculomotori-pupilla.html">Autoverifica · Nervi oculomotori e pupilla</a></li><li><a href="../domande/autoverifica/trigemino-faciale.html">Autoverifica · Trigemino e faciale</a></li><li><a href="../domande/autoverifica/nervo-stato-acustico.html">Autoverifica · Nervo VIII</a></li><li><a href="../domande/autoverifica/nervi-bulbari-sindromi-tronco.html">Autoverifica · Nervi bulbari e sindromi del tronco</a></li><li><a href="../domande/autoverifica/midollo-spinale.html">Autoverifica · Midollo spinale</a></li><li><a href="../domande/autoverifica/atassie.html">Autoverifica · Atassie</a></li><li><a href="../domande/autoverifica/epilessie.html">Autoverifica · Epilessie</a></li><li><a href="../domande/autoverifica/cefalee.html">Autoverifica · Cefalee</a></li><li><a href="../domande/autoverifica/traumi-cranici.html">Autoverifica · Traumi cranici</a></li><li><a href="../domande/autoverifica/coma-coscienza.html">Autoverifica · Coma e coscienza</a></li><li><a href="../domande/autoverifica/patologia-cerebrovascolare.html">Autoverifica · Patologia cerebrovascolare</a></li><li><a href="../domande/autoverifica/tumori-intracranici.html">Autoverifica · Tumori intracranici</a></li><li><a href="../domande/autoverifica/liquor-ipertensione-idrocefalo.html">Autoverifica · Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../domande/autoverifica/infezioni-snc.html">Autoverifica · Infezioni del sistema nervoso</a></li><li><a href="../domande/autoverifica/demenze.html">Autoverifica · Demenze</a></li><li><a href="../domande/autoverifica/malattie-extrapiramidali.html">Autoverifica · Malattie extrapiramidali</a></li><li><a href="../domande/autoverifica/malattie-motoneurone.html">Autoverifica · Malattie del motoneurone</a></li><li><a href="../domande/autoverifica/malattie-demielinizzanti.html">Autoverifica · Malattie demielinizzanti</a></li><li><a href="../domande/autoverifica/malformazioni-cranio-spinali.html">Autoverifica · Malformazioni cranio-spinali</a></li><li><a href="../domande/autoverifica/neuropatie-periferiche.html">Autoverifica · Neuropatie periferiche</a></li><li><a href="../domande/autoverifica/miopatie.html">Autoverifica · Miopatie</a></li><li><a href="../domande/autoverifica/giunzione-neuromuscolare.html">Autoverifica · Malattie della giunzione neuromuscolare</a></li><li><a href="../domande/autoverifica/esame-stato-mentale.html">Autoverifica · Introduzione ed esame di stato mentale</a></li><li><a href="../domande/autoverifica/difese-psicoterapia-tso.html">Autoverifica · Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../domande/autoverifica/schizofrenia-psicosi.html">Autoverifica · Schizofrenia e altri disturbi psicotici</a></li><li><a href="../domande/autoverifica/disturbi-depressivi.html">Autoverifica · Disturbi depressivi</a></li><li><a href="../domande/autoverifica/disturbo-bipolare-catatonia.html">Autoverifica · Disturbo bipolare e catatonia</a></li><li><a href="../domande/autoverifica/disturbi-ansia.html">Autoverifica · Disturbi d'ansia</a></li><li><a href="../domande/autoverifica/psicofarmaci.html">Autoverifica · Psicofarmaci</a></li><li><a href="../domande/autoverifica/doc-correlati.html">Autoverifica · Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../domande/autoverifica/trauma-stress.html">Autoverifica · Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../domande/autoverifica/disturbi-dissociativi.html">Autoverifica · Disturbi dissociativi</a></li><li><a href="../domande/autoverifica/sintomi-somatici.html">Autoverifica · Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../domande/autoverifica/disturbi-alimentari.html">Autoverifica · Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../domande/autoverifica/disforia-genere.html">Autoverifica · Disforia di genere</a></li><li><a href="../domande/autoverifica/impulsi-condotta.html">Autoverifica · Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../domande/autoverifica/disturbi-sostanze.html">Autoverifica · Disturbi correlati a sostanze</a></li><li><a href="../domande/autoverifica/disturbi-neurocognitivi.html">Autoverifica · Disturbi neurocognitivi: delirium</a></li><li><a href="../domande/autoverifica/disturbi-personalita.html">Autoverifica · Disturbi di personalità</a></li></ul></nav>
+  <main id="contenuto" tabindex="-1"><p class="crumb"><a href="../index.html">Home</a> › <a href="../index.html#neurologia">Neurologia</a> <a class="crumb-jump" href="#domande-correlate">Vai alle domande ↓</a></p><article id="testo"><h1 id="epilessie">Epilessie</h1>
+<h2 id="definizioni">Definizioni</h2>
+<p><strong><a class="qref" id="qr1" href="../domande/scritti/epilessia-e-crisi.html#q250" data-q="domande/scritti/epilessia-e-crisi.html#q250 domande/scritti/epilessia-e-crisi.html#q253" title="Chiesto allo scritto: 2 quesiti">Crisi epilettica</a></strong>: comparsa transitoria di segni e/o sintomi dovuti a un&#39;attività neuronale cerebrale <strong>anomala, eccessiva e ipersincrona</strong>.</p>
+<p><strong>Epilessia</strong> (definizione operativa <strong>ILAE 2014</strong>): malattia cerebrale definita da una delle seguenti condizioni:</p>
+<ol>
+<li>almeno <strong>2 crisi non provocate</strong> (o riflesse) a distanza di <strong>più di 24 ore</strong>;</li>
+<li><strong>1 crisi non provocata</strong> con una probabilità di ulteriori crisi <strong>≥ 60%</strong> nei successivi 10 anni (es. lesione strutturale epilettogena, anomalie EEG epilettiformi);</li>
+<li>diagnosi di una <strong><a class="qref" id="qr2" href="../domande/scritti/epilessia-e-crisi.html#q245" data-q="domande/scritti/epilessia-e-crisi.html#q245" title="Chiesto allo scritto: 1 quesito">sindrome epilettica</a></strong>.</li>
+</ol>
+<ul>
+<li><strong>Crisi provocata (sintomatica acuta, &quot;occasionale&quot;)</strong>: in stretta relazione temporale con un insulto cerebrale acuto (ipoglicemia, iponatriemia, astinenza alcolica, trauma, ictus acuto, encefalite, farmaci) → <strong>non</strong> è epilessia e di solito non recidiva se la causa viene corretta. Per convenzione ILAE le crisi sintomatiche acute da cause <strong>metaboliche/tossiche</strong> devono verificarsi <strong>entro 24 h</strong> dall&#39;insulto, quelle da <strong>ictus, trauma o encefalite entro 7 giorni</strong>; incidenza 29-39/100.000/anno, con picchi nel primo anno di vita e negli anziani.</li>
+<li><strong>Epilessia risolta</strong>: sindrome età-dipendente superata, oppure <strong>10 anni senza crisi</strong>, di cui <strong>gli ultimi 5 senza farmaci</strong>.</li>
+<li><strong>Epilessia attiva</strong>: almeno una crisi negli ultimi 5 anni.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: ILAE 2014: &quot;2-1-S&quot;</p><p><strong>2</strong> crisi non provocate (&gt;24 h) · <strong>1</strong> crisi + rischio ≥60% · <strong>S</strong>indrome epilettica.</p>
+</aside>
+<p><strong>Epidemiologia</strong>: prevalenza <strong>0,5-1%</strong> (circa 500.000 persone in Italia, 65 milioni nel mondo), incidenza ~50/100.000/anno; distribuzione <strong>bimodale</strong>: picco nel <strong>primo anno di vita</strong> e nell&#39;infanzia (cause genetiche, perinatali) e un secondo picco <strong>dopo i 60 anni</strong> (ictus, malattie neurodegenerative, tumori). Mortalità 2-3 volte quella della popolazione generale (stato di male, traumi, <strong>SUDEP</strong>: morte improvvisa inattesa nell&#39;epilessia, legata soprattutto alle crisi tonico-cloniche non controllate e notturne).</p>
+<h2 id="fisiopatologia">Fisiopatologia</h2>
+<ul>
+<li>La crisi nasce dalla <strong>prevalenza dell&#39;eccitazione sull&#39;inibizione</strong> in una popolazione neuronale che inizia a scaricare in modo <strong>sincrono</strong>.</li>
+<li>A livello cellulare: <strong>spostamento parossistico della depolarizzazione</strong> (<em>paroxysmal depolarization shift</em>, PDS: depolarizzazione ampia e prolungata con raffica di potenziali d&#39;azione) → all&#39;EEG una <strong><a class="qref" id="qr3" href="../domande/scritti/epilessia-e-crisi.html#q237" data-q="domande/scritti/epilessia-e-crisi.html#q237" title="Chiesto allo scritto: 1 quesito">punta</a></strong> (<em>spike</em>); segue un&#39;<strong>onda lenta</strong> che esprime i meccanismi inibitori (iperpolarizzazione).</li>
+<li><strong>Eccesso di eccitazione</strong>: canali <strong>Na⁺</strong> e <strong>Ca²⁺</strong> iperattivi (intrinseci), eccesso di <strong>glutammato</strong> (NMDA, AMPA).</li>
+<li><strong>Difetto di inibizione</strong>: canali <strong>K⁺</strong> e <strong>Cl⁻</strong> ipofunzionanti, ridotta trasmissione <strong>GABAergica</strong>.</li>
+<li>La scarica attiva anche i circuiti inibitori, spiegando l&#39;<strong>autolimitazione</strong> della crisi e la coesistenza di fenomeni positivi (clonie, punte) e negativi (mioclono negativo, onde lente, alterazione della coscienza).</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: I bersagli dei farmaci</p><p>Bloccare l&#39;eccitazione (<strong>canali Na⁺</strong>: carbamazepina, oxcarbazepina, fenitoina, lamotrigina, lacosamide; <strong>canali Ca²⁺ T</strong>: etosuccimide; <strong>AMPA</strong>: perampanel; <strong>SV2A</strong>: levetiracetam, brivaracetam) oppure potenziare l&#39;inibizione (<strong>GABA</strong>: benzodiazepine, barbiturici, vigabatrin, tiagabina).</p>
+</aside>
+<h2 id="classificazione-delle-crisi">Classificazione delle crisi</h2>
+<h3 id="classificazione-ilae-2017-attuale">Classificazione ILAE 2017 (attuale)</h3>
+<ol>
+<li><strong>Esordio focale</strong> (prima &quot;parziale&quot;): origine in reti di <strong>un solo emisfero</strong>.<ul>
+<li><strong>Consapevolezza conservata</strong> (ex &quot;parziale semplice&quot;) o <strong>compromessa</strong> (ex &quot;parziale complessa&quot;: basta che si comprometta in qualsiasi momento della crisi).</li>
+<li><strong>Motorie</strong>: automatismi, atoniche, cloniche, spasmi epilettici, ipercinetiche, miocloniche, toniche.</li>
+<li><strong>Non motorie</strong>: autonomiche, arresto comportamentale, cognitive, emotive, sensitive.</li>
+<li><strong>Focale con evoluzione a crisi tonico-clonica bilaterale</strong> (ex &quot;secondariamente generalizzata&quot;).</li>
+</ul>
+</li>
+<li><strong>Esordio generalizzato</strong>: coinvolgimento <strong>fin dall&#39;inizio</strong> di reti bilaterali.<ul>
+<li><strong>Motorie</strong>: tonico-cloniche, cloniche, toniche, miocloniche, mioclono-tonico-cloniche, mioclono-atoniche, atoniche, spasmi epilettici.</li>
+<li><strong>Non motorie (assenze)</strong>: tipiche, atipiche, miocloniche, con mioclonie palpebrali.</li>
+</ul>
+</li>
+<li><strong>Esordio sconosciuto</strong>: quando l&#39;inizio non è stato osservato (si descrive comunque la semeiologia motoria/non motoria).</li>
+</ol>
+<figure class="schema"><svg role="img" aria-label="Classificazione ILAE 2017 delle crisi: prima l'esordio (focale, generalizzato, sconosciuto), poi consapevolezza e manifestazioni motorie o non motorie." viewBox="0 0 680 346" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<defs><marker id="il-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="accf"/></marker></defs><rect x="220" y="8" width="240" height="32" rx="6" class="soft"/><text x="340" y="29" font-weight="700" text-anchor="middle">Crisi epilettica: com'è l'esordio?</text>
+<path d="M340 40 L120 66" fill="none" class="acc" stroke-width="2" marker-end="url(#il-a)"/>
+<rect x="15" y="70" width="210" height="44" rx="6" class="box"/><text x="120" y="88" font-weight="700" text-anchor="middle">Esordio focale</text><text x="120" y="104" class="mut" text-anchor="middle" font-size="11">un solo emisfero</text>
+<rect x="15" y="122" width="210" height="150" rx="6" class="box"/><text x="25" y="141" font-weight="700" font-size="11.5">Consapevolezza</text>
+<text x="25" y="156" font-size="11.5">conservata (ex «semplice»)</text>
+<text x="25" y="171" font-size="11.5">compromessa (ex «complessa»)</text>
+<text x="25" y="186" font-weight="700" font-size="11.5">Motorie</text>
+<text x="25" y="201" font-size="11.5">automatismi, cloniche, toniche,</text>
+<text x="25" y="216" font-size="11.5">miocloniche, ipercinetiche</text>
+<text x="25" y="231" font-weight="700" font-size="11.5">Non motorie</text>
+<text x="25" y="246" font-size="11.5">autonomiche, sensitive,</text>
+<text x="25" y="261" font-size="11.5">cognitive, emotive, arresto</text>
+<path d="M340 40 L345 66" fill="none" class="acc" stroke-width="2" marker-end="url(#il-a)"/>
+<rect x="240" y="70" width="210" height="44" rx="6" class="box"/><text x="345" y="88" font-weight="700" text-anchor="middle">Esordio generalizzato</text><text x="345" y="104" class="mut" text-anchor="middle" font-size="11">reti bilaterali dall'inizio</text>
+<rect x="240" y="122" width="210" height="150" rx="6" class="box"/><text x="250" y="141" font-weight="700" font-size="11.5">Motorie</text>
+<text x="250" y="156" font-size="11.5">tonico-cloniche, toniche,</text>
+<text x="250" y="171" font-size="11.5">cloniche, miocloniche,</text>
+<text x="250" y="186" font-size="11.5">atoniche, spasmi epilettici</text>
+<text x="250" y="201" font-weight="700" font-size="11.5">Non motorie: assenze</text>
+<text x="250" y="216" font-size="11.5">tipiche, atipiche,</text>
+<text x="250" y="231" font-size="11.5">miocloniche, con</text>
+<text x="250" y="246" font-size="11.5">mioclonie palpebrali</text>
+<path d="M340 40 L570 66" fill="none" class="acc" stroke-width="2" marker-end="url(#il-a)"/>
+<rect x="465" y="70" width="210" height="44" rx="6" class="box"/><text x="570" y="88" font-weight="700" text-anchor="middle">Esordio sconosciuto</text><text x="570" y="104" class="mut" text-anchor="middle" font-size="11">inizio non osservato</text>
+<rect x="465" y="122" width="210" height="150" rx="6" class="box"/><text x="475" y="141" font-size="11.5">es. crisi notturna</text>
+<text x="475" y="156" font-size="11.5">non vista da nessuno:</text>
+<text x="475" y="171" font-size="11.5">si descrive comunque</text>
+<text x="475" y="186" font-size="11.5">come motoria</text>
+<text x="475" y="201" font-size="11.5">o non motoria</text>
+<line x1="120" y1="272" x2="120" y2="292" class="red" stroke-width="2" marker-end="url(#il-a)"/><rect x="15" y="296" width="210" height="40" rx="6" class="box" stroke-dasharray="4 3"/><text x="120" y="312" class="red-t" font-weight="700" text-anchor="middle" font-size="11.5">→ tonico-clonica bilaterale</text><text x="120" y="327" text-anchor="middle" font-size="11">(ex «secondariamente generalizzata»)</text>
+<text x="250" y="300" class="mut" font-size="11">Vecchi nomi: grande male = tonico-clonica generalizzata;</text>
+<text x="250" y="315" class="mut" font-size="11">piccolo male = assenza.</text>
+<text x="250" y="330" class="mut" font-size="11">ILAE 2025: «coscienza» al posto di «consapevolezza»;</text>
+<text x="250" y="345" class="mut" font-size="11">motorio/non motorio → «con/senza manifestazioni osservabili».</text>
+</svg><figcaption>Classificazione ILAE 2017 delle crisi: prima l'esordio (focale, generalizzato, sconosciuto), poi consapevolezza e manifestazioni motorie o non motorie.</figcaption></figure>
+
+
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Aggiornamento ILAE 2025</p><p>La classificazione delle crisi è stata aggiornata nel <strong>2025</strong> (Beniczky, Trinka et al., <em>Epilepsia</em>): mantiene 4 classi (focali, generalizzate, a esordio sconosciuto, non classificabili), ma il termine <strong>&quot;consapevolezza&quot;</strong> è sostituito da <strong><a class="qref" id="qr4" href="../domande/scritti/epilessia-e-crisi.html#q252" data-q="domande/scritti/epilessia-e-crisi.html#q252" title="Chiesto allo scritto: 1 quesito">&quot;coscienza&quot;</a></strong> (preservata/compromessa), l&#39;esordio &quot;motorio/non motorio&quot; diventa un descrittore <strong>&quot;con/senza manifestazioni osservabili&quot;</strong> e la crisi si descrive secondo la <strong>sequenza cronologica</strong> dei segni. Le sindromi epilettiche seguono la classificazione <strong>ILAE 2022</strong> (es. SeLECTS, SeLEAS, COVE, IESS). L&#39;ILAE raccomanda di chiamare gli antiepilettici <strong>farmaci anticrisi (ASM)</strong>.</p>
+</aside>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Vecchi e nuovi nomi</p><p><strong>Semplice</strong> → focale <strong>consapevole</strong>. <strong><a class="qref" id="qr5" href="../domande/scritti/epilessia-e-crisi.html#q234" data-q="domande/scritti/epilessia-e-crisi.html#q234 domande/scritti/epilessia-e-crisi.html#q263" title="Chiesto allo scritto: 2 quesiti">Complessa</a></strong> → focale con <strong>consapevolezza compromessa</strong>. <strong>Secondariamente generalizzata</strong> → focale <strong>evoluta a tonico-clonica bilaterale</strong>. <strong>Grande male</strong> → tonico-clonica generalizzata. <strong><a class="qref" id="qr6" href="../domande/scritti/epilessia-e-crisi.html#q233" data-q="domande/scritti/epilessia-e-crisi.html#q233" title="Chiesto allo scritto: 1 quesito">Piccolo male</a></strong> → assenza.</p>
+</aside>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Classificazione</p><p><strong>Frequenza all&#39;orale</strong>: <strong>frequente</strong> (epilessie 6, tonico-clonica x4). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li><strong>Manganelli</strong>: ILAE 2017 va bene; nella revisione 2025 le focali si classificano per <strong>consapevolezza</strong>.</li>
+<li><strong>Mariniello</strong>: crisi jacksoniana (mano, meningioma); non dire &quot;proiettato a terra&quot;; sappi imitare la fase clonica. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<h3 id="crisi-focali-classificazione-1981-e-semeiologia">Crisi focali (classificazione 1981 e semeiologia)</h3><p class="qref-h"><a class="qref" href="../domande/scritti/epilessia-e-crisi.html#q228" data-q="domande/scritti/epilessia-e-crisi.html#q228 domande/scritti/epilessia-e-crisi.html#q239 domande/scritti/epilessia-e-crisi.html#q246 domande/scritti/epilessia-e-crisi.html#q251 domande/scritti/epilessia-e-crisi.html#q257 domande/scritti/epilessia-e-crisi.html#q258 domande/scritti/epilessia-e-crisi.html#q261 domande/scritti/epilessia-e-crisi.html#q262 domande/scritti/epilessia-e-crisi.html#q264" title="Chiesto allo scritto: 9 quesiti">Allo scritto su questo argomento: 9 quesiti</a></p>
+<p><strong>Crisi focali consapevoli (parziali semplici)</strong>: coscienza conservata; EEG con scarica nell&#39;emisfero controlaterale (non sempre visibile).</p>
+<p><strong>1. Motorie</strong> (corteccia precentrale controlaterale o aree motorie accessorie):</p>
+<ul>
+<li><strong>cloniche – crisi jacksoniana</strong>: clonie che iniziano in un distretto (pollice, angolo della bocca, piede) e si estendono secondo l&#39;<strong>homunculus</strong> (<strong><a class="qref" id="qr7" href="../domande/scritti/epilessia-e-crisi.html#q243" data-q="domande/scritti/epilessia-e-crisi.html#q243" title="Chiesto allo scritto: 1 quesito">marcia jacksoniana</a></strong>); possono generalizzare; al termine la <strong>paralisi post-critica di Todd</strong> (deficit transitorio, minuti-ore, per esaurimento della corteccia: DD con l&#39;ictus!);</li>
+<li><strong>toniche posturali</strong>: assunzione di posture (es. &quot;posizione dello schermidore&quot; per crisi dell&#39;<strong>area motoria supplementare</strong>: braccio controlaterale abdotto ed esteso, capo verso di esso);</li>
+<li><strong>versive (avversive)</strong>: deviazione coniugata di occhi, capo e tronco, di solito <strong>verso il lato opposto</strong> al focolaio (frontale, campo oculare frontale); se continua il paziente ruota su se stesso (crisi giratoria);</li>
+<li><strong>distoniche</strong> (gangli della base, spesso nelle crisi temporali), <strong>miocloniche</strong>;</li>
+<li><strong>fonatorie</strong> (vocalizzazioni o arresto del linguaggio), masticatorie (amigdala/opercolo).
+<strong>2. Sensitive e sensoriali</strong>:</li>
+<li><strong>somatosensitive</strong>: parestesie a un emivolto o una mano, con marcia sensitiva jacksoniana (giro postcentrale); dopo la crisi possibile ipoestesia transitoria (equivalente sensitivo della paralisi di Todd);</li>
+<li><strong>visive</strong>: allucinazioni <strong>elementari</strong> (lampi, macchie colorate in movimento) → lobo <strong>occipitale</strong>; amaurosi o emianopsia ictale;</li>
+<li><strong>uditive</strong>: ronzii, fischi → corteccia temporale laterale (giro di Heschl);</li>
+<li><strong><a class="qref" id="qr8" href="../domande/scritti/epilessia-e-crisi.html#q226" data-q="domande/scritti/epilessia-e-crisi.html#q226" title="Chiesto allo scritto: 1 quesito">olfattive</a></strong> (odori sgradevoli: gomma bruciata, uova marce) e <strong>gustative</strong> → lobo temporale <strong><a class="qref" id="qr9" href="../domande/scritti/epilessia-e-crisi.html#q226" data-q="domande/scritti/epilessia-e-crisi.html#q226 domande/scritti/epilessia-e-crisi.html#q232 domande/scritti/epilessia-e-crisi.html#q259 domande/scritti/epilessia-e-crisi.html#q263" title="Chiesto allo scritto: 4 quesiti">mesiale</a></strong> (uncus, amigdala) e opercolo/insula → &quot;<strong>crisi uncinate</strong>&quot;;</li>
+<li><strong>vertiginose</strong> (rare): corteccia temporo-parietale.
+<strong>3. Autonomiche</strong>: la più frequente è l&#39;<strong><a class="qref" id="qr10" href="../domande/scritti/epilessia-e-crisi.html#q226" data-q="domande/scritti/epilessia-e-crisi.html#q226" title="Chiesto allo scritto: 1 quesito">aura epigastrica</a></strong> (sensazione di peso, &quot;farfalle&quot; o calore che <strong>sale dallo stomaco alla gola</strong>) → lobo <strong><a class="qref" id="qr11" href="../domande/scritti/epilessia-e-crisi.html#q226" data-q="domande/scritti/epilessia-e-crisi.html#q226 domande/scritti/epilessia-e-crisi.html#q232 domande/scritti/epilessia-e-crisi.html#q259 domande/scritti/epilessia-e-crisi.html#q263" title="Chiesto allo scritto: 4 quesiti">temporale mesiale</a></strong>/insula; anche pallore, rossore, sudorazione, piloerezione, midriasi, tachi/bradicardia (DD con sincope), nausea, vomito, enuresi.
+<strong>4. Psichiche</strong> (temporali e frontali, spesso con olfattive, gustative e vegetative):</li>
+<li><strong>dismnesiche</strong>: <strong><a class="qref" id="qr12" href="../domande/scritti/epilessia-e-crisi.html#q226" data-q="domande/scritti/epilessia-e-crisi.html#q226 domande/scritti/epilessia-e-crisi.html#q263" title="Chiesto allo scritto: 2 quesiti">déjà vu</a></strong>, <strong>jamais vu</strong>, visione panoramica della propria vita (temporale mesiale);</li>
+<li><strong>cognitive</strong>: stato sognante (<em>dreamy state</em>), depersonalizzazione, derealizzazione, pensiero forzato;</li>
+<li><strong>illusorie</strong>: macropsia, micropsia, metamorfopsia, alterazioni dell&#39;udito;</li>
+<li><strong>allucinatorie complesse</strong> (scene, persone, voci) → temporale/temporo-occipitale;</li>
+<li><strong>affettive</strong>: soprattutto <strong>paura</strong> improvvisa (<strong>amigdala</strong>); raramente piacere/estasi (insula), depressione; il <strong>riso</strong> immotivato (<strong>crisi gelastiche</strong>) è tipico dell&#39;<strong>amartoma ipotalamico</strong>;</li>
+<li><strong>afasiche</strong>: arresto o disturbo del linguaggio (emisfero dominante), di solito 1-2 minuti (un&#39;afasia che dura ore fa pensare a un TIA o a un ictus).</li>
+</ul>
+<p><strong>Crisi focali con compromissione della consapevolezza (parziali complesse)</strong>: frequenti nell&#39;adulto (~40% degli epilettici), spesso <strong>farmacoresistenti</strong> → possibili candidate alla chirurgia. Origine più frequente: <strong><a class="qref" id="qr13" href="../domande/scritti/epilessia-e-crisi.html#q226" data-q="domande/scritti/epilessia-e-crisi.html#q226 domande/scritti/epilessia-e-crisi.html#q232 domande/scritti/epilessia-e-crisi.html#q259" title="Chiesto allo scritto: 3 quesiti">lobo temporale mesiale</a></strong> (ippocampo, amigdala).</p>
+<ul>
+<li><strong>Sequenza tipica (crisi &quot;psicomotoria&quot; temporale)</strong>:<ol>
+<li><strong>aura</strong>: epigastrica, olfattiva, gustativa, déjà vu, paura;</li>
+<li><strong>arresto</strong> dell&#39;attività, sguardo fisso, il paziente non risponde (perdita di contatto);</li>
+<li><strong><a class="qref" id="qr14" href="../domande/scritti/epilessia-e-crisi.html#q226" data-q="domande/scritti/epilessia-e-crisi.html#q226 domande/scritti/epilessia-e-crisi.html#q234" title="Chiesto allo scritto: 2 quesiti">automatismi</a></strong> stereotipati: <strong>oro-alimentari</strong> (masticare, deglutire, schioccare le labbra), <strong>gestuali</strong> (toccare, frugarsi nelle tasche, abbottonarsi e sbottonarsi), mimici, verbali, ambulatori; spesso <strong>distonia</strong> dell&#39;arto controlaterale;</li>
+<li><strong>confusione post-critica</strong> con automatismi reattivi, <strong>amnesia</strong> dell&#39;episodio; se è coinvolto l&#39;emisfero dominante, <strong>afasia post-critica</strong>.</li>
+</ol>
+</li>
+<li>Durata tipica 1-2 minuti.</li>
+<li>Correlato più frequente: <strong>sclerosi ippocampale (sclerosi temporale mesiale)</strong> alla RM (atrofia e iperintensità T2/FLAIR dell&#39;ippocampo), spesso con storia di <strong>convulsioni febbrili complesse</strong> nell&#39;infanzia; altre cause: tumori a basso grado (gangliogliomi, DNET), cavernomi, displasie corticali, esiti di encefalite.</li>
+<li><strong>Perché un ippocampo sclerotico genera crisi</strong>: la <strong>perdita neuronale</strong> (soprattutto in <strong>CA1</strong> e nella regione ilare) con gliosi lascia il giro dentato privo dei suoi bersagli → le <strong>fibre muschiose &quot;germogliano&quot;</strong> (<em>sprouting</em>) e reinnervano i granuli stessi, creando <strong>circuiti eccitatori ricorrenti</strong>; si aggiungono <strong>dispersione delle cellule dei granuli</strong> e alterazione degli astrociti → rete ipereccitabile che si autoalimenta. Questo spiega la <strong>farmacoresistenza</strong> e il fatto che l&#39;asportazione della sede renda liberi da crisi la maggior parte dei pazienti. (Modello più accreditato, non del tutto dimostrato.)</li>
+<li><strong>Crisi del lobo frontale</strong>: brevi, frequenti, spesso <strong>notturne</strong>, con automatismi <strong>ipercinetici</strong> bizzarri (pedalare, dondolarsi), vocalizzazioni, posture toniche, recupero rapido senza confusione (facilmente scambiate per <strong>crisi psicogene</strong> o parasonnie).</li>
+</ul>
+<aside class="callout c-clinica"><p class="callout-title">Perla clinica: Crisi focale con consapevolezza compromessa vs assenza</p><div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Focale (temporale)</th>
+<th>Assenza tipica</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Età</td>
+<td>qualsiasi, spesso adulto</td>
+<td>bambino 4-10 anni</td>
+</tr>
+<tr>
+<td>Aura</td>
+<td>spesso</td>
+<td><strong>mai</strong></td>
+</tr>
+<tr>
+<td>Durata</td>
+<td>1-3 minuti</td>
+<td><strong>5-20 secondi</strong></td>
+</tr>
+<tr>
+<td>Automatismi</td>
+<td>complessi</td>
+<td>semplici (ammiccamento)</td>
+</tr>
+<tr>
+<td>Post-critico</td>
+<td><strong>confusione</strong></td>
+<td><strong>ripresa immediata</strong></td>
+</tr>
+<tr>
+<td>Frequenza</td>
+<td>qualche volta al mese</td>
+<td>decine di volte al giorno</td>
+</tr>
+<tr>
+<td>Iperpnea</td>
+<td>non provoca</td>
+<td><strong>provoca</strong> le crisi</td>
+</tr>
+<tr>
+<td>EEG</td>
+<td>anomalie temporali</td>
+<td><strong>punta-onda 3 Hz generalizzate</strong></td>
+</tr>
+</tbody></table>
+</div>
+</aside>
+<aside class="callout c-esame"><p class="callout-title">All'esame</p><p>Alcuni docenti preferiscono &quot;<strong>disturbo</strong> della coscienza&quot; (non &quot;perdita&quot;) nelle crisi focali complesse: la scarica non coinvolge la sostanza reticolare attivante in modo globale; il paziente ha un&#39;alterazione del contenuto della coscienza e amnesia, mentre nella generalizzazione la coscienza è persa del tutto.</p>
+</aside>
+<aside class="callout c-scritto"><p class="callout-title">Integrazione dagli scritti: Crisi avversive e crisi toniche</p><p>Le crisi <strong>avversive</strong> (versive) sono una deviazione forzata di capo e occhi verso il lato <strong><a class="qref" id="qr15" href="../domande/scritti/epilessia-e-crisi.html#q229" data-q="domande/scritti/epilessia-e-crisi.html#q229" title="Chiesto allo scritto: 1 quesito">opposto</a></strong> al focolaio, che è <strong>frontale</strong> (campo oculare frontale e regioni premotorie, comprese quelle frontobasali). Nelle crisi <strong>toniche</strong> la contrazione coinvolge anche la <strong>muscolatura respiratoria</strong>: per questo compaiono apnea e cianosi.</p>
+</aside>
+<h3 id="crisi-generalizzate">Crisi generalizzate</h3>
+<ul>
+<li><strong>Tonico-cloniche generalizzate (CTCG, &quot;grande male&quot;)</strong>:<ol>
+<li><strong>fase tonica</strong> (10-20 s): perdita di coscienza, <strong>contrazione tonica</strong> di tutti i muscoli (agonisti e antagonisti), <strong>caduta</strong> &quot;come colpito&quot; (<em>mal caduto</em>), <strong>grido</strong> epilettico (espirazione forzata a glottide chiusa), apnea e <strong>cianosi</strong>, occhi aperti e deviati in alto, midriasi; EEG: ritmo rapido &quot;reclutante&quot; (punte di ampiezza crescente);</li>
+<li><strong>fase clonica</strong> (~1 min): scosse ritmiche bilaterali sempre più ampie e distanziate (contrazione degli agonisti alternata al rilasciamento), <strong>morso della lingua</strong> (margine laterale), bava schiumosa talvolta rosata, tempesta vegetativa (tachicardia, ipertensione, sudorazione, ipersecrezione salivare e bronchiale); EEG: complessi polipunta-onda;</li>
+<li><strong>fase post-critica</strong>: rilasciamento muscolare, <strong>respiro stertoroso</strong> (profondo, rumoroso), possibile <strong>incontinenza urinaria</strong> (rilasciamento dello sfintere), coma post-critico di minuti; EEG: depressione dell&#39;attività;</li>
+<li><strong>risveglio</strong> graduale con <strong>confusione</strong>, cefalea, mialgie, sonnolenza, amnesia.</li>
+</ol>
+</li>
+<li><strong>Toniche</strong>: irrigidimento improvviso diffuso (10 s-1 min), spesso notturno, con caduta e fenomeni vegetativi: tipiche della <strong>sindrome di Lennox-Gastaut</strong>.</li>
+<li><strong><a class="qref" id="qr16" href="../domande/scritti/epilessia-e-crisi.html#q256" data-q="domande/scritti/epilessia-e-crisi.html#q256 domande/scritti/epilessia-e-crisi.html#q259" title="Chiesto allo scritto: 2 quesiti">Cloniche</a></strong>: scosse ritmiche bilaterali, soprattutto nei bambini (convulsioni febbrili).</li>
+<li><strong>Atoniche (drop attack, astatiche)</strong>: perdita improvvisa del tono → <strong>caduta</strong> a terra (o solo del capo); brevissima perdita di coscienza; traumi frequenti (caschetto protettivo); Lennox-Gastaut, Doose.</li>
+<li><strong>Miocloniche</strong>: scosse brevissime (&lt;100 ms), bilaterali e sincrone, soprattutto agli arti superiori, <strong>senza perdita di coscienza</strong>; tipiche dell&#39;<strong>epilessia mioclonica giovanile</strong>, al risveglio; EEG: polipunta-onda.</li>
+<li><strong>Assenze tipiche (&quot;piccolo male&quot;)</strong>:<ul>
+<li>bambini <strong>4-10 anni</strong>, più spesso femmine;</li>
+<li><strong>brevissima sospensione della coscienza</strong> (5-20 s) con <strong>arresto</strong> dell&#39;attività e sguardo fisso, <strong>senza caduta</strong>, ripresa <strong>immediata</strong> dell&#39;attività senza confusione e senza ricordo;</li>
+<li>anche <strong>decine-centinaia al giorno</strong> (&quot;picnolessia&quot;), provocate dall&#39;<strong><a class="qref" id="qr17" href="../domande/scritti/epilessia-e-crisi.html#q237" data-q="domande/scritti/epilessia-e-crisi.html#q237" title="Chiesto allo scritto: 1 quesito">iperventilazione</a></strong>;</li>
+<li>possono associarsi a lievi clonie palpebrali, automatismi semplici, modificazioni del tono, fenomeni vegetativi;</li>
+<li><strong>EEG patognomonico</strong>: scariche di <strong>punta-onda generalizzate a 3 Hz</strong>, bilaterali, sincrone e simmetriche, su attività di fondo normale.</li>
+<li><strong>Meccanismo</strong>: oscillazione anomala del circuito <strong>talamo-corticale</strong>; il <strong>nucleo reticolare del talamo</strong> inibisce in modo sincrono i neuroni talamo-corticali, che per la ricchezza di <strong>canali del calcio di tipo T</strong> rispondono con una <strong>scarica di rimbalzo</strong> post-inibitoria → ritmo ripetitivo di punta-onda (2,5-4 Hz) diffuso simultaneamente a tutta la corteccia → <strong>sospensione del contenuto di coscienza</strong> senza interessare le vie motorie (nessuna caduta, nessuna fase post-critica). È il razionale dell&#39;<strong>etosuccimide</strong>, che blocca proprio i canali T talamici.</li>
+</ul>
+</li>
+<li><strong>Assenze atipiche</strong>: esordio e fine più graduali, durata maggiore, componenti motorie più marcate; EEG: punta-onda <strong>lente (&lt;2,5 Hz)</strong> e irregolari; tipiche della <strong>Lennox-Gastaut</strong>; prognosi peggiore.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Le crisi generalizzate senza perdita di coscienza</p><p>Le <strong>miocloniche</strong> (e le atoniche brevissime): &quot;<strong>il mioclono è troppo veloce per spegnere la coscienza</strong>&quot;.</p>
+</aside>
+<h2 id="classificazione-delle-epilessie">Classificazione delle epilessie</h2>
+<p><strong>ILAE 2017</strong> – tre livelli:</p>
+<ol>
+<li><strong>tipo di crisi</strong> (focale, generalizzata, sconosciuto);</li>
+<li><strong>tipo di epilessia</strong>: focale, generalizzata, <strong>combinata focale e generalizzata</strong> (es. Dravet, Lennox-Gastaut), sconosciuta;</li>
+<li><strong>sindrome epilettica</strong> (tipo di crisi + EEG + età + clinica + imaging + decorso).
+A ogni livello vanno considerate <strong><a class="qref" id="qr18" href="../domande/scritti/epilessia-e-crisi.html#q256" data-q="domande/scritti/epilessia-e-crisi.html#q256" title="Chiesto allo scritto: 1 quesito">eziologia</a></strong> e <strong>comorbidità</strong> (disabilità intellettiva, ADHD, disturbi dell&#39;apprendimento, depressione, ansia).</li>
+</ol>
+<p><strong>Eziologie (ILAE 2017)</strong>:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Eziologia</th>
+<th>Esempi</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Strutturale</strong> (acquisita o genetica)</td>
+<td>ictus, traumi, tumori, sclerosi ippocampale, displasie corticali, <strong>sclerosi tuberosa</strong>, cavernomi, esiti di encefalite, encefalopatia ipossico-ischemica</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr19" href="../domande/scritti/epilessia-e-crisi.html#q242" data-q="domande/scritti/epilessia-e-crisi.html#q242" title="Chiesto allo scritto: 1 quesito">Genetica</a></strong> (l&#39;epilessia è il sintomo cardine)</td>
+<td>canalopatie: <strong>SCN1A</strong> (canale Na: Dravet, GEFS+), <strong>KCNQ2/3</strong> (canale K: convulsioni neonatali familiari benigne), <strong>CHRNA4</strong> (recettore nicotinico: epilessia notturna del lobo frontale AD), <strong>LGI1</strong> (epilessia temporale laterale AD con sintomi uditivi); epilessie generalizzate idiopatiche (poligeniche); anomalie cromosomiche e microriarrangiamenti (<strong>sindrome di Angelman</strong>, delezione 15q11-q13; <strong>Wolf-Hirschhorn</strong>, delezione 4p; cromosoma 20 ad anello)</td>
+</tr>
+<tr>
+<td><strong>Infettiva</strong> (la più frequente nel mondo)</td>
+<td><strong>neurocisticercosi</strong>, tubercolosi, HIV, malaria cerebrale, toxoplasmosi, esiti di meningiti ed encefaliti</td>
+</tr>
+<tr>
+<td><strong>Metabolica</strong></td>
+<td>difetti congeniti (fenilchetonuria, difetti del ciclo dell&#39;urea, deficit di GLUT1, piridossina-dipendenza), porfiria</td>
+</tr>
+<tr>
+<td><strong>Immunitaria</strong></td>
+<td><strong>encefaliti autoimmuni</strong> (anti-NMDAR, <strong>anti-LGI1</strong> con crisi distoniche facio-brachiali, anti-GAD), encefalite di Rasmussen</td>
+</tr>
+<tr>
+<td><strong>Sconosciuta</strong></td>
+<td></td>
+</tr>
+</tbody></table>
+</div>
+<p>La vecchia classificazione <strong>1989</strong> distingueva le epilessie in <strong>idiopatiche</strong> (genetiche, senza lesioni, esordio età-dipendente, prognosi spesso buona), <strong>sintomatiche</strong> (lesione documentata) e <strong>criptogenetiche</strong> (lesione presunta ma non dimostrata; oggi &quot;sconosciuta&quot;).</p>
+<h2 id="sindromi-epilettiche">Sindromi epilettiche</h2>
+<aside class="callout c-clinica"><p class="callout-title">Perla clinica: I tracciati in movimento</p><p>Ogni sindrome di questo capitolo ha il suo pattern EEG: li trovi tutti, con le anomalie evidenziate, nell&#39;animazione <a href="../eeg.html">EEG nelle epilessie</a> — punta-onda 3 Hz, polipunta-onda, punta-onda lenta, ipsaritmia e risposta elettrodecrementale, punte centro-temporali e occipitali, attivazione nel sonno, crisi tonico-clonica, risposta fotoparossistica. C&#39;è anche un quiz per riconoscerli.</p>
+</aside>
+<h3 id="sindromi-focali-autolimitate-dell-infanzia-ex-idiopatiche-localizzate">Sindromi focali autolimitate dell&#39;infanzia (ex &quot;idiopatiche localizzate&quot;)</h3>
+<ul>
+<li><strong>Epilessia autolimitata con punte centro-temporali (ex epilessia rolandica benigna)</strong> – la più comune epilessia dell&#39;infanzia (15-25%):<ul>
+<li>esordio 3-13 anni (picco ~9), <strong>remissione alla pubertà</strong>;</li>
+<li>crisi <strong>notturne</strong> (o al risveglio), rare: clonie di un <strong>emivolto</strong>, <strong>scialorrea</strong>, <strong>arresto del linguaggio</strong> (anartria) con coscienza conservata, parestesie della lingua e del volto; possibile generalizzazione nel sonno;</li>
+<li>EEG: <strong>punte centro-temporali</strong> di grande ampiezza, attivate dal sonno NREM;</li>
+<li>spesso non serve terapia;</li>
+<li>evoluzioni atipiche con punta-onda continue nel sonno e regressione cognitiva (encefalopatia epilettica e con attivazione delle punte nel sonno; <strong>sindrome di Landau-Kleffner</strong>).</li>
+</ul>
+</li>
+<li><strong>Sindrome di Panayiotopoulos</strong> (autolimitata con crisi autonomiche): esordio 3-6 anni; crisi notturne con <strong>vomito</strong>, pallore, midriasi, deviazione degli occhi, a volte prolungate (anche &gt;30 min = stato di male autonomico) ma con prognosi eccellente.</li>
+<li><strong>Epilessia occipitale dell&#39;infanzia (tipo Gastaut)</strong>: allucinazioni visive elementari, cecità ictale, cefalea e vomito post-critici (DD con emicrania); EEG: punte occipitali che compaiono a occhi chiusi.</li>
+<li><strong>Epilessia da lettura primaria</strong>: mioclonie di mandibola e lingua scatenate dalla lettura.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Rolandica: &quot;le 4 S&quot;</p><p><strong>S</strong>onno (crisi notturne), <strong>S</strong>cialorrea, <strong>S</strong>peech arrest (arresto del linguaggio), <strong>S</strong>pontanea remissione alla pubertà.</p>
+</aside>
+<h3 id="epilessie-focali-strutturali">Epilessie focali strutturali</h3><p class="qref-h"><a class="qref" href="../domande/scritti/epilessia-e-crisi.html#q227" data-q="domande/scritti/epilessia-e-crisi.html#q227 domande/scritti/epilessia-e-crisi.html#q236 domande/scritti/epilessia-e-crisi.html#q240 domande/scritti/epilessia-e-crisi.html#q265 domande/scritti/epilessia-e-crisi.html#q266" title="Chiesto allo scritto: 5 quesiti">Allo scritto su questo argomento: 5 quesiti</a></p>
+<ul>
+<li><strong><a class="qref" id="qr20" href="../domande/scritti/epilessia-e-crisi.html#q232" data-q="domande/scritti/epilessia-e-crisi.html#q232 domande/scritti/epilessia-e-crisi.html#q259" title="Chiesto allo scritto: 2 quesiti">Epilessia del lobo temporale mesiale</a></strong> (la più frequente epilessia focale dell&#39;adulto, ~60%): aura epigastrica/olfattiva/psichica, poi crisi con compromissione della consapevolezza con automatismi oro-alimentari e gestuali, confusione post-critica; <strong><a class="qref" id="qr21" href="../domande/scritti/epilessia-e-crisi.html#q259" data-q="domande/scritti/epilessia-e-crisi.html#q259" title="Chiesto allo scritto: 1 quesito">sclerosi ippocampale</a></strong>; frequentemente farmacoresistente ma con <strong>ottimi risultati chirurgici</strong> (lobectomia temporale anteriore o amigdalo-ippocampectomia: 60-80% libero da crisi).</li>
+<li><strong>Epilessia parziale continua (di Kojevnikov)</strong>: mioclonie/clonie focali <strong>continue</strong> (giorni-anni) limitate a una parte del corpo (mano, volto). Cause: lesioni della corteccia motoria (vascolari, tumorali, displasie), iperglicemia non chetosica, <strong>encefalite di Rasmussen</strong>.</li>
+<li><strong>Encefalite di Rasmussen</strong>: malattia infiammatoria cronica (immunomediata, prevalentemente T-cellulare) di <strong>un emisfero</strong>, esordio nell&#39;infanzia (1-10 anni): epilessia parziale continua farmacoresistente, <strong>emiparesi</strong> progressiva, deterioramento cognitivo, afasia, <strong>atrofia emisferica</strong> alla RM; poco responsiva ad antiepilettici e immunoterapia → <strong>emisferotomia</strong> funzionale.</li>
+<li><strong>Crisi gelastiche da amartoma ipotalamico</strong>: riso immotivato &quot;senza allegria&quot;, poi altre crisi, pubertà precoce, regressione cognitiva.</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti l&#39;encefalite di Rasmussen è associata ad anticorpi anti-NMDA: nella Rasmussen il meccanismo è soprattutto <strong>citotossico T-cellulare</strong> (gli anticorpi anti-GluR3 descritti in passato non sono specifici). Gli anticorpi <strong>anti-NMDAR</strong> caratterizzano invece l&#39;<strong>encefalite anti-NMDAR</strong> (giovani donne, teratoma ovarico, sintomi psichiatrici, discinesie orofacciali, crisi).</p>
+</aside>
+<h3 id="epilessie-generalizzate-idiopatiche-genetiche">Epilessie generalizzate idiopatiche (genetiche)</h3>
+<p>Bambini/adolescenti con sviluppo normale, EEG con fondo normale e scariche generalizzate di punta-onda o polipunta-onda; <strong>buona risposta</strong> ai farmaci ma tendenza a <strong>recidivare alla sospensione</strong>.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Sindrome</th>
+<th>Età</th>
+<th>Crisi</th>
+<th>EEG</th>
+<th>Terapia</th>
+<th>Prognosi</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Epilessia con assenze dell&#39;infanzia (CAE)</strong></td>
+<td>4-10 anni (F)</td>
+<td><strong><a class="qref" id="qr22" href="../domande/scritti/epilessia-e-crisi.html#q237" data-q="domande/scritti/epilessia-e-crisi.html#q237" title="Chiesto allo scritto: 1 quesito">assenze tipiche</a></strong> brevi (~10 s), pluriquotidiane</td>
+<td><strong>punta-onda 3 Hz</strong> (scatenate dall&#39;iperpnea)</td>
+<td><strong>etosuccimide</strong> (1ª scelta), valproato, lamotrigina</td>
+<td>buona; remissione nella maggior parte; CTCG in una minoranza</td>
+</tr>
+<tr>
+<td><strong>Epilessia con assenze giovanile (JAE)</strong></td>
+<td>10-17 anni</td>
+<td>assenze <strong>meno frequenti e più lunghe</strong>; <strong>CTCG</strong> nell&#39;~80% (al risveglio); mioclonie in alcuni</td>
+<td>punta-onda 3-4 Hz</td>
+<td>valproato, lamotrigina, levetiracetam</td>
+<td>spesso terapia a lungo termine</td>
+</tr>
+<tr>
+<td><strong>Epilessia mioclonica giovanile (sindrome di Janz)</strong></td>
+<td>12-18 anni</td>
+<td><strong>mioclonie al risveglio</strong> (fa cadere la tazza della colazione) + <strong>CTCG</strong> (~90%) ± assenze (~30%)</td>
+<td><strong>polipunta-onda 4-6 Hz</strong>, fotosensibilità</td>
+<td><strong>valproato</strong> (nell&#39;uomo), <strong>levetiracetam</strong> o lamotrigina (nella donna in età fertile); <strong>evitare carbamazepina, oxcarbazepina, fenitoina</strong> (peggiorano mioclonie e assenze)</td>
+<td>ottima risposta ma <strong><a class="qref" id="qr23" href="../domande/scritti/epilessia-e-crisi.html#q260" data-q="domande/scritti/epilessia-e-crisi.html#q260" title="Chiesto allo scritto: 1 quesito">recidiva</a></strong> alla sospensione nell&#39;~80-90% → terapia spesso a vita</td>
+</tr>
+<tr>
+<td><strong>Epilessia con sole crisi tonico-cloniche generalizzate</strong></td>
+<td>adolescenza-giovani adulti</td>
+<td>CTCG soprattutto <strong>al risveglio</strong></td>
+<td>punta-onda generalizzate</td>
+<td>valproato, levetiracetam, lamotrigina</td>
+<td>buona</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Fattori scatenanti</strong>: <strong>privazione di sonno</strong>, <strong>alcol</strong>, stress, <strong>stimolazione luminosa intermittente</strong> (fotosensibilità), mestruazioni (crisi catameniali).</p>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Gli appunti indicano l&#39;iperventilazione come principale fattore scatenante nell&#39;epilessia mioclonica giovanile: l&#39;iperventilazione provoca soprattutto le <strong><a class="qref" id="qr24" href="../domande/scritti/epilessia-e-crisi.html#q237" data-q="domande/scritti/epilessia-e-crisi.html#q237" title="Chiesto allo scritto: 1 quesito">assenze</a></strong>; nell&#39;EMG i fattori scatenanti tipici sono <strong>privazione di sonno</strong>, <strong>risveglio</strong>, <strong>alcol</strong> e <strong>stimolazione luminosa intermittente</strong>. Inoltre per le assenze dell&#39;infanzia la <strong>prima scelta</strong> è l&#39;<strong>etosuccimide</strong> (miglior rapporto efficacia/effetti cognitivi), poi valproato e lamotrigina.</p>
+</aside>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Janz: &quot;colazione pericolosa&quot;</p><p><strong>Mioclonie al mattino</strong> → il ragazzo <strong>rovescia il caffellatte</strong>; la sera prima ha <strong>dormito poco</strong> e magari <strong>bevuto</strong>. Farmaco: <strong>valproato</strong> (o levetiracetam); <strong>mai carbamazepina</strong>.</p>
+</aside>
+<p><strong>Epilessie riflesse</strong>: crisi scatenate da stimoli specifici: <strong>stimolazione luminosa intermittente</strong> (la più frequente: fotosensibilità con risposta fotoparossistica a 15-20 Hz; videogiochi, TV, luci stroboscopiche, pattern a strisce), lettura, calcolo, musica, mangiare, stimoli improvvisi (<em>startle epilepsy</em>, da non confondere con l&#39;<strong>iperekplessia</strong>, che non è un&#39;epilessia). La <strong>sindrome con mioclonie palpebrali e assenze (di Jeavons)</strong> è scatenata dalla chiusura degli occhi alla luce.</p>
+<h3 id="encefalopatie-epilettiche-e-dello-sviluppo">Encefalopatie epilettiche e dello sviluppo</h3>
+<p><strong>Definizione</strong> (da sapere bene): condizioni in cui <strong>l&#39;attività epilettica stessa</strong> (crisi e anomalie EEG) contribuisce a un <strong>deficit cognitivo e comportamentale</strong> che va oltre quello atteso dalla patologia di base: più è grave l&#39;epilessia, peggiore è il deficit → importanza di trattarle in modo aggressivo e precoce.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Sindrome</th>
+<th>Età</th>
+<th>Clinica</th>
+<th>EEG</th>
+<th>Terapia</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Sindrome di West (spasmi infantili)</strong></td>
+<td>3-12 mesi (picco 4-7)</td>
+<td><strong>triade</strong>: (1) <strong>spasmi epilettici</strong> in flessione (&quot;<strong>tic di Salaam</strong>&quot;) o estensione, in <strong>salve</strong> al risveglio/addormentamento; (2) <strong>arresto o regressione dello sviluppo</strong> psicomotorio (perde il sorriso e il contatto); (3) <strong><a class="qref" id="qr25" href="../domande/scritti/epilessia-e-crisi.html#q235" data-q="domande/scritti/epilessia-e-crisi.html#q235" title="Chiesto allo scritto: 1 quesito">ipsaritmia</a></strong> all&#39;EEG</td>
+<td><strong>ipsaritmia</strong>: attività caotica di onde lente e punte ad alto voltaggio, con attenuazione durante gli spasmi</td>
+<td><strong>ACTH</strong> o <strong>prednisolone</strong>; <strong>vigabatrin</strong> (prima scelta nella <strong>sclerosi tuberosa</strong>)</td>
+</tr>
+<tr>
+<td><strong>Sindrome di Lennox-Gastaut</strong></td>
+<td>1-8 anni (picco 3-5)</td>
+<td><strong>crisi multiple</strong>: <strong>toniche notturne</strong> (caratteristiche), <strong>atoniche</strong> (cadute), <strong>assenze atipiche</strong>, CTCG; <strong>disabilità intellettiva</strong>; spesso evoluzione da West</td>
+<td><strong>punta-onda lente (&lt;2,5 Hz)</strong>, ritmi rapidi parossistici nel sonno</td>
+<td>valproato, lamotrigina, <strong>rufinamide</strong>, <strong>clobazam</strong>, topiramato, felbamato, <strong>cannabidiolo</strong>, <strong>fenfluramina</strong>; dieta chetogenica, VNS, callosotomia</td>
+</tr>
+<tr>
+<td><strong>Sindrome di Dravet</strong></td>
+<td>primo anno, bambino normale</td>
+<td><strong>crisi febbrili prolungate emicloniche alternanti</strong> e stati di male; poi crisi miocloniche, assenze atipiche, focali, crisi da ipertermia (bagno caldo) e luce; <strong>regressione</strong> dal 2° anno, atassia, disturbi del comportamento</td>
+<td>inizialmente normale, poi anomalie generalizzate e multifocali, fotosensibilità</td>
+<td><strong>valproato</strong>, <strong>clobazam</strong>, <strong>stiripentolo</strong>, <strong>fenfluramina</strong>, <strong>cannabidiolo</strong>, topiramato, dieta chetogenica; <strong>evitare i bloccanti dei canali del sodio</strong> (carbamazepina, oxcarbazepina, lamotrigina, fenitoina: peggiorano)</td>
+</tr>
+<tr>
+<td><strong>Sindrome di Doose (epilessia con crisi mioclono-atoniche)</strong></td>
+<td>7 mesi-6 anni (M)</td>
+<td>crisi <strong>mioclono-atoniche</strong> (cadute), assenze, CTCG; sviluppo prima normale</td>
+<td>polipunta-onda 2-3 Hz, ritmo theta</td>
+<td>valproato, etosuccimide, dieta chetogenica</td>
+</tr>
+<tr>
+<td><strong>Sindrome di Landau-Kleffner</strong> (afasia epilettica acquisita)</td>
+<td>3-7 anni</td>
+<td><strong>agnosia uditiva verbale</strong> (sembra sordo) poi <strong><a class="qref" id="qr26" href="../domande/scritti/epilessia-e-crisi.html#q255" data-q="domande/scritti/epilessia-e-crisi.html#q255" title="Chiesto allo scritto: 1 quesito">afasia</a></strong>, disturbi del comportamento; crisi nel 70-75%</td>
+<td><strong>punta-onda continue nel sonno NREM</strong> (temporali)</td>
+<td>steroidi, valproato, benzodiazepine</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: West: &quot;WEST&quot;</p><p><strong>W</strong>inter of life (primo anno) · <strong>E</strong>EG con ipsaritmia · <strong>S</strong>pasmi (Salaam) · s<strong>T</strong>op dello sviluppo.</p>
+</aside>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Dravet: &quot;febbre + canale del sodio rotto&quot;</p><p>Mutazione <strong>SCN1A</strong> (subunità α1 del canale Na⁺, perdita di funzione negli interneuroni inibitori) → <strong>mai</strong> dare <strong>bloccanti del sodio</strong>: peggiorano.</p>
+</aside>
+<h3 id="convulsioni-febbrili">Convulsioni febbrili</h3>
+<p>Crisi in bambini di <strong><a class="qref" id="qr27" href="../domande/scritti/epilessia-e-crisi.html#q242" data-q="domande/scritti/epilessia-e-crisi.html#q242" title="Chiesto allo scritto: 1 quesito">6 mesi-5 anni</a></strong> (picco 18-24 mesi) con <strong><a class="qref" id="qr28" href="../domande/scritti/epilessia-e-crisi.html#q260" data-q="domande/scritti/epilessia-e-crisi.html#q260" title="Chiesto allo scritto: 1 quesito">febbre</a></strong> (di solito &gt;38 °C), <strong>senza infezione del SNC</strong> né crisi afebbrili precedenti; il disturbo neurologico più frequente dell&#39;infanzia (2-5% dei bambini), M &gt; F, forte familiarità.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong><a class="qref" id="qr29" href="../domande/scritti/epilessia-e-crisi.html#q242" data-q="domande/scritti/epilessia-e-crisi.html#q242" title="Chiesto allo scritto: 1 quesito">Semplici</a></strong> (70-80%)</th>
+<th><strong><a class="qref" id="qr30" href="../domande/scritti/epilessia-e-crisi.html#q242" data-q="domande/scritti/epilessia-e-crisi.html#q242" title="Chiesto allo scritto: 1 quesito">Complesse</a></strong> (20-30%)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Tipo</td>
+<td><strong>generalizzate</strong> (tonico-cloniche)</td>
+<td><strong>focali</strong> (o con segni focali, paralisi di Todd)</td>
+</tr>
+<tr>
+<td>Durata</td>
+<td><strong>&lt; 15 minuti</strong></td>
+<td><strong>&gt; 15 minuti</strong> (oltre 30 = stato di male febbrile)</td>
+</tr>
+<tr>
+<td>Recidiva nelle 24 h</td>
+<td>no</td>
+<td><strong>sì</strong> (più crisi nello stesso episodio febbrile)</td>
+</tr>
+<tr>
+<td>Prognosi</td>
+<td>eccellente</td>
+<td>rischio maggiore di epilessia</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Complessa = &quot;FLR&quot;</p><p><strong>F</strong>ocale · <strong>L</strong>unga (&gt;15 min) · <strong>R</strong>ipetuta nelle 24 ore. Basta <strong>uno</strong> dei tre.</p>
+</aside>
+<ul>
+<li><strong>Recidiva</strong> di convulsione febbrile in ~30% (fattori: primo episodio &lt;18 mesi, febbre non molto alta all&#39;esordio, familiarità).</li>
+<li><strong>Rischio di epilessia</strong>: lieve aumento (da ~1% a 2-5%); maggiore con convulsioni complesse, familiarità per epilessia, anomalie neurologiche.</li>
+<li>Possibili evoluzioni: <strong>sclerosi ippocampale</strong> dopo stato di male febbrile → epilessia temporale mesiale; <strong>Dravet</strong>; <strong>GEFS+</strong> (epilessia generalizzata con convulsioni febbrili plus).</li>
+<li><strong>Sindrome HHE</strong> (emiconvulsione-emiplegia-epilessia): stato di male febbrile emiclonico seguito da emiplegia e poi epilessia focale.</li>
+<li><strong>Gestione</strong>: nelle forme semplici <strong>non</strong> serve profilassi antiepilettica né EEG/neuroimaging di routine; rassicurare i genitori; antipiretici per il comfort (non prevengono le recidive). Se la crisi dura <strong>&gt;5 minuti</strong>: <strong>diazepam rettale 0,5 mg/kg</strong> o <strong>midazolam buccale</strong>. Puntura lombare se segni meningei o sospetto di meningite (soprattutto &lt;12 mesi o non vaccinati).</li>
+</ul>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Sindromi epilettiche</p><p><strong>Frequenza all&#39;orale</strong>: <strong>frequente</strong> (Lennox-Gastaut x4, stato di male x3). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li><strong>Carotenuto</strong>: West (sclerosi tuberosa), Lennox-Gastaut, <strong>Dravet</strong> nel dettaglio. <strong>Ruggiero</strong>: solo West e Lennox-Gastaut. Nella West il deficit cognitivo è una <strong>regressione</strong>.</li>
+<li><strong>Dubbioso</strong>: diagnosi differenziale sincope-epilessia. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<h2 id="stato-di-male-epilettico">Stato di male epilettico</h2>
+<p><strong>Definizione (ILAE 2015)</strong>: crisi che dura oltre il tempo dopo il quale difficilmente si interrompe spontaneamente (<strong>t1</strong>), con rischio di danno neuronale permanente oltre un secondo tempo (<strong>t2</strong>):</p>
+<ul>
+<li><strong>stato di male convulsivo tonico-clonico</strong>: <strong>t1 = 5 minuti</strong> (iniziare la terapia), <strong>t2 = 30 minuti</strong> (danno neuronale);</li>
+<li><strong>focale con compromissione della consapevolezza</strong>: t1 = 10 min, t2 &gt; 60 min;</li>
+<li><strong>assenze</strong>: t1 = 10-15 min.
+Oppure: <strong>crisi ricorrenti senza recupero</strong> della coscienza (o della funzione neurologica) tra una crisi e l&#39;altra.</li>
+</ul>
+<p><strong>Perché il tempo conta (eziopatogenesi della farmacoresistenza)</strong>: la scarica che si autosostiene provoca l&#39;<strong>internalizzazione dei recettori GABA-A</strong> sinaptici → l&#39;inibizione si indebolisce e le <strong>benzodiazepine perdono efficacia</strong> già entro la prima ora; in parallelo le subunità dei recettori <strong>NMDA</strong> migrano verso la sinapsi → eccitazione autosostenuta ed <strong>eccitotossicità</strong> (sovraccarico di Ca²⁺ → danno neuronale). Da qui le due conseguenze pratiche: trattare <strong>subito</strong> (t1 = 5 minuti) e, nello stato refrattario, usare farmaci che agiscono <strong>oltre il GABA</strong> (anestetici, <strong>ketamina</strong> anti-NMDA). I dati vengono soprattutto da modelli animali, ma spiegano bene l&#39;osservazione clinica.</p>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Gli appunti riportano la definizione classica di <strong>20-30 minuti</strong> (suggerita da alcuni docenti all&#39;esame). Dal 2015 l&#39;ILAE ha introdotto la definizione <strong>operativa</strong>: il trattamento va iniziato già dopo <strong>5 minuti</strong> di crisi tonico-clonica, perché più la crisi dura, più diventa farmacoresistente.</p>
+</aside>
+<p><strong>Cause</strong> (circa 70% sintomatiche): <strong>sospensione o bassi livelli di antiepilettici</strong> (la più frequente negli epilettici noti), <strong>astinenza o intossicazione da alcol e farmaci</strong>, ictus ischemico ed emorragico, encefalopatie metaboliche (ipoglicemia, iponatriemia, ipocalcemia, uremia), <strong>infezioni del SNC</strong>, traumi cranici, tumori, anossia, encefaliti autoimmuni. Picchi nel primo anno di vita e dopo i 60 anni.</p>
+<p><strong>Tipi</strong>:</p>
+<ul>
+<li><strong>convulsivo generalizzato</strong> (il più frequente e grave): CTCG ripetute senza recupero → coma, insufficienza cardio-respiratoria, ipossia, <strong>acidosi</strong>, ipertermia, rabdomiolisi; con il tempo le manifestazioni motorie si attenuano (<strong>stato di male &quot;sottile&quot;</strong>, <em>subtle</em>: solo piccole clonie, nistagmo) mentre l&#39;attività elettrica continua → serve l&#39;<strong>EEG</strong>;</li>
+<li><strong>focale motorio</strong>: epilessia parziale continua, stati emiclonici del bambino;</li>
+<li><strong>non convulsivo</strong>:<ul>
+<li>di <strong>assenza</strong> (bambini e adolescenti; o <em>de novo</em> nell&#39;anziano dopo sospensione di benzodiazepine): stato confusionale fluttuante con punta-onda generalizzate;</li>
+<li><strong>focale con alterazione della consapevolezza</strong> (temporale/frontale): stato confusionale prolungato, comportamento bizzarro, &quot;fuga&quot;;</li>
+<li>da sospettare in <strong>ogni paziente confuso o in coma senza spiegazione</strong> → EEG urgente.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Trattamento (algoritmo per lo stato di male convulsivo)</strong>:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tempo</th>
+<th>Fase</th>
+<th>Intervento</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>0-5 min</strong></td>
+<td>stabilizzazione</td>
+<td>ABC, O2, posizione laterale, monitoraggio (ECG, SpO2, PA), accesso venoso, <strong>glicemia capillare</strong>; prelievi (elettroliti, emocromo, funzionalità epatica e renale, livelli di antiepilettici, tossicologico); <strong>tiamina 100 mg e.v.</strong> prima del <strong>glucosio</strong> se ipoglicemia o sospetto etilismo</td>
+</tr>
+<tr>
+<td><strong>5-20 min</strong></td>
+<td><strong>1ª linea: benzodiazepine</strong></td>
+<td><strong>lorazepam 0,1 mg/kg e.v.</strong> (max 4 mg, ripetibile una volta) <strong>oppure diazepam 0,15-0,2 mg/kg e.v.</strong> (max 10 mg, ripetibile) <strong>oppure midazolam 10 mg i.m./buccale/intranasale</strong> se non c&#39;è accesso venoso (anche in ambito pre-ospedaliero)</td>
+</tr>
+<tr>
+<td><strong>20-40 min</strong></td>
+<td><strong>2ª linea</strong> (stato di male stabilito)</td>
+<td><strong>levetiracetam 60 mg/kg e.v.</strong> (max 4500 mg) <strong>o fosfenitoina/fenitoina 20 mg/kg</strong> (con monitoraggio ECG) <strong>o valproato 40 mg/kg</strong> (max 3000 mg; evitare nelle epatopatie, nei disturbi mitocondriali e, se possibile, nelle donne in età fertile); in alternativa <strong>lacosamide</strong>, fenobarbital 15-20 mg/kg</td>
+</tr>
+<tr>
+<td><strong>&gt; 40-60 min</strong></td>
+<td><strong>stato di male refrattario</strong></td>
+<td><strong>terapia intensiva</strong>, intubazione, <strong>anestetici</strong> e.v. (<strong>midazolam</strong>, <strong>propofol</strong>, <strong>tiopentale</strong>/pentobarbital) in infusione continua titolati sul <strong>monitoraggio EEG continuo</strong> fino a <em>burst-suppression</em> o assenza di crisi per 24-48 h; ketamina; cercare e trattare la causa</td>
+</tr>
+</tbody></table>
+</div>
+<figure class="schema"><svg role="img" aria-label="Stato di male epilettico convulsivo: cosa fare minuto per minuto, dalla stabilizzazione all'anestesia." viewBox="0 0 680 312" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<defs><marker id="sm-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="accf"/></marker></defs>
+<line x1="20" y1="70" x2="652" y2="70" class="acc" stroke-width="2.5" marker-end="url(#sm-a)"/>
+<line x1="20" y1="64" x2="20" y2="76" stroke="currentColor" stroke-width="2"/><text x="20" y="58" text-anchor="start" font-size="11.5">0 min</text>
+<line x1="185" y1="64" x2="185" y2="76" stroke="currentColor" stroke-width="2"/><text x="185" y="58" text-anchor="middle" font-size="11.5">5 min</text>
+<line x1="350" y1="64" x2="350" y2="76" stroke="currentColor" stroke-width="2"/><text x="350" y="58" text-anchor="middle" font-size="11.5">20 min</text>
+<line x1="515" y1="64" x2="515" y2="76" stroke="currentColor" stroke-width="2"/><text x="515" y="58" text-anchor="middle" font-size="11.5">40 min</text>
+<line x1="185" y1="26" x2="185" y2="50" class="red" stroke-dasharray="3 3"/><text x="185" y="20" class="red-t" font-weight="700" text-anchor="middle" font-size="11.5">t1 = 5 min: iniziare la terapia</text>
+<line x1="432" y1="26" x2="432" y2="70" class="red" stroke-dasharray="3 3"/><text x="432" y="20" class="red-t" font-weight="700" text-anchor="middle" font-size="11.5">t2 = 30 min: danno neuronale</text>
+<rect x="22" y="85" width="161" height="175" rx="6" class="box"/><rect x="22" y="85" width="161" height="40" rx="6" class="soft"/><text x="30" y="102" font-weight="700" font-size="11.5">Stabilizzazione</text><text x="30" y="118" class="acc-t" font-size="11.5">0-5 min</text>
+<text x="30" y="143" font-size="11.5">ABC, O2, monitoraggio</text>
+<text x="30" y="158" font-size="11.5">accesso venoso</text>
+<text x="30" y="173" font-size="11.5">glicemia capillare</text>
+<text x="30" y="188" font-size="11.5">prelievi (anche livelli</text>
+<text x="30" y="203" font-size="11.5">di antiepilettici)</text>
+<text x="30" y="218" class="red-t" font-size="11.5">tiamina 100 mg e.v.</text>
+<text x="30" y="233" class="red-t" font-size="11.5">prima del glucosio</text>
+<rect x="187" y="85" width="161" height="175" rx="6" class="box"/><rect x="187" y="85" width="161" height="40" rx="6" class="soft"/><text x="195" y="102" font-weight="700" font-size="11.5">1ª linea: benzodiazepine</text><text x="195" y="118" class="acc-t" font-size="11.5">5-20 min</text>
+<text x="195" y="143" font-size="11.5">lorazepam 0,1 mg/kg e.v.</text>
+<text x="195" y="158" font-size="11.5">(max 4 mg, ripetibile)</text>
+<text x="195" y="173" font-size="11.5">oppure diazepam</text>
+<text x="195" y="188" font-size="11.5">0,15-0,2 mg/kg e.v.</text>
+<text x="195" y="203" font-size="11.5">senza vena: midazolam</text>
+<text x="195" y="218" font-size="11.5">10 mg i.m./buccale/nasale</text>
+<rect x="352" y="85" width="161" height="175" rx="6" class="box"/><rect x="352" y="85" width="161" height="40" rx="6" class="soft"/><text x="360" y="102" font-weight="700" font-size="11.5">2ª linea</text><text x="360" y="118" class="acc-t" font-size="11.5">20-40 min</text>
+<text x="360" y="143" font-size="11.5">levetiracetam 60 mg/kg</text>
+<text x="360" y="158" font-size="11.5">oppure fosfenitoina/</text>
+<text x="360" y="173" font-size="11.5">fenitoina 20 mg/kg (ECG)</text>
+<text x="360" y="188" font-size="11.5">oppure valproato 40 mg/kg</text>
+<text x="360" y="203" font-size="11.5">(no epatopatie,</text>
+<text x="360" y="218" font-size="11.5">no età fertile)</text>
+<rect x="517" y="85" width="161" height="175" rx="6" class="box"/><rect x="517" y="85" width="161" height="40" rx="6" class="soft"/><text x="525" y="102" font-weight="700" font-size="11.5">Stato refrattario</text><text x="525" y="118" class="acc-t" font-size="11.5">&gt; 40-60 min</text>
+<text x="525" y="143" font-size="11.5">terapia intensiva,</text>
+<text x="525" y="158" font-size="11.5">intubazione</text>
+<text x="525" y="173" font-size="11.5">midazolam, propofol</text>
+<text x="525" y="188" font-size="11.5">o tiopentale in infusione</text>
+<text x="525" y="203" font-size="11.5">EEG continuo</text>
+<text x="525" y="218" class="red-t" font-size="11.5">cercare la causa</text>
+<text x="20" y="288" font-weight="700" font-size="11.5">"5-20-40": a 5 minuti benzodiazepina, a 20 levetiracetam / fenitoina / valproato, a 40 anestesia.</text>
+<text x="20" y="303" class="mut" font-size="11.5">Algoritmo per lo stato di male convulsivo tonico-clonico generalizzato.</text>
+</svg><figcaption>Stato di male epilettico convulsivo: cosa fare minuto per minuto, dalla stabilizzazione all'anestesia.</figcaption></figure>
+
+
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Stato di male: &quot;5-20-40&quot;</p><p>A <strong>5 minuti</strong> → <strong>benzodiazepina</strong>. A <strong>20 minuti</strong> → <strong>levetiracetam / fenitoina / valproato</strong> (&quot;<strong>LEVe-FEN-VAL</strong>&quot;). A <strong>40 minuti</strong> → <strong>anestesia</strong> in terapia intensiva.</p>
+</aside>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>La sequenza degli appunti (lacosamide come seconda scelta, poi fenitoina 30 mg/kg) non corrisponde alle linee guida attuali: dopo le benzodiazepine i farmaci di <strong>seconda linea</strong> con le prove migliori (studio ESETT) sono <strong>levetiracetam, fosfenitoina e valproato</strong>, sostanzialmente equivalenti; la dose di carico della <strong>fenitoina</strong> è <strong>20 mg/kg</strong>.</p>
+</aside>
+<h2 id="diagnosi">Diagnosi</h2><p class="qref-h"><a class="qref" href="../domande/scritti/epilessia-e-crisi.html#q241" data-q="domande/scritti/epilessia-e-crisi.html#q241 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q752" title="Chiesto allo scritto: 2 quesiti">Allo scritto su questo argomento: 2 quesiti</a></p>
+<ol>
+<li><strong>Anamnesi</strong> (la parte più importante): descrizione dell&#39;episodio dal paziente (aura, ricordo) e <strong>dai testimoni</strong> (video con il cellulare!), circostanze (sonno, privazione di sonno, alcol, farmaci, febbre, luci), durata, fase post-critica, morso laterale della lingua, incontinenza; anamnesi personale (perinatale, convulsioni febbrili, traumi, infezioni), familiare, farmacologica.</li>
+<li><strong>Esame obiettivo</strong> generale e neurologico (segni focali, paralisi di Todd, stigmate cutanee di facomatosi).</li>
+<li><strong>Esami di laboratorio</strong> in acuto: glicemia, elettroliti (Na, Ca, Mg), funzionalità renale ed epatica, CK, tossicologico, alcolemia, <strong>prolattina</strong> (aumenta <strong>10-20 minuti</strong> dopo una CTCG o una crisi focale complessa; utile nella DD con le crisi psicogene, ma non con la sincope), livelli dei farmaci.</li>
+<li><strong>EEG</strong>: esame fondamentale per la diagnosi di sindrome:<ul>
+<li>EEG <strong>intercritico</strong> standard (anomalie epilettiformi nel 30-50% dopo la prima crisi; aumenta con registrazioni ripetute e dopo <strong>privazione di sonno</strong>); <strong>attivazioni</strong>: iperpnea, stimolazione luminosa intermittente, sonno;</li>
+<li><strong>video-EEG</strong> prolungato (gold standard per la DD con eventi non epilettici e per la valutazione prechirurgica), Holter-EEG, <strong>poligrafia</strong> nel sonno;</li>
+<li><strong>stereo-EEG</strong> (elettrodi di profondità) ed <strong>elettrocorticografia</strong> (griglie corticali) nella valutazione prechirurgica;</li>
+<li>pattern specifici: <strong>punta-onda 3 Hz</strong> (assenze), <strong>polipunta-onda</strong> (EMG), <strong>punte centro-temporali</strong> attivate dal sonno (rolandica), <strong>ipsaritmia</strong> (West), <strong>punta-onda lente</strong> (Lennox-Gastaut), anomalie <strong><a class="qref" id="qr31" href="../domande/scritti/epilessia-e-crisi.html#q259" data-q="domande/scritti/epilessia-e-crisi.html#q259" title="Chiesto allo scritto: 1 quesito">temporali</a></strong> (epilessia temporale), complessi periodici (CJD, panencefalite);</li>
+<li>un EEG normale <strong>non esclude</strong> l&#39;epilessia; anomalie aspecifiche non la confermano.</li>
+<li>per vedere in movimento tutti questi pattern, con le anomalie evidenziate e un quiz di riconoscimento: <a href="../eeg.html">EEG nelle epilessie</a>.</li>
+</ul>
+</li>
+<li><strong>Neuroimaging</strong>: <strong>RM encefalo con protocollo per l&#39;epilessia</strong> (alta risoluzione: sclerosi ippocampale, displasie corticali, tumori a basso grado come gangliogliomi e DNET, cavernomi, MAV); <strong>TC</strong> solo in urgenza (emorragie, traumi, calcificazioni) o se la RM è controindicata.</li>
+<li><strong>Imaging funzionale</strong> (soprattutto prechirurgico): <strong>PET-FDG</strong> (ipometabolismo intercritico), <strong>SPECT</strong> ictale (iperperfusione del focolaio durante la crisi), RM funzionale (mappatura di linguaggio e motricità), magnetoencefalografia.</li>
+</ol>
+<h2 id="diagnosi-differenziale">Diagnosi differenziale</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Condizione</th>
+<th>Elementi a favore</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong><a class="qref" id="qr32" href="../domande/scritti/epilessia-e-crisi.html#q247" data-q="domande/scritti/epilessia-e-crisi.html#q247 domande/scritti/epilessia-e-crisi.html#q248" title="Chiesto allo scritto: 2 quesiti">Sincope</a></strong> (la DD più frequente)</td>
+<td>fattori scatenanti (<strong>ortostatismo</strong> prolungato, caldo, dolore, emozioni, minzione, tosse), <strong>prodromi</strong> (nausea, sudorazione, offuscamento visivo, pallore), perdita di coscienza <strong>breve</strong> (&lt;30 s), possibili <strong>poche mioclonie</strong> irregolari (<em>sincope convulsiva</em>), <strong>recupero rapido senza confusione</strong>; DD con ECG, Holter, tilt-test</td>
+</tr>
+<tr>
+<td><strong>Crisi psicogene non epilettiche (PNES)</strong></td>
+<td>durata lunga (minuti-ore) con andamento fluttuante, <strong>occhi chiusi</strong> con resistenza all&#39;apertura, movimenti <strong>asincroni</strong>, laterali del capo (&quot;no-no&quot;), <strong>inarcamento del bacino</strong> e della schiena, pianto durante o dopo, nessuna cianosi, recupero rapido, ricordo parziale; video-EEG normale durante l&#39;evento; <strong>prolattina normale</strong>. Circa il <strong>20-30%</strong> dei pazienti con &quot;epilessia farmacoresistente&quot; ha in realtà PNES (possono coesistere con crisi vere)</td>
+</tr>
+<tr>
+<td><strong>TIA</strong></td>
+<td>sintomi <strong>negativi</strong> (paralisi, ipoestesia, afasia) e non positivi (clonie, parestesie in marcia), esordio improvviso senza &quot;marcia&quot;, durata di minuti; fattori di rischio vascolare</td>
+</tr>
+<tr>
+<td><strong>Emicrania con aura</strong></td>
+<td>aura visiva <strong>lenta</strong> (si sviluppa in 5-20 minuti), scotoma scintillante a zig-zag, poi cefalea; le allucinazioni epilettiche occipitali sono <strong>rapide</strong> (secondi), colorate, circolari; EEG</td>
+</tr>
+<tr>
+<td><strong>Ipoglicemia</strong></td>
+<td>esordio graduale, sintomi adrenergici (sudorazione, tremore, fame), diabetico in terapia; può causare crisi vere</td>
+</tr>
+<tr>
+<td><strong>Amnesia globale transitoria</strong></td>
+<td>vedi <em>Funzioni cognitive</em>; l&#39;amnesia epilettica transitoria è breve, ricorrente, al risveglio</td>
+</tr>
+<tr>
+<td><strong>Drop attack</strong></td>
+<td>caduta improvvisa senza perdita di coscienza: ischemia vertebro-basilare, Ménière (crisi otolitiche di Tumarkin), cataplessia, idrocefalo, crisi atoniche</td>
+</tr>
+<tr>
+<td><strong>Disturbi del sonno</strong></td>
+<td>parasonnie NREM (sonnambulismo, terrori notturni: bambini, prima parte della notte), <strong>disturbo comportamentale del sonno REM</strong> (anziani, &quot;agiscono i sogni&quot;, Parkinson), <strong>cataplessia</strong> (narcolessia: perdita del tono con le emozioni, coscienza conservata)</td>
+</tr>
+<tr>
+<td><strong>Disturbi parossistici del movimento</strong></td>
+<td>discinesie parossistiche cinesigeniche (indotte da movimenti improvvisi, coscienza conservata: rispondono alla carbamazepina), distonie acute da farmaci</td>
+</tr>
+<tr>
+<td><strong>Attacchi di panico, crisi di rabbia</strong></td>
+<td>contesto emotivo, sintomi di iperventilazione, coscienza conservata</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Sincope vs crisi</p><p><strong>Sincope</strong>: &quot;<strong>S</strong>ta in piedi → <strong>S</strong>viene → <strong>S</strong>i riprende <strong>S</strong>ubito&quot; (pallido, sudato, poche scosse).
+<strong>Crisi</strong>: &quot;<strong>C</strong>ade rigido → <strong>C</strong>ianotico → <strong>C</strong>onvulsioni ritmiche → <strong>C</strong>onfuso dopo&quot; (morso <strong>laterale</strong> della lingua, lunga confusione).</p>
+</aside>
+<h2 id="terapia">Terapia</h2>
+<h3 id="principi-generali">Principi generali</h3><p class="qref-h"><a class="qref" href="../domande/scritti/epilessia-e-crisi.html#q254" data-q="domande/scritti/epilessia-e-crisi.html#q254" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<ul>
+<li>I farmaci antiepilettici (oggi &quot;<strong>farmaci anti-crisi</strong>&quot;, ASM) sono <strong>sintomatici</strong>: controllano le crisi, non curano la causa → terapia cronica per anni o a vita: servono <strong>diagnosi certa</strong>, <strong>alleanza terapeutica</strong>, <strong>aderenza</strong>, informazione sugli effetti collaterali e sui controlli, <strong>pianificazione della gravidanza</strong> nella donna.</li>
+<li><strong>Dopo una prima crisi non provocata</strong>: si tratta se il rischio di recidiva è alto:<ul>
+<li><strong>anomalie epilettiformi</strong> all&#39;EEG;</li>
+<li><strong>lesione cerebrale epilettogena</strong> alla RM;</li>
+<li>crisi <strong>notturna</strong>, deficit neurologico o cognitivo preesistente;</li>
+<li><strong><a class="qref" id="qr33" href="../domande/scritti/epilessia-e-crisi.html#q231" data-q="domande/scritti/epilessia-e-crisi.html#q231" title="Chiesto allo scritto: 1 quesito">stato di male</a></strong> come prima manifestazione;</li>
+<li>preferenza del paziente, lavoro a rischio, guida.
+In assenza di fattori di rischio (EEG e RM normali) si può attendere un&#39;eventuale seconda crisi.</li>
+</ul>
+</li>
+<li><strong>Monoterapia</strong> con il farmaco adatto al <strong>tipo di crisi/sindrome</strong>, all&#39;età, al sesso, alle comorbidità e alle interazioni, a dose crescente fino al controllo o alla comparsa di effetti collaterali; se fallisce si passa a un&#39;altra monoterapia; poi <strong>politerapia</strong> razionale.</li>
+<li>Circa <strong>2/3</strong> dei pazienti diventano liberi da crisi con i farmaci.</li>
+<li><strong>Epilessia farmacoresistente</strong> (ILAE): fallimento di <strong>2 farmaci</strong> appropriati, ben tollerati e a dosi adeguate (in mono o politerapia) → inviare a un centro per l&#39;epilessia (valutazione chirurgica).</li>
+<li><strong>Sospensione</strong>: si può considerare dopo <strong>2-5 anni</strong> senza crisi, valutando sindrome (es. EMG: alta recidiva), EEG e lesioni; scalare lentamente (mesi).</li>
+</ul>
+<h3 id="scelta-del-farmaco">Scelta del farmaco</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tipo di epilessia</th>
+<th>Prima scelta</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Focale</strong></td>
+<td><strong>lamotrigina</strong>, <strong>levetiracetam</strong>, carbamazepina, oxcarbazepina, lacosamide, zonisamide</td>
+<td>nell&#39;anziano lamotrigina e levetiracetam per le minori interazioni</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr34" href="../domande/scritti/epilessia-e-crisi.html#q233" data-q="domande/scritti/epilessia-e-crisi.html#q233" title="Chiesto allo scritto: 1 quesito">Generalizzata idiopatica</a></strong></td>
+<td><strong>valproato</strong> (uomo), <strong>levetiracetam</strong> o <strong>lamotrigina</strong> (donna in età fertile)</td>
+<td>evitare i bloccanti del sodio (carbamazepina, oxcarbazepina, fenitoina) che <strong>peggiorano assenze e mioclonie</strong>; la lamotrigina può peggiorare le mioclonie</td>
+</tr>
+<tr>
+<td><strong>Assenze dell&#39;infanzia</strong></td>
+<td><strong>etosuccimide</strong>, valproato, lamotrigina</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Non classificabile</strong></td>
+<td>levetiracetam, lamotrigina, valproato</td>
+<td>farmaci ad ampio spettro</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-attenzione"><p class="callout-title">Attenzione: Valproato e gravidanza</p><p>Il <strong>valproato</strong> è il farmaco <strong>più teratogeno</strong> (difetti del tubo neurale e altre malformazioni nell&#39;~10%; <strong>disturbi del neurosviluppo</strong>, autismo e riduzione del QI nei figli fino al 30-40%). Non va usato nelle <strong>ragazze e donne in età fertile</strong> salvo che non ci siano alternative efficaci, e solo con un <strong>programma di prevenzione della gravidanza</strong> (EMA 2018). In gravidanza i farmaci a minor rischio sono <strong>lamotrigina e levetiracetam</strong>; integrare <strong>acido folico</strong> (dose elevata) già prima del concepimento. Gli <strong>induttori enzimatici</strong> riducono l&#39;efficacia dei contraccettivi orali.</p>
+</aside>
+<h3 id="farmaci-principali">Farmaci principali</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Farmaco</th>
+<th>Meccanismo</th>
+<th>Spettro</th>
+<th>Effetti collaterali principali</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Carbamazepina</strong></td>
+<td>blocco canali Na⁺</td>
+<td>focali (peggiora assenze e mioclonie)</td>
+<td><strong>iponatriemia</strong> (SIADH), rash (<strong>Stevens-Johnson</strong>, rischio con <strong>HLA-B*1502</strong> negli asiatici), leucopenia/<strong>anemia aplastica</strong>, atassia, diplopia, vertigini; <strong>induttore</strong> enzimatico (anche di se stessa)</td>
+</tr>
+<tr>
+<td><strong>Oxcarbazepina</strong></td>
+<td>blocco Na⁺</td>
+<td>focali</td>
+<td>come la carbamazepina ma meglio tollerata; <strong>iponatriemia</strong> più frequente</td>
+</tr>
+<tr>
+<td><strong>Fenitoina</strong></td>
+<td>blocco Na⁺</td>
+<td>focali, stato di male</td>
+<td><strong>iperplasia gengivale</strong>, irsutismo, ispessimento dei lineamenti, atassia e nistagmo (tossicità), osteomalacia, neuropatia, aritmie (e.v.); cinetica non lineare; induttore; teratogena (sindrome fetale da idantoina)</td>
+</tr>
+<tr>
+<td><strong>Valproato</strong></td>
+<td>multiplo (Na⁺, Ca²⁺ T, ↑GABA)</td>
+<td><strong>ampio spettro</strong></td>
+<td><strong>epatotossicità</strong> (bambini piccoli, malattie mitocondriali POLG), <strong>pancreatite</strong>, <strong>teratogenicità</strong>, aumento di peso, tremore, perdita di capelli, ovaio policistico, trombocitopenia, iperammoniemia; <strong>inibitore</strong> enzimatico (aumenta la lamotrigina)</td>
+</tr>
+<tr>
+<td><strong>Etosuccimide</strong></td>
+<td>canali Ca²⁺ di tipo T talamici</td>
+<td>solo <strong>assenze</strong></td>
+<td>disturbi gastrointestinali, singhiozzo, sonnolenza</td>
+</tr>
+<tr>
+<td><strong>Fenobarbitale</strong></td>
+<td>↑ GABA-A (prolunga l&#39;apertura del canale)</td>
+<td>ampio</td>
+<td>sedazione, deficit cognitivi, iperattività nei bambini, dipendenza; induttore</td>
+</tr>
+<tr>
+<td><strong>Benzodiazepine</strong> (clonazepam, clobazam, lorazepam, diazepam, midazolam)</td>
+<td>↑ GABA-A (aumentano la frequenza di apertura)</td>
+<td>crisi acute, stato di male, aggiunta</td>
+<td>sedazione, <strong>tolleranza</strong>, dipendenza, depressione respiratoria (e.v.)</td>
+</tr>
+<tr>
+<td><strong>Lamotrigina</strong></td>
+<td>blocco Na⁺</td>
+<td>focali e generalizzate (può peggiorare le mioclonie)</td>
+<td><strong>rash cutaneo</strong> (Stevens-Johnson: titolazione <strong>lenta</strong>, dosi dimezzate con valproato), insonnia; sicura in gravidanza, effetto stabilizzante sull&#39;umore</td>
+</tr>
+<tr>
+<td><strong>Levetiracetam</strong></td>
+<td>lega la proteina vescicolare <strong>SV2A</strong></td>
+<td><strong>ampio spettro</strong></td>
+<td><strong>irritabilità, aggressività, depressione</strong> (attenzione nei disturbi psichiatrici), sonnolenza; poche interazioni, e.v. disponibile</td>
+</tr>
+<tr>
+<td><strong>Brivaracetam</strong></td>
+<td>SV2A (più affine)</td>
+<td>focali</td>
+<td>simili, meno psichiatrici</td>
+</tr>
+<tr>
+<td><strong>Lacosamide</strong></td>
+<td>inattivazione lenta dei canali Na⁺</td>
+<td>focali, stato di male</td>
+<td>vertigini, diplopia, <strong>allungamento del PR</strong></td>
+</tr>
+<tr>
+<td><strong>Topiramato</strong></td>
+<td>multiplo (Na⁺, ↑GABA, ↓AMPA, inibisce anidrasi carbonica)</td>
+<td>ampio</td>
+<td><strong>calo ponderale</strong>, <strong>rallentamento cognitivo e del linguaggio</strong>, parestesie, <strong>calcolosi renale</strong>, glaucoma acuto ad angolo chiuso, depressione</td>
+</tr>
+<tr>
+<td><strong>Zonisamide</strong></td>
+<td>Na⁺, Ca²⁺ T</td>
+<td>focali</td>
+<td>calo ponderale, calcolosi renale</td>
+</tr>
+<tr>
+<td><strong>Gabapentin, pregabalin</strong></td>
+<td>subunità α2δ dei canali Ca²⁺</td>
+<td>focali (poco efficaci); soprattutto <strong>dolore neuropatico</strong></td>
+<td>sonnolenza, aumento di peso, edemi</td>
+</tr>
+<tr>
+<td><strong>Vigabatrin</strong></td>
+<td>inibisce irreversibilmente la <strong>GABA-transaminasi</strong></td>
+<td><strong>spasmi infantili</strong> (sclerosi tuberosa)</td>
+<td><strong>restringimento concentrico del campo visivo</strong> irreversibile</td>
+</tr>
+<tr>
+<td><strong>Perampanel</strong></td>
+<td>antagonista <strong>AMPA</strong></td>
+<td>focali, CTCG</td>
+<td>irritabilità, aggressività, vertigini</td>
+</tr>
+<tr>
+<td><strong>Rufinamide</strong></td>
+<td>Na⁺</td>
+<td>Lennox-Gastaut</td>
+<td>accorciamento del QT</td>
+</tr>
+<tr>
+<td><strong>Cenobamato</strong></td>
+<td>Na⁺ + GABA</td>
+<td>focali farmacoresistenti</td>
+<td>sonnolenza, accorciamento del QT; titolazione lenta (DRESS)</td>
+</tr>
+<tr>
+<td><strong>Cannabidiolo, fenfluramina, stiripentolo</strong></td>
+<td>vari</td>
+<td>Dravet, Lennox-Gastaut</td>
+<td>(fenfluramina: ecocardiogramma per valvulopatie)</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti tra gli effetti del valproato è indicata la &quot;tireotossicità&quot;: quelli da ricordare sono <strong>epatotossicità</strong>, <strong>pancreatite</strong>, <strong>teratogenicità</strong> e iperammoniemia. Inoltre la lamotrigina non è &quot;utile soprattutto nelle mioclonie&quot;: può anzi <strong>peggiorarle</strong>. Infine la monoterapia iniziale non è più limitata ai farmaci di prima generazione: <strong>lamotrigina e levetiracetam</strong> sono oggi tra le prime scelte.</p>
+</aside>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Effetti collaterali &quot;firma&quot;</p><p><strong>Fenitoina</strong> = <strong>G</strong>engive (iperplasia) + <strong>H</strong>irsutismo → &quot;<strong>Phenytoin makes you ugly</strong>&quot;.
+<strong>Carbamazepina</strong> = <strong>Na</strong> basso (iponatriemia) + <strong>Sangue</strong> (aplasia) + <strong>Stevens-Johnson</strong>.
+<strong>Valproato</strong> = <strong>V</strong>alproato <strong>V</strong>ietato in gravidanza, <strong>F</strong>egato, <strong>P</strong>ancreas, <strong>P</strong>eso.
+<strong>Lamotrigina</strong> = <strong>L</strong>esioni cutanee (rash): <strong>L</strong>entamente.
+<strong>Levetiracetam</strong> = <strong>L</strong>unatico (irritabile, depresso).
+<strong>Topiramato</strong> = <strong>T</strong>ontolone (rallentamento cognitivo), <strong>T</strong>ira giù il peso, <strong>T</strong>ira fuori i calcoli.
+<strong>Vigabatrin</strong> = <strong>V</strong>isual field (campo visivo).</p>
+</aside>
+<h3 id="epilessia-farmacoresistente">Epilessia farmacoresistente</h3>
+<p>Circa il <strong>25-30%</strong> dei pazienti.</p>
+<ul>
+<li><strong>Chirurgia resettiva</strong> (i migliori risultati): <strong>lobectomia temporale anteriore / amigdalo-ippocampectomia</strong> per l&#39;epilessia temporale mesiale con sclerosi ippocampale (60-80% libero da crisi), lesionectomia (tumori, cavernomi, displasie focali). Richiede una valutazione prechirurgica (video-EEG, RM, PET, SPECT, neuropsicologia, RM funzionale, eventuale stereo-EEG) che dimostri un focolaio <strong>unico</strong>, asportabile senza deficit importanti. Continuare i farmaci a lungo dopo l&#39;intervento.</li>
+<li><strong>Chirurgia palliativa/disconnettiva</strong>: <strong>callosotomia</strong> (crisi atoniche con cadute), <strong>transezioni subpiali multiple</strong> (focolaio in area eloquente), <strong>emisferotomia</strong> (Rasmussen, grandi malformazioni emisferiche).</li>
+<li><strong>Termoablazione laser stereotassica guidata dalla RM (LITT)</strong>, termocoagulazione con stereo-EEG.</li>
+<li><strong>Neuromodulazione</strong>: <strong>stimolazione del nervo vago (VNS)</strong> sinistro (riduce le crisi in circa metà dei pazienti; effetti: raucedine, tosse durante la stimolazione), <strong>stimolazione cerebrale profonda</strong> del nucleo <strong>anteriore del talamo</strong>, neurostimolazione responsiva.</li>
+<li><strong>Dieta chetogenica</strong> (ricca di grassi, povera di carboidrati; sotto controllo medico): efficace soprattutto nei bambini (Dravet, Doose, deficit di GLUT1, dove è terapia di prima scelta); effetti collaterali: calcolosi renale, dislipidemia, stipsi, ritardo di crescita.</li>
+</ul>
+<h3 id="primo-soccorso-in-una-crisi-tonico-clonica">Primo soccorso in una crisi tonico-clonica</h3>
+<ul>
+<li><strong>Mantenere la calma</strong>, <strong>cronometrare</strong> la crisi, proteggere la testa e allontanare gli oggetti pericolosi.</li>
+<li><strong>Non</strong> bloccare i movimenti, <strong>non</strong> mettere nulla in bocca (né dita né oggetti), non dare da bere.</li>
+<li>Al termine delle convulsioni: <strong>posizione laterale di sicurezza</strong> (evita l&#39;inalazione di saliva, sangue, vomito), controllare respiro e polso, restare con la persona fino al pieno recupero.</li>
+<li>Chiamare il <strong>112/118</strong> se la crisi dura <strong>&gt;5 minuti</strong>, se si ripete senza recupero, in caso di trauma, gravidanza, prima crisi, difficoltà respiratoria, crisi in acqua; un familiare formato può somministrare <strong>midazolam buccale</strong> o diazepam rettale secondo il piano terapeutico.</li>
+</ul>
+<aside class="callout c-esame"><p class="callout-title">All'esame</p><p>&quot;Cosa fai se una persona per strada ha una crisi tonico-clonica?&quot; → &quot;Mantengo la calma, <strong>cronometro</strong> la durata delle fasi, proteggo la testa, non metto nulla in bocca; a fine crisi metto il paziente in <strong>posizione laterale di sicurezza</strong> perché non aspiri saliva e sangue, valuto le funzioni vitali e chiamo il 118 (soprattutto se dura più di 5 minuti).&quot;</p>
+</aside>
+</article><aside class="related" id="domande-correlate" aria-labelledby="rel-11">
+<p class="related-title" id="rel-11">Mettiti alla prova</p><ul><li><a href="../domande/scritti/epilessia-e-crisi.html"><span>Scritti d'esame 2020-2026 (dal PDF)</span>Epilessia e crisi <em>(41 domande)</em></a></li><li><a href="../domande/autoverifica/epilessie.html"><span>Autoverifica per capitolo</span>Epilessie <em>(37 domande)</em></a></li></ul></aside><nav class="pager" aria-label="Capitoli">
+<a rel="prev" href="../neurologia/atassie.html"><span>← Precedente</span>Atassie</a>
+<a rel="next" href="../neurologia/cefalee.html"><span>Successivo →</span>Cefalee</a>
+</nav><script src="../assets/explain.js" defer></script></main>
+  <nav class="toc" aria-label="In questa pagina"><p>In questa pagina</p><ul><li><a href="#definizioni">Definizioni</a></li><li><a href="#fisiopatologia">Fisiopatologia</a></li><li><a href="#classificazione-delle-crisi">Classificazione delle crisi</a></li><li><a href="#classificazione-delle-epilessie">Classificazione delle epilessie</a></li><li><a href="#sindromi-epilettiche">Sindromi epilettiche</a></li><li><a href="#stato-di-male-epilettico">Stato di male epilettico</a></li><li><a href="#diagnosi">Diagnosi</a></li><li><a href="#diagnosi-differenziale">Diagnosi differenziale</a></li><li><a href="#terapia">Terapia</a></li></ul></nav>
+</div>
+<footer class="site-footer"><p>Materiale di studio rielaborato da appunti universitari (Neurobreak, Neuro 2Plus, Psyconion, Psichia 2Plus). Non è un consiglio clinico: verifica sempre su testi, linee guida e materiale della cattedra.</p></footer>
+</body>
+</html>

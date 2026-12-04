@@ -1,0 +1,916 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disturbi d'ansia · NeuroStudio</title>
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/search-index.js" defer></script>
+<script src="../assets/app.js" defer></script>
+<script src="../assets/cerca.js" defer></script>
+<script src="../assets/study.js" defer></script>
+<script src="../assets/schemi.js" defer></script>
+<script src="../assets/visite.js" defer></script>
+<script src="../assets/backup.js" defer></script>
+<script src="../assets/pdf.js" defer></script>
+</head>
+<body data-root="../" data-page="psichiatria/disturbi-ansia.html">
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+<header class="topbar">
+  <button class="menu-btn" aria-expanded="false" aria-controls="sidebar">Menu</button>
+  <a class="brand" href="../index.html">NeuroStudio</a>
+  <div class="search">
+    <label for="q" class="sr-only">Cerca un argomento</label>
+    <input id="q" type="search" placeholder="Cerca… (es. Wernicke, SLA, litio)" autocomplete="off" spellcheck="false" aria-controls="risultati">
+    <ul id="risultati" class="results" hidden></ul>
+  </div>
+</header>
+<div class="shell">
+  <nav id="sidebar" class="sidebar" aria-label="Argomenti"><a class="nav-sim" href="../simulazione.html">Simulazione d'esame scritto</a><a class="nav-sim" href="../ripasso.html">Ripasso di oggi<span class="st-count"></span></a><a class="nav-sim" href="../ripasso-rapido.html">Ripasso rapido: mnemoniche</a><a class="nav-sim" href="../piano.html">Piano di studio</a><p class="nav-sec">Strumenti</p><ul><li><a href="../professori-eo.html">Professori ed E.O.</a></li><li><a href="../casi-clinici.html">Casi clinici</a></li><li><a href="../confronti.html">Tabelle di confronto</a></li><li><a href="../farmaci.html">Schede farmaci</a></li><li><a href="../fornarate.html">Fornarate</a></li><li><a href="../animazioni.html">Animazioni</a></li></ul><p class="nav-sec">Neurologia</p><ul><li><a href="../neurologia/sensibilita.html">Sensibilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/motilita.html">Motilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/sistema-nervoso-autonomo.html">Sistema nervoso autonomo</a></li><li><a href="../neurologia/funzioni-cognitive.html">Funzioni cognitive: afasie, aprassie, agnosie, memoria</a></li><li><a href="../neurologia/nervi-cranici-olfattivo-ottico.html">Nervi cranici I e II: olfatto e vista</a></li><li><a href="../neurologia/nervi-oculomotori-pupilla.html">Nervi oculomotori (III, IV, VI), pupilla e sguardo coniugato</a></li><li><a href="../neurologia/trigemino-faciale.html">Trigemino (V) e faciale (VII)</a></li><li><a href="../neurologia/nervo-stato-acustico.html">Nervo stato-acustico (VIII): udito, vertigine e nistagmo</a></li><li><a href="../neurologia/nervi-bulbari-sindromi-tronco.html">Nervi bulbari (IX-XII) e sindromi del tronco encefalico</a></li><li><a href="../neurologia/midollo-spinale.html">Midollo spinale e patologie correlate</a></li><li><a href="../neurologia/atassie.html">Atassie</a></li><li><a href="../neurologia/epilessie.html">Epilessie</a></li><li><a href="../neurologia/cefalee.html">Cefalee</a></li><li><a href="../neurologia/traumi-cranici.html">Traumi cranici</a></li><li><a href="../neurologia/coma-coscienza.html">Coma e alterazioni della coscienza</a></li><li><a href="../neurologia/patologia-cerebrovascolare.html">Patologia cerebrovascolare</a></li><li><a href="../neurologia/tumori-intracranici.html">Tumori intracranici</a></li><li><a href="../neurologia/liquor-ipertensione-idrocefalo.html">Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../neurologia/infezioni-snc.html">Infezioni del sistema nervoso centrale</a></li><li><a href="../neurologia/demenze.html">Demenze</a></li><li><a href="../neurologia/malattie-extrapiramidali.html">Malattie extrapiramidali</a></li><li><a href="../neurologia/malattie-motoneurone.html">Malattie del motoneurone</a></li><li><a href="../neurologia/malattie-demielinizzanti.html">Malattie demielinizzanti</a></li><li><a href="../neurologia/malformazioni-cranio-spinali.html">Malformazioni cranio-spinali</a></li><li><a href="../neurologia/neuropatie-periferiche.html">Neuropatie periferiche</a></li><li><a href="../neurologia/miopatie.html">Miopatie</a></li><li><a href="../neurologia/giunzione-neuromuscolare.html">Malattie della giunzione neuromuscolare</a></li><li><a href="../neurologia/sonno.html">Sonno e disturbi del sonno</a></li></ul><p class="nav-sec">Psichiatria</p><ul><li><a href="../psichiatria/esame-stato-mentale.html">Introduzione ed esame di stato mentale</a></li><li><a href="../psichiatria/difese-psicoterapia-tso.html">Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../psichiatria/schizofrenia-psicosi.html">Schizofrenia e altri disturbi psicotici</a></li><li><a href="../psichiatria/disturbi-depressivi.html">Disturbi depressivi</a></li><li><a href="../psichiatria/disturbo-bipolare-catatonia.html">Disturbo bipolare e catatonia</a></li><li><a href="../psichiatria/disturbi-ansia.html" aria-current="page">Disturbi d'ansia</a></li><li><a href="../psichiatria/psicofarmaci.html">Psicofarmaci</a></li><li><a href="../psichiatria/doc-correlati.html">Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../psichiatria/trauma-stress.html">Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../psichiatria/disturbi-dissociativi.html">Disturbi dissociativi</a></li><li><a href="../psichiatria/sintomi-somatici.html">Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../psichiatria/disturbi-alimentari.html">Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../psichiatria/disforia-genere.html">Disforia di genere</a></li><li><a href="../psichiatria/impulsi-condotta.html">Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../psichiatria/disturbi-sostanze.html">Disturbi correlati a sostanze</a></li><li><a href="../psichiatria/disturbi-neurocognitivi.html">Disturbi neurocognitivi: delirium</a></li><li><a href="../psichiatria/disturbi-personalita.html">Disturbi di personalità</a></li><li><a href="../psichiatria/disturbi-neurosviluppo.html">Disturbi del neurosviluppo: disabilità intellettiva, autismo, ADHD</a></li></ul><p class="nav-sec">Domande · Scritti d'esame 2020-2026</p><ul><li><a href="../domande/scritti/semeiotica-motoria-tono-riflessi-movimenti-anomali.html">Semeiotica motoria: tono, riflessi, movimenti anomali</a></li><li><a href="../domande/scritti/sensibilita-e-dolore.html">Sensibilità e dolore</a></li><li><a href="../domande/scritti/nervi-cranici.html">Nervi cranici</a></li><li><a href="../domande/scritti/vista-e-campo-visivo.html">Vista e campo visivo</a></li><li><a href="../domande/scritti/epilessia-e-crisi.html">Epilessia e crisi</a></li><li><a href="../domande/scritti/cefalee.html">Cefalee</a></li><li><a href="../domande/scritti/malattie-cerebrovascolari.html">Malattie cerebrovascolari</a></li><li><a href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html">Tumori, ipertensione endocranica, idrocefalo</a></li><li><a href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html">Traumi cranici e vertebro-midollari</a></li><li><a href="../domande/scritti/midollo-spinale-radici-e-plessi.html">Midollo spinale, radici e plessi</a></li><li><a href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html">Nervi periferici, muscolo e placca neuromuscolare</a></li><li><a href="../domande/scritti/infezioni-e-malattie-demielinizzanti.html">Infezioni e malattie demielinizzanti</a></li><li><a href="../domande/scritti/disturbi-del-movimento-malattie-degenerative-e-demenze.html">Disturbi del movimento, malattie degenerative e demenze</a></li><li><a href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html">Coscienza, sonno, funzioni corticali e neuroanatomia</a></li><li><a href="../domande/scritti/psicopatologia-generale-e-diagnosi-dsm-5.html">Psicopatologia generale e diagnosi (DSM-5)</a></li><li><a href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html">Schizofrenia, psicosi e antipsicotici</a></li><li><a href="../domande/scritti/disturbi-dell-umore.html">Disturbi dell'umore</a></li><li><a href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html">Ansia, DOC, trauma e disturbi somatici</a></li><li><a href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html">Personalità, disturbi alimentari e neurosviluppo</a></li><li><a href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html">Sostanze, delirium e psicofarmacologia</a></li></ul><p class="nav-sec">Domande · Autoverifica per capitolo</p><ul><li><a href="../domande/autoverifica/sensibilita.html">Autoverifica · Sensibilità</a></li><li><a href="../domande/autoverifica/motilita.html">Autoverifica · Motilità</a></li><li><a href="../domande/autoverifica/sistema-nervoso-autonomo.html">Autoverifica · Sistema nervoso autonomo</a></li><li><a href="../domande/autoverifica/funzioni-cognitive.html">Autoverifica · Funzioni cognitive</a></li><li><a href="../domande/autoverifica/nervi-cranici-olfattivo-ottico.html">Autoverifica · Nervi cranici I e II</a></li><li><a href="../domande/autoverifica/nervi-oculomotori-pupilla.html">Autoverifica · Nervi oculomotori e pupilla</a></li><li><a href="../domande/autoverifica/trigemino-faciale.html">Autoverifica · Trigemino e faciale</a></li><li><a href="../domande/autoverifica/nervo-stato-acustico.html">Autoverifica · Nervo VIII</a></li><li><a href="../domande/autoverifica/nervi-bulbari-sindromi-tronco.html">Autoverifica · Nervi bulbari e sindromi del tronco</a></li><li><a href="../domande/autoverifica/midollo-spinale.html">Autoverifica · Midollo spinale</a></li><li><a href="../domande/autoverifica/atassie.html">Autoverifica · Atassie</a></li><li><a href="../domande/autoverifica/epilessie.html">Autoverifica · Epilessie</a></li><li><a href="../domande/autoverifica/cefalee.html">Autoverifica · Cefalee</a></li><li><a href="../domande/autoverifica/traumi-cranici.html">Autoverifica · Traumi cranici</a></li><li><a href="../domande/autoverifica/coma-coscienza.html">Autoverifica · Coma e coscienza</a></li><li><a href="../domande/autoverifica/patologia-cerebrovascolare.html">Autoverifica · Patologia cerebrovascolare</a></li><li><a href="../domande/autoverifica/tumori-intracranici.html">Autoverifica · Tumori intracranici</a></li><li><a href="../domande/autoverifica/liquor-ipertensione-idrocefalo.html">Autoverifica · Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../domande/autoverifica/infezioni-snc.html">Autoverifica · Infezioni del sistema nervoso</a></li><li><a href="../domande/autoverifica/demenze.html">Autoverifica · Demenze</a></li><li><a href="../domande/autoverifica/malattie-extrapiramidali.html">Autoverifica · Malattie extrapiramidali</a></li><li><a href="../domande/autoverifica/malattie-motoneurone.html">Autoverifica · Malattie del motoneurone</a></li><li><a href="../domande/autoverifica/malattie-demielinizzanti.html">Autoverifica · Malattie demielinizzanti</a></li><li><a href="../domande/autoverifica/malformazioni-cranio-spinali.html">Autoverifica · Malformazioni cranio-spinali</a></li><li><a href="../domande/autoverifica/neuropatie-periferiche.html">Autoverifica · Neuropatie periferiche</a></li><li><a href="../domande/autoverifica/miopatie.html">Autoverifica · Miopatie</a></li><li><a href="../domande/autoverifica/giunzione-neuromuscolare.html">Autoverifica · Malattie della giunzione neuromuscolare</a></li><li><a href="../domande/autoverifica/esame-stato-mentale.html">Autoverifica · Introduzione ed esame di stato mentale</a></li><li><a href="../domande/autoverifica/difese-psicoterapia-tso.html">Autoverifica · Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../domande/autoverifica/schizofrenia-psicosi.html">Autoverifica · Schizofrenia e altri disturbi psicotici</a></li><li><a href="../domande/autoverifica/disturbi-depressivi.html">Autoverifica · Disturbi depressivi</a></li><li><a href="../domande/autoverifica/disturbo-bipolare-catatonia.html">Autoverifica · Disturbo bipolare e catatonia</a></li><li><a href="../domande/autoverifica/disturbi-ansia.html">Autoverifica · Disturbi d'ansia</a></li><li><a href="../domande/autoverifica/psicofarmaci.html">Autoverifica · Psicofarmaci</a></li><li><a href="../domande/autoverifica/doc-correlati.html">Autoverifica · Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../domande/autoverifica/trauma-stress.html">Autoverifica · Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../domande/autoverifica/disturbi-dissociativi.html">Autoverifica · Disturbi dissociativi</a></li><li><a href="../domande/autoverifica/sintomi-somatici.html">Autoverifica · Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../domande/autoverifica/disturbi-alimentari.html">Autoverifica · Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../domande/autoverifica/disforia-genere.html">Autoverifica · Disforia di genere</a></li><li><a href="../domande/autoverifica/impulsi-condotta.html">Autoverifica · Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../domande/autoverifica/disturbi-sostanze.html">Autoverifica · Disturbi correlati a sostanze</a></li><li><a href="../domande/autoverifica/disturbi-neurocognitivi.html">Autoverifica · Disturbi neurocognitivi: delirium</a></li><li><a href="../domande/autoverifica/disturbi-personalita.html">Autoverifica · Disturbi di personalità</a></li></ul></nav>
+  <main id="contenuto" tabindex="-1"><p class="crumb"><a href="../index.html">Home</a> › <a href="../index.html#psichiatria">Psichiatria</a> <a class="crumb-jump" href="#domande-correlate">Vai alle domande ↓</a></p><article id="testo"><h1 id="disturbi-d-ansia">Disturbi d&#39;ansia</h1>
+<h2 id="concetti-generali">Concetti generali</h2><p class="qref-h"><a class="qref" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q961" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q961" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Dato</th>
+<th>Valore</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Prevalenza nel corso della vita</td>
+<td>circa <strong>29%</strong> (il gruppo di disturbi mentali <strong>più frequente</strong>)</td>
+</tr>
+<tr>
+<td>Età mediana di esordio</td>
+<td>molto <strong>precoce</strong>, circa <strong>11 anni</strong> (fobie specifiche e ansia da separazione nell&#39;infanzia, ansia sociale nell&#39;adolescenza, panico e DAG nel giovane adulto)</td>
+</tr>
+<tr>
+<td>Sesso</td>
+<td><strong>F:M circa 2:1</strong></td>
+</tr>
+</tbody></table>
+</div>
+<h3 id="definizioni">Definizioni</h3>
+<ul>
+<li><strong>Ansia</strong> (American Psychiatric Association): &quot;<strong>anticipazione apprensiva</strong> di un pericolo o di un evento negativo <strong>futuri</strong>, accompagnata da <strong>disforia</strong> o da <strong>sintomi fisici</strong> di tensione&quot;. La minaccia può essere <strong>interna</strong> o <strong>esterna</strong>.</li>
+<li><strong>Ansia patologica</strong> (trattato italiano di psichiatria): stato emotivo <strong>spiacevole</strong>, di <strong>allarme</strong> e <strong>paura</strong>, che insorge <strong>in assenza di un pericolo reale</strong> o è <strong>sproporzionato</strong> allo stimolo.</li>
+</ul>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong>Paura</strong></th>
+<th><strong>Ansia</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Oggetto</td>
+<td>un pericolo <strong>reale e presente</strong></td>
+<td>un pericolo <strong>futuro</strong>, vago, <strong>sproporzionato</strong> o assente</td>
+</tr>
+<tr>
+<td>Funzione</td>
+<td><strong>adattiva</strong>: prepara alla risposta di <strong>lotta o fuga</strong></td>
+<td>se patologica, <strong>paralizza</strong> o produce risposte <strong>incongrue</strong></td>
+</tr>
+<tr>
+<td>Esempio</td>
+<td></td>
+<td>essere preoccupati per l&#39;esame di neurologia e andarci è <strong>normale</strong>; <strong>non presentarsi</strong> all&#39;esame per l&#39;angoscia è <strong>ansia patologica</strong></td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Caratteristiche dei disturbi d&#39;ansia</strong>:</p>
+<ul>
+<li>c&#39;è un <strong>appiglio</strong> apparente nella realtà (un esame, una galleria);</li>
+<li>il paziente è <strong>suscettibile di rassicurazione</strong>, a differenza di chi ha un delirio;</li>
+<li>sono <strong>egodistonici</strong>: il paziente <strong>sa</strong> di soffrire e riconosce che la reazione è eccessiva. Il <strong>paranoico</strong>, invece, è convinto della sua idea e &quot;sta bene&quot; con essa.</li>
+</ul>
+<h3 id="teorie-eziologiche">Teorie eziologiche</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Modello</th>
+<th>Spiegazione</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Psicoanalitico</strong></td>
+<td><strong>conflitto</strong> fra le <strong>pulsioni</strong> dell&#39;Es (sessuali e aggressive) e il <strong>Super-Io</strong>, mediato male dall&#39;Io: l&#39;ansia è il <strong>segnale</strong> del conflitto e il sintomo è il compromesso</td>
+</tr>
+<tr>
+<td><strong>Comportamentale</strong></td>
+<td><strong>risposta condizionata</strong> (Pavlov) a specifici stimoli, mantenuta dall&#39;<strong>evitamento</strong> (rinforzo negativo)</td>
+</tr>
+<tr>
+<td><strong>Cognitivo</strong></td>
+<td><strong>schemi di pensiero</strong> distorti: <strong>catastrofizzazione</strong>, sovrastima del pericolo, sottostima delle proprie risorse, <strong>interpretazione catastrofica</strong> delle sensazioni corporee (nel panico)</td>
+</tr>
+<tr>
+<td><strong>Esistenziale</strong></td>
+<td>l&#39;esistenza stessa, con il senso della sua <strong>inutilità</strong> e dell&#39;inevitabilità della <strong>morte</strong>, è fonte di angoscia</td>
+</tr>
+<tr>
+<td><strong>Biologico</strong></td>
+<td><strong>amigdala</strong> iperreattiva, prefrontale che non la regola abbastanza; ipofunzione <strong>GABA</strong>, iperattività <strong>noradrenergica</strong> (locus coeruleus), disregolazione <strong>serotoninergica</strong>; asse HPA</td>
+</tr>
+</tbody></table>
+</div>
+<figure class="schema"><svg role="img" aria-label="Il circuito della paura: l'amigdala riceve gli stimoli dal talamo (via breve) e dalla corteccia (via lunga) e attiva le risposte di allarme; prefrontale mediale e ippocampo la regolano." viewBox="0 0 680 390" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<defs>
+<marker id="pa-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="accf"/></marker>
+<marker id="pa-i" viewBox="0 0 4 12" refX="2" refY="6" markerWidth="4" markerHeight="10" orient="auto"><rect x="0" y="0" width="4" height="12" class="redf"/></marker>
+<marker id="pa-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker>
+</defs>
+<g text-anchor="middle">
+<rect x="10" y="30" width="180" height="40" rx="7" class="box"/><text x="100" y="55" font-weight="700">talamo sensoriale</text>
+<rect x="250" y="20" width="180" height="40" rx="7" class="box"/><text x="340" y="45" font-weight="700">corteccia sensoriale</text>
+<rect x="10" y="160" width="180" height="48" rx="7" class="box"/><text x="100" y="180" font-weight="700">prefrontale mediale</text><text x="100" y="197" font-size="11">freno, estinzione</text>
+<rect x="10" y="270" width="180" height="48" rx="7" class="box"/><text x="100" y="290" font-weight="700">ippocampo</text><text x="100" y="307" font-size="11">contesto del ricordo</text>
+<rect x="470" y="60" width="200" height="44" rx="7" class="box"/><text x="570" y="78" font-weight="700">ipotalamo → asse HPA</text><text x="570" y="94" font-size="11">cortisolo</text>
+<rect x="470" y="130" width="200" height="44" rx="7" class="box"/><text x="570" y="148" font-weight="700">locus coeruleus (NA)</text><text x="570" y="164" font-size="11">allerta, ipervigilanza, insonnia</text>
+<rect x="470" y="200" width="200" height="44" rx="7" class="box"/><text x="570" y="218" font-weight="700">PAG</text><text x="570" y="234" font-size="11">blocco (freezing), lotta o fuga</text>
+<rect x="470" y="270" width="200" height="44" rx="7" class="box"/><text x="570" y="288" font-weight="700">tronco, simpatico</text><text x="570" y="304" font-size="11">tachicardia, sudorazione, tremore</text>
+</g>
+<circle cx="330" cy="190" r="44" class="redf" opacity=".22"/>
+<circle cx="330" cy="190" r="44" fill="none" class="red" stroke-width="2.5"/>
+<text x="330" y="186" text-anchor="middle" font-weight="700">amigdala</text>
+<text x="330" y="202" text-anchor="middle" font-size="11" class="red-t">iperreattiva</text>
+<g fill="none" stroke-width="2.5">
+<path d="M150 70 L298 158" class="acc" marker-end="url(#pa-a)"/>
+<path d="M190 40 L244 40" class="acc" marker-end="url(#pa-a)"/>
+<path d="M340 60 L334 140" class="acc" marker-end="url(#pa-a)"/>
+<path d="M190 184 L280 188" class="red" stroke-dasharray="6 4" marker-end="url(#pa-i)"/>
+<path d="M190 290 L294 220" class="acc" stroke-dasharray="6 4" marker-end="url(#pa-a)"/>
+<path d="M370 170 L464 86" stroke="currentColor" marker-end="url(#pa-m)"/>
+<path d="M374 182 L464 152" stroke="currentColor" marker-end="url(#pa-m)"/>
+<path d="M374 198 L464 220" stroke="currentColor" marker-end="url(#pa-m)"/>
+<path d="M368 212 L464 288" stroke="currentColor" marker-end="url(#pa-m)"/>
+</g>
+<g font-size="11">
+<text x="200" y="120" class="acc-t" transform="rotate(30 200 120)">via breve, rapida</text>
+<text x="348" y="104" class="acc-t">via lunga</text>
+<text x="236" y="176" text-anchor="middle" class="red-t">ipoattiva</text>
+<text x="236" y="262" text-anchor="middle" class="acc-t">ridotto</text>
+</g>
+<text x="20" y="350" font-size="11.5">Ansia e PTSD: l'amigdala risponde troppo, la prefrontale mediale non la spegne e l'ippocampo</text>
+<text x="20" y="366" font-size="11.5">non colloca il ricordo nel suo contesto. Tratteggio = funzione ridotta.</text>
+<text x="20" y="382" font-size="11" class="mut">Le benzodiazepine attenuano la risposta ma nel PTSD ostacolano l'estinzione della paura.</text>
+</svg><figcaption>Il circuito della paura: l'amigdala riceve gli stimoli dal talamo (via breve) e dalla corteccia (via lunga) e attiva le risposte di allarme; prefrontale mediale e ippocampo la regolano.</figcaption></figure>
+
+
+<p><strong>Fattori di rischio</strong>:</p>
+<ul>
+<li><strong>sesso femminile</strong>;</li>
+<li><strong>familiarità</strong> per disturbi d&#39;ansia o depressivi (rischio 2-4 volte maggiore, con esordio più precoce);</li>
+<li><strong>temperamento</strong> inibito nell&#39;infanzia (<em>behavioral inhibition</em>);</li>
+<li><strong>traumi infantili</strong> (abusi fisici o sessuali, maltrattamento emotivo, separazioni);</li>
+<li><strong>genitori</strong> iperprotettivi, controllanti, squalificanti o ansiosi; scarse relazioni con i coetanei;</li>
+<li><strong>eventi stressanti</strong> (difficoltà economiche, divorzio o malattia dei genitori), che pesano di più nei bambini piccoli.</li>
+</ul>
+<p>Il legame con l&#39;<strong><a class="qref" id="qr1" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q936" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q936" title="Chiesto allo scritto: 1 quesito">abuso di sostanze</a></strong> (fumo, alcol, benzodiazepine) è <strong>bidirezionale</strong>: panico e ansia sociale aumentano il rischio di abuso, e l&#39;abuso peggiora l&#39;ansia.</p>
+<h3 id="sintomi-comuni-a-tutti-i-disturbi-d-ansia">Sintomi comuni a tutti i disturbi d&#39;ansia</h3>
+<p>I disturbi si distinguono per la <strong>prevalenza</strong> e il <strong><a class="qref" id="qr2" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q960" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q960" title="Chiesto allo scritto: 1 quesito">contesto</a></strong> dei sintomi, non per sintomi diversi.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Dominio</th>
+<th>Sintomi</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Cognitivi</strong></td>
+<td><strong>attesa apprensiva</strong>, tensione, anticipazione di eventi negativi, incertezza, difficoltà di concentrazione</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr3" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q954" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q954" title="Chiesto allo scritto: 1 quesito">Comportamentali</a></strong></td>
+<td>mimica tesa, <strong>agitazione</strong> o <strong>inibizione</strong>, <strong><a class="qref" id="qr4" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q935" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q935 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q937" title="Chiesto allo scritto: 2 quesiti">evitamento</a></strong>, <strong>fuga</strong>, <strong>ricerca di rassicurazione</strong></td>
+</tr>
+<tr>
+<td><strong>Vegetativi</strong> (iperattivazione <strong>simpatica</strong>)</td>
+<td><strong><a class="qref" id="qr5" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q959" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q959" title="Chiesto allo scritto: 1 quesito">tachicardia</a></strong>, palpitazioni, <strong>tachipnea</strong>, <strong>sudorazione</strong>, <strong>midriasi</strong>, pallore, <strong>tremore</strong>, <strong>bocca secca</strong>, nausea, <strong>diarrea</strong>, pollachiuria, inappetenza, faticabilità, calo della libido, oscillazioni pressorie</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr6" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q928" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q928" title="Chiesto allo scritto: 1 quesito">Funzionamento</a></strong></td>
+<td>compromissione <strong>psicosociale</strong> significativa</td>
+</tr>
+</tbody></table>
+</div>
+<h3 id="meccanismi-di-difesa">Meccanismi di difesa</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Meccanismo</th>
+<th>Dove prevale</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong><a class="qref" id="qr7" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q956" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q956" title="Chiesto allo scritto: 1 quesito">Spostamento</a></strong></td>
+<td><strong>fobie</strong> (l&#39;angoscia si sposta su un oggetto o una situazione esterna, che si può evitare), ma anche <strong><a class="qref" id="qr8" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q929" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q929 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q955 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q957 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q959" title="Chiesto allo scritto: 4 quesiti">panico</a></strong> e <strong>DAG</strong></td>
+</tr>
+<tr>
+<td><strong>Condensazione</strong></td>
+<td><strong>fobie</strong> (l&#39;oggetto fobico condensa più conflitti)</td>
+</tr>
+<tr>
+<td><strong>Evitamento</strong></td>
+<td><strong>panico</strong> e <strong>agorafobia</strong>: il paziente usa <strong>stratagemmi</strong> che danno sicurezza; con il tempo l&#39;evitamento si struttura e nasce l&#39;<strong>agorafobia</strong></td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-esame"><p class="callout-title">All'esame: Psicoterapia dei disturbi d&#39;ansia secondo Alinovi</p><p>Per il docente Alinovi la psicoterapia <strong>psicodinamica</strong> è centrale nei disturbi d&#39;ansia, che legge come <strong><a class="qref" id="qr9" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q956" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q956" title="Chiesto allo scritto: 1 quesito">conflitto</a></strong> fra <strong>Es</strong> (pulsioni libidiche e aggressive) e <strong>Super-Io</strong> (regole e norme interiorizzate), con un <strong>Io</strong> che non riesce a mediare. Il conflitto si esprime nelle istanze psichiche (Io, Es, Super-Io) e nei luoghi della <strong>topica</strong> freudiana (<strong>conscio</strong>, <strong>preconscio</strong>, <strong>inconscio</strong>).</p>
+<p>All&#39;esame va <strong>anche</strong> detto che, secondo le linee guida, la <strong>CBT</strong> è la psicoterapia con le <strong>prove di efficacia più solide</strong>.</p>
+</aside>
+<h2 id="attacco-di-panico">Attacco di panico</h2>
+<p>Un <strong>attacco di panico non è un disturbo</strong>: è un <strong><a class="qref" id="qr10" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q938" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q938" title="Chiesto allo scritto: 1 quesito">evento</a></strong> che può comparire in <strong>molti disturbi</strong> (d&#39;ansia, depressivi, <strong>PTSD</strong>, da uso di sostanze) e in <strong>condizioni mediche</strong> (cardiache, respiratorie, vestibolari, gastrointestinali). Nel DSM-5 si registra come <strong><a class="qref" id="qr11" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q934" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q934 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q935" title="Chiesto allo scritto: 2 quesiti">specificatore</a></strong> (per esempio &quot;PTSD <strong>con attacchi di panico</strong>&quot;). Nel <strong>disturbo di panico</strong> invece gli attacchi fanno parte dei criteri.</p>
+<p><strong>Criteri DSM-5 dell&#39;attacco di panico</strong>: un&#39;<strong>improvvisa ondata</strong> di paura o disagio intensi che raggiunge il <strong>picco in pochi minuti</strong> (di solito entro 10), con <strong>almeno 4 dei 13 sintomi</strong> seguenti.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Gruppo</th>
+<th>Sintomi</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Cardiaci</strong></td>
+<td>1. <strong>palpitazioni</strong> o tachicardia<br>2. <strong>dolore o fastidio al petto</strong></td>
+</tr>
+<tr>
+<td><strong>Respiratori</strong></td>
+<td>3. <strong>dispnea</strong> o sensazione di soffocamento<br>4. sensazione di <strong>asfissia</strong> (nodo alla gola)</td>
+</tr>
+<tr>
+<td><strong>Vegetativi</strong></td>
+<td>5. <strong>sudorazione</strong><br>6. <strong>tremori</strong><br>7. <strong>brividi</strong> o vampate di calore<br>8. <strong>nausea</strong> o disturbi addominali</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr12" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q953" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q953" title="Chiesto allo scritto: 1 quesito">Neurologici</a></strong></td>
+<td>9. <strong>vertigini</strong>, instabilità, testa leggera, sensazione di svenimento<br>10. <strong>parestesie</strong> (formicolio, intorpidimento)</td>
+</tr>
+<tr>
+<td><strong>Psichici</strong></td>
+<td>11. <strong>derealizzazione</strong> o <strong>depersonalizzazione</strong><br>12. <strong>paura di perdere il controllo</strong> o di <strong>impazzire</strong><br>13. <strong>paura di morire</strong></td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Perché l&#39;attacco avviene: il falso allarme dell&#39;amigdala.</strong> L&#39;<strong>amigdala</strong> etichetta come minaccia uno stimolo innocuo (una sensazione corporea, un luogo, un ricordo) e scatena <strong>in blocco</strong> la risposta di lotta o fuga, senza che la <strong>prefrontale</strong> riesca a frenarla → scarica <strong>simpatica</strong> e <strong>noradrenergica</strong> (locus coeruleus) → tachicardia, sudorazione, tremore, polipnea. La <strong>corteccia</strong> legge questi segnali come prova di una catastrofe in corso (&quot;sto morendo&quot;, &quot;sto impazzendo&quot;) → più paura → più scarica: è il <strong>circolo vizioso</strong> che porta al <strong>picco in pochi minuti</strong> e che si esaurisce da sé (gli attacchi durano 10-30 minuti).</p>
+<p><strong>Perché compaiono i sintomi &quot;strani&quot;.</strong> L&#39;<strong>iperventilazione</strong> fa crollare la CO₂ (<strong>ipocapnia</strong>) → <strong>alcalosi respiratoria</strong> → calo del <strong>calcio ionizzato</strong> → <strong>parestesie</strong> periorali e alle mani fino agli spasmi carpo-podalici, più senso di <strong>testa leggera</strong> e di svenimento; l&#39;ipotesi classica aggiunge la <strong>vasocostrizione cerebrale</strong> da ipocapnia per vertigini e <strong>derealizzazione</strong>, ma è un punto <strong>discusso</strong>. La <strong>&quot;fame d&#39;aria&quot;</strong> nonostante l&#39;iperventilazione è la base della teoria del <strong>falso allarme di soffocamento</strong>: chemocettori <strong>ipersensibili alla CO₂</strong> (coerente con l&#39;induzione degli attacchi con CO₂ al 35%).</p>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: I 13 sintomi: &quot;<strong>STUDENTS FEAR the 3 C&#39;s</strong>&quot;</p><p><strong>S</strong>udorazione, <strong>T</strong>remori, <strong>U</strong>nsteadiness (vertigini), <strong>D</strong>erealizzazione/depersonalizzazione, <strong>E</strong>levata frequenza cardiaca (palpitazioni), <strong>N</strong>ausea, <strong>T</strong>ingling (parestesie), <strong>S</strong>hortness of breath (dispnea),
+<strong>FEAR</strong>: <strong>F</strong>ear of dying (paura di morire) e paura di perdere il controllo o impazzire,
+<strong>3 C</strong>: <strong>C</strong>hest pain (dolore toracico), <strong>C</strong>hills (brividi o vampate), <strong>C</strong>hoking (soffocamento).</p>
+</aside>
+<aside class="callout c-clinica"><p class="callout-title">Perla clinica: Il primo medico a vedere il paziente è quello del pronto soccorso</p><p>Dolore toracico, oppressione, dispnea, costrizione alla gola e paura di morire <strong>simulano un infarto</strong>. Il paziente arriva quasi sempre in <strong>pronto soccorso</strong>: prima di parlare di panico vanno <strong>escluse</strong> le cause <strong>organiche</strong> (ECG, troponina, eventuale emogas, glicemia, TSH).</p>
+</aside>
+<h2 id="disturbo-di-panico">Disturbo di panico</h2>
+<ul>
+<li><strong>Attacchi di panico ricorrenti e inaspettati</strong> (almeno <strong>alcuni</strong> devono arrivare &quot;a ciel sereno&quot;).</li>
+<li>Durano in genere <strong>10-30 minuti</strong>.</li>
+<li>Con il ripetersi degli attacchi si sviluppano <strong>ansia anticipatoria</strong> e <strong>condotte di evitamento</strong>.</li>
+</ul>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Dato</th>
+<th>Valore</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Prevalenza nel corso della vita</td>
+<td>circa <strong>2-5%</strong></td>
+</tr>
+<tr>
+<td>Sesso</td>
+<td><strong>F:M circa 2-2,5:1</strong></td>
+</tr>
+<tr>
+<td>Esordio</td>
+<td><strong>15-40 anni</strong> (picco nella tarda adolescenza e intorno ai 30)</td>
+</tr>
+<tr>
+<td>Profilo tipico</td>
+<td>spesso persone <strong>attive</strong>, <strong>autonome</strong>, molto impegnate, che poi diventano <strong>dipendenti</strong> da una <strong>figura di riferimento</strong> (il &quot;<strong>compagno-accompagnatore</strong>&quot;: un familiare, un amico, un collega)</td>
+</tr>
+</tbody></table>
+</div>
+<h3 id="eziopatogenesi">Eziopatogenesi</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Fattore</th>
+<th>Dettagli</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Genetico</strong></td>
+<td>morbilità più alta nei parenti di 1° grado; concordanza circa <strong>5 volte</strong> maggiore nei <strong>gemelli monozigoti</strong> rispetto ai dizigoti. Associazioni con l&#39;<strong>ipersensibilità alla CO₂</strong>, il recettore della <strong>colecistochinina B</strong>, il trasportatore della <strong>dopamina</strong> (DAT1) e quello della <strong>serotonina</strong></td>
+</tr>
+<tr>
+<td><strong>Biologico</strong></td>
+<td>ipofunzione <strong>GABA</strong>, <strong>iperattivazione noradrenergica</strong> (locus coeruleus), disregolazione <strong>serotoninergica</strong>. Teoria del &quot;<strong>falso allarme di soffocamento</strong>&quot; (Klein): il centro respiratorio è ipersensibile alla CO₂. Gli attacchi si possono indurre con <strong>lattato di sodio</strong>, <strong>CO₂ al 35%</strong>, <strong>colecistochinina</strong> (CCK-4), yohimbina e <strong>caffeina</strong></td>
+</tr>
+<tr>
+<td><strong>Cognitivo-comportamentale</strong></td>
+<td>l&#39;ansia è <strong>appresa</strong> (dal comportamento dei genitori o per <strong>condizionamento</strong>). Secondo il <strong>modello cognitivo</strong> (Clark) il paziente <strong>interpreta in modo catastrofico</strong> sensazioni corporee <strong>normali</strong> (&quot;il cuore batte forte, quindi sto avendo un infarto&quot;): così l&#39;ansia aumenta, le sensazioni peggiorano e si crea un <strong>circolo vizioso</strong></td>
+</tr>
+<tr>
+<td><strong>Psicoanalitico</strong></td>
+<td>l&#39;attacco è il <strong>fallimento di una difesa</strong> contro impulsi che generano angoscia</td>
+</tr>
+<tr>
+<td><strong>Ambientale</strong></td>
+<td><strong>eventi precoci</strong> (morte o lunga separazione dai genitori, divorzio, maltrattamenti), <strong>iperprotezione</strong> materna, <strong>ansia di separazione</strong> nell&#39;infanzia; spesso un evento stressante nei mesi prima dell&#39;esordio</td>
+</tr>
+</tbody></table>
+</div>
+<h3 id="clinica">Clinica</h3>
+<p><strong>Durante l&#39;attacco</strong>:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Manifestazioni</th>
+<th>Contenuto</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Soggettive</strong></td>
+<td>malessere, senso di <strong>annientamento</strong> (&quot;non ce la faccio&quot;), di <strong>catastrofe imminente</strong>, <strong>paura di morire</strong>; tipiche: <strong>paura di perdere il controllo</strong>, di <strong>impazzire</strong>, di <strong>perdere coscienza</strong>; paura di provocare disastri o di attirare l&#39;attenzione. Il filo conduttore è la <strong>paura di perdere il controllo</strong></td>
+</tr>
+<tr>
+<td><strong>Somatiche</strong></td>
+<td>caldo o freddo, <strong>dolore e oppressione precordiale</strong>, sensazione di <strong>soffocare</strong>, <strong>costrizione faringea</strong> (tutti sintomi sovrapponibili a un <strong>infarto</strong>), <strong>vertigini</strong>, nausea e fastidio epigastrico (a volte prima dell&#39;attacco), crampi addominali, <strong>parestesie</strong>, cefalea, <strong>tachicardia</strong>, sudorazione, <strong>polipnea</strong> e &quot;fame d&#39;aria&quot;, <strong>aumento della pressione</strong>, tremori, pollachiuria, diarrea</td>
+</tr>
+<tr>
+<td><strong>Comportamentali</strong></td>
+<td>il paziente <strong>mantiene l&#39;autocontrollo</strong> pur temendo di perderlo; <strong>interrompe</strong> le attività, <strong>fugge</strong> dal luogo; atti incontrollati e pericolosi sono <strong>rarissimi</strong></td>
+</tr>
+<tr>
+<td><strong>Psicosensoriali</strong></td>
+<td><strong>derealizzazione</strong> e <strong>depersonalizzazione</strong>, alterazioni dell&#39;intensità <strong>luminosa</strong> e <strong>uditiva</strong>, sensazioni <strong>vestibolari</strong>, <strong>accelerazione del pensiero</strong>, alterata percezione delle <strong>distanze</strong>, <strong>rallentamento</strong> del tempo</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-attenzione"><p class="callout-title">Attenzione: Derealizzazione nel panico vs nella psicosi</p><p>Nel panico depersonalizzazione e derealizzazione sono <strong>transitorie</strong>, limitate all&#39;<strong><a class="qref" id="qr13" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q929" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q929 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q955 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q957 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q959" title="Chiesto allo scritto: 4 quesiti">attacco</a></strong>, e l&#39;<strong>esame di realtà resta integro</strong>: il paziente sa che si tratta di sensazioni anomale. Nelle <strong>psicosi</strong> sono più <strong>persistenti</strong> e si accompagnano alla <strong>perdita</strong> dell&#39;esame di realtà.</p>
+<p>Anche l&#39;<strong>accelerazione del pensiero</strong> e l&#39;alterazione del <strong>senso del tempo</strong> sono <strong>limitate all&#39;attacco</strong>: non sono una fuga delle idee maniacale né il disorientamento di un delirium.</p>
+</aside>
+<p><strong>Fra gli attacchi</strong>:</p>
+<ul>
+<li><strong>ansia anticipatoria</strong> (&quot;<strong>paura della paura</strong>&quot;): uno stato di allerta continuo, <strong>controllabile</strong> ma disagevole;</li>
+<li><strong>ricerca di rassicurazione</strong>: il paziente si appoggia al <strong>compagno-accompagnatore</strong>, può diventare <strong>dipendente</strong> e anche <strong>manipolativo</strong>;</li>
+<li><strong>misure controfobiche</strong> con valore quasi <strong><a class="qref" id="qr14" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q952" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q952" title="Chiesto allo scritto: 1 quesito">magico</a></strong>: l&#39;ansiolitico <strong>in tasca</strong>, la <strong>bottiglia d&#39;acqua</strong>, gli <strong>occhiali da sole</strong>, un bastone, il <strong>cellulare</strong>;</li>
+<li><strong>evitamento</strong> dei luoghi e delle situazioni associati agli attacchi, da cui nasce l&#39;<strong>agorafobia</strong>.</li>
+</ul>
+<p>Gli attacchi possono essere <strong>spontanei</strong> (inaspettati) o <strong>situazionali</strong> (legati a situazioni temute).</p>
+<h3 id="criteri-dsm-5-del-disturbo-di-panico">Criteri DSM-5 del disturbo di panico</h3>
+<ul>
+<li><strong>A.</strong> <strong>Attacchi di panico ricorrenti e inaspettati</strong>.</li>
+<li><strong>B.</strong> Almeno un attacco è seguito da <strong>almeno 1 mese</strong> di:<ol>
+<li><strong>preoccupazione persistente</strong> di avere altri attacchi o per le loro <strong>conseguenze</strong> (&quot;avrò un infarto&quot;, &quot;impazzirò&quot;), <strong>e/o</strong></li>
+<li><strong>cambiamento disadattivo del comportamento</strong> legato agli attacchi (per esempio <strong>evitamento</strong> dell&#39;esercizio fisico o delle situazioni non familiari).</li>
+</ol>
+</li>
+<li><strong>C.</strong> Non attribuibile a <strong><a class="qref" id="qr15" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q936" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q936" title="Chiesto allo scritto: 1 quesito">sostanze</a></strong> o a condizioni <strong>mediche</strong> (ipertiroidismo, malattie cardiopolmonari).</li>
+<li><strong>D.</strong> Non meglio spiegato da un altro disturbo mentale (fobia sociale, fobia specifica, DOC, PTSD, ansia da separazione).</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Disturbo di panico: &quot;<strong>attacchi a ciel sereno + 1 mese di paura della paura</strong>&quot;</p><p>Il panico che compare <strong>solo</strong> davanti a un ragno è una <strong><a class="qref" id="qr16" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q937" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q937 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q956" title="Chiesto allo scritto: 2 quesiti">fobia specifica</a></strong>; quello che compare <strong>solo</strong> in pubblico è <strong>ansia sociale</strong>.</p>
+</aside>
+<h3 id="decorso">Decorso</h3>
+<ul>
+<li><p><strong>Esordio</strong> con un attacco improvviso e intenso durante le normali attività (circa la metà dei pazienti ha anche attacchi <strong>notturni</strong>, che svegliano dal sonno).</p>
+</li>
+<li><p><strong>Spettro panico-agorafobico</strong>: comprende anche forme <strong>parziali</strong>, <strong>subcliniche</strong> o atipiche e tratti temperamentali (<strong>temperamento fobico-ansioso</strong>). Spesso ci sono <strong>antecedenti</strong> nell&#39;infanzia e nell&#39;adolescenza (crisi d&#39;ansia non diagnosticate, ansia da separazione) o tratti di personalità <strong><a class="qref" id="qr17" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q935" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q935" title="Chiesto allo scritto: 1 quesito">evitante</a></strong> o <strong>dipendente</strong>.</p>
+</li>
+<li><p><strong>Andamento</strong> tendenzialmente <strong>cronico</strong> e <strong>fluttuante</strong>: si strutturano ansia anticipatoria, preoccupazioni <strong>ipocondriache</strong> ed <strong>evitamento</strong>.</p>
+</li>
+<li><p><strong>Complicanze</strong>:</p>
+<ul>
+<li><strong>depressione</strong> in oltre 1/3 dei casi (demoralizzazione o un vero disturbo dell&#39;umore, a volte <strong>bipolare</strong>);</li>
+<li><strong>abuso di benzodiazepine o alcol</strong> come &quot;<strong>autoterapia</strong>&quot;, che rende il disturbo più grave e resistente;</li>
+<li><strong>rischio suicidario</strong> aumentato, soprattutto se c&#39;è una depressione;</li>
+<li>ricorso <strong>eccessivo</strong> a pronto soccorso ed esami;</li>
+<li>associazioni con <strong>ulcera peptica</strong>, <strong>ipertensione</strong> e malattie <strong>cardiovascolari</strong>.</li>
+</ul>
+</li>
+<li><p><strong>Dettagli sul decorso</strong>:</p>
+<ul>
+<li>esordio più frequente tra <strong>tarda adolescenza e quarta decade</strong>; per la diagnosi servono attacchi <strong>inaspettati</strong> ricorrenti (il DSM-5-TR prevede anche attacchi <strong>attesi</strong>, legati a stimoli fobici);</li>
+<li>gli attacchi <strong>notturni</strong> (almeno uno nel <strong>40-70%</strong> dei pazienti secondo la letteratura) svegliano di colpo con tachicardia e terrore <strong>senza un incubo</strong> che li scateni: così si distinguono da incubi e pavor nocturnus;</li>
+<li>anche <strong>tra un attacco e l&#39;altro</strong> il disturbo resta attivo: iper-reattività emotiva, <strong>ipervigilanza sui segnali corporei</strong>, rigidità di comportamento; i tratti premorbosi sono <strong>egosintonici</strong>, vissuti come &quot;parte del carattere&quot;;</li>
+<li>la sequenza attacchi → <strong>ansia anticipatoria</strong> (&quot;paura della paura&quot;) → preoccupazioni ipocondriache → <strong>evitamento e agorafobia</strong> è frequente ma <strong>non obbligatoria</strong>; l&#39;agorafobia oggi è una diagnosi separata, spesso in comorbidità;</li>
+<li>la depressione in comorbidità riguarda nel corso della vita da circa <strong>un terzo a oltre la metà</strong> dei pazienti;</li>
+<li>le benzodiazepine <strong>non</strong> sono la prima scelta: prima scelta <strong><a class="qref" id="qr18" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q944" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q944" title="Chiesto allo scritto: 1 quesito">SSRI/SNRI</a></strong> e <strong>terapia cognitivo-comportamentale</strong>;</li>
+<li>sul piano somatico sono più solidi l&#39;aumento del <strong>rischio cardiovascolare</strong> e l&#39;associazione con i disturbi <strong>gastrointestinali funzionali</strong> (colon irritabile).</li>
+</ul>
+</li>
+</ul>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Panico e ulcera peptica</p><p><strong>Nel sito</strong>: tra le complicanze c&#39;è l&#39;associazione con l&#39;<strong>ulcera peptica</strong>.</p>
+<p><strong>Alle E.O.</strong>: il legame con l&#39;ulcera peptica è <strong>debolmente documentato</strong>; sono più solidi il rischio cardiovascolare e i disturbi gastrointestinali funzionali (colon irritabile).</p>
+<p><strong>Cosa fare</strong>: cita prima rischio cardiovascolare e colon irritabile, e presenta l&#39;ulcera come un&#39;associazione riportata ma poco solida.</p>
+</aside>
+<h3 id="diagnosi-differenziale">Diagnosi differenziale</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Gruppo</th>
+<th>Condizioni</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Cardiovascolari</strong></td>
+<td><strong>angina</strong> e <strong>infarto</strong>, <strong>aritmie</strong> (tachicardie parossistiche sopraventricolari), scompenso, ipertensione, <strong>prolasso mitralico</strong></td>
+</tr>
+<tr>
+<td><strong>Respiratorie</strong></td>
+<td><strong>asma</strong>, <strong>BPCO</strong>, <strong>embolia polmonare</strong>, sindrome da <strong>iperventilazione</strong></td>
+</tr>
+<tr>
+<td><strong>Endocrine e metaboliche</strong></td>
+<td><strong>ipertiroidismo</strong>, <strong>feocromocitoma</strong>, <strong>ipoglicemia</strong>, Cushing, Addison, <strong>sindrome da carcinoide</strong>, <strong>ipocalcemia</strong> (ipoparatiroidismo), menopausa</td>
+</tr>
+<tr>
+<td><strong>Neurologiche</strong></td>
+<td><strong>epilessia</strong> (soprattutto <strong>temporale</strong>: aura con paura, déjà vu, sintomi epigastrici), <strong>vertigine</strong> vestibolare, TIA, tumori, SM, corea di Huntington</td>
+</tr>
+<tr>
+<td><strong>Sostanze</strong></td>
+<td><strong>intossicazione</strong>: <strong>caffeina</strong>, <strong>cocaina</strong>, <strong>amfetamine</strong>, cannabis, alcol, simpaticomimetici (decongestionanti), teofillina, levotiroxina, steroidi<br><strong>astinenza</strong>: <strong>alcol</strong>, <strong>benzodiazepine</strong>, oppioidi</td>
+</tr>
+<tr>
+<td><strong>Psichiatriche</strong></td>
+<td><strong><a class="qref" id="qr19" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q944" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q944" title="Chiesto allo scritto: 1 quesito">disturbo d&#39;ansia generalizzato</a></strong> (sintomi più <strong>diffusi</strong> e <strong>continui</strong>, senza picchi di questa intensità), <strong><a class="qref" id="qr20" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q964" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q964" title="Chiesto allo scritto: 1 quesito">fobia sociale</a></strong> e <strong><a class="qref" id="qr21" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q937" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q937 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q956" title="Chiesto allo scritto: 2 quesiti">specifica</a></strong>, <strong>DOC</strong>, <strong>PTSD</strong>, <strong>ipocondria</strong> (disturbo da ansia di malattia), disturbo da sintomi somatici, <strong>depressione maggiore</strong> (possono anche coesistere)</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-clinica"><p class="callout-title">Perla clinica: Prova &quot;ex adiuvantibus&quot;</p><p>Gli appunti citano anche la diagnosi &quot;<strong>ex adiuvantibus</strong>&quot; con le benzodiazepine nel dubbio di infarto. È una pratica <strong>sconsigliata</strong>: anche il dolore di origine cardiaca può <strong>attenuarsi</strong> con l&#39;ansiolisi. La diagnosi di panico è sempre una diagnosi <strong>di esclusione</strong> della patologia organica rilevante.</p>
+</aside>
+<h3 id="terapia">Terapia</h3><p class="qref-h"><a class="qref" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q966" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q966" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<h4 id="farmaci">Farmaci</h4>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Farmaco</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>SSRI</strong> (paroxetina, sertralina, escitalopram, citalopram, fluoxetina)</td>
+<td><strong>prima scelta</strong> (efficacia e tollerabilità). Si comincia con <strong>dosi molto basse</strong> (per esempio metà della dose antidepressiva) e si aumenta <strong>gradualmente</strong>: nelle prime 1-2 settimane possono dare una <strong>sindrome da iperstimolazione</strong> (<em>jitteriness</em>: insonnia, tensione, agitazione, <strong>aumento dell&#39;ansia</strong>, tremori), che i pazienti con panico tollerano male. Le dosi efficaci sono spesso <strong>piene</strong></td>
+</tr>
+<tr>
+<td><strong>SNRI</strong> (<strong>venlafaxina</strong>, duloxetina)</td>
+<td>prima scelta alternativa</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr22" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q944" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q944" title="Chiesto allo scritto: 1 quesito">Benzodiazepine</a></strong> (alprazolam, clonazepam, lorazepam, diazepam)</td>
+<td><strong>associate</strong> all&#39;SSRI nelle <strong>prime 2-6 settimane</strong>, per ridurre rapidamente l&#39;ansia e coprire l&#39;iperstimolazione iniziale. Poi si <strong>riducono molto gradualmente</strong> fino alla sospensione, mentre si continua l&#39;SSRI, per limitare <strong>sedazione</strong>, <strong>tolleranza</strong> e <strong>dipendenza</strong>. <strong>Evitarle</strong> nei pazienti con storia di <strong><a class="qref" id="qr23" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q936" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q936" title="Chiesto allo scritto: 1 quesito">abuso</a></strong></td>
+</tr>
+<tr>
+<td><strong>TCA</strong> (<strong>clomipramina</strong>, <strong>imipramina</strong>)</td>
+<td>efficaci; si usano nelle forme <strong>resistenti</strong></td>
+</tr>
+<tr>
+<td><strong>IMAO</strong></td>
+<td>in caso di resistenza (raramente oggi)</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: La riduzione delle benzodiazepine non si fa in 2 settimane</p><p>Gli appunti indicano di ridurre le benzodiazepine &quot;<strong>in 2 settimane</strong> fino alla sospensione&quot;. Dopo settimane di uso la riduzione deve essere <strong>più lenta</strong>, in genere del <strong>10-25% della dose ogni 1-2 settimane</strong> (quindi in <strong>settimane o mesi</strong>), per evitare <strong>ansia di rimbalzo</strong>, <strong>sindrome da astinenza</strong> e, con dosi alte, <strong>crisi epilettiche</strong>.</p>
+<p>Con l&#39;<strong>alprazolam</strong>, che ha un&#39;emivita <strong><a class="qref" id="qr24" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q944" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q944" title="Chiesto allo scritto: 1 quesito">breve</a></strong>, il rimbalzo fra una dose e l&#39;altra è frequente: per questo si preferiscono molecole a emivita <strong>più lunga</strong> (clonazepam) o il passaggio a una di queste prima di scalare.</p>
+</aside>
+<p><strong>Durata</strong>: dopo la risposta si continua per <strong>almeno 12 mesi</strong>, poi si riduce gradualmente.</p>
+<p><strong>Aderenza</strong>: molti pazienti <strong>interrompono</strong> la terapia per <strong>farmacofobia</strong> e per gli aspetti fobici tipici del disturbo (paura degli effetti collaterali, di &quot;drogarsi&quot;, di non riuscire più a smettere, di cambiare personalità). Serve una buona <strong>psicoeducazione</strong>.</p>
+<h4 id="psicoterapia">Psicoterapia</h4>
+<ul>
+<li><strong>CBT</strong>: è la prima scelta psicoterapica, con efficacia <strong>pari ai farmaci</strong> e meno ricadute dopo la fine del trattamento. Comprende <strong>psicoeducazione</strong> sul circolo vizioso del panico, <strong>ristrutturazione cognitiva</strong> delle interpretazioni catastrofiche, <strong>esposizione enterocettiva</strong> (riprodurre volutamente le sensazioni temute: correre, iperventilare, girare su se stessi) ed <strong>esposizione in vivo</strong> alle situazioni evitate, e la <strong>riduzione dei comportamenti protettivi</strong>.</li>
+<li><strong>Psicodinamica</strong>: per Alinovi è la principale nei disturbi d&#39;ansia (vedi sopra).</li>
+</ul>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Panico</p><p><strong>Frequenza all&#39;orale</strong>: <strong>frequente</strong> (6 racconti). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li><strong>Fornaro</strong>: prima la <strong>paura intensa</strong>; &quot;corte di sintomi&quot;, non &quot;corteo&quot;; sintomi <strong>neurovegetativi</strong>. <strong>De Bartolomeis</strong>: panico contro ansia acuta (DAG); in pronto soccorso benzodiazepine. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<h2 id="agorafobia">Agorafobia</h2>
+<p><strong>Paura o ansia marcate</strong> in situazioni o luoghi da cui <strong>non è facile fuggire</strong> o in cui <strong>non si potrebbe ricevere aiuto</strong> se comparissero sintomi di panico o comunque <strong>imbarazzanti o invalidanti</strong> (perdere il controllo degli sfinteri, cadere).</p>
+<p><strong>Come si struttura</strong> (modello del <strong>condizionamento</strong>, l&#39;ipotesi più accreditata): un attacco in un luogo rende quel luogo un segnale di pericolo (<strong>condizionamento esterno</strong>) e rende tali anche le sensazioni corporee che lo accompagnavano (<strong>condizionamento interocettivo</strong>: basta il cuore che accelera per le scale) → il paziente <strong>evita</strong> o <strong>fugge</strong> → l&#39;ansia cala subito e l&#39;evitamento viene <strong>rinforzato</strong> (rinforzo negativo), quindi si ripete e si <strong>allarga</strong> a nuove situazioni → non arriva mai la prova che non succede nulla, cioè l&#39;<strong>estinzione</strong> non avviene e la paura si <strong>mantiene</strong>. Lo stesso vale per le <strong>misure controfobiche</strong> (l&#39;accompagnatore, l&#39;ansiolitico in tasca): il paziente attribuisce a loro il fatto di essere salvo. Di qui il razionale dell&#39;<strong>esposizione graduale</strong>, da fare <strong>senza</strong> fuga e <strong>senza</strong> comportamenti protettivi.</p>
+<p><strong>Criteri DSM-5</strong>:</p>
+<ul>
+<li><strong>A.</strong> Paura o ansia marcate in <strong>almeno 2 di 5</strong> situazioni:<ol>
+<li><strong>mezzi di trasporto pubblico</strong> (auto, bus, treni, navi, aerei);</li>
+<li><strong>spazi aperti</strong> (parcheggi, mercati, ponti);</li>
+<li><strong>spazi chiusi</strong> (negozi, teatri, cinema);</li>
+<li><strong>stare in fila</strong> o <strong>in mezzo alla folla</strong>;</li>
+<li><strong>essere fuori casa da soli</strong>.</li>
+</ol>
+</li>
+<li><strong>B.</strong> Il paziente <strong>teme</strong> o <strong>evita</strong> queste situazioni perché potrebbe essere <strong>difficile fuggire</strong> o <strong>ricevere aiuto</strong>.</li>
+<li><strong>C.</strong> Le situazioni provocano <strong>quasi sempre</strong> paura o ansia.</li>
+<li><strong>D.</strong> Sono <strong>evitate</strong>, affrontate solo <strong>con un accompagnatore</strong>, oppure <strong>sopportate</strong> con intensa paura.</li>
+<li><strong>E.</strong> La paura è <strong>sproporzionata</strong> al pericolo reale e al contesto socioculturale.</li>
+<li><strong>F.</strong> Dura da <strong>almeno 6 mesi</strong>.</li>
+<li><strong>G.</strong> Causa <strong><a class="qref" id="qr25" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q928" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q928" title="Chiesto allo scritto: 1 quesito">disagio</a></strong> o <strong><a class="qref" id="qr26" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q928" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q928" title="Chiesto allo scritto: 1 quesito">compromissione</a></strong> significativi.</li>
+<li><strong>H-I.</strong> Se c&#39;è una malattia medica, la paura è chiaramente eccessiva; non è meglio spiegata da altri disturbi mentali.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Le 5 situazioni dell&#39;agorafobia: &quot;<strong>T-A-C-F-S</strong>&quot; (&quot;<strong>T</strong>reni, <strong>A</strong>perti, <strong>C</strong>hiusi, <strong>F</strong>olla, <strong>S</strong>olo&quot;)</p><p><strong>T</strong>rasporti, spazi <strong>A</strong>perti, spazi <strong>C</strong>hiusi, <strong>F</strong>ile e folla, <strong>S</strong>olo fuori casa. Ne servono <strong>almeno 2</strong>.</p>
+</aside>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: L&#39;agorafobia è una diagnosi autonoma</p><p>Nel DSM-IV l&#39;agorafobia era legata al panico (disturbo di panico &quot;con&quot; o &quot;senza&quot; agorafobia). Nel <strong>DSM-5</strong> è una <strong>diagnosi indipendente</strong>: si può avere agorafobia <strong>senza</strong> disturbo di panico, ed entrambi si diagnosticano se sono presenti.</p>
+</aside>
+<p><strong>Terapia</strong>: <strong>CBT con esposizione graduale</strong> in vivo; <strong>SSRI</strong> come nel panico.</p>
+<h2 id="fobia-specifica">Fobia specifica</h2>
+<p><strong>Paura o ansia marcate</strong> e <strong>persistenti</strong> per un <strong><a class="qref" id="qr27" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q937" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q937 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q956" title="Chiesto allo scritto: 2 quesiti">oggetto</a></strong> o una <strong><a class="qref" id="qr28" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q956" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q956" title="Chiesto allo scritto: 1 quesito">situazione</a></strong> specifici (lo <strong>stimolo fobico</strong>), che provocano <strong>quasi sempre</strong> una reazione immediata e vengono <strong>evitati</strong> o <strong>sopportati</strong> con intenso disagio.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Dato</th>
+<th>Valore</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Prevalenza</td>
+<td>il <strong>disturbo d&#39;ansia più comune</strong>, circa <strong>7-12%</strong></td>
+</tr>
+<tr>
+<td>Età</td>
+<td>molto frequente nei <strong>bambini</strong>, dove spesso è un <strong>fenomeno evolutivo</strong> più che un disturbo</td>
+</tr>
+<tr>
+<td>Sesso</td>
+<td>negli adulti è più frequente nelle <strong>donne</strong></td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Criteri DSM-5</strong>:</p>
+<ul>
+<li>paura <strong>sproporzionata</strong> al pericolo reale;</li>
+<li>durata di <strong>almeno 6 mesi</strong>;</li>
+<li>disagio o compromissione significativi;</li>
+<li>non meglio spiegata da altri disturbi.</li>
+</ul>
+<p><strong>Sottotipi</strong>:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Sottotipo</th>
+<th>Esempi</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Animali</strong></td>
+<td>ragni, serpenti, cani, insetti</td>
+</tr>
+<tr>
+<td><strong>Ambiente naturale</strong></td>
+<td>altezze, temporali, acqua, buio</td>
+</tr>
+<tr>
+<td><strong>Sangue, iniezioni, ferite</strong></td>
+<td>aghi, prelievi, procedure mediche e dentistiche</td>
+</tr>
+<tr>
+<td><strong>Situazionale</strong></td>
+<td>aerei, ascensori, <strong>spazi chiusi</strong> (claustrofobia), gallerie, guidare</td>
+</tr>
+<tr>
+<td><strong>Altro</strong></td>
+<td>soffocamento, vomito, rumori forti, personaggi in costume</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Clinica</strong>: come una crisi d&#39;ansia o un attacco di panico, ma scatenata da <strong>stimoli ben definiti e circoscritti</strong>, di cui il paziente è pienamente consapevole: paura intensa fino al panico, tensione, tachicardia, dispnea, nausea, mani fredde e sudate, confusione, alterazioni della voce, tensione muscolare.</p>
+<aside class="callout c-clinica"><p class="callout-title">Perla clinica: Fobia del sangue e delle iniezioni: la risposta bifasica</p><p>È l&#39;<strong>unica</strong> fobia con una risposta <strong>vasovagale</strong>:</p>
+<ol>
+<li>una <strong>breve attivazione</strong> simpatica iniziale (tachicardia, aumento della pressione);</li>
+<li>poi un <strong>crollo vagale</strong> con <strong>bradicardia</strong>, <strong>ipotensione</strong>, nausea e <strong>svenimento</strong>.</li>
+</ol>
+<p>Il trattamento comportamentale specifico è la <strong>tensione applicata</strong> (<em>applied tension</em>: contrarre i muscoli di braccia, gambe e tronco per alzare la pressione), invece del rilassamento.</p>
+</aside>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Consapevolezza dell&#39;eccesso</p><p>Gli appunti indicano fra le caratteristiche il fatto che il paziente <strong>riconosca</strong> la paura come eccessiva e ingiustificata. Nel <strong>DSM-5</strong> questo <strong>non è più richiesto</strong>: è il <strong>clinico</strong> a giudicare la paura <strong>sproporzionata</strong> al pericolo reale e al contesto (molti pazienti, soprattutto bambini e anziani, non la riconoscono come eccessiva). Vale anche per l&#39;ansia sociale e l&#39;agorafobia.</p>
+</aside>
+<p><strong>Terapia</strong>:</p>
+<ul>
+<li>se lo stimolo è <strong>raro</strong> ed evitabile, <strong>evitarlo</strong> può bastare;</li>
+<li>se lo stimolo è frequente e <strong>non eliminabile</strong>: <strong>CBT</strong> con <strong>esposizione graduale</strong> (desensibilizzazione sistematica, esposizione in vivo o in realtà virtuale; spesso basta anche una <strong>singola seduta</strong> prolungata);</li>
+<li>i <strong>farmaci non</strong> sono indicati come terapia a lungo termine. Negli adulti si può usare una <strong>benzodiazepina al bisogno</strong>, su prescrizione, per eventi <strong>circoscritti e occasionali</strong> (un volo aereo, una seduta dal dentista).</li>
+</ul>
+<h2 id="disturbo-d-ansia-sociale-fobia-sociale">Disturbo d&#39;ansia sociale (fobia sociale)</h2><p class="qref-h"><a class="qref" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q947" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q947" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<p><strong>Paura o ansia marcate</strong> in una o più <strong><a class="qref" id="qr29" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q964" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q964" title="Chiesto allo scritto: 1 quesito">situazioni sociali</a></strong> in cui il soggetto è esposto al <strong>possibile giudizio</strong> degli altri:</p>
+<ul>
+<li><strong>interazioni</strong> (conversare, incontrare sconosciuti);</li>
+<li>essere <strong>osservati</strong> (mangiare o bere in pubblico, usare un bagno pubblico);</li>
+<li><strong>prestazioni</strong> (parlare in pubblico, esami).</li>
+</ul>
+<p>Il paziente teme di comportarsi in modo <strong>umiliante o imbarazzante</strong> e di mostrare <strong>sintomi d&#39;ansia</strong> (rossore, sudore, tremore) che verranno <strong><a class="qref" id="qr30" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q964" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q964" title="Chiesto allo scritto: 1 quesito">valutati negativamente</a></strong>.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Dato</th>
+<th>Valore</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Esordio</td>
+<td><strong>11-25 anni</strong> (spesso in <strong>adolescenza</strong>, mediana circa 13)</td>
+</tr>
+<tr>
+<td>Sesso</td>
+<td><strong>F &gt; M</strong> nella popolazione generale (nei servizi clinici i numeri sono simili)</td>
+</tr>
+<tr>
+<td>Decorso</td>
+<td><strong>cronico</strong>; la remissione spontanea è <strong>rara</strong> senza trattamento</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Clinica</strong>:</p>
+<ul>
+<li>l&#39;esposizione può scatenare un <strong><a class="qref" id="qr31" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q929" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q929 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q955 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q957 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q959" title="Chiesto allo scritto: 4 quesiti">attacco di panico</a></strong> (completo o parziale);</li>
+<li>c&#39;è una rapida <strong>attivazione neurovegetativa</strong>: <strong>rossore</strong> (eritrofobia), <strong>sudorazione</strong>, <strong>tremore</strong>, voce che trema, &quot;vuoto mentale&quot;, che <strong>accentuano</strong> la percezione di essere giudicati: è un <strong>circolo vizioso</strong>;</li>
+<li>le situazioni vengono <strong>evitate</strong> e il funzionamento sociale, scolastico e lavorativo si <strong>deteriora</strong>.</li>
+</ul>
+<p><strong>Criteri DSM-5</strong>:</p>
+<ul>
+<li>paura <strong>sproporzionata</strong>;</li>
+<li><strong>almeno 6 mesi</strong>;</li>
+<li>le situazioni sono <strong>evitate</strong> o <strong>sopportate</strong> con intensa paura;</li>
+<li>disagio o compromissione significativi;</li>
+<li>non dovuta a sostanze o condizioni mediche. Se c&#39;è una condizione medica (per esempio Parkinson, obesità, sfiguramento), la paura è chiaramente <strong>non correlata</strong> o <strong>eccessiva</strong>.</li>
+</ul>
+<p><strong>Specificatore</strong>: &quot;<strong>solo prestazione</strong>&quot; se la paura riguarda solo il <strong>parlare</strong> o l&#39;<strong>esibirsi</strong> in pubblico.</p>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Forma generalizzata e circoscritta</p><p>Gli appunti distinguono una forma &quot;<strong>generalizzata</strong>&quot; (la maggior parte delle situazioni sociali) e una forma &quot;<strong>circoscritta</strong>&quot; (una o due situazioni): è la classificazione del <strong>DSM-IV</strong>. Il <strong>DSM-5</strong> ha eliminato lo specificatore &quot;generalizzato&quot; e prevede soltanto lo specificatore &quot;<strong>solo prestazione</strong>&quot;.</p>
+</aside>
+<p><strong>Comorbidità</strong>:</p>
+<ul>
+<li><strong>disturbo evitante di personalità</strong> (spesso considerato una forma grave dello stesso spettro);</li>
+<li>storia di <strong><a class="qref" id="qr32" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q951" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q951" title="Chiesto allo scritto: 1 quesito">ansia da separazione</a></strong> o <strong>mutismo selettivo</strong> nell&#39;infanzia;</li>
+<li><strong>depressione</strong>;</li>
+<li><strong>abuso di alcol</strong> (il paziente beve per &quot;<strong>farsi coraggio</strong>&quot;): è una complicanza <strong>grave e frequente</strong>.</li>
+</ul>
+<p><strong>Diagnosi differenziale</strong>:</p>
+<ul>
+<li><strong>panico</strong> (qui la paura è il <strong><a class="qref" id="qr33" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q964" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q964" title="Chiesto allo scritto: 1 quesito">giudizio</a></strong>, non l&#39;attacco in sé);</li>
+<li><strong>agorafobia</strong>;</li>
+<li><strong>DOC</strong>;</li>
+<li><strong><a class="qref" id="qr34" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q936" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q936" title="Chiesto allo scritto: 1 quesito">depressione maggiore</a></strong> (il ritiro nasce dall&#39;anedonia e non dalla paura del giudizio);</li>
+<li><strong>disturbo da dismorfismo corporeo</strong>;</li>
+<li><strong>disturbi alimentari</strong> (paura di mangiare in pubblico legata al peso);</li>
+<li><strong>disturbo evitante di personalità</strong>;</li>
+<li><strong>spettro autistico</strong> (deficit della comunicazione sociale, non paura del giudizio);</li>
+<li>timidezza <strong>normale</strong>.</li>
+</ul>
+<p><strong>Terapia</strong>:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Intervento</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>SSRI</strong> (paroxetina, sertralina, escitalopram) e <strong>SNRI</strong> (venlafaxina)</td>
+<td><strong>prima scelta</strong> farmacologica; miglioramento dopo <strong>2-4 settimane</strong> (risposta piena in 8-12 settimane)</td>
+</tr>
+<tr>
+<td><strong>β-bloccanti</strong> (<strong>propranololo</strong>) al bisogno, 30-60 minuti prima</td>
+<td><strong>solo</strong> per l&#39;ansia <strong>da prestazione</strong> (tremore, tachicardia): un concerto, una relazione in pubblico. <strong>Non</strong> funzionano nella forma generalizzata</td>
+</tr>
+<tr>
+<td><strong>Benzodiazepine</strong></td>
+<td>uso occasionale e prudente (rischio di dipendenza, soprattutto con la comorbidità alcolica)</td>
+</tr>
+<tr>
+<td><strong>CBT</strong></td>
+<td><strong>prima scelta</strong>: ristrutturazione cognitiva, <strong>esposizione graduale</strong> alle situazioni temute, riduzione dei comportamenti protettivi, anche in <strong>gruppo</strong>. Nelle forme lievi può bastare da sola; in quelle moderate-gravi consolida l&#39;effetto dei farmaci</td>
+</tr>
+<tr>
+<td><strong>Social skills training</strong></td>
+<td>migliora le <strong>competenze sociali</strong></td>
+</tr>
+</tbody></table>
+</div>
+<h2 id="disturbo-d-ansia-generalizzato-dag">Disturbo d&#39;ansia generalizzato (DAG)</h2>
+<p>Sindrome ansiosa <strong>cronica</strong> con <strong>ansia e preoccupazione eccessive</strong> e <strong>pervasive</strong> che riguardano <strong>numerosi</strong> eventi o attività (lavoro, salute, famiglia, soldi), con <strong><a class="qref" id="qr35" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q930" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q930" title="Chiesto allo scritto: 1 quesito">sintomi somatici</a></strong>, per <strong>almeno 6 mesi</strong>.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Dato</th>
+<th>Valore</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Prevalenza</td>
+<td>circa <strong>3-6%</strong> nel corso della vita; fino al <strong>20%</strong> fra i pazienti psichiatrici e molto frequente in medicina generale</td>
+</tr>
+<tr>
+<td>Sesso</td>
+<td><strong>F:M circa 2:1</strong></td>
+</tr>
+<tr>
+<td>Esordio</td>
+<td><strong>subdolo e graduale</strong>, spesso intorno ai <strong>20-30 anni</strong>; frequente anche nell&#39;<strong>anziano</strong></td>
+</tr>
+</tbody></table>
+</div>
+<p>Il disturbo può restare <strong>ben mascherato</strong>: si manifesta solo allo specialista o ai familiari stretti. Per riconoscerlo bisogna valutare il <strong>contenuto del pensiero</strong>, l&#39;<strong>esame di realtà</strong>, la <strong>storia</strong> passata, le <strong>relazioni</strong> e l&#39;<strong>umore</strong>.</p>
+<p><strong>Eziopatogenesi</strong>:</p>
+<ul>
+<li><strong>tratti di personalità</strong> (il modo abituale di pensare, reagire e relazionarsi), su base sia genetica sia educativa;</li>
+<li><strong>stile di pensiero catastrofico</strong> (il telefono squilla, quindi sono &quot;cattive notizie&quot;);</li>
+<li><strong>intolleranza all&#39;incertezza</strong>;</li>
+<li><strong>eventi stressanti</strong> con cambiamenti di vita importanti (lutti, cambi di lavoro, di casa, di partner);</li>
+<li><strong>serotonina</strong> e deficit <strong>GABAergico</strong>; coinvolgimento di corteccia frontale e occipitale, gangli della base e sistema limbico.</li>
+</ul>
+<p><strong>Clinica</strong>:</p>
+<ul>
+<li>il paziente si descrive come <strong>sensibile</strong>, <strong>nervoso</strong>, <strong>&quot;preoccupato da sempre&quot;</strong>;</li>
+<li>il sintomo cognitivo centrale è il <strong>rimuginio</strong> (<em>worry</em>): una catena di <strong>pensieri negativi</strong>, prevalentemente <strong>verbali</strong>, rivolti al futuro, che il paziente crede (in parte) utile a <strong><a class="qref" id="qr36" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q952" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q952" title="Chiesto allo scritto: 1 quesito">prevenire</a></strong> esiti negativi;</li>
+<li>a rendere patologica la preoccupazione <strong>non</strong> sono né il contenuto né l&#39;intensità, ma il fatto che sia <strong>eccessiva</strong> e <strong>incontrollabile</strong>. Spesso riguarda cose <strong>di secondaria importanza</strong> e non è causata da eventi esterni;</li>
+<li>i temi riflettono la percezione di <strong>minaccia</strong> (&quot;qualcosa andrà storto&quot;) e di <strong>scarse risorse</strong> (&quot;non sono in grado di farcela&quot;);</li>
+<li>i sintomi sono <strong>costanti</strong>, senza <strong>periodi intercritici</strong> (a differenza del panico, che ha picchi).</li>
+</ul>
+<p><strong>Criteri DSM-5</strong>:</p>
+<ul>
+<li><strong>A.</strong> <strong>Ansia e preoccupazione eccessive</strong> (attesa apprensiva), presenti <strong>più giorni sì che no</strong> per <strong>almeno 6 mesi</strong>, riguardo a <strong>numerosi eventi o attività</strong>.</li>
+<li><strong>B.</strong> Il soggetto ha <strong>difficoltà a controllare</strong> la preoccupazione.</li>
+<li><strong>C.</strong> L&#39;ansia si associa ad <strong>almeno 3 dei 6</strong> sintomi seguenti (<strong>1</strong> nei bambini):<ol>
+<li><strong><a class="qref" id="qr37" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q950" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q950" title="Chiesto allo scritto: 1 quesito">irrequietezza</a></strong>, sentirsi &quot;con i nervi a fior di pelle&quot;;</li>
+<li><strong><a class="qref" id="qr38" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q950" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q950" title="Chiesto allo scritto: 1 quesito">facile affaticabilità</a></strong>;</li>
+<li><strong><a class="qref" id="qr39" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q950" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q950" title="Chiesto allo scritto: 1 quesito">difficoltà di concentrazione</a></strong> o vuoti di memoria;</li>
+<li><strong><a class="qref" id="qr40" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q932" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q932 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q950" title="Chiesto allo scritto: 2 quesiti">irritabilità</a></strong>;</li>
+<li><strong><a class="qref" id="qr41" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q950" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q950" title="Chiesto allo scritto: 1 quesito">tensione muscolare</a></strong>;</li>
+<li><strong>alterazioni del sonno</strong> (difficoltà ad addormentarsi o a mantenere il sonno, sonno agitato e non riposante).</li>
+</ol>
+</li>
+<li><strong>D.</strong> Disagio o compromissione significativi.</li>
+<li><strong>E-F.</strong> Non dovuto a sostanze o condizioni mediche, né meglio spiegato da altri disturbi.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: I 6 sintomi del DAG: &quot;<strong>F-I-T-I-C-S</strong>&quot; (&quot;<strong>FIT ICS</strong>&quot;, in forma per l&#39;ansia)</p><p><strong>F</strong>aticabilità, <strong>I</strong>rrequietezza, <strong>T</strong>ensione muscolare, <strong>I</strong>rritabilità, <strong>C</strong>oncentrazione scarsa, <strong>S</strong>onno disturbato. Ne servono <strong>3</strong> (1 nei bambini), per <strong><a class="qref" id="qr42" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q954" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q954" title="Chiesto allo scritto: 1 quesito">6 mesi</a></strong>.</p>
+</aside>
+<p><strong>Comorbidità</strong> (è uno dei disturbi con <strong>più comorbidità</strong>):</p>
+<ul>
+<li><strong>depressione maggiore</strong> e <strong>distimia</strong>;</li>
+<li><strong>disturbo bipolare</strong>;</li>
+<li><strong>abuso di alcol</strong> e di altre sostanze;</li>
+<li>altri disturbi d&#39;ansia (fobia sociale, agorafobia, panico);</li>
+<li><strong>disturbi di personalità</strong>;</li>
+<li>condizioni <strong>mediche</strong> (dermatologiche, gastroenterologiche come il colon irritabile, cardiologiche, <strong>fibromialgia</strong>, cefalea tensiva).</li>
+</ul>
+<p><strong>Diagnosi differenziale</strong>:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Disturbo</th>
+<th>Distinzione</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Condizioni mediche</strong> (cardiovascolari, neurologiche, metaboliche, <strong>endocrine</strong>: ipertiroidismo) e <strong>sostanze</strong> (caffeina, stimolanti, astinenza da sedativi e ipnotici)</td>
+<td>anamnesi, esame obiettivo, esami</td>
+</tr>
+<tr>
+<td><strong>Panico</strong>, <strong>fobia sociale</strong>, <strong>disturbi somatici</strong></td>
+<td>le preoccupazioni sono <strong>limitate</strong> a situazioni <strong>concrete</strong> e non si estendono a <strong>tutte</strong> le attività</td>
+</tr>
+<tr>
+<td><strong>Disturbo di panico</strong></td>
+<td>il DAG ha un esordio <strong>più lento</strong> e graduale, <strong>nessun attacco</strong> acuto, <strong>nessun evitamento</strong> strutturato</td>
+</tr>
+<tr>
+<td><strong>Disturbi depressivi</strong></td>
+<td>nel DAG <strong>mancano anedonia</strong>, <strong>disperazione</strong>, la <strong>variazione diurna</strong> dei sintomi e l&#39;<strong>ideazione suicidaria</strong> (anche se spesso coesistono)</td>
+</tr>
+<tr>
+<td><strong>DOC</strong></td>
+<td>le ossessioni sono <strong><a class="qref" id="qr43" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q933" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q933" title="Chiesto allo scritto: 1 quesito">intrusive</a></strong>, <strong>egodistoniche</strong>, spesso <strong>bizzarre</strong>, e si associano a compulsioni; il rimuginio è <strong>egosintonico</strong> e riguarda <strong>problemi reali</strong> quotidiani</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr44" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q935" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q935" title="Chiesto allo scritto: 1 quesito">Disturbo da ansia di malattia</a></strong></td>
+<td>la preoccupazione riguarda <strong>solo</strong> la salute</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Terapia</strong>:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Farmaco</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>SSRI</strong> (escitalopram, paroxetina, sertralina) e <strong>SNRI</strong> (<strong>venlafaxina</strong>, <strong>duloxetina</strong>)</td>
+<td><strong>prima scelta</strong>; iniziare con dosi basse e aumentare gradualmente</td>
+</tr>
+<tr>
+<td><strong>Pregabalin</strong> (ligando α2δ dei canali del Ca²⁺)</td>
+<td>approvato in Europa per il DAG; effetto <strong>rapido</strong>; attenzione al potenziale di <strong>abuso</strong></td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr45" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q944" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q944" title="Chiesto allo scritto: 1 quesito">Buspirone</a></strong> (agonista parziale 5-HT1A)</td>
+<td>effetto dopo 2-4 settimane, non sedativo, senza dipendenza; <strong>inefficace al bisogno</strong> e nel panico</td>
+</tr>
+<tr>
+<td><strong>Benzodiazepine</strong></td>
+<td>associate nelle <strong>prime 2-6 settimane</strong>, poi <strong>riduzione graduale</strong> (vedi sopra); evitare l&#39;uso cronico</td>
+</tr>
+<tr>
+<td><strong>Idrossizina</strong> (antistaminico)</td>
+<td>alternativa sedativa</td>
+</tr>
+<tr>
+<td>Durata</td>
+<td><strong>almeno 12 mesi</strong> dopo la risposta</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Psicoterapia</strong>: <strong>CBT</strong>, che è la prima scelta insieme ai farmaci. Comprende psicoeducazione, ristrutturazione delle convinzioni sul rimuginio, <strong>tolleranza dell&#39;incertezza</strong>, <strong>esposizione</strong> ai timori, problem solving e <strong>rilassamento</strong> (rilassamento muscolare progressivo, applied relaxation, mindfulness). Lo scopo è <strong>sciogliere il legame</strong> fra le situazioni critiche e la risposta ansiosa.</p>
+<h2 id="disturbi-d-ansia-dell-infanzia">Disturbi d&#39;ansia dell&#39;infanzia</h2>
+<h3 id="disturbo-d-ansia-da-separazione">Disturbo d&#39;ansia da separazione</h3>
+<ul>
+<li>L&#39;<strong>ansia di separazione</strong> è <strong>fisiologica</strong> nello sviluppo (compare verso gli <strong>8-10 mesi</strong>, cala dopo i <strong>2 anni</strong> e scompare quasi del tutto prima della pubertà, con tempi variabili). Diventa preoccupante se persiste in modo significativo <strong>dopo i 5-6 anni</strong>.</li>
+<li><strong>Criteri DSM-5</strong>: paura o ansia <strong>eccessive</strong> per la <strong><a class="qref" id="qr46" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q951" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q951" title="Chiesto allo scritto: 1 quesito">separazione</a></strong> dalle figure di attaccamento, con <strong>almeno 3</strong> fra:<ul>
+<li>disagio eccessivo quando si separa o se lo aspetta;</li>
+<li>preoccupazione di <strong>perdere</strong> le figure di attaccamento o che <strong>accada loro qualcosa</strong>;</li>
+<li>paura di un evento (perdersi, essere rapito) che lo separi da loro;</li>
+<li><strong>rifiuto di andare a scuola</strong> o di uscire;</li>
+<li>paura di restare solo;</li>
+<li><strong>rifiuto di dormire</strong> lontano da loro;</li>
+<li><strong>incubi</strong> sulla separazione;</li>
+<li><strong>sintomi fisici</strong> (mal di pancia, cefalea, vomito) quando la separazione si avvicina.</li>
+</ul>
+</li>
+<li><strong>Durata</strong>: almeno <strong>4 settimane</strong> nei bambini e negli adolescenti, <strong>6 mesi</strong> negli <strong>adulti</strong> (il DSM-5 ammette la diagnosi anche nell&#39;adulto).</li>
+<li><strong>Eziopatogenesi</strong>: ipotesi di un <strong>evento di pericolo</strong> vissuto precocemente in una fase in cui la figura materna (o chi la sostituisce) è stata in qualche modo <strong>carente</strong>. Ha un ruolo l&#39;<strong>oggetto transizionale</strong> di Winnicott (la &quot;coperta di Linus&quot;).</li>
+<li><strong>Terapia</strong>: <strong>CBT</strong>, anche <strong>breve</strong>, con il coinvolgimento dei genitori.</li>
+</ul>
+<h3 id="mutismo-selettivo">Mutismo selettivo</h3>
+<ul>
+<li><strong>Incapacità costante di parlare</strong> in situazioni sociali specifiche (di solito a <strong>scuola</strong>), mentre in altre (a casa, con i familiari o con pochi conoscenti) il bambino <strong>parla normalmente</strong>.</li>
+<li><strong>Durata</strong> di <strong>almeno 1 mese</strong>, ma <strong>non</strong> il primo mese di scuola.</li>
+<li>Non è dovuto a una mancata conoscenza della lingua né a un disturbo della comunicazione.</li>
+<li>Il bambino <strong>vorrebbe</strong> parlare ma <strong>non riesce</strong>, per un&#39;ansia intensa (alcuni descrivono un &quot;<strong>blocco alla gola</strong>&quot;).</li>
+<li>È spesso legato all&#39;<strong>ansia sociale</strong>, in cui può evolvere nell&#39;età adulta.</li>
+<li><strong>Terapia</strong>: CBT con esposizione graduale, coinvolgendo la scuola e la famiglia; SSRI nei casi gravi.</li>
+</ul>
+<h2 id="schema-riassuntivo-per-l-esame">Schema riassuntivo per l&#39;esame</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Disturbo</th>
+<th>Paura centrale</th>
+<th>Durata</th>
+<th>Prima scelta</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Panico</strong></td>
+<td><strong>gli attacchi stessi</strong> e le loro conseguenze</td>
+<td><strong>1 mese</strong> di preoccupazione o di cambiamento del comportamento</td>
+<td>SSRI + <strong>CBT</strong> (benzodiazepina per poche settimane)</td>
+</tr>
+<tr>
+<td><strong>Agorafobia</strong></td>
+<td><strong>non poter fuggire o ricevere aiuto</strong> (almeno 2 situazioni su 5)</td>
+<td><strong>6 mesi</strong></td>
+<td>CBT con esposizione + SSRI</td>
+</tr>
+<tr>
+<td><strong>Fobia specifica</strong></td>
+<td>un <strong>oggetto o una situazione</strong> precisi</td>
+<td><strong>6 mesi</strong></td>
+<td><strong>esposizione</strong> (niente farmaci a lungo termine)</td>
+</tr>
+<tr>
+<td><strong>Ansia sociale</strong></td>
+<td><strong>giudizio negativo</strong> degli altri</td>
+<td><strong>6 mesi</strong></td>
+<td><strong>CBT</strong> + SSRI; propranololo solo per la prestazione</td>
+</tr>
+<tr>
+<td><strong>DAG</strong></td>
+<td><strong>tutto</strong> (preoccupazione diffusa e incontrollabile) + 3 sintomi su 6</td>
+<td><strong>6 mesi</strong></td>
+<td>SSRI o SNRI + CBT; pregabalin</td>
+</tr>
+<tr>
+<td><strong>Ansia da separazione</strong></td>
+<td><strong>separazione</strong> dalle figure di attaccamento</td>
+<td><strong>4 settimane</strong> (bambini), <strong>6 mesi</strong> (adulti)</td>
+<td>CBT</td>
+</tr>
+<tr>
+<td><strong>Mutismo selettivo</strong></td>
+<td><strong>parlare</strong> in contesti specifici</td>
+<td><strong>1 mese</strong> (non il primo di scuola)</td>
+<td>CBT</td>
+</tr>
+</tbody></table>
+</div>
+</article><aside class="related" id="domande-correlate" aria-labelledby="rel-33">
+<p class="related-title" id="rel-33">Mettiti alla prova</p><ul><li><a href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html"><span>Scritti d'esame 2020-2026 (dal PDF)</span>Ansia, DOC, trauma e disturbi somatici <em>(41 domande)</em></a></li><li><a href="../domande/autoverifica/disturbi-ansia.html"><span>Autoverifica per capitolo</span>Disturbi d'ansia <em>(34 domande)</em></a></li></ul></aside><nav class="pager" aria-label="Capitoli">
+<a rel="prev" href="../psichiatria/disturbo-bipolare-catatonia.html"><span>← Precedente</span>Disturbo bipolare e catatonia</a>
+<a rel="next" href="../psichiatria/psicofarmaci.html"><span>Successivo →</span>Psicofarmaci</a>
+</nav><script src="../assets/explain.js" defer></script></main>
+  <nav class="toc" aria-label="In questa pagina"><p>In questa pagina</p><ul><li><a href="#concetti-generali">Concetti generali</a></li><li><a href="#attacco-di-panico">Attacco di panico</a></li><li><a href="#disturbo-di-panico">Disturbo di panico</a></li><li><a href="#agorafobia">Agorafobia</a></li><li><a href="#fobia-specifica">Fobia specifica</a></li><li><a href="#disturbo-d-ansia-sociale-fobia-sociale">Disturbo d'ansia sociale (fobia sociale)</a></li><li><a href="#disturbo-d-ansia-generalizzato-dag">Disturbo d'ansia generalizzato (DAG)</a></li><li><a href="#disturbi-d-ansia-dell-infanzia">Disturbi d'ansia dell'infanzia</a></li><li><a href="#schema-riassuntivo-per-l-esame">Schema riassuntivo per l'esame</a></li></ul></nav>
+</div>
+<footer class="site-footer"><p>Materiale di studio rielaborato da appunti universitari (Neurobreak, Neuro 2Plus, Psyconion, Psichia 2Plus). Non è un consiglio clinico: verifica sempre su testi, linee guida e materiale della cattedra.</p></footer>
+</body>
+</html>

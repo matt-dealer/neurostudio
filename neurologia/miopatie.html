@@ -1,0 +1,1104 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Miopatie · NeuroStudio</title>
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/search-index.js" defer></script>
+<script src="../assets/app.js" defer></script>
+<script src="../assets/cerca.js" defer></script>
+<script src="../assets/study.js" defer></script>
+<script src="../assets/schemi.js" defer></script>
+<script src="../assets/visite.js" defer></script>
+<script src="../assets/backup.js" defer></script>
+<script src="../assets/pdf.js" defer></script>
+</head>
+<body data-root="../" data-page="neurologia/miopatie.html">
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+<header class="topbar">
+  <button class="menu-btn" aria-expanded="false" aria-controls="sidebar">Menu</button>
+  <a class="brand" href="../index.html">NeuroStudio</a>
+  <div class="search">
+    <label for="q" class="sr-only">Cerca un argomento</label>
+    <input id="q" type="search" placeholder="Cerca… (es. Wernicke, SLA, litio)" autocomplete="off" spellcheck="false" aria-controls="risultati">
+    <ul id="risultati" class="results" hidden></ul>
+  </div>
+</header>
+<div class="shell">
+  <nav id="sidebar" class="sidebar" aria-label="Argomenti"><a class="nav-sim" href="../simulazione.html">Simulazione d'esame scritto</a><a class="nav-sim" href="../ripasso.html">Ripasso di oggi<span class="st-count"></span></a><a class="nav-sim" href="../ripasso-rapido.html">Ripasso rapido: mnemoniche</a><a class="nav-sim" href="../piano.html">Piano di studio</a><p class="nav-sec">Strumenti</p><ul><li><a href="../professori-eo.html">Professori ed E.O.</a></li><li><a href="../casi-clinici.html">Casi clinici</a></li><li><a href="../confronti.html">Tabelle di confronto</a></li><li><a href="../farmaci.html">Schede farmaci</a></li><li><a href="../fornarate.html">Fornarate</a></li><li><a href="../animazioni.html">Animazioni</a></li></ul><p class="nav-sec">Neurologia</p><ul><li><a href="../neurologia/sensibilita.html">Sensibilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/motilita.html">Motilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/sistema-nervoso-autonomo.html">Sistema nervoso autonomo</a></li><li><a href="../neurologia/funzioni-cognitive.html">Funzioni cognitive: afasie, aprassie, agnosie, memoria</a></li><li><a href="../neurologia/nervi-cranici-olfattivo-ottico.html">Nervi cranici I e II: olfatto e vista</a></li><li><a href="../neurologia/nervi-oculomotori-pupilla.html">Nervi oculomotori (III, IV, VI), pupilla e sguardo coniugato</a></li><li><a href="../neurologia/trigemino-faciale.html">Trigemino (V) e faciale (VII)</a></li><li><a href="../neurologia/nervo-stato-acustico.html">Nervo stato-acustico (VIII): udito, vertigine e nistagmo</a></li><li><a href="../neurologia/nervi-bulbari-sindromi-tronco.html">Nervi bulbari (IX-XII) e sindromi del tronco encefalico</a></li><li><a href="../neurologia/midollo-spinale.html">Midollo spinale e patologie correlate</a></li><li><a href="../neurologia/atassie.html">Atassie</a></li><li><a href="../neurologia/epilessie.html">Epilessie</a></li><li><a href="../neurologia/cefalee.html">Cefalee</a></li><li><a href="../neurologia/traumi-cranici.html">Traumi cranici</a></li><li><a href="../neurologia/coma-coscienza.html">Coma e alterazioni della coscienza</a></li><li><a href="../neurologia/patologia-cerebrovascolare.html">Patologia cerebrovascolare</a></li><li><a href="../neurologia/tumori-intracranici.html">Tumori intracranici</a></li><li><a href="../neurologia/liquor-ipertensione-idrocefalo.html">Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../neurologia/infezioni-snc.html">Infezioni del sistema nervoso centrale</a></li><li><a href="../neurologia/demenze.html">Demenze</a></li><li><a href="../neurologia/malattie-extrapiramidali.html">Malattie extrapiramidali</a></li><li><a href="../neurologia/malattie-motoneurone.html">Malattie del motoneurone</a></li><li><a href="../neurologia/malattie-demielinizzanti.html">Malattie demielinizzanti</a></li><li><a href="../neurologia/malformazioni-cranio-spinali.html">Malformazioni cranio-spinali</a></li><li><a href="../neurologia/neuropatie-periferiche.html">Neuropatie periferiche</a></li><li><a href="../neurologia/miopatie.html" aria-current="page">Miopatie</a></li><li><a href="../neurologia/giunzione-neuromuscolare.html">Malattie della giunzione neuromuscolare</a></li><li><a href="../neurologia/sonno.html">Sonno e disturbi del sonno</a></li></ul><p class="nav-sec">Psichiatria</p><ul><li><a href="../psichiatria/esame-stato-mentale.html">Introduzione ed esame di stato mentale</a></li><li><a href="../psichiatria/difese-psicoterapia-tso.html">Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../psichiatria/schizofrenia-psicosi.html">Schizofrenia e altri disturbi psicotici</a></li><li><a href="../psichiatria/disturbi-depressivi.html">Disturbi depressivi</a></li><li><a href="../psichiatria/disturbo-bipolare-catatonia.html">Disturbo bipolare e catatonia</a></li><li><a href="../psichiatria/disturbi-ansia.html">Disturbi d'ansia</a></li><li><a href="../psichiatria/psicofarmaci.html">Psicofarmaci</a></li><li><a href="../psichiatria/doc-correlati.html">Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../psichiatria/trauma-stress.html">Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../psichiatria/disturbi-dissociativi.html">Disturbi dissociativi</a></li><li><a href="../psichiatria/sintomi-somatici.html">Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../psichiatria/disturbi-alimentari.html">Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../psichiatria/disforia-genere.html">Disforia di genere</a></li><li><a href="../psichiatria/impulsi-condotta.html">Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../psichiatria/disturbi-sostanze.html">Disturbi correlati a sostanze</a></li><li><a href="../psichiatria/disturbi-neurocognitivi.html">Disturbi neurocognitivi: delirium</a></li><li><a href="../psichiatria/disturbi-personalita.html">Disturbi di personalità</a></li><li><a href="../psichiatria/disturbi-neurosviluppo.html">Disturbi del neurosviluppo: disabilità intellettiva, autismo, ADHD</a></li></ul><p class="nav-sec">Domande · Scritti d'esame 2020-2026</p><ul><li><a href="../domande/scritti/semeiotica-motoria-tono-riflessi-movimenti-anomali.html">Semeiotica motoria: tono, riflessi, movimenti anomali</a></li><li><a href="../domande/scritti/sensibilita-e-dolore.html">Sensibilità e dolore</a></li><li><a href="../domande/scritti/nervi-cranici.html">Nervi cranici</a></li><li><a href="../domande/scritti/vista-e-campo-visivo.html">Vista e campo visivo</a></li><li><a href="../domande/scritti/epilessia-e-crisi.html">Epilessia e crisi</a></li><li><a href="../domande/scritti/cefalee.html">Cefalee</a></li><li><a href="../domande/scritti/malattie-cerebrovascolari.html">Malattie cerebrovascolari</a></li><li><a href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html">Tumori, ipertensione endocranica, idrocefalo</a></li><li><a href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html">Traumi cranici e vertebro-midollari</a></li><li><a href="../domande/scritti/midollo-spinale-radici-e-plessi.html">Midollo spinale, radici e plessi</a></li><li><a href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html">Nervi periferici, muscolo e placca neuromuscolare</a></li><li><a href="../domande/scritti/infezioni-e-malattie-demielinizzanti.html">Infezioni e malattie demielinizzanti</a></li><li><a href="../domande/scritti/disturbi-del-movimento-malattie-degenerative-e-demenze.html">Disturbi del movimento, malattie degenerative e demenze</a></li><li><a href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html">Coscienza, sonno, funzioni corticali e neuroanatomia</a></li><li><a href="../domande/scritti/psicopatologia-generale-e-diagnosi-dsm-5.html">Psicopatologia generale e diagnosi (DSM-5)</a></li><li><a href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html">Schizofrenia, psicosi e antipsicotici</a></li><li><a href="../domande/scritti/disturbi-dell-umore.html">Disturbi dell'umore</a></li><li><a href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html">Ansia, DOC, trauma e disturbi somatici</a></li><li><a href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html">Personalità, disturbi alimentari e neurosviluppo</a></li><li><a href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html">Sostanze, delirium e psicofarmacologia</a></li></ul><p class="nav-sec">Domande · Autoverifica per capitolo</p><ul><li><a href="../domande/autoverifica/sensibilita.html">Autoverifica · Sensibilità</a></li><li><a href="../domande/autoverifica/motilita.html">Autoverifica · Motilità</a></li><li><a href="../domande/autoverifica/sistema-nervoso-autonomo.html">Autoverifica · Sistema nervoso autonomo</a></li><li><a href="../domande/autoverifica/funzioni-cognitive.html">Autoverifica · Funzioni cognitive</a></li><li><a href="../domande/autoverifica/nervi-cranici-olfattivo-ottico.html">Autoverifica · Nervi cranici I e II</a></li><li><a href="../domande/autoverifica/nervi-oculomotori-pupilla.html">Autoverifica · Nervi oculomotori e pupilla</a></li><li><a href="../domande/autoverifica/trigemino-faciale.html">Autoverifica · Trigemino e faciale</a></li><li><a href="../domande/autoverifica/nervo-stato-acustico.html">Autoverifica · Nervo VIII</a></li><li><a href="../domande/autoverifica/nervi-bulbari-sindromi-tronco.html">Autoverifica · Nervi bulbari e sindromi del tronco</a></li><li><a href="../domande/autoverifica/midollo-spinale.html">Autoverifica · Midollo spinale</a></li><li><a href="../domande/autoverifica/atassie.html">Autoverifica · Atassie</a></li><li><a href="../domande/autoverifica/epilessie.html">Autoverifica · Epilessie</a></li><li><a href="../domande/autoverifica/cefalee.html">Autoverifica · Cefalee</a></li><li><a href="../domande/autoverifica/traumi-cranici.html">Autoverifica · Traumi cranici</a></li><li><a href="../domande/autoverifica/coma-coscienza.html">Autoverifica · Coma e coscienza</a></li><li><a href="../domande/autoverifica/patologia-cerebrovascolare.html">Autoverifica · Patologia cerebrovascolare</a></li><li><a href="../domande/autoverifica/tumori-intracranici.html">Autoverifica · Tumori intracranici</a></li><li><a href="../domande/autoverifica/liquor-ipertensione-idrocefalo.html">Autoverifica · Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../domande/autoverifica/infezioni-snc.html">Autoverifica · Infezioni del sistema nervoso</a></li><li><a href="../domande/autoverifica/demenze.html">Autoverifica · Demenze</a></li><li><a href="../domande/autoverifica/malattie-extrapiramidali.html">Autoverifica · Malattie extrapiramidali</a></li><li><a href="../domande/autoverifica/malattie-motoneurone.html">Autoverifica · Malattie del motoneurone</a></li><li><a href="../domande/autoverifica/malattie-demielinizzanti.html">Autoverifica · Malattie demielinizzanti</a></li><li><a href="../domande/autoverifica/malformazioni-cranio-spinali.html">Autoverifica · Malformazioni cranio-spinali</a></li><li><a href="../domande/autoverifica/neuropatie-periferiche.html">Autoverifica · Neuropatie periferiche</a></li><li><a href="../domande/autoverifica/miopatie.html">Autoverifica · Miopatie</a></li><li><a href="../domande/autoverifica/giunzione-neuromuscolare.html">Autoverifica · Malattie della giunzione neuromuscolare</a></li><li><a href="../domande/autoverifica/esame-stato-mentale.html">Autoverifica · Introduzione ed esame di stato mentale</a></li><li><a href="../domande/autoverifica/difese-psicoterapia-tso.html">Autoverifica · Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../domande/autoverifica/schizofrenia-psicosi.html">Autoverifica · Schizofrenia e altri disturbi psicotici</a></li><li><a href="../domande/autoverifica/disturbi-depressivi.html">Autoverifica · Disturbi depressivi</a></li><li><a href="../domande/autoverifica/disturbo-bipolare-catatonia.html">Autoverifica · Disturbo bipolare e catatonia</a></li><li><a href="../domande/autoverifica/disturbi-ansia.html">Autoverifica · Disturbi d'ansia</a></li><li><a href="../domande/autoverifica/psicofarmaci.html">Autoverifica · Psicofarmaci</a></li><li><a href="../domande/autoverifica/doc-correlati.html">Autoverifica · Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../domande/autoverifica/trauma-stress.html">Autoverifica · Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../domande/autoverifica/disturbi-dissociativi.html">Autoverifica · Disturbi dissociativi</a></li><li><a href="../domande/autoverifica/sintomi-somatici.html">Autoverifica · Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../domande/autoverifica/disturbi-alimentari.html">Autoverifica · Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../domande/autoverifica/disforia-genere.html">Autoverifica · Disforia di genere</a></li><li><a href="../domande/autoverifica/impulsi-condotta.html">Autoverifica · Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../domande/autoverifica/disturbi-sostanze.html">Autoverifica · Disturbi correlati a sostanze</a></li><li><a href="../domande/autoverifica/disturbi-neurocognitivi.html">Autoverifica · Disturbi neurocognitivi: delirium</a></li><li><a href="../domande/autoverifica/disturbi-personalita.html">Autoverifica · Disturbi di personalità</a></li></ul></nav>
+  <main id="contenuto" tabindex="-1"><p class="crumb"><a href="../index.html">Home</a> › <a href="../index.html#neurologia">Neurologia</a> <a class="crumb-jump" href="#domande-correlate">Vai alle domande ↓</a></p><article id="testo"><h1 id="miopatie">Miopatie</h1>
+<p>Le miopatie sono malattie, ereditarie o acquisite, che colpiscono <strong>in modo primitivo la fibra muscolare striata</strong>.</p>
+<h2 id="classificazione">Classificazione</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Gruppo</th>
+<th>Esempi</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Distrofie muscolari</strong> (ereditarie e progressive, con necrosi e rigenerazione)</td>
+<td><strong><a class="qref" id="qr1" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q545" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q545 domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q578 domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q581" title="Chiesto allo scritto: 3 quesiti">Duchenne</a></strong>, <strong>Becker</strong>, distrofie dei <strong>cingoli</strong> (LGMD), <strong><a class="qref" id="qr2" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q547" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q547" title="Chiesto allo scritto: 1 quesito">facio-scapolo-omerale</a></strong> (FSHD), <strong>miotoniche</strong> (DM1 e DM2), <strong>oculofaringea</strong> (OPMD), Emery-Dreifuss, distrofie congenite</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr3" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q583" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q583" title="Chiesto allo scritto: 1 quesito">Miopatie congenite</a></strong></td>
+<td>central core (mutazioni di <strong>RYR1</strong>, con rischio di <strong>ipertermia maligna</strong>), nemalinica, centronucleare</td>
+</tr>
+<tr>
+<td><strong>Canalopatie muscolari</strong></td>
+<td><strong>miotonia congenita</strong> (CLCN1: Thomsen AD, Becker AR), paramiotonia, <strong>paralisi periodiche</strong> ipo- e iperkaliemiche</td>
+</tr>
+<tr>
+<td><strong>Miopatie metaboliche</strong> (il sintomo guida è l&#39;<strong>intolleranza all&#39;esercizio</strong>)</td>
+<td><strong>glicogenosi</strong>: <strong>Pompe</strong> (GSD II), <strong>McArdle</strong> (GSD V)<br><strong>lipidiche</strong>: deficit di <strong>CPT2</strong>, carnitina<br><strong>mitocondriali</strong>: MELAS, MERRF, PEO, Kearns-Sayre</td>
+</tr>
+<tr>
+<td><strong>Miopatie infiammatorie</strong> (miositi)</td>
+<td><strong>dermatomiosite</strong>, <strong>miosite a corpi inclusi</strong>, <strong>miopatia necrotizzante immunomediata</strong>, <strong>sindrome da antisintetasi</strong>, polimiosite (rara), miositi da overlap</td>
+</tr>
+<tr>
+<td><strong>Miopatie acquisite non infiammatorie</strong></td>
+<td><strong>da farmaci</strong> (statine, steroidi, colchicina, zidovudina, idrossiclorochina, inibitori dei checkpoint), <strong>tossiche</strong> (alcol), <strong>endocrine</strong> (ipo- e ipertiroidismo, Cushing), <strong>infettive</strong> (virali, HIV, trichinosi), del <strong>paziente critico</strong></td>
+</tr>
+</tbody></table>
+</div>
+<h3 id="pattern-di-distribuzione-della-debolezza">Pattern di distribuzione della debolezza</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Pattern</th>
+<th>Pensa a</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Prossimale simmetrico</strong> dei cingoli (il pattern <strong>più comune</strong>): fatica ad alzarsi dalla sedia, a salire le scale, a pettinarsi, a prendere oggetti in alto</td>
+<td>la maggior parte delle miopatie: distrofie dei cingoli, miositi, endocrine, da farmaci, Pompe</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr4" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q590" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q590" title="Chiesto allo scritto: 1 quesito">Distale</a></strong></td>
+<td><strong>DM1</strong>, <strong>IBM</strong>, miopatie distali (Miyoshi, cioè disferlina, con i polpacci colpiti)</td>
+</tr>
+<tr>
+<td><strong>Oculo-faringeo</strong> / <strong>craniale</strong> (ptosi, oftalmoparesi, disfagia)</td>
+<td><strong>OPMD</strong>, miopatie <strong>mitocondriali</strong> (PEO), <strong>miastenia</strong> (che però è della giunzione)</td>
+</tr>
+<tr>
+<td><strong>Facio-scapolo-omerale</strong>, asimmetrico</td>
+<td><strong>FSHD</strong></td>
+</tr>
+<tr>
+<td><strong>Collo e assiale</strong> (testa cadente, camptocormia)</td>
+<td>miosite assiale, miastenia, SLA</td>
+</tr>
+<tr>
+<td><strong>Quadricipite e flessori delle dita</strong></td>
+<td><strong>IBM</strong></td>
+</tr>
+</tbody></table>
+</div>
+<figure class="schema"><svg role="img" aria-label="Distribuzione della debolezza nelle miopatie: ogni pattern orienta verso un gruppo di malattie." viewBox="0 0 680 368" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<circle cx="68" cy="40" r="14" fill="none" stroke="currentColor" stroke-width="3" opacity=".45"/>
+<circle cx="63" cy="37" r="1.8" opacity=".5"/><circle cx="73" cy="37" r="1.8" opacity=".5"/>
+<line x1="68" y1="54" x2="68" y2="66" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="68" y1="66" x2="68" y2="130" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="40" y1="68" x2="96" y2="68" stroke-linecap="round" class="red" stroke-width="8"/>
+<line x1="40" y1="68" x2="34" y2="106" stroke-linecap="round" class="red" stroke-width="8"/>
+<line x1="96" y1="68" x2="102" y2="106" stroke-linecap="round" class="red" stroke-width="8"/>
+<line x1="34" y1="106" x2="30" y2="144" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="102" y1="106" x2="106" y2="144" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="52" y1="130" x2="84" y2="130" stroke-linecap="round" class="red" stroke-width="8"/>
+<line x1="52" y1="130" x2="50" y2="176" stroke-linecap="round" class="red" stroke-width="8"/>
+<line x1="84" y1="130" x2="86" y2="176" stroke-linecap="round" class="red" stroke-width="8"/>
+<line x1="50" y1="176" x2="48" y2="220" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="86" y1="176" x2="88" y2="220" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<text x="68" y="248" font-weight="700" text-anchor="middle" font-size="11">Prossimale</text>
+<text x="68" y="263" text-anchor="middle" font-size="11">(il più comune):</text>
+<text x="68" y="278" text-anchor="middle" font-size="11">distrofie dei cingoli,</text>
+<text x="68" y="293" text-anchor="middle" font-size="11">miositi, endocrine,</text>
+<text x="68" y="308" text-anchor="middle" font-size="11">farmaci, Pompe</text>
+<circle cx="204" cy="40" r="14" fill="none" stroke="currentColor" stroke-width="3" opacity=".45"/>
+<circle cx="199" cy="37" r="1.8" opacity=".5"/><circle cx="209" cy="37" r="1.8" opacity=".5"/>
+<line x1="204" y1="54" x2="204" y2="66" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="204" y1="66" x2="204" y2="130" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="176" y1="68" x2="232" y2="68" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="176" y1="68" x2="170" y2="106" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="232" y1="68" x2="238" y2="106" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="170" y1="106" x2="166" y2="144" stroke-linecap="round" class="red" stroke-width="8"/>
+<line x1="238" y1="106" x2="242" y2="144" stroke-linecap="round" class="red" stroke-width="8"/>
+<line x1="188" y1="130" x2="220" y2="130" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="188" y1="130" x2="186" y2="176" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="220" y1="130" x2="222" y2="176" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="186" y1="176" x2="184" y2="220" stroke-linecap="round" class="red" stroke-width="8"/>
+<line x1="222" y1="176" x2="224" y2="220" stroke-linecap="round" class="red" stroke-width="8"/>
+<text x="204" y="248" font-weight="700" text-anchor="middle" font-size="11">Distale</text>
+<text x="204" y="263" text-anchor="middle" font-size="11">DM1, IBM,</text>
+<text x="204" y="278" text-anchor="middle" font-size="11">Miyoshi (polpacci)</text>
+<circle cx="340" cy="40" r="14" class="redf" opacity=".75"/>
+<circle cx="335" cy="37" r="1.8" opacity=".5"/><circle cx="345" cy="37" r="1.8" opacity=".5"/>
+<line x1="340" y1="54" x2="340" y2="66" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="340" y1="66" x2="340" y2="130" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="312" y1="68" x2="368" y2="68" stroke-linecap="round" class="red" stroke-width="8"/>
+<line x1="312" y1="68" x2="306" y2="106" stroke-linecap="round" class="red" stroke-width="8"/>
+<line x1="368" y1="68" x2="374" y2="106" stroke-linecap="round" class="red" stroke-width="8"/>
+<line x1="306" y1="106" x2="302" y2="144" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="374" y1="106" x2="378" y2="144" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="324" y1="130" x2="356" y2="130" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="324" y1="130" x2="322" y2="176" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="356" y1="130" x2="358" y2="176" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="322" y1="176" x2="320" y2="220" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="358" y1="176" x2="360" y2="220" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<text x="340" y="248" font-weight="700" text-anchor="middle" font-size="11">Facio-scapolo-</text>
+<text x="340" y="263" font-weight="700" text-anchor="middle" font-size="11">omerale</text>
+<text x="340" y="278" text-anchor="middle" font-size="11">FSHD, spesso</text>
+<text x="340" y="293" text-anchor="middle" font-size="11">asimmetrico</text>
+<circle cx="476" cy="40" r="14" fill="none" stroke="currentColor" stroke-width="3" opacity=".45"/>
+<circle cx="471" cy="37" r="3.5" class="redf"/><circle cx="481" cy="37" r="3.5" class="redf"/>
+<line x1="476" y1="54" x2="476" y2="66" stroke-linecap="round" class="red" stroke-width="8"/>
+<line x1="476" y1="66" x2="476" y2="130" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="448" y1="68" x2="504" y2="68" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="448" y1="68" x2="442" y2="106" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="504" y1="68" x2="510" y2="106" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="442" y1="106" x2="438" y2="144" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="510" y1="106" x2="514" y2="144" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="460" y1="130" x2="492" y2="130" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="460" y1="130" x2="458" y2="176" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="492" y1="130" x2="494" y2="176" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="458" y1="176" x2="456" y2="220" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="494" y1="176" x2="496" y2="220" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<text x="476" y="248" font-weight="700" text-anchor="middle" font-size="11">Oculo-faringeo</text>
+<text x="476" y="263" text-anchor="middle" font-size="11">ptosi, oftalmoparesi,</text>
+<text x="476" y="278" text-anchor="middle" font-size="11">disfagia: OPMD,</text>
+<text x="476" y="293" text-anchor="middle" font-size="11">mitocondriali (PEO);</text>
+<text x="476" y="308" class="mut" text-anchor="middle" font-size="11">miastenia (giunzione)</text>
+<circle cx="612" cy="40" r="14" fill="none" stroke="currentColor" stroke-width="3" opacity=".45"/>
+<circle cx="607" cy="37" r="1.8" opacity=".5"/><circle cx="617" cy="37" r="1.8" opacity=".5"/>
+<line x1="612" y1="54" x2="612" y2="66" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="612" y1="66" x2="612" y2="130" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="584" y1="68" x2="640" y2="68" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="584" y1="68" x2="578" y2="106" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="640" y1="68" x2="646" y2="106" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="578" y1="106" x2="574" y2="144" stroke-linecap="round" class="red" stroke-width="8"/>
+<line x1="646" y1="106" x2="650" y2="144" stroke-linecap="round" class="red" stroke-width="8"/>
+<line x1="596" y1="130" x2="628" y2="130" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="596" y1="130" x2="594" y2="176" stroke-linecap="round" class="red" stroke-width="8"/>
+<line x1="628" y1="130" x2="630" y2="176" stroke-linecap="round" class="red" stroke-width="8"/>
+<line x1="594" y1="176" x2="592" y2="220" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<line x1="630" y1="176" x2="632" y2="220" stroke-linecap="round" stroke="currentColor" stroke-width="4" opacity=".4"/>
+<text x="612" y="248" font-weight="700" text-anchor="middle" font-size="11">Quadricipite +</text>
+<text x="612" y="263" font-weight="700" text-anchor="middle" font-size="11">flessori delle dita</text>
+<text x="612" y="278" text-anchor="middle" font-size="11">miosite da corpi</text>
+<text x="612" y="293" text-anchor="middle" font-size="11">inclusi (IBM)</text>
+<text x="10" y="345" font-weight="700" font-size="11">Miopatia: prossimale, ROT conservati, sensibilità normale, CK alte, PUM piccoli con reclutamento precoce.</text>
+<text x="10" y="360" font-weight="700" font-size="11">Neuropatia: distale, ROT ridotti presto, sensibilità alterata, fascicolazioni possibili, PUM ampi.</text>
+</svg><figcaption>Distribuzione della debolezza nelle miopatie: ogni pattern orienta verso un gruppo di malattie.</figcaption></figure>
+
+
+<aside class="callout c-clinica"><p class="callout-title">Perla clinica: Miopatia vs neuropatia</p><div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong><a class="qref" id="qr5" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q579" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q579" title="Chiesto allo scritto: 1 quesito">Miopatia</a></strong></th>
+<th><strong><a class="qref" id="qr6" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q584" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q584 domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q590" title="Chiesto allo scritto: 2 quesiti">Neuropatia</a></strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Distribuzione</td>
+<td><strong><a class="qref" id="qr7" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q568" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q568 domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q574" title="Chiesto allo scritto: 2 quesiti">prossimale</a></strong> (in genere)</td>
+<td><strong>distale</strong> (in genere)</td>
+</tr>
+<tr>
+<td>ROT</td>
+<td>conservati fino a fasi avanzate</td>
+<td>ridotti o assenti precocemente</td>
+</tr>
+<tr>
+<td>Sensibilità</td>
+<td><strong>normale</strong></td>
+<td>alterata</td>
+</tr>
+<tr>
+<td>Fascicolazioni</td>
+<td>assenti</td>
+<td>possibili</td>
+</tr>
+<tr>
+<td>CK</td>
+<td>spesso <strong>aumentate</strong></td>
+<td>normali o lievemente aumentate</td>
+</tr>
+<tr>
+<td>EMG</td>
+<td>PUM <strong>piccoli, brevi, polifasici</strong>, <strong>reclutamento precoce</strong></td>
+<td>PUM <strong>ampi, lunghi</strong>, reclutamento <strong>ridotto</strong>, fibrillazioni</td>
+</tr>
+</tbody></table>
+</div>
+</aside>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: &quot;<strong>Miopatia = PICCOLI potenziali che arrivano IN MASSA</strong>&quot;</p><p>Ogni unità motoria ha meno fibre funzionanti, quindi i potenziali sono <strong>piccoli</strong>. Per fare anche poca forza servono <strong>tante</strong> unità insieme: è il <strong>reclutamento precoce</strong>.</p>
+</aside>
+<h2 id="distrofie-muscolari-le-distrofinopatie">Distrofie muscolari: le distrofinopatie</h2><p class="qref-h"><a class="qref" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q537" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q537" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<p>Le <strong>distrofie muscolari</strong> sono malattie <strong>genetiche e progressive</strong>, dovute ad alterazioni delle <strong>proteine di membrana</strong> o del <strong>citoscheletro</strong>. La fibra muscolare va incontro a <strong>degenerazione e necrosi</strong>, con infiammazione secondaria e <strong>sostituzione fibro-adiposa</strong>.</p>
+<h3 id="distrofina-e-complesso-dag">Distrofina e complesso DAG</h3>
+<ul>
+<li>La <strong><a class="qref" id="qr8" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q545" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q545 domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q578" title="Chiesto allo scritto: 2 quesiti">distrofina</a></strong> è una proteina enorme sotto il <strong><a class="qref" id="qr9" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q578" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q578" title="Chiesto allo scritto: 1 quesito">sarcolemma</a></strong>. Con l&#39;<strong>N-terminale</strong> lega l&#39;<strong>actina</strong> del citoscheletro, con il <strong>C-terminale</strong> (dominio ricco di cisteina) lega il <strong>complesso delle glicoproteine associate alla distrofina</strong> (DAG/DGC: <strong>distroglicani</strong>, <strong>sarcoglicani</strong>, sintrofine), che a sua volta si ancora alla <strong>laminina</strong> della matrice extracellulare.</li>
+<li><strong>Funzione</strong>: stabilizza la membrana durante la contrazione. Senza distrofina il sarcolemma si <strong>lacera</strong>, entra <strong>Ca²⁺</strong>, si attivano le proteasi (calpaine) e la fibra <strong>va in necrosi</strong>.</li>
+<li><strong>Gene DMD</strong> (Xp21): il <strong>gene umano più grande</strong> (circa 2,2 Mb, 79 esoni), quindi molto esposto a mutazioni. Le <strong>delezioni</strong> (circa il 60-70%) si concentrano negli <strong>hot spot</strong> fra gli esoni <strong>45-55</strong>; poi duplicazioni (circa il 10%) e mutazioni puntiformi (circa il 20%). Circa <strong>1/3</strong> dei casi è <strong>de novo</strong>.</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: La disferlina non fa parte del complesso DAG</p><p>Gli appunti la elencano fra le proteine DAG. La <strong>disferlina</strong> è una proteina di membrana coinvolta nella <strong>riparazione del sarcolemma</strong>: le sue mutazioni causano la LGMD R2 e la miopatia distale di <strong>Miyoshi</strong>, ma non fa parte del complesso legato alla distrofina.</p>
+</aside>
+<h3 id="regola-del-frame-di-lettura-monaco">Regola del frame di lettura (Monaco)</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong>Duchenne (DMD)</strong></th>
+<th><strong>Becker (BMD)</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Mutazione</td>
+<td>delezione o duplicazione <strong>fuori frame</strong> (<em>out-of-frame</em>), mutazione <strong>non senso</strong></td>
+<td>delezione <strong>in frame</strong>, mutazione missenso</td>
+</tr>
+<tr>
+<td>Proteina</td>
+<td><strong>assente</strong> (meno del 5%), oppure tronca senza il dominio di legame al DAG</td>
+<td><strong>presente ma ridotta</strong> o accorciata, comunque in parte funzionante</td>
+</tr>
+<tr>
+<td>Fenotipo</td>
+<td><strong><a class="qref" id="qr10" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q580" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q580 domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q599" title="Chiesto allo scritto: 2 quesiti">grave</a></strong></td>
+<td><strong>più lieve</strong></td>
+</tr>
+<tr>
+<td>Incidenza</td>
+<td>circa <strong>1/3.500-5.000 maschi nati</strong></td>
+<td>da 1/5 a 1/10 della DMD</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: &quot;<strong>Fuori frame = fuori gioco (Duchenne); dentro il frame = dentro la partita (Becker)</strong>&quot;</p><p>Non conta <strong>quanto</strong> è grande la delezione, ma se <strong>mantiene la cornice di lettura</strong>.</p>
+</aside>
+<h3 id="clinica-della-duchenne">Clinica della Duchenne</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Età</th>
+<th>Quadro</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>0-2 anni</strong></td>
+<td>sviluppo apparentemente normale, a volte un lieve ritardo del cammino (in circa 1/4) o del linguaggio</td>
+</tr>
+<tr>
+<td><strong>2-5 anni</strong> (esordio)</td>
+<td><strong>cadute frequenti</strong>, goffaggine, corre male (senza sollevare le ginocchia, a gambe larghe), fatica a salire le scale e a <strong>saltare</strong>; <strong>segno di Gowers</strong> (per alzarsi da terra &quot;si arrampica su se stesso&quot; con le mani sulle ginocchia e sulle cosce); <strong>pseudoipertrofia dei polpacci</strong> (duri, &quot;di gomma&quot;, per la sostituzione fibro-adiposa; può interessare anche cosce, deltoidi e lingua, con <strong>macroglossia</strong>); <strong>cammino sulle punte</strong> (retrazione achillea); <strong>iperlordosi</strong> lombare</td>
+</tr>
+<tr>
+<td><strong>5-7/8 anni</strong></td>
+<td><strong>plateau apparente</strong>: lo sviluppo motorio compensa la perdita di forza (miglioramento solo apparente)</td>
+</tr>
+<tr>
+<td><strong>8-10 anni</strong></td>
+<td><strong><a class="qref" id="qr11" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q587" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q587" title="Chiesto allo scritto: 1 quesito">andatura anserina</a></strong> (deficit del medio gluteo: il bacino oscilla da un lato all&#39;altro), Gowers completo, cingolo <strong><a class="qref" id="qr12" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q547" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q547" title="Chiesto allo scritto: 1 quesito">scapolare</a></strong> coinvolto, <strong>scapole alate</strong></td>
+</tr>
+<tr>
+<td><strong>circa 12 anni</strong> (13-14 con gli steroidi)</td>
+<td><strong>perdita della deambulazione</strong>: l&#39;incapacità di salire le scale la precede di 1-2 anni; poi <strong>sedia a rotelle</strong>, <strong>cifoscoliosi</strong> rapida, <strong>retrazioni</strong> (piedi, ginocchia, gomiti, anche)</td>
+</tr>
+<tr>
+<td><strong>adolescenza ed età adulta</strong></td>
+<td><strong>insufficienza respiratoria restrittiva</strong> (prima notturna: cefalea mattutina, sonnolenza diurna, sonno agitato), <strong>cardiomiopatia dilatativa</strong>; morte, un tempo <strong>tra i 15 e i 25 anni</strong>, oggi <strong>dopo i 30</strong> grazie alla ventilazione non invasiva e alla terapia cardiaca</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Caratteristiche cliniche</strong>:</p>
+<ul>
+<li>interessamento <strong>simmetrico</strong> (se c&#39;è una franca asimmetria pensa ad altro, per esempio FSHD);</li>
+<li><strong>prossimale</strong>, con prevalenza <strong>pelvica</strong>, poi scapolare, quindi distale, assiale e addominale;</li>
+<li><strong>risparmiati</strong>: muscoli <strong>oculari</strong>, <strong>masticatori</strong> e della <strong>deglutizione</strong>, <strong>sfinteri</strong>. La faccia e i flessori del collo sono colpiti tardi;</li>
+<li><strong>ROT</strong>: il <strong>rotuleo si perde presto</strong>, l&#39;<strong>achilleo resta a lungo</strong> conservato;</li>
+<li><strong>cosce ipotrofiche e polpacci &quot;ipertrofici&quot;</strong>: normalmente la circonferenza della coscia è circa 1,5 volte quella del polpaccio, e il rapporto si inverte.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Segno di <strong>Gowers</strong>: &quot;<strong>si arrampica su se stesso</strong>&quot;</p><p>Per alzarsi da terra il bambino si mette prono, poi a quattro zampe, e <strong>sale con le mani lungo le gambe</strong>, perché gli estensori dell&#39;anca e il quadricipite sono deboli. Non è specifico della DMD: indica <strong>debolezza dei muscoli prossimali del cingolo pelvico</strong>.</p>
+</aside>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Riflessi nella Duchenne</p><p>Gli appunti riportano &quot;riflessi rotulei e achillei assenti&quot;. In realtà il <strong>riflesso rotuleo si riduce e scompare precocemente</strong> (quadricipite), mentre l&#39;<strong>achilleo è conservato fino alle fasi avanzate</strong>: la dissociazione è tipica delle miopatie prossimali.</p>
+</aside>
+<p><strong>Manovra del dentato anteriore</strong> (spinta delle mani contro il muro):</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Deficit</th>
+<th>Aspetto della scapola</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Gran dentato</strong></td>
+<td>la scapola si stacca dal torace come un&#39;ala, con il <strong>margine mediale parallelo alla colonna</strong></td>
+</tr>
+<tr>
+<td><strong>Trapezio</strong></td>
+<td>l&#39;<strong>angolo inferiore</strong> resta adeso e si solleva la <strong>parte superiore</strong> (la scapola ruota lateralmente)</td>
+</tr>
+</tbody></table>
+</div>
+<h4 id="problemi-associati">Problemi associati</h4>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Problema</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Cardiomiopatia</strong></td>
+<td>dilatativa, da <strong>fibrosi</strong> del ventricolo sinistro (inizia dalla parete infero-laterale); <strong>quasi tutti</strong> la sviluppano entro i 18 anni; aritmie. <strong>Screening</strong> con ecocardiogramma o RM cardiaca e ECG almeno annuale, <strong>ACE-inibitore precoce</strong> (dai 10 anni), betabloccanti, antialdosteronici. Nella <strong>Becker</strong> può essere la manifestazione principale (fino al 70%) e la prima causa di morte</td>
+</tr>
+<tr>
+<td><strong>Respiratorio</strong></td>
+<td>restrittivo, per deficit di intercostali, diaframma e scoliosi; ipoventilazione <strong>notturna</strong>. Spirometria e saturimetria notturna, poi <strong>ventilazione non invasiva</strong> notturna e successivamente diurna, assistenza alla tosse</td>
+</tr>
+<tr>
+<td><strong>Cognitivo</strong></td>
+<td>QI medio circa 1 DS sotto la media, <strong>disabilità intellettiva in circa 1/3</strong>, <strong>disturbi del neurosviluppo</strong> (ADHD, autismo, dislessia). Non è progressivo ed è legato alle <strong>isoforme cerebrali</strong> della distrofina (Dp140, Dp71), per cui è più frequente con mutazioni <strong>distali</strong> del gene</td>
+</tr>
+<tr>
+<td><strong>Osseo</strong></td>
+<td><strong>osteoporosi</strong> (da immobilità e steroidi), fratture vertebrali e degli arti, scoliosi</td>
+</tr>
+<tr>
+<td><strong>Gastrointestinale ed endocrino</strong></td>
+<td>stipsi, gastroparesi; bassa statura e pubertà ritardata (anche per gli steroidi)</td>
+</tr>
+<tr>
+<td><strong>Anestesia</strong></td>
+<td>rischio di <strong>rabdomiolisi e iperkaliemia</strong> con la <strong>succinilcolina</strong> e gli anestetici alogenati</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Il deficit cognitivo è legato alla sede della mutazione</p><p>Gli appunti dicono che il deficit cognitivo &quot;non è associato alla severità della mutazione&quot;. Corretto, ma c&#39;è una <strong>correlazione con la sede</strong>: le mutazioni <strong>distali</strong> (dopo l&#39;esone 45, che coinvolgono le isoforme cerebrali <strong>Dp140</strong> e <strong>Dp71</strong>) danno più spesso deficit cognitivi.</p>
+</aside>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Distrofie</p><p><strong>Frequenza all&#39;orale</strong>: <strong>occasionale</strong> (2-3 racconti). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li><strong>De Rosa</strong>: Duchenne solo clinica, andatura digitigrada poi anserina, confronto con Becker. <strong>Carotenuto</strong>: trasmissione e mutazione; Steinert con cataratta e cuore. <strong>Ruggiero</strong>: miopatie infiammatorie nel dettaglio. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<h3 id="clinica-della-becker">Clinica della Becker</h3>
+<ul>
+<li>È <strong>come la Duchenne ma più lieve e più tardiva</strong>: esordio intorno ai <strong>12 anni</strong> (con ampia variabilità), deambulazione persa intorno ai 25-30 anni o <strong>mai</strong>, sopravvivenza fino alla 4ª-5ª decade o normale.</li>
+<li><strong>Fenotipi</strong>:<ul>
+<li><strong>infantile</strong>: simile alla DMD, ma il paziente cammina fino all&#39;età adulta;</li>
+<li><strong>tardivo</strong>: <strong>crampi</strong> e <strong>mialgie da sforzo</strong>, <strong>mioglobinuria</strong>, solo <strong>iperCKemia</strong>, oppure <strong>cardiomiopatia isolata</strong> (dilatativa).</li>
+</ul>
+</li>
+</ul>
+<h3 id="portatrici">Portatrici</h3>
+<ul>
+<li>Circa il <strong>2/3 delle madri</strong> di un bambino con DMD è <strong><a class="qref" id="qr13" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q581" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q581" title="Chiesto allo scritto: 1 quesito">portatrice</a></strong>.</li>
+<li>Le portatrici possono essere <strong>sintomatiche</strong> (<em>manifesting carriers</em>, per inattivazione sbilanciata dell&#39;X): debolezza, mialgie, <strong>cardiomiopatia</strong> (anche isolata). Servono un <strong>controllo cardiologico periodico</strong> e la <strong>consulenza genetica</strong>.</li>
+<li>La <strong>diagnosi prenatale</strong> si fa su <strong>villi coriali</strong> o <strong>amniocentesi</strong> (DNA fetale di un feto maschio).</li>
+</ul>
+<h3 id="diagnosi">Diagnosi</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Esame</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><strong>Clinica</strong> (sospetto in un maschio con Gowers e pseudoipertrofia)</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>CK molto aumentate</strong>: <strong>da 10 a oltre 100 volte</strong> il normale (anche oltre 10.000 U/l), già <strong>dalla nascita</strong>; aumentano anche <strong>AST, ALT</strong> (di origine muscolare: attenzione a non scambiarla per un&#39;epatopatia) e LDH</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Test genetico</strong>: <strong>MLPA</strong> (delezioni e duplicazioni, circa il 70-80% dei casi); se negativo, <strong>sequenziamento</strong> del gene. È oggi l&#39;esame di <strong>prima linea</strong></td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Biopsia muscolare</strong> (quadricipite, bicipite, deltoide) <strong>solo se la genetica non è conclusiva</strong>: istologia <strong>distrofica</strong> (fibre arrotondate di dimensioni variabili, <strong>nuclei centrali</strong>, necrosi e fagocitosi, rigenerazione, <strong>fibrosi</strong> e infiltrazione <strong>adiposa</strong>) e <strong>immunoistochimica/Western blot</strong> per la distrofina: <strong>assente</strong> (&lt;5%) nella DMD, <strong>ridotta o anomala</strong> (circa 15-40%, più alta nelle forme lievi) nella BMD</td>
+</tr>
+<tr>
+<td>Complementari</td>
+<td><strong>EMG</strong> miopatico (poco usato nel bambino), <strong>RM o ecografia muscolare</strong> (pattern di infiltrazione adiposa), ECG ed ecocardiogramma, spirometria</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Unità delle CK</p><p>Gli appunti riportano i valori di riferimento in &quot;UI/ml&quot;. Le CK si esprimono in <strong>U/l</strong> (valori normali circa 30-200 U/l, variabili con laboratorio, sesso, etnia e attività fisica).</p>
+<p>La <strong>mioglobinuria</strong> non è tipica della DMD; è tipica degli episodi di <strong>rabdomiolisi</strong> (Becker con sforzo, McArdle, CPT2, farmaci).</p>
+</aside>
+<aside class="callout c-attenzione"><p class="callout-title">Attenzione: Transaminasi alte in un bambino</p><p>Prima di avviare un iter per epatopatia in un bambino maschio con <strong>AST e ALT aumentate</strong>, bisogna <strong>dosare le CK</strong>: è un classico ritardo diagnostico della Duchenne.</p>
+</aside>
+<h3 id="terapia">Terapia</h3>
+<p><strong>Presa in carico multidisciplinare</strong> (standard of care):</p>
+<ul>
+<li><strong>fisioterapia</strong>, stretching, <strong>tutori notturni</strong> per caviglia e piede; evitare l&#39;immobilità prolungata (anche dopo gli interventi);</li>
+<li>chirurgia delle <strong>retrazioni</strong> (allungamento del tendine d&#39;Achille) e della <strong>scoliosi</strong> (artrodesi vertebrale, da fare <strong>prima</strong> del declino respiratorio grave);</li>
+<li><strong>ventilazione</strong> non invasiva, assistenza alla tosse;</li>
+<li><strong>cardioprotezione</strong> (ACE-inibitori, betabloccanti);</li>
+<li>salute ossea (vitamina D, bifosfonati);</li>
+<li>supporto psicologico, educativo e nutrizionale.</li>
+</ul>
+<p><strong>Farmaci</strong>:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Farmaco</th>
+<th>Meccanismo e note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Corticosteroidi</strong>: <strong>prednisone 0,75 mg/kg/die</strong> o <strong>deflazacort 0,9 mg/kg/die</strong></td>
+<td><strong>standard di cura</strong>, da iniziare prima del declino motorio (in genere fra i 4 e i 6 anni). <strong>Rallentano la progressione</strong> (camminano più a lungo, ritardano scoliosi e problemi respiratori e cardiaci) con effetto antinfiammatorio e stabilizzante sulla membrana. Effetti collaterali: aumento di peso, bassa statura, osteoporosi e fratture, cataratta, iperglicemia, ipertensione, alterazioni comportamentali</td>
+</tr>
+<tr>
+<td><strong>Vamorolone</strong></td>
+<td>steroide &quot;dissociativo&quot; (approvato nel 2023-2024): efficacia simile, con <strong>meno effetti su crescita e ossa</strong></td>
+</tr>
+<tr>
+<td><strong>Givinostat</strong></td>
+<td>inibitore delle <strong>HDAC</strong>, che riduce infiammazione e fibrosi; approvato dalla FDA nel 2024 e con approvazione condizionata dell&#39;EMA nel 2025, in associazione agli steroidi nei pazienti deambulanti</td>
+</tr>
+<tr>
+<td><strong>Exon skipping</strong> (oligonucleotidi antisenso)</td>
+<td>fanno <strong>saltare un esone</strong> in modo da <strong>ripristinare il frame di lettura</strong> e trasformare una DMD in una &quot;Becker-like&quot;. Ognuno vale per una mutazione specifica: <strong>eteplirsen</strong> (esone 51), golodirsen e viltolarsen (53), casimersen (45). Sono approvati dalla <strong>FDA</strong> (approvazione accelerata) ma <strong>non dall&#39;EMA</strong></td>
+</tr>
+<tr>
+<td><strong>Ataluren</strong></td>
+<td><strong>piccola molecola</strong> orale che favorisce la <strong>lettura attraverso i codoni di stop prematuri</strong> (<em>read-through</em>) nelle mutazioni non senso (circa il 10-15%). Ha avuto un&#39;autorizzazione condizionata dell&#39;EMA, che <strong>non è stata rinnovata</strong> (parere negativo del CHMP 2023-2024, decisione della Commissione europea a marzo 2025) per mancanza di efficacia confermata</td>
+</tr>
+<tr>
+<td><strong>Terapia genica con microdistrofina</strong> (AAV)</td>
+<td><strong>delandistrogene moxeparvovec</strong>: approvata negli Stati Uniti, con efficacia dibattuta e casi gravi di <strong>tossicità epatica</strong>; non approvata in Europa</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Aggiornamenti sulla terapia della DMD</p><ul>
+<li><strong>Ataluren</strong> non è un oligonucleotide antisenso: è una <strong>piccola molecola</strong> che promuove il read-through ribosomiale dei codoni di stop. Nell&#39;<strong>UE l&#39;autorizzazione è decaduta</strong> (decisione della Commissione europea, marzo 2025).</li>
+<li>La dose di <strong>prednisone</strong> nella DMD è <strong>0,75 mg/kg/die</strong>, non &quot;5 mg al giorno&quot; come compare più avanti negli appunti (esistono schemi intermittenti, come 10 giorni sì e 10 no, ma con dosi piene).</li>
+<li>Le <strong>micro-distrofine</strong> veicolate da <strong>AAV</strong>, che negli appunti &quot;non hanno funzionato&quot;, hanno invece portato a una <strong>terapia genica approvata dalla FDA</strong> (2023-2024), con benefici clinici discussi e rischi importanti.</li>
+<li>Si sono aggiunti <strong>vamorolone</strong> e <strong>givinostat</strong>.</li>
+</ul>
+</aside>
+<h2 id="distrofia-facio-scapolo-omerale-fshd-landouzy-dejerine">Distrofia facio-scapolo-omerale (FSHD, Landouzy-Déjerine)</h2>
+<p>È la <strong>terza distrofia per frequenza</strong>, dopo Duchenne e distrofia miotonica (prevalenza circa 4-12/100.000). È <strong>autosomica dominante</strong>, con <strong>ampia variabilità</strong> clinica anche nella stessa famiglia (circa il 30% dei portatori è asintomatico). I maschi sono più spesso sintomatici.</p>
+<h3 id="genetica">Genetica</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Forma</th>
+<th>Meccanismo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>FSHD1</strong> (circa il 95%)</td>
+<td><strong>contrazione della regione ripetuta D4Z4</strong> in <strong>4q35</strong> (subtelomerica) a <strong>1-10 unità</strong> (normale: 11-100 o più; 8-10 è una zona grigia), su un <strong>aplotipo permissivo 4qA</strong>. Ne segue <strong>ipometilazione</strong> e <strong>espressione del gene DUX4</strong>, tossico per il muscolo</td>
+</tr>
+<tr>
+<td><strong>FSHD2</strong> (circa il 5%)</td>
+<td>mutazioni di <strong>SMCHD1</strong> (regolatore della metilazione), che danno la stessa derepressione di DUX4 senza contrazione</td>
+</tr>
+</tbody></table>
+</div>
+<p>Meno unità D4Z4 significa malattia <strong>più grave e più precoce</strong> (1-3 unità: forme infantili gravi). Nella pratica il test misura la <strong>lunghezza del frammento</strong> EcoRI/BlnI in kb: un frammento <strong>&lt;38 kb</strong> (circa ≤10 unità) è patologico, uno <strong>molto corto</strong> (10-20 kb) conferma la diagnosi, mentre i valori <strong>intermedi</strong> (circa 30-38 kb) hanno una penetranza incerta.</p>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Il gene si chiama SMCHD1</p><ul>
+<li>Gli appunti citano un gene &quot;SCAR2&quot;. Il secondo meccanismo noto è la mutazione di <strong>SMCHD1</strong> (FSHD2).</li>
+<li>Il &quot;valore intorno a 30&quot; degli appunti si riferisce alla <strong>dimensione in kb del frammento</strong> di restrizione, non al numero di ripetizioni.</li>
+<li>Il <strong><a class="qref" id="qr14" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q591" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q591" title="Chiesto allo scritto: 1 quesito">meccanismo patogenetico</a></strong> oggi riconosciuto è l&#39;<strong>espressione aberrante di DUX4</strong>.</li>
+</ul>
+</aside>
+<h3 id="clinica">Clinica</h3>
+<p>Esordio nella <strong>2ª-3ª decade</strong>, progressione lenta. È la <strong>distrofia tipicamente asimmetrica</strong>.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Distretto</th>
+<th>Segni</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong><a class="qref" id="qr15" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q547" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q547" title="Chiesto allo scritto: 1 quesito">Volto</a></strong> (spesso il primo, a volte inconsapevole)</td>
+<td>non chiude con forza le palpebre (si vede la sclera: <strong>dorme con gli occhi socchiusi</strong>), non corruga la fronte, non riesce a <strong>fischiare</strong>, a <strong>bere con la cannuccia</strong>, a gonfiare le guance o a dare un bacio; <strong>bocca &quot;a tapiro&quot;</strong> (labbro superiore sporgente) e <strong>sorriso trasverso</strong></td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr16" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q547" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q547" title="Chiesto allo scritto: 1 quesito">Cingolo scapolare</a></strong></td>
+<td><strong>scapole alate</strong> (gran dentato, romboidi e trapezio inferiore), <strong>scapole alte</strong> (salgono quando si abducono le braccia), clavicole orizzontalizzate, <strong>atrofia dei pettorali</strong> (la plica ascellare anteriore diventa verticale), <strong>deltoide relativamente risparmiato</strong>; abduzione delle braccia impossibile oltre circa 90° (la scapola non è fissata)</td>
+</tr>
+<tr>
+<td><strong>Braccio</strong></td>
+<td><strong>bicipite e tricipite atrofici</strong> con l&#39;<strong>avambraccio conservato</strong>: è il braccio &quot;<strong>di Braccio di Ferro</strong>&quot; (<em>Popeye arm</em>)</td>
+</tr>
+<tr>
+<td><strong>Tronco</strong></td>
+<td>debolezza degli <strong>addominali inferiori</strong>, <strong>segno di Beevor</strong> (l&#39;ombelico sale passando da supino a seduto), addome prominente, <strong>iperlordosi</strong></td>
+</tr>
+<tr>
+<td><strong>Arti inferiori</strong></td>
+<td><strong><a class="qref" id="qr17" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q551" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q551" title="Chiesto allo scritto: 1 quesito">tibiale anteriore</a></strong> (piede cadente, non cammina sui talloni), più tardi i muscoli pelvici; il <strong>20% circa</strong> finisce in sedia a rotelle</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: FSHD: &quot;<strong>non fischia, non beve con la cannuccia, ha braccia da Braccio di Ferro e un ombelico che sale</strong>&quot;</p><ul>
+<li><strong>F</strong>accia: tapiro, niente fischio.</li>
+<li><strong>S</strong>capole alate e alte.</li>
+<li><strong>H</strong>umerus: bicipiti e tricipiti magri (Popeye).</li>
+<li><strong>D</strong>istale agli arti inferiori: tibiale anteriore.</li>
+<li>E poi l&#39;<strong>asimmetria</strong> e il <strong>Beevor</strong>.</li>
+</ul>
+</aside>
+<p><strong>Manifestazioni extramuscolari</strong>:</p>
+<ul>
+<li><strong>ipoacusia neurosensoriale</strong> per le alte frequenze (spesso subclinica, rilevante nelle forme <strong>precoci</strong>);</li>
+<li><strong>teleangectasie retiniche</strong> (subcliniche; nelle forme infantili, malattia di <strong>Coats</strong> con rischio di distacco di retina);</li>
+<li><strong>aritmie</strong> atriali rare;</li>
+<li>insufficienza respiratoria rara (nelle forme gravi);</li>
+<li>forme <strong>infantili</strong> gravi con disabilità intellettiva ed epilessia.</li>
+</ul>
+<p>Il <strong>cuore</strong> di regola <strong>non</strong> è coinvolto e la sopravvivenza è <strong>normale</strong>.</p>
+<p><strong>Diagnosi</strong>: <strong>CK normali o lievemente aumentate</strong> (fino a 3-5 volte), EMG miopatico aspecifico, <strong>RM muscolare</strong> (pattern asimmetrico, che orienta), <strong>biopsia</strong> aspecifica (a volte con infiltrati infiammatori), <strong>test genetico</strong> D4Z4 (conferma).</p>
+<p><strong>Terapia</strong>: solo sintomatica.</p>
+<ul>
+<li><strong>Fissazione chirurgica della scapola</strong> al torace (migliora l&#39;abduzione);</li>
+<li><strong>tutori</strong> per il piede cadente, fisioterapia;</li>
+<li>protezione corneale (lacrime artificiali);</li>
+<li>controllo dell&#39;udito e della retina nelle forme precoci.</li>
+</ul>
+<h2 id="distrofie-dei-cingoli-lgmd">Distrofie dei cingoli (LGMD)</h2>
+<p>Gruppo <strong>eterogeneo</strong> di distrofie con debolezza <strong>prossimale dei cingoli</strong> pelvico e scapolare, di solito <strong>simmetrica</strong>, a esordio nell&#39;infanzia o nell&#39;età adulta.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Nomenclatura vecchia → nuova (2018)</th>
+<th>Gene / proteina</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>LGMD1 (AD) → <strong>LGMD D</strong></td>
+<td>vari</td>
+<td>più rare e più lievi</td>
+</tr>
+<tr>
+<td>LGMD2 (AR) → <strong>LGMD R</strong></td>
+<td></td>
+<td>le più frequenti</td>
+</tr>
+<tr>
+<td><strong>LGMD2A → R1</strong></td>
+<td><strong>calpaina-3</strong> (CAPN3)</td>
+<td><strong>la più frequente</strong> in Italia e in Europa. Alla RM sono colpiti precocemente <strong>adduttori, semimembranoso e capo mediale del gastrocnemio</strong>, con <strong><a class="qref" id="qr18" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q547" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q547" title="Chiesto allo scritto: 1 quesito">risparmio</a></strong> di vasto laterale, sartorio e gracile; spesso scapole alate e retrazioni</td>
+</tr>
+<tr>
+<td><strong>LGMD2B → R2</strong></td>
+<td><strong>disferlina</strong> (DYSF)</td>
+<td>giovane adulto, <strong>CK molto alte</strong> (oltre 50 volte); fenotipo dei <strong>cingoli</strong> oppure <strong>distale</strong> (<strong>miopatia di Miyoshi</strong>: polpacci, non si alza sulle punte); spesso scambiata per una <strong><a class="qref" id="qr19" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q550" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q550" title="Chiesto allo scritto: 1 quesito">polimiosite</a></strong> (infiltrati infiammatori alla biopsia)</td>
+</tr>
+<tr>
+<td><strong>LGMD2C-F → R3-R6</strong> (<strong>sarcoglicanopatie</strong> α, β, γ, δ)</td>
+<td>sarcoglicani</td>
+<td>esordio <strong>infantile</strong>, quadro <strong>Duchenne-like</strong> (anche <strong>pseudoipertrofia</strong>, cardiomiopatia) nei maschi e nelle femmine: va distinta con immunoistochimica e genetica</td>
+</tr>
+<tr>
+<td>LGMD2I → R9</td>
+<td><strong>FKRP</strong> (glicosilazione dell&#39;α-distroglicano)</td>
+<td>cardiomiopatia e insufficienza respiratoria</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Simmetria nelle LGMD</p><p>Gli appunti definiscono le LGMD &quot;più asimmetriche&quot; della Duchenne. Le LGMD sono di regola <strong>simmetriche</strong>: tra le distrofie la <strong>franca asimmetria</strong> è tipica della <strong>FSHD</strong>.</p>
+<p>Altri indizi utili per la diagnosi differenziale con la FSHD: nella LGMD il <strong>volto è risparmiato</strong> e il <strong>deltoide è coinvolto</strong>, mentre nella FSHD il volto è colpito e il deltoide è relativamente risparmiato.</p>
+</aside>
+<p><strong>Diagnosi</strong>: CK (molto alte nelle disferlinopatie e sarcoglicanopatie), <strong>RM muscolare</strong> (pattern selettivi), <strong>biopsia con immunoistochimica e Western blot</strong> (il deficit proteico può essere <strong>secondario</strong>: per esempio, la mancanza di un sarcoglicano riduce anche gli altri), <strong>pannelli genetici NGS</strong>.</p>
+<p>Va sempre esclusa la <strong>malattia di Pompe</strong> dell&#39;adulto, che è <strong>curabile</strong>: si dosa l&#39;attività dell&#39;<strong>α-glucosidasi acida</strong> su goccia di sangue secco.</p>
+<h2 id="distrofie-miotoniche">Distrofie miotoniche</h2>
+<p>Malattie <strong>autosomiche dominanti</strong> e <strong>multisistemiche</strong>, con <strong><a class="qref" id="qr20" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q547" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q547" title="Chiesto allo scritto: 1 quesito">debolezza</a></strong>, <strong><a class="qref" id="qr21" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q554" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q554 domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q558" title="Chiesto allo scritto: 2 quesiti">miotonia</a></strong> e <strong>cataratta</strong>. Sono la <strong>distrofia più frequente dell&#39;adulto</strong>.</p>
+<p>La <strong>miotonia</strong> è un <strong>ritardo del rilasciamento</strong> muscolare dopo una contrazione volontaria (non riesce a lasciare la mano dopo una stretta) o una percussione. Dipende da un&#39;<strong>ipereccitabilità della membrana</strong>, legata alla ridotta conduttanza del Cl⁻ (canale <strong>CLCN1</strong>).</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong>DM1 (Steinert)</strong></th>
+<th><strong>DM2 (PROMM)</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Gene</td>
+<td><strong>DMPK</strong> (miotonina protein chinasi), <strong>19q13</strong></td>
+<td><strong>CNBP</strong> (ex <strong>ZNF9</strong>), <strong>3q21</strong></td>
+</tr>
+<tr>
+<td>Espansione</td>
+<td>tripletta <strong>CTG</strong> nella regione 3&#39; non tradotta (normale 5-34, patologica <strong>oltre 50</strong>, fino a migliaia)</td>
+<td><strong>quadrupletta CCTG</strong> nell&#39;introne 1 (da 75 a oltre 11.000)</td>
+</tr>
+<tr>
+<td><strong>Anticipazione</strong></td>
+<td><strong>marcata</strong>, soprattutto con trasmissione <strong><a class="qref" id="qr22" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q588" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q588" title="Chiesto allo scritto: 1 quesito">materna</a></strong>: <strong>forma congenita</strong></td>
+<td><strong>minima</strong>, nessuna forma congenita</td>
+</tr>
+<tr>
+<td>Debolezza</td>
+<td><strong>distale</strong> (estensori del polso e delle dita, dorsiflessori del piede: <strong><a class="qref" id="qr23" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q557" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q557" title="Chiesto allo scritto: 1 quesito">steppage</a></strong>), <strong>faccia</strong>, <strong><a class="qref" id="qr24" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q596" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q596" title="Chiesto allo scritto: 1 quesito">flessori del collo</a></strong>, <strong>sternocleidomastoideo</strong></td>
+<td><strong>prossimale</strong> (flessori ed estensori dell&#39;<strong>anca</strong>, flessori delle dita), con volto risparmiato e a volte <strong>ipertrofia dei polpacci</strong></td>
+</tr>
+<tr>
+<td>Miotonia</td>
+<td>evidente</td>
+<td>lieve e variabile; spesso dominano <strong>mialgie</strong> e rigidità</td>
+</tr>
+<tr>
+<td>Gravità</td>
+<td>maggiore</td>
+<td>minore</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Patogenesi</strong>: l&#39;RNA con l&#39;espansione forma <strong>foci nucleari</strong> che <strong>sequestrano proteine regolatrici dello splicing</strong> (come <strong>MBNL1</strong>). Ne risulta uno <strong>splicing alternativo anomalo</strong> (ritorno alle isoforme fetali) di molti geni:</p>
+<ul>
+<li><strong>CLCN1</strong> → <strong>miotonia</strong>;</li>
+<li><strong>recettore dell&#39;insulina</strong> → <strong>insulino-resistenza</strong>;</li>
+<li>troponina cardiaca → disturbi di <strong><a class="qref" id="qr25" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q550" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q550" title="Chiesto allo scritto: 1 quesito">conduzione</a></strong>.</li>
+</ul>
+<p>È un modello di <strong>guadagno di funzione tossico a livello dell&#39;RNA</strong>.</p>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Quadrupletta della DM2</p><p>Gli appunti indicano &quot;CGTG&quot;: l&#39;espansione della DM2 è <strong>CCTG</strong>. Il gene oggi si chiama <strong>CNBP</strong> (<em>cellular nucleic acid-binding protein</em>), già noto come ZNF9 (&quot;zinc finger protein 9&quot;).</p>
+</aside>
+<h3 id="clinica-della-dm1-forma-adulta-classica">Clinica della DM1 (forma adulta classica)</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Sistema</th>
+<th>Manifestazioni</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Volto</strong> (&quot;<em>hatchet face</em>&quot;, facies a scure)</td>
+<td><strong><a class="qref" id="qr26" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q591" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q591 domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q596 domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q602" title="Chiesto allo scritto: 3 quesiti">ptosi</a></strong> bilaterale, <strong><a class="qref" id="qr27" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q595" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q595" title="Chiesto allo scritto: 1 quesito">ipotrofia</a></strong> di <strong>temporali e masseteri</strong> (volto lungo e scavato), bocca semiaperta e mandibola cadente, <strong>SCM</strong> atrofici e collo sottile, <strong>calvizie frontale</strong> precoce (anche nelle donne), disartria con <strong>voce nasale</strong>, <strong><a class="qref" id="qr28" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q602" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q602" title="Chiesto allo scritto: 1 quesito">disfagia</a></strong></td>
+</tr>
+<tr>
+<td><strong>Muscoli</strong></td>
+<td>debolezza <strong>distale</strong> e <strong>miotonia</strong> delle mani (<strong>da presa</strong>: non lascia la stretta) e <strong>da percussione</strong> (eminenza tenar, <strong><a class="qref" id="qr29" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q563" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q563" title="Chiesto allo scritto: 1 quesito">lingua</a></strong>)</td>
+</tr>
+<tr>
+<td><strong>Occhio</strong></td>
+<td><strong>cataratta</strong> precoce, <strong>subcapsulare posteriore</strong>, iridescente, &quot;ad albero di Natale&quot; alla lampada a fessura</td>
+</tr>
+<tr>
+<td><strong>Cuore</strong></td>
+<td><strong>disturbi di conduzione</strong> (BAV, blocchi di branca, PR e QRS allungati), aritmie atriali e <strong>ventricolari</strong>, <strong>morte improvvisa</strong>: servono <strong>ECG annuale</strong>, Holter, eventualmente studio elettrofisiologico, <strong>pacemaker o ICD</strong></td>
+</tr>
+<tr>
+<td><strong>Endocrino</strong></td>
+<td><strong>insulino-resistenza e diabete</strong>, <strong>ipogonadismo</strong> (atrofia testicolare, infertilità), disfunzioni tiroidee</td>
+</tr>
+<tr>
+<td><strong>SNC</strong></td>
+<td><strong>ipersonnia diurna</strong>, <strong>apatia</strong>, deficit cognitivi e disesecutivi, tratti di personalità &quot;evitanti&quot;, sostanza bianca alterata alla RM</td>
+</tr>
+<tr>
+<td><strong>Respiratorio</strong></td>
+<td>ipoventilazione, apnee nel sonno, <strong>polmoniti ab ingestis</strong></td>
+</tr>
+<tr>
+<td><strong>Gastrointestinale</strong></td>
+<td>disfagia, stipsi, <strong>calcolosi biliare</strong></td>
+</tr>
+<tr>
+<td>Altri</td>
+<td><strong>pilomatricomi</strong>, rischio oncologico aumentato</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: DM1: &quot;<strong>C-A-T-A-R-A-T-T-A</strong>&quot; (cataratta in un giovane con la presa che non molla)</p><p><strong>C</strong>ataratta, <strong>A</strong>ritmie e blocchi, <strong>T</strong>estis atrofici, <strong>A</strong>trofia del volto (temporali e masseteri), <strong>R</strong>esistenza all&#39;insulina, <strong>A</strong>pnee notturne e ipersonnia, <strong>T</strong>rasmissione con <strong>anticipazione</strong> (materna, congenita), <strong>T</strong>empia stempiata (calvizie frontale), <strong>A</strong>ndatura steppante (distale).</p>
+<p>Per la diagnosi: &quot;<strong>una stretta di mano che non si scioglie</strong>&quot;.</p>
+</aside>
+<aside class="callout c-attenzione"><p class="callout-title">Attenzione: Anestesia nella distrofia miotonica</p><ul>
+<li>Grande <strong>sensibilità a sedativi, oppioidi e anestetici</strong>, con rischio di <strong>apnea prolungata</strong> e di <strong>polmoniti</strong> postoperatorie.</li>
+<li>La <strong>succinilcolina</strong> può scatenare <strong>contrazioni miotoniche</strong> gravi, che rendono impossibile l&#39;intubazione.</li>
+<li>Anche la <strong>neostigmina</strong> può peggiorare la miotonia.</li>
+</ul>
+</aside>
+<p><strong>Distrofia miotonica congenita</strong>: madre affetta con espansioni molto lunghe (oltre 1000 CTG).</p>
+<ul>
+<li>Alla nascita: <strong>polidramnios</strong> e scarsi movimenti fetali, <strong><a class="qref" id="qr30" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q583" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q583" title="Chiesto allo scritto: 1 quesito">floppy infant</a></strong> (ipotonia grave), <strong>diplegia facciale</strong> (bocca &quot;a tenda&quot;), <strong>insufficienza respiratoria</strong> e difficoltà di suzione, <strong>piede torto</strong>.</li>
+<li>Nei <strong>sopravvissuti</strong> la funzione motoria migliora, ma restano la <strong>disabilità intellettiva</strong> e, più tardi, il quadro adulto.</li>
+<li>Nel neonato <strong>non c&#39;è miotonia clinica</strong>.</li>
+</ul>
+<p><strong>Diagnosi</strong>:</p>
+<ul>
+<li>clinica: si cerca la miotonia <strong>da presa</strong> (stringere il pugno e riaprirlo) e <strong>da percussione</strong> (tenar, lingua: la lingua si restringe &quot;<strong>a clessidra</strong>&quot;), e la miotonia palpebrale;</li>
+<li><strong>EMG</strong>: <strong>scariche miotoniche</strong> (&quot;<strong>a bombardiere in picchiata</strong>&quot;, <em>dive-bomber</em>: crescendo e decrescendo di frequenza e ampiezza) e pattern miopatico;</li>
+<li><strong>CK</strong> normali o lievemente aumentate;</li>
+<li><strong>test genetico</strong> (conferma; quantifica le ripetizioni).</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: EMG nella distrofia miotonica</p><p>Gli appunti descrivono all&#39;EMG &quot;potenziali di fibrillazione e PUM ridotti&quot;. Il reperto <strong>caratteristico</strong> sono le <strong>scariche miotoniche</strong> (&quot;dive-bomber&quot;), con il loro suono tipico all&#39;altoparlante, che si aggiungono ai potenziali miopatici. Le scariche miotoniche si trovano anche nelle <strong>miotonie congenite</strong> (canalopatie), nelle <strong>paramiotonie</strong> e nella malattia di Pompe.</p>
+</aside>
+<p><strong>Terapia</strong>: <strong>nessuna terapia specifica</strong>.</p>
+<ul>
+<li><strong>Miotonia</strong> invalidante: <strong>mexiletina</strong> (attenzione al cuore: ECG prima), in alternativa carbamazepina, fenitoina, procainamide;</li>
+<li><strong>prevenzione delle complicanze</strong>: ECG ed ecocardiogramma con pacemaker o ICD, controllo di glicemia e tiroide, chirurgia della cataratta, ventilazione non invasiva, <strong>modafinil</strong> per l&#39;ipersonnia, ortesi.</li>
+</ul>
+<p>La sopravvivenza nella <strong>DM1</strong> è <strong>ridotta</strong> (morte per cause respiratorie e <strong>cardiache</strong>, con età media intorno ai 50-60 anni); nella <strong>DM2</strong> è vicina alla normale.</p>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Aspettativa di vita nella DM1</p><p>Gli appunti affermano che &quot;l&#39;aspettativa di vita è comunque lunga&quot;. È vero per la <strong>DM2</strong>. Nella <strong>DM1</strong> la sopravvivenza è <strong>ridotta</strong>, soprattutto per complicanze <strong>respiratorie</strong> e <strong>morte improvvisa aritmica</strong>: da qui l&#39;importanza dello screening cardiologico.</p>
+<p>Inoltre la &quot;<strong>lamexilitina</strong>&quot; degli appunti è la <strong>mexiletina</strong>, antiaritmico di classe IB.</p>
+</aside>
+<h3 id="diagnosi-differenziale-della-miotonia-canalopatie">Diagnosi differenziale della miotonia: canalopatie</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Malattia</th>
+<th>Gene</th>
+<th>Caratteristiche</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Miotonia congenita di Thomsen</strong> (AD) e <strong>di Becker</strong> (AR, più grave)</td>
+<td><strong>CLCN1</strong> (canale del cloro)</td>
+<td>miotonia <strong>senza distrofia</strong>, <strong>migliora con l&#39;esercizio ripetuto</strong> (fenomeno del <em>warm-up</em>), <strong>ipertrofia muscolare</strong> (&quot;aspetto erculeo&quot;); nella forma di Becker c&#39;è debolezza transitoria</td>
+</tr>
+<tr>
+<td><strong>Paramiotonia congenita</strong></td>
+<td><strong>SCN4A</strong> (canale del sodio)</td>
+<td>miotonia <strong>paradossa</strong>: <strong>peggiora con l&#39;esercizio e con il freddo</strong></td>
+</tr>
+<tr>
+<td><strong>Paralisi periodica ipokaliemica</strong></td>
+<td><strong>CACNA1S</strong>, SCN4A</td>
+<td>attacchi di <strong>paralisi flaccida</strong> che durano ore, <strong>al risveglio</strong>, dopo un <strong><a class="qref" id="qr31" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q566" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q566" title="Chiesto allo scritto: 1 quesito">pasto ricco di carboidrati</a></strong> o il riposo dopo uno sforzo, con <strong>K⁺ basso</strong>. Va distinta dalla forma secondaria a <strong>tireotossicosi</strong> (uomini asiatici)</td>
+</tr>
+<tr>
+<td><strong>Paralisi periodica iperkaliemica</strong></td>
+<td><strong>SCN4A</strong></td>
+<td>attacchi più <strong>brevi</strong> e frequenti, scatenati dal riposo dopo l&#39;esercizio, dal digiuno o da cibi ricchi di K⁺</td>
+</tr>
+<tr>
+<td><strong>Andersen-Tawil</strong></td>
+<td>KCNJ2</td>
+<td>paralisi periodica, <strong>QT lungo</strong> con aritmie, dismorfismi</td>
+</tr>
+</tbody></table>
+</div>
+<h2 id="miopatie-metaboliche">Miopatie metaboliche</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Malattia</th>
+<th>Difetto</th>
+<th>Clinica</th>
+<th>Indizi</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Malattia di Pompe</strong> (GSD II)</td>
+<td><strong>α-glucosidasi acida</strong> (GAA), con accumulo di glicogeno nei <strong>lisosomi</strong></td>
+<td><strong>infantile</strong>: cardiomiopatia <strong>ipertrofica</strong>, ipotonia grave, macroglossia, morte entro 1 anno se non trattata; <strong>dell&#39;adulto</strong>: miopatia <strong>prossimale</strong> e <strong>assiale</strong> con <strong>insufficienza respiratoria precoce</strong> (diaframma)</td>
+<td>dosaggio dell&#39;enzima su <strong>goccia di sangue secco</strong>; scariche miotoniche all&#39;EMG nei paraspinali; <strong>terapia enzimatica sostitutiva</strong> (alglucosidasi α, <strong>avalglucosidasi α</strong>, <strong>cipaglucosidasi α</strong> con miglustat)</td>
+</tr>
+<tr>
+<td><strong>McArdle</strong> (GSD V)</td>
+<td><strong>miofosforilasi</strong></td>
+<td><strong>intolleranza agli sforzi intensi e brevi</strong> (crampi, contratture, mioglobinuria); &quot;<strong>second wind</strong>&quot; (dopo circa 10 minuti di esercizio leggero il paziente sta meglio, perché usa gli acidi grassi)</td>
+<td><strong>test da sforzo ischemico dell&#39;avambraccio</strong>: l&#39;<strong>ammoniaca</strong> sale, il <strong>lattato no</strong></td>
+</tr>
+<tr>
+<td><strong>Deficit di CPT2</strong></td>
+<td>trasporto degli acidi grassi nei mitocondri</td>
+<td><strong>mioglobinuria e rabdomiolisi</strong> dopo uno <strong>sforzo prolungato</strong>, <strong>digiuno</strong>, freddo o febbre; CK <strong>normali fra gli episodi</strong></td>
+<td>profilo delle acilcarnitine</td>
+</tr>
+<tr>
+<td><strong>Miopatie mitocondriali</strong></td>
+<td>DNA mitocondriale o nucleare (eredità materna o mendeliana)</td>
+<td><strong>oftalmoplegia esterna progressiva (PEO)</strong> con ptosi senza diplopia, intolleranza all&#39;esercizio, <strong>Kearns-Sayre</strong> (PEO, retinite pigmentosa, blocchi cardiaci, esordio prima dei 20 anni), <strong><a class="qref" id="qr32" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q588" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q588" title="Chiesto allo scritto: 1 quesito">MELAS</a></strong> (episodi simil-ictus, acidosi lattica), <strong><a class="qref" id="qr33" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q589" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q589" title="Chiesto allo scritto: 1 quesito">MERRF</a></strong> (epilessia mioclonica, <em>ragged red fibers</em>)</td>
+<td><strong>lattato</strong> aumentato, biopsia con <strong>fibre rosse sfilacciate</strong> (<em>ragged red</em>, Gomori) e fibre COX-negative; genetica</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Perché la Pompe dell&#39;adulto comincia dal respiro</strong>: il deficit di <strong>GAA</strong> fa accumulare glicogeno <strong>dentro i lisosomi</strong>, che si ingrossano fino a rompersi e, soprattutto, <strong>bloccano il flusso autofagico</strong> (la Pompe è anche definita una &quot;miopatia autofagica&quot;) → l&#39;accumulo di vacuoli disorganizza le <strong>miofibrille</strong> e riduce progressivamente la forza contrattile → il <strong>diaframma</strong> è particolarmente vulnerabile, per cui l&#39;<strong>insufficienza respiratoria restrittiva</strong> compare <strong>precocemente</strong> e può precedere o superare la debolezza dei cingoli (dispnea da sforzo, <strong>ortopnea</strong>, cefalea mattutina, FVC che cala in posizione supina). Il peso relativo di rottura lisosomiale e autofagia difettosa è ancora <strong>discusso</strong>.</p>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Sforzo <strong>breve e intenso</strong> → glicogeno (<strong>McArdle</strong>); sforzo <strong>lungo</strong> o <strong>digiuno</strong> → grassi (<strong>CPT2</strong>)</p><p>McArdle ha il &quot;<strong>secondo vento</strong>&quot;, come un corridore che dopo un po&#39; riparte.</p>
+</aside>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Terapia enzimatica nella malattia di Pompe</p><p>Gli appunti accennano a un &quot;trattamento sostitutivo&quot;. Oggi sono disponibili più enzimi ricombinanti (alglucosidasi α, <strong>avalglucosidasi α</strong>, <strong>cipaglucosidasi α</strong> associata a miglustat). Sono <strong>più efficaci se iniziati presto</strong>, ed esiste lo screening neonatale in diversi paesi e regioni.</p>
+</aside>
+<h2 id="miopatie-infiammatorie-idiopatiche-miositi">Miopatie infiammatorie idiopatiche (miositi)</h2>
+<p>Malattie <strong>autoimmuni</strong>, con <strong>infiammazione cronica</strong> del muscolo scheletrico e debolezza <strong>subacuta</strong> (settimane o mesi), <strong>prossimale e simmetrica</strong> (tranne l&#39;IBM).</p>
+<p><strong>Eziopatogenesi</strong>: in soggetti geneticamente predisposti (HLA), un fattore esterno (virus, farmaci, <strong>tumori</strong>, raggi UV) attiva l&#39;immunità cellulare e umorale.</p>
+<p><strong>Dal meccanismo al reperto di biopsia</strong>:</p>
+<ul>
+<li><strong>Dermatomiosite</strong>: il complemento si attiva sui <strong>capillari endomisiali</strong> con deposito di <strong>MAC (C5b-9)</strong> sull&#39;endotelio → danno e rarefazione capillare → ipoperfusione delle zone &quot;di spartiacque&quot;, cioè le fibre <strong>perifascicolari</strong> adiacenti al perimisio avascolare → <strong>atrofia perifascicolare</strong> e sovraespressione di <strong>MxA</strong> (firma dell&#39;interferone di tipo I). Lo stesso danno microvascolare e interferonico spiega il <strong>rash fotosensibile</strong> e i <strong>capillari periungueali</strong> dilatati alla capillaroscopia. Resta <strong>dibattuto</strong> se la perdita capillare sia l&#39;evento primario o se intervenga un danno da <strong>ischemia-riperfusione</strong>.</li>
+<li><strong>IMNM</strong>: gli <strong>anti-HMGCR</strong> e <strong>anti-SRP</strong> sono <strong>direttamente patogeni</strong> (il trasferimento passivo di IgG dei pazienti induce debolezza nel topo, con effetto <strong>complemento-dipendente</strong>) e si legano al <strong>sarcolemma di fibre non ancora necrotiche</strong> → necrosi continua fibra per fibra, <strong>senza bisogno di un infiltrato linfocitario</strong> → biopsia con <strong>necrosi e rigenerazione e pochissima infiammazione</strong>, <strong>CK altissime</strong> e malattia che <strong>non si arresta sospendendo la statina</strong>, perché l&#39;autoanticorpo persiste. Il peso del complemento come bersaglio <strong>terapeutico</strong> è però ancora discusso.</li>
+<li><strong>IBM</strong>: coesistono un attacco <strong>CD8+ clonale</strong> su fibre che esprimono <strong>MHC-I</strong> e una componente <strong>degenerativa</strong> (aggregati di β-amiloide, TDP-43, p62, mitocondri COX-negativi, vacuoli orlati) → poiché il braccio degenerativo non è bersaglio dell&#39;immunosoppressione, l&#39;IBM <strong>non risponde</strong> a steroidi e IVIg, e la progressione resta lenta e inarrestabile.</li>
+</ul>
+<h3 id="classificazione-attuale">Classificazione attuale</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Forma</th>
+<th>Patogenesi</th>
+<th>Biopsia</th>
+<th>Anticorpi</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Dermatomiosite (DM)</strong></td>
+<td><strong>microangiopatia mediata dal complemento</strong> (MAC sui capillari), linfociti <strong>CD4+</strong> e B <strong>perivascolari</strong> e <strong>perimisiali</strong>, interferonopatia di tipo I</td>
+<td><strong>atrofia perifascicolare</strong> (patognomonica), espressione di <strong>MxA</strong> (proteina A di resistenza al mixovirus)</td>
+<td><strong>anti-Mi-2</strong> (classica, buona risposta), <strong>anti-TIF1γ</strong> e <strong>anti-NXP2</strong> (<strong>associate a tumore</strong> nell&#39;adulto), <strong>anti-MDA5</strong> (DM <strong>amiopatica</strong> con <strong>interstiziopatia polmonare rapidamente progressiva</strong> e ulcere cutanee), anti-SAE</td>
+<td><strong>rash</strong> cutaneo; nel bambino forma <strong><a class="qref" id="qr34" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q562" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q562" title="Chiesto allo scritto: 1 quesito">giovanile</a></strong> con calcinosi</td>
+</tr>
+<tr>
+<td><strong>Sindrome da antisintetasi</strong></td>
+<td>anti-tRNA sintetasi</td>
+<td>necrosi e infiammazione <strong>perifasciale</strong></td>
+<td><strong>anti-Jo-1</strong> (la più frequente), anti-PL7, anti-PL12, anti-EJ, anti-OJ</td>
+<td><strong>miosite, interstiziopatia polmonare</strong> (ILD), <strong>artrite</strong>, <strong>mani da meccanico</strong>, <strong>Raynaud</strong>, <strong>febbre</strong></td>
+</tr>
+<tr>
+<td><strong>Miopatia necrotizzante immunomediata (IMNM)</strong></td>
+<td>anticorpi</td>
+<td><strong>fibre necrotiche</strong> con <strong>pochissima infiammazione</strong></td>
+<td><strong>anti-SRP</strong>, <strong>anti-HMGCR</strong> (associati all&#39;uso di <strong>statine</strong>)</td>
+<td><strong>CK altissime</strong> (oltre 10.000), debolezza grave e rapida; <strong>continua anche dopo la sospensione</strong> della statina; anche sieronegativa (talvolta paraneoplastica)</td>
+</tr>
+<tr>
+<td><strong>Miosite a corpi inclusi (IBM)</strong></td>
+<td><strong>degenerativa e infiammatoria</strong> (CD8+, aggregati proteici)</td>
+<td>infiltrati <strong>CD8+ endomisiali</strong>, <strong>vacuoli orlati</strong> (<em>rimmed vacuoles</em>), inclusioni (β-amiloide, TDP-43, p62), fibre COX-negative</td>
+<td><strong>anti-cN1A</strong> (NT5C1A, in circa il 30-60%)</td>
+<td><strong>oltre i 50 anni</strong>, <strong>M &gt; F</strong>; colpisce in modo <strong>asimmetrico</strong> il <strong><a class="qref" id="qr35" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q535" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q535" title="Chiesto allo scritto: 1 quesito">quadricipite</a></strong> (cadute, ginocchio che cede) e i <strong>flessori profondi delle dita</strong> (presa debole), <strong>disfagia</strong>; progressione lenta; <strong>non risponde all&#39;immunoterapia</strong></td>
+</tr>
+<tr>
+<td><strong>Polimiosite (PM)</strong></td>
+<td>linfociti <strong>CD8+</strong> citotossici che <strong>invadono fibre non necrotiche</strong> esprimenti <strong>MHC-I</strong></td>
+<td>infiltrato <strong>endomisiale</strong></td>
+<td></td>
+<td>oggi <strong>molto rara</strong>: molte &quot;polimiositi&quot; erano IBM, IMNM, antisintetasi o distrofie. È una diagnosi <strong>di esclusione</strong></td>
+</tr>
+<tr>
+<td><strong>Miositi da overlap</strong></td>
+<td></td>
+<td></td>
+<td>anti-PM/Scl, anti-Ku, anti-U1RNP</td>
+<td>associate a sclerodermia, LES, Sjögren</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Le biopsie in tre parole</p><ul>
+<li><strong>DM</strong>: &quot;<strong>intorno</strong>&quot; (perifascicolare, perivascolare: il problema sono i <strong>vasi</strong>).</li>
+<li><strong>PM e IBM</strong>: &quot;<strong>dentro</strong>&quot; (CD8 che <strong>invadono</strong> le fibre; nell&#39;IBM ci sono anche i <strong>vacuoli orlati</strong>).</li>
+<li><strong>IMNM</strong>: &quot;<strong>morte senza folla</strong>&quot; (necrosi senza infiltrato).</li>
+</ul>
+</aside>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: IBM: &quot;<strong>Inginocchiato e Bloccato nelle Mani</strong>&quot;</p><p>L&#39;IBM colpisce <strong>quadricipite</strong> (le ginocchia cedono) e <strong>flessori delle dita</strong> (non chiude bene la mano), in un <strong>uomo oltre i 50 anni</strong>, <strong>non risponde agli steroidi</strong> e dà <strong>disfagia</strong>. È la miopatia acquisita più frequente oltre i 50 anni.</p>
+</aside>
+<h3 id="clinica-2">Clinica</h3>
+<p><strong>Muscolare</strong>:</p>
+<ul>
+<li><strong>ipostenia progressiva, simmetrica, prossimale</strong> (cingoli e flessori del collo: testa cadente);</li>
+<li><strong>disfagia</strong> (faringe ed esofago superiore);</li>
+<li>mialgie (in circa 1/3);</li>
+<li>nelle fasi avanzate muscoli respiratori e <strong>atrofia</strong>;</li>
+<li><strong>risparmio dei muscoli oculari e facciali</strong>;</li>
+<li>nell&#39;IBM sono colpiti precocemente anche i muscoli <strong>distali</strong>, in modo asimmetrico.</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: I muscoli oculari sono risparmiati</p><p>Gli appunti scrivono che sono interessati &quot;i muscoli oculari (diplopia)&quot;. È un errore: nelle miositi i <strong>muscoli oculari estrinseci sono risparmiati</strong>. Ptosi e diplopia in un paziente con debolezza prossimale devono far pensare a <strong>miastenia</strong>, miopatie <strong>mitocondriali</strong> o distrofia oculofaringea.</p>
+</aside>
+<p><strong>Cutanea</strong> (dermatomiosite), che può <strong>precedere</strong> la miosite o presentarsi <strong>senza</strong> miosite (DM amiopatica):</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Segno</th>
+<th>Descrizione</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Rash eliotropo</strong></td>
+<td>colorito <strong>violaceo</strong> delle <strong>palpebre</strong> superiori, spesso con <strong>edema</strong></td>
+</tr>
+<tr>
+<td><strong>Papule di Gottron</strong></td>
+<td>papule eritemato-violacee sulle <strong>nocche</strong> (metacarpo-falangee e interfalangee). Sono <strong>patognomoniche</strong> e presenti in circa il 60-80% dei pazienti</td>
+</tr>
+<tr>
+<td><strong>Segno di Gottron</strong></td>
+<td>chiazze eritematose sulle superfici <strong>estensorie</strong> (gomiti, ginocchia, malleoli)</td>
+</tr>
+<tr>
+<td><strong>Segno della V</strong> e <strong>segno dello scialle</strong></td>
+<td>eritema <strong>fotosensibile</strong> del décolleté e di spalle e dorso alto</td>
+</tr>
+<tr>
+<td><strong>Segno della fondina</strong> (<em>holster sign</em>)</td>
+<td>eritema sulla faccia laterale delle cosce</td>
+</tr>
+<tr>
+<td><strong>Alterazioni periungueali</strong></td>
+<td><strong>capillari dilatati e tortuosi</strong> alla capillaroscopia, cuticole ipertrofiche</td>
+</tr>
+<tr>
+<td><strong>Mani da meccanico</strong></td>
+<td><strong>ipercheratosi fissurata</strong> sul lato radiale delle dita (sindrome da antisintetasi)</td>
+</tr>
+<tr>
+<td><strong>Calcinosi</strong></td>
+<td>sottocutanea e fasciale, soprattutto nella <strong>forma giovanile</strong></td>
+</tr>
+<tr>
+<td><strong>Ulcere cutanee</strong></td>
+<td>anti-MDA5</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Frequenza delle papule di Gottron</p><p>Gli appunti riportano &quot;1/3 dei pazienti&quot;. Le <strong>papule di Gottron</strong> sono presenti in circa il <strong>60-80%</strong> dei pazienti con DM e sono considerate <strong>patognomoniche</strong>.</p>
+<p>Il rash eliotropo si distingue dal rash <strong>malare del LES</strong> perché quest&#39;ultimo <strong>risparmia le pieghe naso-labiali</strong>; la DM le può coinvolgere.</p>
+</aside>
+<p><strong>Extramuscolare</strong>:</p>
+<ul>
+<li><strong>polmone</strong>: <strong>interstiziopatia (ILD)</strong>, soprattutto con antisintetasi e <strong>anti-MDA5</strong>, quest&#39;ultima con forme <strong>rapidamente progressive</strong> e potenzialmente fatali. Inoltre debolezza dei muscoli respiratori e <strong>polmonite ab ingestis</strong> per la disfagia. È la principale causa di <strong>mortalità</strong>;</li>
+<li><strong>cuore</strong>: disturbi di conduzione, <strong>miocardite</strong>, scompenso; pericardite rara;</li>
+<li><strong>articolazioni</strong>: artralgie e artrite non erosiva;</li>
+<li><strong>gastrointestinale</strong>: disfagia, reflusso;</li>
+<li><strong>Raynaud</strong>, febbre.</li>
+</ul>
+<aside class="callout c-attenzione"><p class="callout-title">Attenzione: Dermatomiosite e tumore</p><p>Circa il <strong>15-25% delle DM dell&#39;adulto</strong> si associa a un <strong>tumore</strong>, di solito entro <strong>3 anni</strong> dalla diagnosi (prima o dopo): <strong>ovaio</strong>, <strong>polmone</strong>, mammella, stomaco e colon, pancreas, <strong>linfomi</strong>, <strong>rinofaringe</strong> negli asiatici. Il rischio aumenta con l&#39;<strong>età avanzata</strong> e con gli <strong>anti-TIF1γ</strong> e <strong>anti-NXP2</strong>.</p>
+<p><strong>Screening oncologico</strong> alla diagnosi: TC di torace, addome e pelvi (o PET-TC), mammografia ed ecografia pelvica (con CA-125) nelle donne, PSA negli uomini, colonscopia e gastroscopia; poi ripeterlo periodicamente per 3 anni.</p>
+</aside>
+<h3 id="diagnosi-2">Diagnosi</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Esame</th>
+<th>Reperti</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Enzimi muscolari</strong></td>
+<td><strong>CK</strong> aumentate (fino a 50 volte; altissime nell&#39;IMNM, normali o lievemente aumentate nell&#39;IBM e in parte delle DM), <strong>aldolasi</strong>, LDH (isoenzima muscolare), <strong>AST e ALT</strong> (muscolari)</td>
+</tr>
+<tr>
+<td>Infiammazione</td>
+<td>VES e PCR aumentate (in modo incostante)</td>
+</tr>
+<tr>
+<td><strong>Autoanticorpi</strong></td>
+<td>ANA spesso positivi; <strong>pannello degli anticorpi miosite-specifici</strong> (Jo-1, Mi-2, MDA5, TIF1γ, NXP2, SRP, HMGCR, SAE) e <strong>miosite-associati</strong> (PM/Scl, Ku, U1RNP, Ro52)</td>
+</tr>
+<tr>
+<td><strong>EMG</strong></td>
+<td>pattern <strong>miopatico</strong> (PUM piccoli e brevi, polifasici, reclutamento precoce) <strong>con attività spontanea</strong> (fibrillazioni, onde positive) per <strong>necrosi e infiammazione</strong></td>
+</tr>
+<tr>
+<td><strong>RM muscolare</strong> (STIR/T2 con soppressione del grasso)</td>
+<td><strong>edema</strong> nei muscoli attivi, distribuzione &quot;<strong>a chiazze</strong>&quot;; <strong>guida la sede della biopsia</strong></td>
+</tr>
+<tr>
+<td><strong>Biopsia muscolare</strong> (<strong>gold standard</strong>)</td>
+<td>va fatta in un muscolo <strong>colpito ma non terminale</strong> e <strong>non</strong> in un muscolo appena studiato con l&#39;<strong>ago EMG</strong> (gli artefatti simulano l&#39;infiammazione)</td>
+</tr>
+<tr>
+<td><strong>Organi</strong></td>
+<td><strong>TC del torace ad alta risoluzione</strong> e <strong>prove di funzionalità respiratoria con DLCO</strong> (ILD), <strong>ECG</strong>, ecocardiogramma o RM cardiaca, <strong>valutazione della deglutizione</strong>, screening oncologico</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: L&#39;atrofia perifascicolare non vale per tutte le miositi</p><p>Gli appunti la indicano come il reperto tipico delle miopatie infiammatorie in generale. L&#39;<strong>atrofia perifascicolare</strong> (con infiltrati <strong>perivascolari e perimisiali</strong> e positività per <strong>MxA</strong>) è invece <strong>specifica della dermatomiosite</strong>. Polimiosite e IBM hanno infiltrati <strong>endomisiali</strong> CD8+; l&#39;IMNM ha necrosi con scarso infiltrato.</p>
+</aside>
+<h3 id="terapia-2">Terapia</h3><p class="qref-h"><a class="qref" href="../domande/scritti/infezioni-e-malattie-demielinizzanti.html#q654" data-q="domande/scritti/infezioni-e-malattie-demielinizzanti.html#q654" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Forma</th>
+<th>Trattamento</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>DM, PM, antisintetasi</strong></td>
+<td><strong>corticosteroidi ad alte dosi</strong> (<strong>prednisone 1 mg/kg/die</strong>, oppure boli EV di metilprednisolone nelle forme gravi) per 4-6 settimane, poi riduzione lenta in mesi. <strong>Risparmiatori di steroidi fin dall&#39;inizio</strong>: <strong>metotrexato</strong> (attenzione all&#39;ILD), <strong>azatioprina</strong>, <strong>micofenolato</strong> (preferito se c&#39;è ILD), tacrolimus o ciclosporina. <strong>IVIg</strong> (approvate per la DM; utili nella disfagia e nelle forme refrattarie). <strong>Rituximab</strong> nelle forme refrattarie e antisintetasi. <strong>Anti-MDA5</strong> con ILD rapidamente progressiva: terapia tripla aggressiva (steroidi, inibitori della calcineurina, ciclofosfamide), JAK-inibitori, plasmaferesi</td>
+</tr>
+<tr>
+<td><strong>IMNM</strong></td>
+<td><strong>sospendere la statina</strong>, poi <strong>steroidi più IVIg</strong> e/o rituximab o metotrexato precoci (forma spesso aggressiva)</td>
+</tr>
+<tr>
+<td><strong>IBM</strong></td>
+<td><strong>nessuna terapia efficace</strong> (gli steroidi <strong>non funzionano</strong>): <strong>fisioterapia</strong>, ausili, gestione della disfagia (dilatazione, miotomia del cricofaringeo); IVIg solo per la disfagia</td>
+</tr>
+<tr>
+<td><strong>Tutte</strong></td>
+<td><strong>fisioterapia</strong> (dopo la fase acuta l&#39;esercizio è sicuro e utile), fotoprotezione (DM), idrossiclorochina per la pelle, prevenzione dell&#39;<strong>osteoporosi</strong> e delle infezioni (profilassi della <strong>Pneumocystis</strong> con immunosoppressione intensa)</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-esame"><p class="callout-title">All'esame: Peggioramento durante la terapia steroidea</p><p>Se un paziente con miosite <strong>peggiora dopo settimane di steroidi</strong> ad alte dosi, con <strong>CK che restano normali o in calo</strong>, pensa alla <strong>miopatia da steroidi</strong>:</p>
+<ul>
+<li>è più <strong>prossimale agli arti inferiori</strong>;</li>
+<li>all&#39;EMG <strong>non c&#39;è attività spontanea</strong>;</li>
+<li>la biopsia mostra <strong>atrofia delle fibre di tipo II</strong>.</li>
+</ul>
+<p>La soluzione è <strong>ridurre</strong> lo steroide, non aumentarlo.</p>
+</aside>
+<h2 id="miopatie-acquisite-non-infiammatorie">Miopatie acquisite non infiammatorie</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Causa</th>
+<th>Caratteristiche</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong><a class="qref" id="qr36" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q579" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q579" title="Chiesto allo scritto: 1 quesito">Statine</a></strong></td>
+<td>da <strong>mialgie</strong> con CK normali (frequenti) a <strong>miopatia tossica</strong> (CK aumentate), fino alla <strong>rabdomiolisi</strong> (rara; il rischio aumenta con interazioni sul <strong>CYP3A4</strong>: fibrati, gemfibrozil, macrolidi, azoli, ciclosporina, succo di pompelmo). La forma tossica <strong><a class="qref" id="qr37" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q602" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q602" title="Chiesto allo scritto: 1 quesito">migliora</a></strong> con la sospensione; la <strong>IMNM anti-HMGCR</strong> <strong>no</strong></td>
+</tr>
+<tr>
+<td><strong>Corticosteroidi</strong></td>
+<td><strong>CK normali</strong>, debolezza <strong>prossimale</strong> (soprattutto agli arti inferiori), <strong>atrofia delle fibre di tipo II</strong>; più frequente con i <strong>fluorurati</strong> (desametasone)</td>
+</tr>
+<tr>
+<td><strong>Paziente critico</strong> (<em>critical illness myopathy/polyneuropathy</em>)</td>
+<td>in <strong>terapia intensiva</strong>: sepsi, insufficienza multiorgano, <strong>steroidi più bloccanti neuromuscolari</strong>, iperglicemia. Debolezza <strong>flaccida</strong> e <strong>difficoltà a staccare il paziente dal ventilatore</strong></td>
+</tr>
+<tr>
+<td><strong>Alcol</strong></td>
+<td><strong>acuta</strong> (rabdomiolisi dopo un&#39;abbuffata alcolica) o <strong>cronica</strong> (atrofia prossimale, fibre di tipo II)</td>
+</tr>
+<tr>
+<td><strong>Altri farmaci</strong></td>
+<td><strong><a class="qref" id="qr38" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q579" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q579" title="Chiesto allo scritto: 1 quesito">colchicina</a></strong> (miopatia <strong>vacuolare</strong> con neuropatia, soprattutto nell&#39;insufficienza renale), <strong>idrossiclorochina</strong> (vacuolare, con cardiomiopatia), <strong>zidovudina</strong> (mitocondriale), <strong>inibitori dei checkpoint immunitari</strong> (miosite, spesso con <strong>miocardite</strong> e miastenia associate: è un&#39;emergenza)</td>
+</tr>
+<tr>
+<td><strong>Endocrine</strong></td>
+<td><strong><a class="qref" id="qr39" href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q600" data-q="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html#q600" title="Chiesto allo scritto: 1 quesito">ipotiroidismo</a></strong> (CK aumentate, crampi, mioedema, riflessi lenti; nel bambino <strong>pseudoipertrofia</strong>: sindrome di Kocher-Debré-Semelaigne), <strong>ipertiroidismo</strong> (debolezza prossimale, CK normali, paralisi periodica tireotossica), <strong>Cushing</strong>, iperparatiroidismo e osteomalacia (deficit di vitamina D)</td>
+</tr>
+<tr>
+<td><strong>Infezioni</strong></td>
+<td><strong>virali</strong> (influenza, Coxsackie: <strong>miosite acuta del bambino</strong> con dolore ai polpacci), <strong>HIV</strong>, <strong>trichinosi</strong> (eosinofilia, edema periorbitario, carne di maiale o cinghiale), piomiosite batterica</td>
+</tr>
+</tbody></table>
+</div>
+<h3 id="rabdomiolisi">Rabdomiolisi</h3>
+<ul>
+<li><strong>Meccanismo</strong>: qualunque sia la causa, il punto d&#39;arrivo comune è la <strong>rottura del sarcolemma</strong> oppure il <strong>crollo dell&#39;ATP</strong> (quindi delle pompe Na⁺/K⁺ e del calcio) → accumulo di <strong>Ca²⁺ libero</strong> nel citoplasma → contrattura sostenuta e attivazione di <strong>proteasi e fosfolipasi</strong> → <strong>lisi della fibra</strong>, che riversa in circolo <strong>mioglobina, K⁺, fosfati, urati e CK</strong> → la mioglobina filtrata, in presenza di <strong>ipovolemia</strong> (i liquidi si sequestrano nel muscolo tumefatto) e di <strong>urine acide</strong>, precipita in <strong>cilindri pigmentati</strong> che ostruiscono i tubuli e libera <strong>ferriemato</strong>, tossico per l&#39;epitelio tubulare, mentre la vasocostrizione renale aggiunge ischemia → <strong>insufficienza renale acuta</strong>. Da qui la logica della terapia: <strong>idratare presto e molto</strong> ripristina il volume, aumenta il flusso urinario e diluisce la mioglobina prima che precipiti.</li>
+<li><strong>Cause</strong>: trauma, schiacciamento, <strong>sforzo estremo</strong>, <strong>farmaci</strong> (statine), <strong>alcol</strong> e droghe (cocaina), ipertermia (anche <strong>ipertermia maligna</strong> e <strong>sindrome neurolettica maligna</strong>), crisi epilettiche, <strong>miopatie metaboliche</strong> (McArdle, CPT2), infezioni, alterazioni elettrolitiche (<strong>ipokaliemia</strong>, ipofosfatemia).</li>
+<li><strong>Clinica</strong>: mialgie, debolezza, <strong>urine scure &quot;color coca-cola&quot;</strong> (mioglobinuria: <strong>stick positivo per il sangue senza globuli rossi al sedimento</strong>).</li>
+<li><strong>CK oltre 5 volte il normale</strong> (spesso oltre 10.000).</li>
+<li><strong>Complicanze</strong>: <strong>insufficienza renale acuta</strong>, <strong>iperkaliemia</strong> (aritmie), ipocalcemia precoce e ipercalcemia tardiva, iperuricemia, sindrome compartimentale, CID.</li>
+<li><strong>Terapia</strong>: <strong>idratazione EV aggressiva</strong> (cristalloidi, obiettivo diuresi di circa 200-300 ml/h), correzione degli elettroliti, sospensione della causa; dialisi se serve.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Rabdomiolisi: &quot;<strong>urine di coca-cola con lo stick che mente</strong>&quot;</p><p>Lo stick segna <strong>sangue</strong> (la mioglobina reagisce come l&#39;emoglobina), ma al microscopio <strong>i globuli rossi non ci sono</strong>.</p>
+</aside>
+</article><aside class="related" id="domande-correlate" aria-labelledby="rel-25">
+<p class="related-title" id="rel-25">Mettiti alla prova</p><ul><li><a href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html"><span>Scritti d'esame 2020-2026 (dal PDF)</span>Nervi periferici, muscolo e placca neuromuscolare <em>(69 domande)</em></a></li><li><a href="../domande/autoverifica/miopatie.html"><span>Autoverifica per capitolo</span>Miopatie <em>(33 domande)</em></a></li></ul></aside><nav class="pager" aria-label="Capitoli">
+<a rel="prev" href="../neurologia/neuropatie-periferiche.html"><span>← Precedente</span>Neuropatie periferiche</a>
+<a rel="next" href="../neurologia/giunzione-neuromuscolare.html"><span>Successivo →</span>Malattie della giunzione neuromuscolare</a>
+</nav><script src="../assets/explain.js" defer></script></main>
+  <nav class="toc" aria-label="In questa pagina"><p>In questa pagina</p><ul><li><a href="#classificazione">Classificazione</a></li><li><a href="#distrofie-muscolari-le-distrofinopatie">Distrofie muscolari: le distrofinopatie</a></li><li><a href="#distrofia-facio-scapolo-omerale-fshd-landouzy-dejerine">Distrofia facio-scapolo-omerale (FSHD, Landouzy-Déjerine)</a></li><li><a href="#distrofie-dei-cingoli-lgmd">Distrofie dei cingoli (LGMD)</a></li><li><a href="#distrofie-miotoniche">Distrofie miotoniche</a></li><li><a href="#miopatie-metaboliche">Miopatie metaboliche</a></li><li><a href="#miopatie-infiammatorie-idiopatiche-miositi">Miopatie infiammatorie idiopatiche (miositi)</a></li><li><a href="#miopatie-acquisite-non-infiammatorie">Miopatie acquisite non infiammatorie</a></li></ul></nav>
+</div>
+<footer class="site-footer"><p>Materiale di studio rielaborato da appunti universitari (Neurobreak, Neuro 2Plus, Psyconion, Psichia 2Plus). Non è un consiglio clinico: verifica sempre su testi, linee guida e materiale della cattedra.</p></footer>
+</body>
+</html>

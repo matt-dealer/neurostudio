@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cefalee · NeuroStudio</title>
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/search-index.js" defer></script>
+<script src="../assets/app.js" defer></script>
+<script src="../assets/cerca.js" defer></script>
+<script src="../assets/study.js" defer></script>
+<script src="../assets/schemi.js" defer></script>
+<script src="../assets/visite.js" defer></script>
+<script src="../assets/backup.js" defer></script>
+<script src="../assets/pdf.js" defer></script>
+</head>
+<body data-root="../" data-page="neurologia/cefalee.html">
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+<header class="topbar">
+  <button class="menu-btn" aria-expanded="false" aria-controls="sidebar">Menu</button>
+  <a class="brand" href="../index.html">NeuroStudio</a>
+  <div class="search">
+    <label for="q" class="sr-only">Cerca un argomento</label>
+    <input id="q" type="search" placeholder="Cerca… (es. Wernicke, SLA, litio)" autocomplete="off" spellcheck="false" aria-controls="risultati">
+    <ul id="risultati" class="results" hidden></ul>
+  </div>
+</header>
+<div class="shell">
+  <nav id="sidebar" class="sidebar" aria-label="Argomenti"><a class="nav-sim" href="../simulazione.html">Simulazione d'esame scritto</a><a class="nav-sim" href="../ripasso.html">Ripasso di oggi<span class="st-count"></span></a><a class="nav-sim" href="../ripasso-rapido.html">Ripasso rapido: mnemoniche</a><a class="nav-sim" href="../piano.html">Piano di studio</a><p class="nav-sec">Strumenti</p><ul><li><a href="../professori-eo.html">Professori ed E.O.</a></li><li><a href="../casi-clinici.html">Casi clinici</a></li><li><a href="../confronti.html">Tabelle di confronto</a></li><li><a href="../farmaci.html">Schede farmaci</a></li><li><a href="../fornarate.html">Fornarate</a></li><li><a href="../animazioni.html">Animazioni</a></li></ul><p class="nav-sec">Neurologia</p><ul><li><a href="../neurologia/sensibilita.html">Sensibilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/motilita.html">Motilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/sistema-nervoso-autonomo.html">Sistema nervoso autonomo</a></li><li><a href="../neurologia/funzioni-cognitive.html">Funzioni cognitive: afasie, aprassie, agnosie, memoria</a></li><li><a href="../neurologia/nervi-cranici-olfattivo-ottico.html">Nervi cranici I e II: olfatto e vista</a></li><li><a href="../neurologia/nervi-oculomotori-pupilla.html">Nervi oculomotori (III, IV, VI), pupilla e sguardo coniugato</a></li><li><a href="../neurologia/trigemino-faciale.html">Trigemino (V) e faciale (VII)</a></li><li><a href="../neurologia/nervo-stato-acustico.html">Nervo stato-acustico (VIII): udito, vertigine e nistagmo</a></li><li><a href="../neurologia/nervi-bulbari-sindromi-tronco.html">Nervi bulbari (IX-XII) e sindromi del tronco encefalico</a></li><li><a href="../neurologia/midollo-spinale.html">Midollo spinale e patologie correlate</a></li><li><a href="../neurologia/atassie.html">Atassie</a></li><li><a href="../neurologia/epilessie.html">Epilessie</a></li><li><a href="../neurologia/cefalee.html" aria-current="page">Cefalee</a></li><li><a href="../neurologia/traumi-cranici.html">Traumi cranici</a></li><li><a href="../neurologia/coma-coscienza.html">Coma e alterazioni della coscienza</a></li><li><a href="../neurologia/patologia-cerebrovascolare.html">Patologia cerebrovascolare</a></li><li><a href="../neurologia/tumori-intracranici.html">Tumori intracranici</a></li><li><a href="../neurologia/liquor-ipertensione-idrocefalo.html">Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../neurologia/infezioni-snc.html">Infezioni del sistema nervoso centrale</a></li><li><a href="../neurologia/demenze.html">Demenze</a></li><li><a href="../neurologia/malattie-extrapiramidali.html">Malattie extrapiramidali</a></li><li><a href="../neurologia/malattie-motoneurone.html">Malattie del motoneurone</a></li><li><a href="../neurologia/malattie-demielinizzanti.html">Malattie demielinizzanti</a></li><li><a href="../neurologia/malformazioni-cranio-spinali.html">Malformazioni cranio-spinali</a></li><li><a href="../neurologia/neuropatie-periferiche.html">Neuropatie periferiche</a></li><li><a href="../neurologia/miopatie.html">Miopatie</a></li><li><a href="../neurologia/giunzione-neuromuscolare.html">Malattie della giunzione neuromuscolare</a></li><li><a href="../neurologia/sonno.html">Sonno e disturbi del sonno</a></li></ul><p class="nav-sec">Psichiatria</p><ul><li><a href="../psichiatria/esame-stato-mentale.html">Introduzione ed esame di stato mentale</a></li><li><a href="../psichiatria/difese-psicoterapia-tso.html">Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../psichiatria/schizofrenia-psicosi.html">Schizofrenia e altri disturbi psicotici</a></li><li><a href="../psichiatria/disturbi-depressivi.html">Disturbi depressivi</a></li><li><a href="../psichiatria/disturbo-bipolare-catatonia.html">Disturbo bipolare e catatonia</a></li><li><a href="../psichiatria/disturbi-ansia.html">Disturbi d'ansia</a></li><li><a href="../psichiatria/psicofarmaci.html">Psicofarmaci</a></li><li><a href="../psichiatria/doc-correlati.html">Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../psichiatria/trauma-stress.html">Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../psichiatria/disturbi-dissociativi.html">Disturbi dissociativi</a></li><li><a href="../psichiatria/sintomi-somatici.html">Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../psichiatria/disturbi-alimentari.html">Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../psichiatria/disforia-genere.html">Disforia di genere</a></li><li><a href="../psichiatria/impulsi-condotta.html">Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../psichiatria/disturbi-sostanze.html">Disturbi correlati a sostanze</a></li><li><a href="../psichiatria/disturbi-neurocognitivi.html">Disturbi neurocognitivi: delirium</a></li><li><a href="../psichiatria/disturbi-personalita.html">Disturbi di personalità</a></li><li><a href="../psichiatria/disturbi-neurosviluppo.html">Disturbi del neurosviluppo: disabilità intellettiva, autismo, ADHD</a></li></ul><p class="nav-sec">Domande · Scritti d'esame 2020-2026</p><ul><li><a href="../domande/scritti/semeiotica-motoria-tono-riflessi-movimenti-anomali.html">Semeiotica motoria: tono, riflessi, movimenti anomali</a></li><li><a href="../domande/scritti/sensibilita-e-dolore.html">Sensibilità e dolore</a></li><li><a href="../domande/scritti/nervi-cranici.html">Nervi cranici</a></li><li><a href="../domande/scritti/vista-e-campo-visivo.html">Vista e campo visivo</a></li><li><a href="../domande/scritti/epilessia-e-crisi.html">Epilessia e crisi</a></li><li><a href="../domande/scritti/cefalee.html">Cefalee</a></li><li><a href="../domande/scritti/malattie-cerebrovascolari.html">Malattie cerebrovascolari</a></li><li><a href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html">Tumori, ipertensione endocranica, idrocefalo</a></li><li><a href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html">Traumi cranici e vertebro-midollari</a></li><li><a href="../domande/scritti/midollo-spinale-radici-e-plessi.html">Midollo spinale, radici e plessi</a></li><li><a href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html">Nervi periferici, muscolo e placca neuromuscolare</a></li><li><a href="../domande/scritti/infezioni-e-malattie-demielinizzanti.html">Infezioni e malattie demielinizzanti</a></li><li><a href="../domande/scritti/disturbi-del-movimento-malattie-degenerative-e-demenze.html">Disturbi del movimento, malattie degenerative e demenze</a></li><li><a href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html">Coscienza, sonno, funzioni corticali e neuroanatomia</a></li><li><a href="../domande/scritti/psicopatologia-generale-e-diagnosi-dsm-5.html">Psicopatologia generale e diagnosi (DSM-5)</a></li><li><a href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html">Schizofrenia, psicosi e antipsicotici</a></li><li><a href="../domande/scritti/disturbi-dell-umore.html">Disturbi dell'umore</a></li><li><a href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html">Ansia, DOC, trauma e disturbi somatici</a></li><li><a href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html">Personalità, disturbi alimentari e neurosviluppo</a></li><li><a href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html">Sostanze, delirium e psicofarmacologia</a></li></ul><p class="nav-sec">Domande · Autoverifica per capitolo</p><ul><li><a href="../domande/autoverifica/sensibilita.html">Autoverifica · Sensibilità</a></li><li><a href="../domande/autoverifica/motilita.html">Autoverifica · Motilità</a></li><li><a href="../domande/autoverifica/sistema-nervoso-autonomo.html">Autoverifica · Sistema nervoso autonomo</a></li><li><a href="../domande/autoverifica/funzioni-cognitive.html">Autoverifica · Funzioni cognitive</a></li><li><a href="../domande/autoverifica/nervi-cranici-olfattivo-ottico.html">Autoverifica · Nervi cranici I e II</a></li><li><a href="../domande/autoverifica/nervi-oculomotori-pupilla.html">Autoverifica · Nervi oculomotori e pupilla</a></li><li><a href="../domande/autoverifica/trigemino-faciale.html">Autoverifica · Trigemino e faciale</a></li><li><a href="../domande/autoverifica/nervo-stato-acustico.html">Autoverifica · Nervo VIII</a></li><li><a href="../domande/autoverifica/nervi-bulbari-sindromi-tronco.html">Autoverifica · Nervi bulbari e sindromi del tronco</a></li><li><a href="../domande/autoverifica/midollo-spinale.html">Autoverifica · Midollo spinale</a></li><li><a href="../domande/autoverifica/atassie.html">Autoverifica · Atassie</a></li><li><a href="../domande/autoverifica/epilessie.html">Autoverifica · Epilessie</a></li><li><a href="../domande/autoverifica/cefalee.html">Autoverifica · Cefalee</a></li><li><a href="../domande/autoverifica/traumi-cranici.html">Autoverifica · Traumi cranici</a></li><li><a href="../domande/autoverifica/coma-coscienza.html">Autoverifica · Coma e coscienza</a></li><li><a href="../domande/autoverifica/patologia-cerebrovascolare.html">Autoverifica · Patologia cerebrovascolare</a></li><li><a href="../domande/autoverifica/tumori-intracranici.html">Autoverifica · Tumori intracranici</a></li><li><a href="../domande/autoverifica/liquor-ipertensione-idrocefalo.html">Autoverifica · Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../domande/autoverifica/infezioni-snc.html">Autoverifica · Infezioni del sistema nervoso</a></li><li><a href="../domande/autoverifica/demenze.html">Autoverifica · Demenze</a></li><li><a href="../domande/autoverifica/malattie-extrapiramidali.html">Autoverifica · Malattie extrapiramidali</a></li><li><a href="../domande/autoverifica/malattie-motoneurone.html">Autoverifica · Malattie del motoneurone</a></li><li><a href="../domande/autoverifica/malattie-demielinizzanti.html">Autoverifica · Malattie demielinizzanti</a></li><li><a href="../domande/autoverifica/malformazioni-cranio-spinali.html">Autoverifica · Malformazioni cranio-spinali</a></li><li><a href="../domande/autoverifica/neuropatie-periferiche.html">Autoverifica · Neuropatie periferiche</a></li><li><a href="../domande/autoverifica/miopatie.html">Autoverifica · Miopatie</a></li><li><a href="../domande/autoverifica/giunzione-neuromuscolare.html">Autoverifica · Malattie della giunzione neuromuscolare</a></li><li><a href="../domande/autoverifica/esame-stato-mentale.html">Autoverifica · Introduzione ed esame di stato mentale</a></li><li><a href="../domande/autoverifica/difese-psicoterapia-tso.html">Autoverifica · Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../domande/autoverifica/schizofrenia-psicosi.html">Autoverifica · Schizofrenia e altri disturbi psicotici</a></li><li><a href="../domande/autoverifica/disturbi-depressivi.html">Autoverifica · Disturbi depressivi</a></li><li><a href="../domande/autoverifica/disturbo-bipolare-catatonia.html">Autoverifica · Disturbo bipolare e catatonia</a></li><li><a href="../domande/autoverifica/disturbi-ansia.html">Autoverifica · Disturbi d'ansia</a></li><li><a href="../domande/autoverifica/psicofarmaci.html">Autoverifica · Psicofarmaci</a></li><li><a href="../domande/autoverifica/doc-correlati.html">Autoverifica · Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../domande/autoverifica/trauma-stress.html">Autoverifica · Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../domande/autoverifica/disturbi-dissociativi.html">Autoverifica · Disturbi dissociativi</a></li><li><a href="../domande/autoverifica/sintomi-somatici.html">Autoverifica · Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../domande/autoverifica/disturbi-alimentari.html">Autoverifica · Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../domande/autoverifica/disforia-genere.html">Autoverifica · Disforia di genere</a></li><li><a href="../domande/autoverifica/impulsi-condotta.html">Autoverifica · Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../domande/autoverifica/disturbi-sostanze.html">Autoverifica · Disturbi correlati a sostanze</a></li><li><a href="../domande/autoverifica/disturbi-neurocognitivi.html">Autoverifica · Disturbi neurocognitivi: delirium</a></li><li><a href="../domande/autoverifica/disturbi-personalita.html">Autoverifica · Disturbi di personalità</a></li></ul></nav>
+  <main id="contenuto" tabindex="-1"><p class="crumb"><a href="../index.html">Home</a> › <a href="../index.html#neurologia">Neurologia</a> <a class="crumb-jump" href="#domande-correlate">Vai alle domande ↓</a></p><article id="testo"><h1 id="cefalee">Cefalee</h1>
+<p>Le cefalee sono dolori del capo ricorrenti o cronici, molto diffusi (prevalenza annuale di qualunque cefalea ~50%; il 90% degli adulti ne ha avuta almeno una); spesso prevalgono nelle donne.</p>
+<ul>
+<li><strong>Primarie</strong> (~90%): la cefalea è la malattia stessa, senza causa organica (emicrania, tensiva, cefalee trigemino-autonomiche). Prognosi benigna ma impatto spesso grave sulla qualità della vita: l&#39;emicrania è tra le prime cause di disabilità nei giovani adulti.</li>
+<li><strong>Secondarie</strong> (~10%): la cefalea è sintomo di un&#39;altra patologia (emorragie, tumori, infezioni, arterite, trombosi venose…), a volte grave e da trattare con urgenza.</li>
+</ul>
+<p><strong>Classificazione ICHD-3</strong> (International Classification of Headache Disorders, 3ª edizione), 14 gruppi:</p>
+<ul>
+<li><strong>Parte I – primarie</strong>: 1. emicrania; 2. cefalea di tipo tensivo; 3. cefalee trigemino-autonomiche; 4. altre cefalee primarie;</li>
+<li><strong>Parte II – secondarie</strong> (gruppi 5-12): trauma, disturbi vascolari, disturbi intracranici non vascolari, sostanze e loro sospensione, infezioni, disturbi dell&#39;omeostasi, strutture di cranio, collo, occhi, orecchie, naso, seni, denti; disturbi psichiatrici;</li>
+<li><strong>Parte III</strong>: 13. neuropatie craniche dolorose e altri dolori facciali; 14. altre cefalee.</li>
+</ul>
+<h2 id="approccio-al-paziente-le-red-flags">Approccio al paziente: le red flags</h2>
+<p>La cosa più importante davanti a una cefalea è riconoscere i <strong>segnali d&#39;allarme</strong> di una forma secondaria.</p>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Red flags: &quot;SNNOOP10&quot;</p><ul>
+<li><strong>S</strong>ystemic: sintomi sistemici (febbre, calo ponderale), tumore noto, immunodepressione (HIV), gravidanza/puerperio.</li>
+<li><strong>N</strong>eurologic: deficit neurologici focali, alterazioni della coscienza, confusione, crisi epilettiche, papilledema.</li>
+<li><strong>O</strong>nset: esordio <strong>improvviso</strong> (&quot;a rombo di tuono&quot;, picco in &lt; 1 minuto).</li>
+<li><strong>O</strong>lder: esordio dopo i <strong>50 anni</strong> (arterite di Horton, tumori).</li>
+<li><strong>P</strong>attern change / <strong>P</strong>rogressive: cefalea nuova o che cambia caratteristiche, progressiva.</li>
+<li><strong>P</strong>ositional: peggiora in posizione supina o eretta (ipertensione o ipotensione liquorale).</li>
+<li><strong>P</strong>recipitated: scatenata da tosse, starnuto, sforzo, attività sessuale, Valsalva.</li>
+<li><strong>P</strong>apilledema.</li>
+<li><strong>P</strong>ainful eye with autonomic features (glaucoma, cefalee trigemino-autonomiche secondarie).</li>
+<li><strong>P</strong>ost-traumatic.</li>
+<li><strong>P</strong>athology of the immune system (HIV, immunosoppressione).</li>
+<li><strong>P</strong>ainkiller overuse (abuso di analgesici) o nuovo farmaco.</li>
+<li><strong>P</strong>regnancy/puerperio.</li>
+</ul>
+</aside>
+<p>Altri segnali citati negli appunti: età &lt; 5 anni, &quot;<strong>il peggior mal di testa della vita</strong>&quot;, dolore sempre dallo <strong>stesso lato</strong> (<em>side-locked</em>), sede <strong>occipitale obbligata</strong>, cefalea con febbre, artralgie, mialgie (vasculiti, Horton), modifiche del comportamento, trauma cranico recente, refrattarietà alla terapia.</p>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Cefalee</p><p><strong>Frequenza all&#39;orale</strong>: <strong>raro</strong> (grappolo e cefalee secondarie: 1 ciascuna). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li><strong>Carotenuto</strong>: importantissima la <strong>fisiopatologia</strong>. <strong>Nolano</strong>: a volte vuole solo le <strong>secondarie</strong>. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<h2 id="emicrania">Emicrania</h2><p class="qref-h"><a class="qref" href="../domande/scritti/cefalee.html#q267" data-q="domande/scritti/cefalee.html#q267 domande/scritti/cefalee.html#q269 domande/scritti/cefalee.html#q272 domande/scritti/cefalee.html#q273 domande/scritti/cefalee.html#q275" title="Chiesto allo scritto: 5 quesiti">Allo scritto su questo argomento: 5 quesiti</a></p>
+<h3 id="definizione-ed-epidemiologia">Definizione ed epidemiologia</h3>
+<p>Disturbo neurologico complesso con <strong>attacchi ricorrenti</strong> di cefalea moderata-severa associata a sintomi neurologici e sistemici reversibili.</p>
+<ul>
+<li>Prevalenza <strong>12-15%</strong>; uguale nei due sessi fino alla pubertà, poi <strong>F:M ~3:1</strong> (18% delle donne, 6% degli uomini).</li>
+<li>Esordio in età giovanile-adulta (nelle donne spesso intorno al <strong>menarca</strong>); attenuazione dopo i 50-55 anni e dopo la <strong>menopausa</strong> (~60%).</li>
+<li><strong>Influenza ormonale</strong>: attacchi perimestruali (emicrania mestruale), <strong>miglioramento nel 2°-3° trimestre di gravidanza</strong>, ricomparsa dopo il parto o l&#39;allattamento, possibile peggioramento con gli estroprogestinici.</li>
+<li>Forte componente <strong>genetica</strong> (familiarità frequente).</li>
+<li><strong>Non</strong> è causata da artrosi cervicale, sinusite cronica o vizi di refrazione (diagnosi &quot;calderone&quot; errate).</li>
+</ul>
+<p><strong>Classificazione ICHD-3</strong>: senza aura (la più frequente, ~75%), <strong>con aura</strong> (circa 25-33%), <strong>cronica</strong>, complicanze (stato emicranico, aura persistente, infarto emicranico, crisi epilettica scatenata dall&#39;aura), probabile, <strong>sindromi episodiche associate</strong> (vomito ciclico, emicrania addominale, vertigine parossistica benigna, torcicollo parossistico benigno del lattante), che spesso precedono l&#39;emicrania nel bambino.</p>
+<h3 id="fisiopatologia">Fisiopatologia</h3>
+<p><strong>Sistema trigemino-vascolare</strong> (Moskowitz): le fibre nocicettive del <strong>trigemino</strong> (soprattutto V1) innervano i vasi meningei e la dura. La loro attivazione provoca:</p>
+<ol>
+<li><strong>infiammazione neurogena</strong>: rilascio di <strong>CGRP</strong> (il neuropeptide più importante), <strong>sostanza P</strong>, neurochinina A, <strong>PACAP</strong> → <strong>vasodilatazione</strong>, stravaso plasmatico, rilascio di mediatori (bradichinina, serotonina, istamina, prostaglandine, NO) → &quot;zuppa infiammatoria&quot; che attiva le fibre C e Aδ;</li>
+<li><strong>sensibilizzazione periferica</strong> (neuroni di 1° ordine): abbassamento della soglia → il dolore diventa <strong>pulsante</strong> e <strong>peggiora con il movimento</strong> (~20-30 minuti dall&#39;inizio);</li>
+<li><strong>sensibilizzazione centrale</strong> (neuroni di 2° e 3° ordine nel nucleo trigeminale caudale e nel talamo): aumento della scarica, allargamento dei campi recettivi (il dolore si estende, anche dall&#39;altro lato), <strong>allodinia cutanea</strong> (pettinarsi, toccare il viso, portare occhiali fa male), presente dalla prima ora e completa in ~4 ore → rende l&#39;attacco <strong>refrattario</strong> alla terapia.</li>
+</ol>
+<aside class="callout c-clinica"><p class="callout-title">Perla clinica: Perché i farmaci vanno presi presto</p><p>La finestra di efficacia della terapia acuta è nelle <strong>prime 1-2 ore</strong>, <strong>prima</strong> che si instauri la sensibilizzazione centrale con allodinia. L&#39;allodinia è frequente nell&#39;emicrania cronica e nell&#39;abuso di farmaci ed è un fattore di <strong>cronicizzazione</strong>.</p>
+</aside>
+<p><strong>Che cosa innesca l&#39;attacco?</strong></p>
+<ul>
+<li><strong>Emicrania con aura</strong>: l&#39;aura è il correlato della <strong>depressione corticale diffusa</strong> (<em>cortical spreading depression</em>, CSD): un&#39;onda di <strong>depolarizzazione</strong> neuronale e gliale che parte di solito dalla corteccia <strong>occipitale</strong> e avanza a <strong>~3 mm/minuto</strong>, seguita da soppressione dell&#39;attività e da <strong>oligoemia</strong> (calo del flusso ~30%); la CSD può attivare il sistema trigemino-vascolare. A sostegno: le mutazioni dell&#39;<strong>emicrania emiplegica familiare</strong> (CACNA1A, ATP1A2, SCN1A) aumentano l&#39;eccitabilità corticale (legame con l&#39;epilessia e uso degli antiepilettici in profilassi).</li>
+<li><strong><a class="qref" id="qr1" href="../domande/scritti/cefalee.html#q270" data-q="domande/scritti/cefalee.html#q270" title="Chiesto allo scritto: 1 quesito">Emicrania senza aura</a></strong>: ipotesi di CSD &quot;silenti&quot; (poco accreditata) e soprattutto di un <strong>generatore/modulatore centrale</strong>: <strong>ipotalamo</strong> (spiega i prodromi: sbadigli, fame, umore) e <strong>tronco</strong> (sostanza grigia periacqueduttale, locus coeruleus, nuclei del rafe) che alterano il controllo discendente del dolore; concetto di disfunzione della &quot;<strong>pain matrix</strong>&quot; (prefrontale, cingolo anteriore, insula, amigdala, talamo, ipotalamo, PAG, S1/S2).</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Il &quot;CGRP&quot; dell&#39;emicrania</p><p><strong>C</strong>GRP = <strong>C</strong>ausa centrale dell&#39;attacco → bersaglio dei farmaci più moderni: <strong>gepanti</strong> (antagonisti del recettore, orali) e <strong>anticorpi monoclonali</strong> (anti-CGRP o anti-recettore).</p>
+</aside>
+<h3 id="criteri-diagnostici-ichd-3">Criteri diagnostici ICHD-3</h3><p class="qref-h"><a class="qref" href="../domande/scritti/cefalee.html#q271" data-q="domande/scritti/cefalee.html#q271 domande/scritti/cefalee.html#q279" title="Chiesto allo scritto: 2 quesiti">Allo scritto su questo argomento: 2 quesiti</a></p>
+<p><strong>Emicrania senza aura</strong>:</p>
+<ul>
+<li>A. almeno <strong>5 attacchi</strong> che soddisfano B-D;</li>
+<li>B. durata <strong>4-72 ore</strong> (non trattata o trattata senza successo); nel bambino 2-72 ore;</li>
+<li>C. almeno <strong>2 su 4</strong> caratteristiche del dolore: <strong>unilaterale</strong>, <strong>pulsante</strong>, intensità <strong>moderata-severa</strong>, <strong>aggravato dall&#39;attività fisica di routine</strong> (o che la fa evitare, es. salire le scale);</li>
+<li>D. almeno <strong>1</strong> tra: <strong>nausea e/o vomito</strong>; <strong>fotofobia e fonofobia</strong>;</li>
+<li>E. non meglio spiegata da altra diagnosi.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Emicrania: &quot;5-4-72, 2 su 4, 1 su 2&quot;</p><p><strong>5</strong> attacchi, durata <strong>4-72</strong> ore, <strong>2 su 4</strong> tra <strong>U</strong>nilaterale-<strong>P</strong>ulsante-<strong>M</strong>oderata/severa-<strong>A</strong>ggravata dal movimento (&quot;<strong>UPMA</strong>&quot;), <strong>1 su 2</strong> tra <strong>nausea/vomito</strong> e <strong>foto+fonofobia</strong>.
+In inglese: <strong>&quot;POUND&quot;</strong> → <strong>P</strong>ulsatile, <strong>O</strong>ne-day duration (4-72 h), <strong>U</strong>nilateral, <strong>N</strong>ausea, <strong>D</strong>isabling. Se ne hai 4 su 5, la probabilità di emicrania è molto alta.</p>
+</aside>
+<p><strong>Emicrania con aura</strong>:</p>
+<ul>
+<li>almeno <strong>2 attacchi</strong> con <strong>sintomi dell&#39;aura completamente reversibili</strong>: visivi, sensitivi, del linguaggio, motori, troncoencefalici, retinici;</li>
+<li>almeno <strong>3 su 6</strong>: almeno un sintomo che si <strong>diffonde gradualmente in ≥5 minuti</strong>; due o più sintomi in <strong>successione</strong>; ogni sintomo dura <strong>5-60 minuti</strong>; almeno un sintomo <strong>unilaterale</strong>; almeno un sintomo <strong>positivo</strong> (scintillii, formicolii); l&#39;aura è accompagnata o seguita <strong>entro 60 minuti</strong> da cefalea.</li>
+</ul>
+<p><strong>Emicrania cronica</strong>: cefalea per <strong>≥15 giorni al mese per &gt;3 mesi</strong>, con caratteristiche emicraniche in almeno <strong>8 giorni</strong> al mese.</p>
+<h3 id="clinica-le-4-fasi-dell-attacco">Clinica: le 4 fasi dell&#39;attacco</h3>
+<ol>
+<li><strong>Prodromi</strong> (ore-1/2 giorni prima, in più della metà dei pazienti): stanchezza, sbadigli, cambiamenti dell&#39;umore, difficoltà di concentrazione, <strong>fame</strong> o voglia di dolci, rigidità del collo, poliuria.</li>
+<li><strong>Aura</strong> (solo nell&#39;emicrania con aura): sintomi neurologici <strong>focali</strong> che si sviluppano <strong>gradualmente</strong> in 5-20 minuti e durano <strong>5-60 minuti</strong> (in media ~20); la cefalea segue di solito entro 60 minuti.<ul>
+<li><strong>visiva</strong> (~90% delle aure): <strong>scotoma scintillante</strong> (spettro di fortificazione) che parte vicino al centro e si espande verso la periferia con margini luminosi <strong>a zig-zag</strong>, lasciando un&#39;area cieca; fotopsie; emianopsia;</li>
+<li><strong>sensitiva</strong>: parestesie che &quot;<strong>marciano</strong>&quot; lentamente dalla mano al braccio e alla regione periorale (<strong>distribuzione cheiro-orale</strong>), seguite da ipoestesia;</li>
+<li><strong>del linguaggio</strong>: disfasia, anomia;</li>
+<li><strong>motoria</strong> (solo emicrania <strong>emiplegica</strong>).</li>
+</ul>
+</li>
+<li><strong>Cefalea</strong> (4-72 ore): inizialmente gravativa poi <strong>pulsante</strong>, di solito <strong>unilaterale</strong> (alternante o meno; fronto-temporale e orbitaria), intensità moderata-severa, raggiunge il picco in 1-2 ore, <strong>peggiora con l&#39;attività</strong> fisica; <strong>fotofobia</strong> (~80%), <strong>fonofobia</strong> (~70%), osmofobia, <strong><a class="qref" id="qr2" href="../domande/scritti/cefalee.html#q277" data-q="domande/scritti/cefalee.html#q277" title="Chiesto allo scritto: 1 quesito">nausea</a></strong> (~70%) e <strong><a class="qref" id="qr3" href="../domande/scritti/cefalee.html#q277" data-q="domande/scritti/cefalee.html#q277" title="Chiesto allo scritto: 1 quesito">vomito</a></strong> (~50%, che talvolta allevia l&#39;attacco). Il paziente cerca il <strong>buio e il silenzio</strong> e sta <strong>immobile</strong> a letto. Frequenza tipica: 1-4 attacchi al mese. Un attacco &gt; 72 ore = <strong>stato emicranico</strong>.</li>
+<li><strong>Postdromi</strong> (1-2 giorni): stanchezza, difficoltà di concentrazione, irritabilità o talvolta euforia, dolorabilità del cuoio capelluto.</li>
+</ol>
+<aside class="callout c-clinica"><p class="callout-title">Perla clinica: Aura emicranica vs TIA vs crisi epilettica</p><div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Aura emicranica</th>
+<th>TIA</th>
+<th>Crisi epilettica (occipitale/sensitiva)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Esordio</td>
+<td><strong>graduale</strong>, si <strong>espande</strong> in minuti</td>
+<td><strong>improvviso</strong>, massimo subito</td>
+<td>improvviso</td>
+</tr>
+<tr>
+<td>Sintomi</td>
+<td><strong>positivi</strong> poi negativi (scintillii, formicolii)</td>
+<td><strong>negativi</strong> (perdita di visione o di forza)</td>
+<td>positivi</td>
+</tr>
+<tr>
+<td>Successione</td>
+<td>un sintomo dopo l&#39;altro (visivo → sensitivo → linguaggio)</td>
+<td>contemporanei</td>
+<td>rapida marcia</td>
+</tr>
+<tr>
+<td>Durata</td>
+<td><strong>5-60 min</strong></td>
+<td>di solito &lt; 1 ora</td>
+<td>secondi-2 minuti</td>
+</tr>
+<tr>
+<td>Cefalea</td>
+<td><strong>segue</strong></td>
+<td>rara</td>
+<td>post-critica possibile</td>
+</tr>
+<tr>
+<td>Età</td>
+<td>giovani, storia di episodi simili</td>
+<td>anziani, fattori di rischio vascolare</td>
+<td>qualsiasi</td>
+</tr>
+</tbody></table>
+</div>
+</aside>
+<p><strong>Sottotipi di emicrania con aura</strong>:</p>
+<ul>
+<li><strong>con aura tipica</strong> (visiva, sensitiva, linguaggio, senza deficit motori), con o senza cefalea (l&#39;aura senza cefalea è più comune nell&#39;anziano: attenzione alla DD con il TIA);</li>
+<li><strong>con aura troncoencefalica</strong> (ex basilare): almeno 2 sintomi troncoencefalici (<strong>disartria, vertigine, acufeni, ipoacusia, diplopia, atassia, riduzione della coscienza</strong>), <strong>senza</strong> deficit motori;</li>
+<li><strong>emiplegica</strong> (<strong>familiare</strong>, AD: CACNA1A, ATP1A2, SCN1A; o <strong>sporadica</strong>): aura con <strong>debolezza motoria</strong> reversibile (fino a 72 ore);</li>
+<li><strong>retinica</strong>: disturbi visivi <strong>monoculari</strong> ricorrenti (scotomi, cecità) con cefalea; diagnosi di esclusione (prima escludere l&#39;amaurosi fugace embolica).</li>
+</ul>
+<p><strong>Complicanze</strong>: <strong>stato emicranico</strong> (&gt;72 ore), <strong>aura persistente senza infarto</strong> (&gt;1 settimana), <strong>infarto emicranico</strong> (deficit dell&#39;aura con infarto alla RM nel territorio corrispondente), crisi epilettica scatenata dall&#39;aura (<em>migralepsy</em>).</p>
+<aside class="callout c-attenzione"><p class="callout-title">Attenzione: Emicrania con aura e rischio vascolare</p><p>L&#39;emicrania <strong>con aura</strong> raddoppia circa il rischio di <strong>ictus ischemico</strong>, soprattutto nelle donne giovani che <strong>fumano</strong> e usano <strong>contraccettivi con estrogeni</strong>: in queste pazienti i contraccettivi estroprogestinici combinati sono <strong>sconsigliati</strong> (preferire progestinici puri) e va promossa la cessazione del fumo.</p>
+</aside>
+<p><strong>Fattori scatenanti</strong> (ogni paziente ha i suoi):</p>
+<ul>
+<li><strong>ormonali</strong>: mestruazioni, contraccettivi, gravidanza, menopausa;</li>
+<li><strong>alimentari</strong>: <strong>alcol</strong> (vino rosso), cioccolato, formaggi stagionati, glutammato, nitriti, <strong>digiuno</strong>, disidratazione, caffeina (eccesso o astinenza);</li>
+<li><strong>sonno</strong>: troppo o troppo poco, cambi di ritmo (cefalea del <strong>weekend</strong>);</li>
+<li><strong>stress</strong> e soprattutto il <strong>rilassamento dopo lo stress</strong> (<em>let-down</em>);</li>
+<li><strong>ambientali</strong>: luci intense o tremolanti, odori forti, rumori, cambiamenti meteorologici, altitudine;</li>
+<li><strong>farmaci</strong>: nitrati, calcioantagonisti, inibitori della PDE-5.</li>
+</ul>
+<h3 id="terapia-dell-attacco">Terapia dell&#39;attacco</h3>
+<p><strong>Regole</strong>:</p>
+<ul>
+<li>assumere il farmaco <strong>presto</strong> (entro 1-2 ore, quando il dolore è ancora lieve) e a <strong>dose piena</strong>;</li>
+<li>via di somministrazione adeguata: se c&#39;è <strong>nausea/vomito</strong>, via rettale, nasale, s.c., o associare un <strong>antiemetico</strong> procinetico (<strong>metoclopramide</strong>, domperidone), che migliora anche l&#39;assorbimento;</li>
+<li>limitare l&#39;uso a meno di <strong>10 giorni al mese</strong> (triptani, combinazioni) o <strong>15</strong> (FANS) per evitare la <strong>cefalea da abuso di farmaci</strong>.</li>
+</ul>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Farmaci</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>FANS</strong>: <strong>ibuprofene</strong> 400-600 mg, <strong>naprossene</strong> 500-550 mg, acido acetilsalicilico 900-1000 mg, ketoprofene, diclofenac, indometacina</td>
+<td>attacchi lievi-moderati; evitare con ulcera/emorragie GI, insufficienza renale</td>
+</tr>
+<tr>
+<td><strong>Paracetamolo</strong> 1000 mg</td>
+<td>non è un FANS (debole effetto antinfiammatorio); utilizzabile <strong>in gravidanza</strong> e nel bambino (con ibuprofene)</td>
+</tr>
+<tr>
+<td><strong>Triptani</strong>: sumatriptan (anche s.c. e nasale), rizatriptan, zolmitriptan, eletriptan, almotriptan, naratriptan, frovatriptan</td>
+<td>agonisti <strong>5-HT1B</strong> (vasocostrizione dei vasi meningei), <strong>5-HT1D</strong> (blocco del rilascio di CGRP), 5-HT1F; attacchi moderati-severi, anche in associazione a FANS; effetti collaterali: <strong>senso di costrizione toracica</strong>, calore, parestesie, sonnolenza; <strong>controindicati</strong> in cardiopatia ischemica, ictus/TIA, arteriopatia periferica, ipertensione non controllata, emicrania emiplegica e troncoencefalica; cautela sopra i 65 anni; attenzione all&#39;associazione con SSRI/SNRI (rischio teorico di sindrome serotoninergica)</td>
+</tr>
+<tr>
+<td><strong>Gepanti</strong> (rimegepant, ubrogepant)</td>
+<td>antagonisti del <strong>recettore del CGRP</strong>, orali, <strong>nessuna vasocostrizione</strong> → alternativa nei pazienti con controindicazioni cardiovascolari ai triptani</td>
+</tr>
+<tr>
+<td><strong>Ditani</strong> (lasmiditan)</td>
+<td>agonista selettivo <strong>5-HT1F</strong>, senza vasocostrizione; causa sonnolenza e vertigini (non guidare per 8 ore)</td>
+</tr>
+<tr>
+<td><strong>Ergotaminici</strong> (diidroergotamina, ergotamina + caffeina)</td>
+<td>ormai poco usati (vasocostrizione prolungata, nausea, ergotismo); controindicati con i triptani nelle 24 h</td>
+</tr>
+<tr>
+<td><strong>Antiemetici</strong> (metoclopramide, domperidone, proclorperazina)</td>
+<td>per nausea e vomito; in PS metoclopramide e.v.</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti gepanti e anticorpi sono indicati come &quot;non ancora approvati dall&#39;EMA&quot;: oggi in Europa sono approvati il <strong>rimegepant</strong> (attacco acuto e profilassi) e l&#39;<strong>atogepant</strong> (profilassi), oltre agli anticorpi monoclonali. Inoltre il <strong>paracetamolo</strong> non appartiene ai FANS.</p>
+</aside>
+<h3 id="terapia-di-profilassi">Terapia di profilassi</h3>
+<p><strong>Indicazioni</strong>: attacchi frequenti (in genere <strong>≥4 giorni di emicrania al mese</strong>, o ≥2-3 attacchi disabilitanti), grave disabilità nonostante la terapia acuta, scarsa risposta/controindicazioni ai sintomatici, rischio di abuso di farmaci, forme particolari (emiplegica, troncoencefalica, infarto emicranico). Durata di almeno <strong>6-12 mesi</strong>, poi tentativo di sospensione. Si valuta l&#39;efficacia dopo 2-3 mesi a dose piena; si sceglie il farmaco anche in base alle <strong>comorbidità</strong>.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Classe</th>
+<th>Farmaco</th>
+<th>Quando preferirlo</th>
+<th>Effetti collaterali / controindicazioni</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>β-bloccanti</strong></td>
+<td><strong>propranololo</strong>, metoprololo, nadololo</td>
+<td>ipertensione, tachicardia, ansia somatica</td>
+<td>bradicardia, ipotensione, astenia, depressione, impotenza; <strong>controindicati nell&#39;asma</strong>; cautela nel diabete (mascherano l&#39;ipoglicemia)</td>
+</tr>
+<tr>
+<td><strong>Antiepilettici</strong></td>
+<td><strong>topiramato</strong>, valproato</td>
+<td>sovrappeso (topiramato), epilessia</td>
+<td>topiramato: parestesie, <strong>calo ponderale</strong>, rallentamento cognitivo, calcolosi renale, <strong>teratogeno</strong> (dal 2023 l&#39;EMA lo <strong>controindica in gravidanza</strong> per la profilassi dell&#39;emicrania; nelle donne in età fertile serve un programma di prevenzione della gravidanza); valproato: <strong>vietato nelle donne in età fertile</strong></td>
+</tr>
+<tr>
+<td><strong>Calcioantagonisti</strong></td>
+<td><strong>flunarizina</strong></td>
+<td>giovani, insonnia, vertigini</td>
+<td><strong>aumento di peso</strong>, sonnolenza, <strong>depressione</strong>, <strong>sintomi extrapiramidali</strong> (evitare negli anziani e nei depressi)</td>
+</tr>
+<tr>
+<td><strong>Antidepressivi triciclici</strong></td>
+<td><strong>amitriptilina</strong> (10-50 mg la sera)</td>
+<td><strong>cefalea tensiva associata</strong>, insonnia, depressione, ansia</td>
+<td>sedazione, aumento di peso, secchezza delle fauci, stipsi, ritenzione urinaria; controindicata in glaucoma ad angolo chiuso, aritmie</td>
+</tr>
+<tr>
+<td><strong>Sartani / ACE-inibitori</strong></td>
+<td>candesartan, lisinopril</td>
+<td>ipertesi</td>
+<td>ipotensione</td>
+</tr>
+<tr>
+<td><strong>Tossina botulinica di tipo A</strong></td>
+<td>155 U in 31 siti ogni 12 settimane</td>
+<td><strong>emicrania cronica</strong></td>
+<td>dolore cervicale, ptosi</td>
+</tr>
+<tr>
+<td><strong>Anticorpi monoclonali anti-CGRP</strong></td>
+<td><strong>erenumab</strong> (anti-recettore), <strong>galcanezumab</strong>, <strong>fremanezumab</strong>, <strong>eptinezumab</strong> (e.v.) (anti-ligando)</td>
+<td>in Italia (AIFA) dopo il fallimento di almeno 3 profilassi, con <strong>≥8 giorni</strong> di emicrania al mese</td>
+<td>ben tollerati; stipsi (erenumab), reazioni nel sito d&#39;iniezione; somministrazione s.c. mensile o trimestrale</td>
+</tr>
+<tr>
+<td><strong>Gepanti per profilassi</strong></td>
+<td>atogepant, rimegepant</td>
+<td></td>
+<td>nausea, stipsi</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Non farmacologica</strong>: regolarità di sonno e pasti, idratazione, attività aerobica, gestione dello stress, <strong>diario della cefalea</strong>, biofeedback, rilassamento, terapia cognitivo-comportamentale; neuromodulazione (stimolazione del nervo sovraorbitario, del vago, del nervo occipitale nelle forme croniche refrattarie, stimolazione magnetica transcranica).</p>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Scegliere la profilassi con le comorbidità</p><p><strong>Iperteso</strong> → <strong>β-bloccante</strong> (o candesartan). <strong>Sovrappeso</strong> → <strong>topiramato</strong> (fa dimagrire). <strong>Insonne/depresso o con cefalea tensiva</strong> → <strong>amitriptilina</strong>. <strong>Magro, giovane, con vertigini</strong> → <strong>flunarizina</strong> (fa ingrassare). <strong>Asmatico</strong> → niente β-bloccanti. <strong>Donna che vuole una gravidanza</strong> → niente valproato né topiramato.</p>
+</aside>
+<h2 id="cefalea-di-tipo-tensivo-ctt">Cefalea di tipo tensivo (CTT)</h2>
+<p>La <strong>cefalea primaria più comune</strong> (prevalenza nella vita fino al 70-80%), spesso non portata all&#39;attenzione del medico; picco tra 30 e 40 anni, lieve prevalenza femminile.</p>
+<p><strong>Fisiopatologia</strong>: un tempo attribuita alla contrazione prolungata dei muscoli pericranici; oggi modello misto:</p>
+<ul>
+<li><strong>sensibilizzazione periferica</strong> delle strutture miofasciali (posture, malocclusione, stress) → forme <strong>episodiche</strong>;</li>
+<li><strong>sensibilizzazione centrale</strong> e ridotta inibizione discendente (PAG, tronco) → forme <strong>croniche</strong>.</li>
+</ul>
+<p><strong>Criteri ICHD-3</strong> (almeno 10 episodi):</p>
+<ul>
+<li>durata <strong>30 minuti-7 giorni</strong>;</li>
+<li>almeno <strong>2 su 4</strong>: <strong>bilaterale</strong>; <strong>costrittiva/gravativa</strong> (non pulsante); intensità <strong><a class="qref" id="qr4" href="../domande/scritti/cefalee.html#q274" data-q="domande/scritti/cefalee.html#q274" title="Chiesto allo scritto: 1 quesito">lieve-moderata</a></strong>; <strong>non</strong> aggravata dall&#39;attività fisica di routine;</li>
+<li><strong>nessuna nausea né vomito</strong>; al massimo <strong>una</strong> tra fotofobia e fonofobia.</li>
+<li><strong>Episodica sporadica</strong>: &lt; 1 giorno/mese; **episodica frequente**: 1-14 giorni/mese per &gt;3 mesi; <strong>cronica</strong>: ≥15 giorni/mese per &gt;3 mesi.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Tensiva = il contrario dell&#39;emicrania</p><p><strong>Bilaterale</strong>, <strong>a casco/cerchio</strong>, <strong>lieve-moderata</strong>, <strong>non peggiora</strong> con il movimento, <strong>niente nausea</strong>. Il paziente <strong>continua a lavorare</strong> (l&#39;emicranico va a letto al buio).</p>
+</aside>
+<p><strong>Clinica</strong>: dolore &quot;<strong>a casco</strong>&quot; o &quot;a cerchio&quot; frontale, temporale o occipitale, pesante e costrittivo; dolorabilità dei muscoli pericranici alla palpazione; non limita le attività (eccetto le forme croniche, con difficoltà di concentrazione); non migliora in gravidanza e non dipende dal ciclo.</p>
+<p><strong>DD</strong>: sinusite acuta (dolore profondo con secrezione purulenta, febbre; la <strong>sinusite cronica</strong> non è una causa riconosciuta di cefalea ricorrente), artrosi cervicale (la prevalenza di cefalea non è maggiore che nella popolazione generale; dolore con limitazione dei movimenti del collo), <strong>vizi di refrazione</strong> (dolore dopo sforzo visivo prolungato, sparisce con la correzione), <strong>disturbi dell&#39;ATM</strong> (click e dolore masticatorio, bruxismo).</p>
+<p><strong>Terapia</strong>:</p>
+<ul>
+<li>attacco: <strong>FANS</strong> o paracetamolo (attenzione all&#39;abuso);</li>
+<li>profilassi (forme croniche ed episodiche frequenti): <strong>amitriptilina</strong> (prima scelta, 10-75 mg), mirtazapina, venlafaxina; tecniche di rilassamento, biofeedback, fisioterapia, terapia cognitivo-comportamentale, agopuntura.</li>
+</ul>
+<h2 id="cefalee-trigemino-autonomiche-tac">Cefalee trigemino-autonomiche (TAC)</h2>
+<p>Cefalee primarie rare con dolore <strong>strettamente unilaterale</strong>, molto intenso, di <strong>breve durata</strong>, con <strong>segni autonomici craniali omolaterali</strong> (riflesso trigemino-autonomico: attivazione parasimpatica tramite nucleo salivatorio superiore e ganglio pterigopalatino + deficit simpatico) e <strong>periodicità</strong> (circadiana e circannuale) legata all&#39;<strong>ipotalamo</strong>.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong><a class="qref" id="qr5" href="../domande/scritti/cefalee.html#q268" data-q="domande/scritti/cefalee.html#q268 domande/scritti/cefalee.html#q276 domande/scritti/cefalee.html#q280" title="Chiesto allo scritto: 3 quesiti">Cefalea a grappolo</a></strong></th>
+<th><strong>Emicrania parossistica</strong></th>
+<th><strong>SUNHA</strong> (SUNCT/SUNA)</th>
+<th><strong>Emicrania continua</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Sesso</td>
+<td><strong>M</strong> &gt; F (~3:1)</td>
+<td>F &gt; M</td>
+<td>M ≈ F</td>
+<td>F &gt; M</td>
+</tr>
+<tr>
+<td>Durata dell&#39;attacco</td>
+<td><strong>15-180 min</strong></td>
+<td><strong>2-30 min</strong></td>
+<td><strong>1-600 secondi</strong></td>
+<td>dolore <strong>continuo</strong> con esacerbazioni</td>
+</tr>
+<tr>
+<td>Frequenza</td>
+<td>da 1 ogni 2 giorni a <strong>8/die</strong></td>
+<td>&gt;5/die (fino a 40)</td>
+<td>anche centinaia/die</td>
+<td>continuo</td>
+</tr>
+<tr>
+<td>Comportamento</td>
+<td><strong>agitazione, irrequietezza</strong></td>
+<td>agitazione</td>
+<td>—</td>
+<td>agitazione nelle esacerbazioni</td>
+</tr>
+<tr>
+<td>Risposta all&#39;<strong>indometacina</strong></td>
+<td>no</td>
+<td><strong>assoluta</strong></td>
+<td>no</td>
+<td><strong>assoluta</strong></td>
+</tr>
+<tr>
+<td>Terapia</td>
+<td>O2, sumatriptan s.c. / verapamil</td>
+<td>indometacina</td>
+<td><strong>lamotrigina</strong></td>
+<td>indometacina</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Più breve è l&#39;attacco, più frequenti sono gli attacchi</p><p><strong><a class="qref" id="qr6" href="../domande/scritti/cefalee.html#q268" data-q="domande/scritti/cefalee.html#q268 domande/scritti/cefalee.html#q276 domande/scritti/cefalee.html#q280" title="Chiesto allo scritto: 3 quesiti">Grappolo</a></strong> (ore, pochi al giorno) → <strong>Parossistica</strong> (minuti, tanti al giorno) → <strong>SUNCT</strong> (secondi, centinaia al giorno).
+Le due forme &quot;<strong>indometacino-responsive</strong>&quot; iniziano con &quot;<strong>E</strong>micrania&quot;: <strong>E</strong>micrania parossistica ed <strong>E</strong>micrania continua.</p>
+</aside>
+<h3 id="cefalea-a-grappolo-cluster-headache">Cefalea a grappolo (cluster headache)</h3>
+<ul>
+<li>Prevalenza <strong>0,1%</strong>; esordio <strong>20-40 anni</strong>; <strong>M:F ~3:1</strong>; frequenti <strong>fumo</strong> e consumo di alcol.</li>
+<li>Gli attacchi si &quot;raggruppano&quot; in <strong>periodi attivi</strong> (<em>cluster</em>) di settimane-mesi, separati da <strong>remissioni</strong> di mesi-anni.</li>
+</ul>
+<p><strong>Patogenesi</strong>:</p>
+<ul>
+<li><strong>ipotesi centrale (ipotalamica)</strong>: attivazione dell&#39;<strong>ipotalamo posteriore</strong> omolaterale al dolore alla PET; spiega la <strong>periodicità</strong>: grappoli più frequenti intorno ai <strong>solstizi</strong> e ai cambi dell&#39;ora legale, attacchi spesso <strong>notturni</strong> (1-2 ore dopo l&#39;addormentamento, in fase REM) e a <strong>orari fissi</strong> (&quot;<strong>cefalea sveglia</strong>&quot;); efficacia della DBS ipotalamica;</li>
+<li><strong>ipotesi periferica</strong>: infiammazione neurogena nella regione del <strong>seno cavernoso</strong> (dove convergono V1, III e fibre simpatiche) con attivazione del riflesso trigemino-autonomico (parasimpatico iperattivo, simpatico deficitario → Horner parziale).</li>
+</ul>
+<p><strong>Clinica</strong>:</p>
+<ul>
+<li>dolore <strong>atroce</strong> (&quot;cefalea del suicidio&quot;), <strong>strettamente unilaterale</strong> (sempre dallo stesso lato nel grappolo), <strong>orbitario, sovraorbitario e/o temporale</strong>, trafittivo, &quot;come un tizzone nell&#39;occhio&quot;;</li>
+<li>durata <strong><a class="qref" id="qr7" href="../domande/scritti/cefalee.html#q268" data-q="domande/scritti/cefalee.html#q268" title="Chiesto allo scritto: 1 quesito">15-180 minuti</a></strong>, da 1 a 8 attacchi al giorno, spesso <strong>notturni</strong> e a orari fissi;</li>
+<li><strong>agitazione</strong>: il paziente <strong>cammina avanti e indietro</strong>, si dondola, si preme l&#39;occhio, sbatte la testa (al contrario dell&#39;emicranico che sta immobile);</li>
+<li><strong>segni autonomici omolaterali</strong>: <strong>lacrimazione</strong>, <strong>iniezione congiuntivale</strong>, <strong>congestione nasale / rinorrea</strong>, <strong>edema palpebrale</strong>, sudorazione del volto, <strong>miosi e ptosi</strong> (Horner parziale, a volte persistente);</li>
+<li>descritta una &quot;<strong>facies leonina</strong>&quot; (colorito rubicondo, cute a buccia d&#39;arancia, rime palpebrali strette);</li>
+<li><strong>fattori scatenanti</strong> nel periodo attivo: <strong>alcol</strong> (anche piccole quantità), nitroglicerina, istamina, sonnellini, odori forti.</li>
+<li><strong>Forma episodica</strong> (~85%): almeno 2 periodi attivi di 7 giorni-1 anno separati da remissioni ≥3 mesi (periodo attivo tipico 6-12 settimane, spesso una volta all&#39;anno nella stessa stagione).</li>
+<li><strong>Forma cronica</strong> (~15%): attacchi per &gt;1 anno senza remissioni o con remissioni &lt; 3 mesi.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Grappolo: &quot;uomo, occhio, notte, orologio, alcol&quot;</p><p><strong>Uomo</strong> giovane fumatore, dolore all&#39;<strong>occhio</strong> con <strong>lacrima e naso che cola</strong> dallo stesso lato, <strong>di notte</strong> alla <strong>stessa ora</strong> (&quot;orologio biologico&quot;: ipotalamo), <strong>non riesce a stare fermo</strong>, peggiora con l&#39;<strong>alcol</strong>.</p>
+</aside>
+<p><strong>Terapia dell&#39;attacco</strong>:</p>
+<ul>
+<li><strong>ossigeno al 100%</strong> ad alto flusso (<strong>12-15 L/min</strong> con maschera non-rebreather per 15-20 minuti): efficace in ~70-80%, sicuro;</li>
+<li><strong>sumatriptan 6 mg s.c.</strong> (efficace in ~10-15 minuti) o <strong>zolmitriptan/sumatriptan spray nasale</strong>; i triptani orali sono troppo lenti;</li>
+<li>(ergotaminici, lidocaina intranasale).</li>
+</ul>
+<p><strong>Terapia di transizione e profilassi</strong>:</p>
+<ul>
+<li><strong>corticosteroidi</strong> (prednisone 50-100 mg/die per alcuni giorni poi a scalare in 2-3 settimane; o desametasone) e/o <strong>blocco del nervo grande occipitale</strong> (anestetico + steroide): per <strong>interrompere rapidamente</strong> il periodo attivo mentre si avvia la profilassi;</li>
+<li><strong><a class="qref" id="qr8" href="../domande/scritti/cefalee.html#q280" data-q="domande/scritti/cefalee.html#q280" title="Chiesto allo scritto: 1 quesito">verapamil</a></strong>: <strong>prima scelta</strong> per la profilassi (episodica e cronica), 240 mg/die fino a 480-960 mg/die; efficace dopo 1-2 settimane; <strong>ECG</strong> prima e durante la titolazione (blocchi AV, bradicardia); effetti: stipsi, ipotensione, edemi;</li>
+<li><strong>litio</strong> (600-900 mg/die, litiemia 0,4-0,8 mEq/L): soprattutto nella forma cronica; monitorare litiemia, funzione renale e tiroidea;</li>
+<li>topiramato, melatonina;</li>
+<li><strong>galcanezumab</strong> (anti-CGRP): approvato dall&#39;FDA per la forma episodica;</li>
+<li>forme croniche refrattarie (~10%): <strong>stimolazione del nervo occipitale</strong>, stimolazione del ganglio sfenopalatino, <strong>DBS dell&#39;ipotalamo posteriore</strong>.</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti il sumatriptan è descritto come agonista &quot;5-HT2 e 5-HT1B/1D&quot;: i triptani agiscono sui recettori <strong>5-HT1B/1D</strong> (e 5-HT1F), non sui 5-HT2. L&#39;ossigeno va somministrato al <strong>100% ad alto flusso (12-15 L/min)</strong>, non a 7-10 L/min.</p>
+</aside>
+<aside class="callout c-scritto"><p class="callout-title">Integrazione dagli scritti: Grappolo e lato del dolore</p><p>Durante l&#39;attacco il dolore è <strong>strettamente unilaterale</strong>. In una minoranza di pazienti il lato può <strong>cambiare da un grappolo all&#39;altro</strong>, ma il dolore non è mai bilaterale nello stesso attacco.</p>
+</aside>
+<figure class="schema"><svg role="img" aria-label="Emicrania, cefalea tensiva e cefalea a grappolo a confronto." viewBox="0 0 680 381" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<rect x="111" y="4" width="188" height="30" rx="5" class="soft"/>
+<text x="205" y="23" font-weight="700" text-anchor="middle">Emicrania</text>
+<rect x="301" y="4" width="188" height="30" rx="5" class="soft"/>
+<text x="395" y="23" font-weight="700" text-anchor="middle">Tensiva</text>
+<rect x="491" y="4" width="188" height="30" rx="5" class="soft"/>
+<text x="585" y="23" font-weight="700" text-anchor="middle">A grappolo</text>
+<rect x="1" y="37" width="108" height="39" rx="5" class="box"/>
+<text x="8" y="54" font-weight="700">Chi</text>
+<rect x="111" y="37" width="188" height="39" rx="5" class="box"/>
+<text x="118" y="54" font-size="11.5">F &gt; M (circa 3:1),</text>
+<text x="118" y="68.5" font-size="11.5">giovani adulti</text>
+<rect x="301" y="37" width="188" height="39" rx="5" class="box"/>
+<text x="308" y="54" font-size="11.5">la più frequente,</text>
+<text x="308" y="68.5" font-size="11.5">F ≥ M</text>
+<rect x="491" y="37" width="188" height="39" rx="5" class="box"/>
+<text x="498" y="54" class="red-t" font-size="11.5">M &gt; F (circa 3:1),</text>
+<text x="498" y="68.5" font-size="11.5">20-40 anni, fumatori</text>
+<rect x="1" y="79" width="108" height="39" rx="5" class="box"/>
+<text x="8" y="96" font-weight="700">Sede</text>
+<rect x="111" y="79" width="188" height="39" rx="5" class="box"/>
+<text x="118" y="96" font-size="11.5">unilaterale (spesso</text>
+<text x="118" y="110.5" font-size="11.5">alterna), fronto-temporale</text>
+<rect x="301" y="79" width="188" height="39" rx="5" class="box"/>
+<text x="308" y="96" font-size="11.5">bilaterale, "a casco</text>
+<text x="308" y="110.5" font-size="11.5">o a cerchio"</text>
+<rect x="491" y="79" width="188" height="39" rx="5" class="box"/>
+<text x="498" y="96" class="red-t" font-size="11.5">strettamente unilaterale,</text>
+<text x="498" y="110.5" font-size="11.5">orbitaria/periorbitaria</text>
+<rect x="1" y="121" width="108" height="39" rx="5" class="box"/>
+<text x="8" y="138" font-weight="700">Qualità</text>
+<rect x="111" y="121" width="188" height="39" rx="5" class="box"/>
+<text x="118" y="138" font-size="11.5">pulsante, moderata-</text>
+<text x="118" y="152.5" font-size="11.5">severa</text>
+<rect x="301" y="121" width="188" height="39" rx="5" class="box"/>
+<text x="308" y="138" font-size="11.5">gravativa, costrittiva,</text>
+<text x="308" y="152.5" font-size="11.5">lieve-moderata</text>
+<rect x="491" y="121" width="188" height="39" rx="5" class="box"/>
+<text x="498" y="138" class="red-t" font-size="11.5">lancinante, terebrante,</text>
+<text x="498" y="152.5" font-size="11.5">severissima</text>
+<rect x="1" y="163" width="108" height="39" rx="5" class="box"/>
+<text x="8" y="180" font-weight="700">Durata</text>
+<rect x="111" y="163" width="188" height="39" rx="5" class="box"/>
+<text x="118" y="180" font-size="11.5">4-72 ore</text>
+<rect x="301" y="163" width="188" height="39" rx="5" class="box"/>
+<text x="308" y="180" font-size="11.5">30 minuti - 7 giorni</text>
+<rect x="491" y="163" width="188" height="39" rx="5" class="box"/>
+<text x="498" y="180" font-size="11.5">15-180 minuti, fino a</text>
+<text x="498" y="194.5" font-size="11.5">8 al giorno, in "grappoli"</text>
+<rect x="1" y="205" width="108" height="39" rx="5" class="box"/>
+<text x="8" y="222" font-weight="700">Associati</text>
+<rect x="111" y="205" width="188" height="39" rx="5" class="box"/>
+<text x="118" y="222" font-size="11.5">nausea/vomito, fono- e</text>
+<text x="118" y="236.5" font-size="11.5">fotofobia; aura nel 25-30%</text>
+<rect x="301" y="205" width="188" height="39" rx="5" class="box"/>
+<text x="308" y="222" font-size="11.5">nessuno (al massimo</text>
+<text x="308" y="236.5" font-size="11.5">lieve foto- o fonofobia)</text>
+<rect x="491" y="205" width="188" height="39" rx="5" class="box"/>
+<text x="498" y="222" font-size="11.5">lacrimazione, rinorrea,</text>
+<text x="498" y="236.5" font-size="11.5">ptosi/miosi omolaterali</text>
+<rect x="1" y="247" width="108" height="39" rx="5" class="box"/>
+<text x="8" y="264" font-weight="700">Comportamento</text>
+<rect x="111" y="247" width="188" height="39" rx="5" class="box"/>
+<text x="118" y="264" font-size="11.5">sta fermo al buio:</text>
+<text x="118" y="278.5" font-size="11.5">il movimento peggiora</text>
+<rect x="301" y="247" width="188" height="39" rx="5" class="box"/>
+<text x="308" y="264" font-size="11.5">continua le attività</text>
+<rect x="491" y="247" width="188" height="39" rx="5" class="box"/>
+<text x="498" y="264" class="red-t" font-size="11.5">irrequieto, si muove,</text>
+<text x="498" y="278.5" font-size="11.5">non sta fermo</text>
+<rect x="1" y="289" width="108" height="39" rx="5" class="box"/>
+<text x="8" y="306" font-weight="700">Attacco</text>
+<rect x="111" y="289" width="188" height="39" rx="5" class="box"/>
+<text x="118" y="306" font-size="11.5">FANS, triptani</text>
+<text x="118" y="320.5" font-size="11.5">(gepanti, ditani)</text>
+<rect x="301" y="289" width="188" height="39" rx="5" class="box"/>
+<text x="308" y="306" font-size="11.5">FANS, paracetamolo</text>
+<rect x="491" y="289" width="188" height="39" rx="5" class="box"/>
+<text x="498" y="306" font-size="11.5">O2 100% 12-15 L/min,</text>
+<text x="498" y="320.5" font-size="11.5">sumatriptan s.c.</text>
+<rect x="1" y="331" width="108" height="39" rx="5" class="box"/>
+<text x="8" y="348" font-weight="700">Profilassi</text>
+<rect x="111" y="331" width="188" height="39" rx="5" class="box"/>
+<text x="118" y="348" font-size="11.5">β-bloccanti, topiramato,</text>
+<text x="118" y="362.5" font-size="11.5">amitriptilina, anti-CGRP</text>
+<rect x="301" y="331" width="188" height="39" rx="5" class="box"/>
+<text x="308" y="348" font-size="11.5">amitriptilina</text>
+<rect x="491" y="331" width="188" height="39" rx="5" class="box"/>
+<text x="498" y="348" font-size="11.5">verapamil; steroidi come</text>
+<text x="498" y="362.5" font-size="11.5">terapia ponte; litio</text>
+</svg><figcaption>Emicrania, cefalea tensiva e cefalea a grappolo a confronto.</figcaption></figure>
+
+
+<h2 id="cefalea-da-uso-eccessivo-di-farmaci-medication-overuse-headache">Cefalea da uso eccessivo di farmaci (medication-overuse headache)</h2>
+<ul>
+<li>Cefalea presente <strong>≥15 giorni al mese</strong> in un paziente con cefalea primaria preesistente, che usa regolarmente sintomatici da <strong>&gt;3 mesi</strong>:<ul>
+<li><strong>≥10 giorni/mese</strong>: triptani, ergotaminici, oppioidi, analgesici di combinazione, o combinazioni di classi;</li>
+<li><strong>≥15 giorni/mese</strong>: analgesici semplici (paracetamolo, FANS).</li>
+</ul>
+</li>
+<li>È il principale fattore di <strong>cronicizzazione</strong> dell&#39;emicrania (e della tensiva) e rende inefficace la profilassi.</li>
+<li><strong>Eziopatogenesi</strong> (in parte ancora ipotetica): l&#39;esposizione ripetuta ai sintomatici <strong>deprime la trasmissione serotoninergica</strong> e aumenta il rilascio di <strong>CGRP</strong> dal ganglio trigeminale → <strong>sensibilizzazione periferica e centrale</strong> delle vie trigeminali (campi recettivi più ampi, soglia nocicettiva più bassa), <strong>ipereccitabilità corticale</strong> e <strong>perdita dell&#39;inibizione discendente</strong> del tronco → la soglia del dolore si abbassa, il farmaco perde efficacia e il paziente lo assume ancora (circolo vizioso).</li>
+<li><strong>Clinica</strong>: cefalea <strong>quotidiana o quasi quotidiana</strong>, spesso già presente <strong>al risveglio</strong>; le caratteristiche dipendono dalla cefalea primaria di base (chi abusa di triptani ha attacchi emicranici quotidiani, nella tensiva prevale il dolore gravativo diffuso), con <strong>nausea</strong>, <strong>irritabilità</strong> e difficoltà di concentrazione; il sintomatico dà un beneficio <strong>breve</strong> e il dolore ricompare appena l&#39;effetto svanisce.</li>
+<li><strong>Terapia</strong>: <strong>sospensione</strong> dei farmaci abusati (brusca, eccetto oppioidi e barbiturici) con terapia di supporto della cefalea &quot;da rimbalzo&quot; (steroidi, antiemetici, idratazione), <strong>educazione</strong> del paziente e avvio di una <strong><a class="qref" id="qr9" href="../domande/scritti/cefalee.html#q278" data-q="domande/scritti/cefalee.html#q278 domande/scritti/cefalee.html#q280" title="Chiesto allo scritto: 2 quesiti">profilassi</a></strong> (topiramato, tossina botulinica, anti-CGRP). Dopo la disintossicazione la cefalea torna spesso episodica.</li>
+</ul>
+<h2 id="cefalee-secondarie">Cefalee secondarie</h2>
+<aside class="callout c-attenzione"><p class="callout-title">Attenzione: Cefalea &quot;a rombo di tuono&quot; (thunderclap)</p><p>Cefalea <strong>esplosiva</strong> che raggiunge il massimo in <strong>meno di 1 minuto</strong> = <strong>emorragia subaracnoidea</strong> fino a prova contraria → <strong>TC encefalo urgente</strong> (entro 6 ore sensibilità vicina al 100%); se negativa e il sospetto resta, <strong>puntura lombare</strong> (xantocromia, dopo almeno 12 ore). Altre cause: <strong>sindrome da vasocostrizione cerebrale reversibile</strong> (RCVS: cefalee esplosive ricorrenti, post-partum, farmaci serotoninergici, cannabis), <strong>dissezione</strong> arteriosa, <strong>trombosi venosa cerebrale</strong>, <strong>apoplessia ipofisaria</strong>, emorragia intraparenchimale, ipotensione liquorale, crisi ipertensiva/PRES, cisti colloide del III ventricolo.</p>
+</aside>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Cefalea secondaria</th>
+<th>Caratteristiche e segni da cercare</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Emorragia subaracnoidea</strong></td>
+<td>esplosiva, &quot;il peggior mal di testa della vita&quot;, vomito, rigidità nucale, alterazioni della coscienza; a volte <strong>cefalea sentinella</strong> giorni prima (piccolo sanguinamento/stiramento dell&#39;aneurisma) → vedi <em>Patologia cerebrovascolare</em></td>
+</tr>
+<tr>
+<td><strong>Emorragia intracerebrale</strong></td>
+<td>esordio improvviso, deficit focali, alterazione della coscienza, vomito</td>
+</tr>
+<tr>
+<td><strong>Trombosi dei seni venosi</strong></td>
+<td>cefalea progressiva (a volte unico sintomo), peggiore al mattino e con il decubito, papilledema, crisi, deficit focali; fattori: puerperio, contraccettivi, trombofilie, infezioni</td>
+</tr>
+<tr>
+<td><strong>Dissezione carotidea o vertebrale</strong></td>
+<td>dolore al <strong>collo</strong> e cefalea omolaterale (a volte &quot;a pugnalata&quot;), <strong>Horner</strong> omolaterale (carotide), acufene pulsante, paralisi dei nervi cranici bassi, poi ictus; spesso giovani dopo traumi minori o movimenti del collo</td>
+</tr>
+<tr>
+<td><strong>Arterite gigantocellulare (di Horton)</strong></td>
+<td><strong>&gt;50 anni</strong>, cefalea temporale nuova, <strong>arteria temporale ispessita</strong>, dolente, poco pulsante, <strong>claudicatio mandibolare</strong>, polimialgia reumatica, febbre, calo ponderale; <strong>VES e PCR elevate</strong>; rischio di <strong>cecità</strong> (NOIA arteritica) → <strong>steroidi subito</strong> (prima della biopsia), poi biopsia dell&#39;arteria temporale o ecografia (segno dell&#39;alone)</td>
+</tr>
+<tr>
+<td><strong>Ipertensione endocranica</strong> (tumori, idrocefalo, ipertensione endocranica idiopatica)</td>
+<td>cefalea mattutina che peggiora con il decubito, tosse e Valsalva, vomito &quot;a getto&quot;, <strong>papilledema</strong>, oscuramenti visivi, diplopia da VI; vedi <em>Patologia liquorale</em></td>
+</tr>
+<tr>
+<td><strong>Ipotensione liquorale</strong> (dopo puntura lombare o spontanea da fistola)</td>
+<td>cefalea <strong>ortostatica</strong>: compare in piedi e <strong>migliora da sdraiati</strong>; RM con enhancement pachimeningeo e &quot;abbassamento&quot; del cervello; terapia: riposo, idratazione, caffeina, <strong>blood patch</strong> epidurale</td>
+</tr>
+<tr>
+<td><strong>Meningite / encefalite</strong></td>
+<td>febbre, rigidità nucale, fotofobia, alterazioni della coscienza, rash; vedi <em>Infezioni del SNC</em></td>
+</tr>
+<tr>
+<td><strong>Tumori cerebrali</strong></td>
+<td>cefalea nuova o progressiva, spesso aspecifica; deficit focali, crisi, modifiche della personalità, segni di ipertensione endocranica</td>
+</tr>
+<tr>
+<td><strong>Glaucoma acuto ad angolo chiuso</strong></td>
+<td>dolore oculare/frontale, occhio rosso, midriasi media fissa, aloni, vomito</td>
+</tr>
+<tr>
+<td><strong>Apoplessia ipofisaria</strong></td>
+<td>cefalea esplosiva, oftalmoplegia, calo visivo, ipotensione (ipocorticosurrenalismo acuto)</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Il meccanismo di due forme da riconoscere subito</strong>:</p>
+<ul>
+<li><strong>Arterite gigantocellulare</strong>: <strong>infiammazione granulomatosa</strong> della parete (soprattutto della media) dei rami della carotide esterna e dell&#39;oftalmica, con <strong>cellule giganti</strong>, distruzione delle fibre elastiche e proliferazione delle cellule muscolari lisce → <strong>iperplasia dell&#39;intima</strong> e <strong>occlusione del lume</strong> → ischemia dei tessuti a valle. Da qui ogni segno: arteria temporale <strong>ispessita, dolente e senza polso</strong>; ischemia dei muscoli masticatori → <strong>claudicatio mandibolare</strong> (il dolore compare masticando e cede fermandosi); ischemia delle arterie che nutrono il nervo ottico (rami dell&#39;oftalmica) → <strong>neuropatia ottica ischemica arteritica</strong> con <strong>calo visivo improvviso e grave</strong>, spesso preceduto da episodi di <strong>amaurosi transitoria</strong>, e rischio di coinvolgimento dell&#39;<strong>altro occhio</strong> → lo steroide non recupera l&#39;occhio perduto ma protegge il controlaterale, per questo si inizia immediatamente.</li>
+<li><strong>Ipotensione liquorale</strong>: la <strong>perdita di liquor</strong> (fistola spinale spontanea, puntura lombare) riduce il volume liquorale; per la <strong>dottrina di Monro-Kellie</strong> il compartimento venoso si dilata come compenso e in <strong>posizione eretta</strong> l&#39;encefalo &quot;scende&quot; nella scatola cranica → <strong>trazione</strong> su dura, seni e vasi (strutture sensibili al dolore) e distensione venosa → cefalea che compare o peggiora <strong>in piedi entro minuti</strong> e si attenua <strong>sdraiati</strong>, spesso con dolore nucale, nausea, acufeni o ipoacusia. La pressione liquorale alla rachicentesi può anche essere <strong>normale</strong>: non esclude la diagnosi.</li>
+</ul>
+<h3 id="cefalea-post-traumatica">Cefalea post-traumatica</h3>
+<ul>
+<li>Cefalea che compare <strong>entro 7 giorni</strong> da un trauma cranico (o dal recupero della coscienza o dalla sospensione dei farmaci che la impedivano di riferirla), anche dopo traumi lievi senza perdita di coscienza.</li>
+<li><strong>Acuta</strong> se si risolve <strong>entro 3 mesi</strong>; <strong>persistente</strong> se dura <strong>oltre 3 mesi</strong>.</li>
+<li>Caratteristiche simili alla tensiva (più spesso) o all&#39;emicrania; peggiora con lo sforzo e la tosse.</li>
+<li>Spesso parte della <strong>sindrome post-commotiva</strong>: irritabilità, insonnia, vertigini, difficoltà di concentrazione e memoria, ansia.</li>
+<li>Diagnosi: escludere con l&#39;imaging lesioni strutturali (ematomi, soprattutto <strong>sottodurale cronico</strong> nell&#39;anziano e nei pazienti anticoagulati).</li>
+<li>Terapia: analgesici con cautela (rischio di abuso), <strong>amitriptilina</strong>, gestione dei sintomi associati.</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti la cefalea post-traumatica è definita &quot;entro 14 giorni&quot; e cronica &quot;oltre 8 settimane&quot;: secondo l&#39;<strong>ICHD-3</strong> deve comparire <strong>entro 7 giorni</strong> dal trauma ed è <strong>persistente</strong> se dura <strong>oltre 3 mesi</strong>.</p>
+</aside>
+<h2 id="nevralgie-craniche-e-dolori-facciali">Nevralgie craniche e dolori facciali</h2>
+<ul>
+<li><strong>Nevralgia del trigemino</strong>: vedi capitolo <em>Trigemino e faciale</em>.</li>
+<li><strong>Nevralgia del glossofaringeo</strong>: vedi <em>Nervi bulbari</em>.</li>
+<li><strong>Nevralgia occipitale (di Arnold)</strong>: dolore <strong>parossistico trafittivo</strong> nel territorio del <strong>nervo grande occipitale</strong> (ramo posteriore di <strong>C2</strong>) o del piccolo occipitale (C2-C3): dalla nuca alla regione occipitale e al vertice, a volte fino all&#39;occhio; <strong>dolorabilità alla pressione</strong> del nervo nel <strong>punto di Arnold</strong> (~2 cm laterale alla protuberanza occipitale esterna), con allodinia del cuoio capelluto. Cause: traumi cervicali, artrosi C1-C2, malformazioni della cerniera, tumori (rari); spesso idiopatica. Diagnosi: risposta al <strong>blocco anestetico</strong> del nervo. Terapia: blocchi con anestetico e steroide, farmaci per il dolore neuropatico, radiofrequenza pulsata, stimolazione del nervo occipitale; raramente decompressione chirurgica.</li>
+<li><strong>Dolore facciale idiopatico persistente</strong> (ex dolore facciale atipico): dolore continuo, mal localizzato, non nevralgico, senza deficit; spesso dopo procedure dentali; trattamento con antidepressivi.</li>
+</ul>
+</article><aside class="related" id="domande-correlate" aria-labelledby="rel-12">
+<p class="related-title" id="rel-12">Mettiti alla prova</p><ul><li><a href="../domande/scritti/cefalee.html"><span>Scritti d'esame 2020-2026 (dal PDF)</span>Cefalee <em>(14 domande)</em></a></li><li><a href="../domande/autoverifica/cefalee.html"><span>Autoverifica per capitolo</span>Cefalee <em>(33 domande)</em></a></li></ul></aside><nav class="pager" aria-label="Capitoli">
+<a rel="prev" href="../neurologia/epilessie.html"><span>← Precedente</span>Epilessie</a>
+<a rel="next" href="../neurologia/traumi-cranici.html"><span>Successivo →</span>Traumi cranici</a>
+</nav><script src="../assets/explain.js" defer></script></main>
+  <nav class="toc" aria-label="In questa pagina"><p>In questa pagina</p><ul><li><a href="#approccio-al-paziente-le-red-flags">Approccio al paziente: le red flags</a></li><li><a href="#emicrania">Emicrania</a></li><li><a href="#cefalea-di-tipo-tensivo-ctt">Cefalea di tipo tensivo (CTT)</a></li><li><a href="#cefalee-trigemino-autonomiche-tac">Cefalee trigemino-autonomiche (TAC)</a></li><li><a href="#cefalea-da-uso-eccessivo-di-farmaci-medication-overuse-headache">Cefalea da uso eccessivo di farmaci (medication-overuse headache)</a></li><li><a href="#cefalee-secondarie">Cefalee secondarie</a></li><li><a href="#nevralgie-craniche-e-dolori-facciali">Nevralgie craniche e dolori facciali</a></li></ul></nav>
+</div>
+<footer class="site-footer"><p>Materiale di studio rielaborato da appunti universitari (Neurobreak, Neuro 2Plus, Psyconion, Psichia 2Plus). Non è un consiglio clinico: verifica sempre su testi, linee guida e materiale della cattedra.</p></footer>
+</body>
+</html>

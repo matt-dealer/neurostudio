@@ -1,0 +1,1151 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Professori ed E.O. · NeuroStudio</title>
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/search-index.js" defer></script>
+<script src="assets/app.js" defer></script>
+<script src="assets/cerca.js" defer></script>
+<script src="assets/study.js" defer></script>
+<script src="assets/schemi.js" defer></script>
+<script src="assets/visite.js" defer></script>
+<script src="assets/backup.js" defer></script>
+<script src="assets/pdf.js" defer></script>
+</head>
+<body data-root="" data-page="professori-eo.html">
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+<header class="topbar">
+  <button class="menu-btn" aria-expanded="false" aria-controls="sidebar">Menu</button>
+  <a class="brand" href="index.html">NeuroStudio</a>
+  <div class="search">
+    <label for="q" class="sr-only">Cerca un argomento</label>
+    <input id="q" type="search" placeholder="Cerca… (es. Wernicke, SLA, litio)" autocomplete="off" spellcheck="false" aria-controls="risultati">
+    <ul id="risultati" class="results" hidden></ul>
+  </div>
+</header>
+<div class="shell">
+  <nav id="sidebar" class="sidebar" aria-label="Argomenti"><a class="nav-sim" href="simulazione.html">Simulazione d'esame scritto</a><a class="nav-sim" href="ripasso.html">Ripasso di oggi<span class="st-count"></span></a><a class="nav-sim" href="ripasso-rapido.html">Ripasso rapido: mnemoniche</a><a class="nav-sim" href="piano.html">Piano di studio</a><p class="nav-sec">Strumenti</p><ul><li><a href="professori-eo.html" aria-current="page">Professori ed E.O.</a></li><li><a href="casi-clinici.html">Casi clinici</a></li><li><a href="confronti.html">Tabelle di confronto</a></li><li><a href="farmaci.html">Schede farmaci</a></li><li><a href="fornarate.html">Fornarate</a></li><li><a href="animazioni.html">Animazioni</a></li></ul><p class="nav-sec">Neurologia</p><ul><li><a href="neurologia/sensibilita.html">Sensibilità: fisiopatologia e semeiotica</a></li><li><a href="neurologia/motilita.html">Motilità: fisiopatologia e semeiotica</a></li><li><a href="neurologia/sistema-nervoso-autonomo.html">Sistema nervoso autonomo</a></li><li><a href="neurologia/funzioni-cognitive.html">Funzioni cognitive: afasie, aprassie, agnosie, memoria</a></li><li><a href="neurologia/nervi-cranici-olfattivo-ottico.html">Nervi cranici I e II: olfatto e vista</a></li><li><a href="neurologia/nervi-oculomotori-pupilla.html">Nervi oculomotori (III, IV, VI), pupilla e sguardo coniugato</a></li><li><a href="neurologia/trigemino-faciale.html">Trigemino (V) e faciale (VII)</a></li><li><a href="neurologia/nervo-stato-acustico.html">Nervo stato-acustico (VIII): udito, vertigine e nistagmo</a></li><li><a href="neurologia/nervi-bulbari-sindromi-tronco.html">Nervi bulbari (IX-XII) e sindromi del tronco encefalico</a></li><li><a href="neurologia/midollo-spinale.html">Midollo spinale e patologie correlate</a></li><li><a href="neurologia/atassie.html">Atassie</a></li><li><a href="neurologia/epilessie.html">Epilessie</a></li><li><a href="neurologia/cefalee.html">Cefalee</a></li><li><a href="neurologia/traumi-cranici.html">Traumi cranici</a></li><li><a href="neurologia/coma-coscienza.html">Coma e alterazioni della coscienza</a></li><li><a href="neurologia/patologia-cerebrovascolare.html">Patologia cerebrovascolare</a></li><li><a href="neurologia/tumori-intracranici.html">Tumori intracranici</a></li><li><a href="neurologia/liquor-ipertensione-idrocefalo.html">Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="neurologia/infezioni-snc.html">Infezioni del sistema nervoso centrale</a></li><li><a href="neurologia/demenze.html">Demenze</a></li><li><a href="neurologia/malattie-extrapiramidali.html">Malattie extrapiramidali</a></li><li><a href="neurologia/malattie-motoneurone.html">Malattie del motoneurone</a></li><li><a href="neurologia/malattie-demielinizzanti.html">Malattie demielinizzanti</a></li><li><a href="neurologia/malformazioni-cranio-spinali.html">Malformazioni cranio-spinali</a></li><li><a href="neurologia/neuropatie-periferiche.html">Neuropatie periferiche</a></li><li><a href="neurologia/miopatie.html">Miopatie</a></li><li><a href="neurologia/giunzione-neuromuscolare.html">Malattie della giunzione neuromuscolare</a></li><li><a href="neurologia/sonno.html">Sonno e disturbi del sonno</a></li></ul><p class="nav-sec">Psichiatria</p><ul><li><a href="psichiatria/esame-stato-mentale.html">Introduzione ed esame di stato mentale</a></li><li><a href="psichiatria/difese-psicoterapia-tso.html">Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="psichiatria/schizofrenia-psicosi.html">Schizofrenia e altri disturbi psicotici</a></li><li><a href="psichiatria/disturbi-depressivi.html">Disturbi depressivi</a></li><li><a href="psichiatria/disturbo-bipolare-catatonia.html">Disturbo bipolare e catatonia</a></li><li><a href="psichiatria/disturbi-ansia.html">Disturbi d'ansia</a></li><li><a href="psichiatria/psicofarmaci.html">Psicofarmaci</a></li><li><a href="psichiatria/doc-correlati.html">Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="psichiatria/trauma-stress.html">Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="psichiatria/disturbi-dissociativi.html">Disturbi dissociativi</a></li><li><a href="psichiatria/sintomi-somatici.html">Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="psichiatria/disturbi-alimentari.html">Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="psichiatria/disforia-genere.html">Disforia di genere</a></li><li><a href="psichiatria/impulsi-condotta.html">Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="psichiatria/disturbi-sostanze.html">Disturbi correlati a sostanze</a></li><li><a href="psichiatria/disturbi-neurocognitivi.html">Disturbi neurocognitivi: delirium</a></li><li><a href="psichiatria/disturbi-personalita.html">Disturbi di personalità</a></li><li><a href="psichiatria/disturbi-neurosviluppo.html">Disturbi del neurosviluppo: disabilità intellettiva, autismo, ADHD</a></li></ul><p class="nav-sec">Domande · Scritti d'esame 2020-2026</p><ul><li><a href="domande/scritti/semeiotica-motoria-tono-riflessi-movimenti-anomali.html">Semeiotica motoria: tono, riflessi, movimenti anomali</a></li><li><a href="domande/scritti/sensibilita-e-dolore.html">Sensibilità e dolore</a></li><li><a href="domande/scritti/nervi-cranici.html">Nervi cranici</a></li><li><a href="domande/scritti/vista-e-campo-visivo.html">Vista e campo visivo</a></li><li><a href="domande/scritti/epilessia-e-crisi.html">Epilessia e crisi</a></li><li><a href="domande/scritti/cefalee.html">Cefalee</a></li><li><a href="domande/scritti/malattie-cerebrovascolari.html">Malattie cerebrovascolari</a></li><li><a href="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html">Tumori, ipertensione endocranica, idrocefalo</a></li><li><a href="domande/scritti/traumi-cranici-e-vertebro-midollari.html">Traumi cranici e vertebro-midollari</a></li><li><a href="domande/scritti/midollo-spinale-radici-e-plessi.html">Midollo spinale, radici e plessi</a></li><li><a href="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html">Nervi periferici, muscolo e placca neuromuscolare</a></li><li><a href="domande/scritti/infezioni-e-malattie-demielinizzanti.html">Infezioni e malattie demielinizzanti</a></li><li><a href="domande/scritti/disturbi-del-movimento-malattie-degenerative-e-demenze.html">Disturbi del movimento, malattie degenerative e demenze</a></li><li><a href="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html">Coscienza, sonno, funzioni corticali e neuroanatomia</a></li><li><a href="domande/scritti/psicopatologia-generale-e-diagnosi-dsm-5.html">Psicopatologia generale e diagnosi (DSM-5)</a></li><li><a href="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html">Schizofrenia, psicosi e antipsicotici</a></li><li><a href="domande/scritti/disturbi-dell-umore.html">Disturbi dell'umore</a></li><li><a href="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html">Ansia, DOC, trauma e disturbi somatici</a></li><li><a href="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html">Personalità, disturbi alimentari e neurosviluppo</a></li><li><a href="domande/scritti/sostanze-delirium-e-psicofarmacologia.html">Sostanze, delirium e psicofarmacologia</a></li></ul><p class="nav-sec">Domande · Autoverifica per capitolo</p><ul><li><a href="domande/autoverifica/sensibilita.html">Autoverifica · Sensibilità</a></li><li><a href="domande/autoverifica/motilita.html">Autoverifica · Motilità</a></li><li><a href="domande/autoverifica/sistema-nervoso-autonomo.html">Autoverifica · Sistema nervoso autonomo</a></li><li><a href="domande/autoverifica/funzioni-cognitive.html">Autoverifica · Funzioni cognitive</a></li><li><a href="domande/autoverifica/nervi-cranici-olfattivo-ottico.html">Autoverifica · Nervi cranici I e II</a></li><li><a href="domande/autoverifica/nervi-oculomotori-pupilla.html">Autoverifica · Nervi oculomotori e pupilla</a></li><li><a href="domande/autoverifica/trigemino-faciale.html">Autoverifica · Trigemino e faciale</a></li><li><a href="domande/autoverifica/nervo-stato-acustico.html">Autoverifica · Nervo VIII</a></li><li><a href="domande/autoverifica/nervi-bulbari-sindromi-tronco.html">Autoverifica · Nervi bulbari e sindromi del tronco</a></li><li><a href="domande/autoverifica/midollo-spinale.html">Autoverifica · Midollo spinale</a></li><li><a href="domande/autoverifica/atassie.html">Autoverifica · Atassie</a></li><li><a href="domande/autoverifica/epilessie.html">Autoverifica · Epilessie</a></li><li><a href="domande/autoverifica/cefalee.html">Autoverifica · Cefalee</a></li><li><a href="domande/autoverifica/traumi-cranici.html">Autoverifica · Traumi cranici</a></li><li><a href="domande/autoverifica/coma-coscienza.html">Autoverifica · Coma e coscienza</a></li><li><a href="domande/autoverifica/patologia-cerebrovascolare.html">Autoverifica · Patologia cerebrovascolare</a></li><li><a href="domande/autoverifica/tumori-intracranici.html">Autoverifica · Tumori intracranici</a></li><li><a href="domande/autoverifica/liquor-ipertensione-idrocefalo.html">Autoverifica · Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="domande/autoverifica/infezioni-snc.html">Autoverifica · Infezioni del sistema nervoso</a></li><li><a href="domande/autoverifica/demenze.html">Autoverifica · Demenze</a></li><li><a href="domande/autoverifica/malattie-extrapiramidali.html">Autoverifica · Malattie extrapiramidali</a></li><li><a href="domande/autoverifica/malattie-motoneurone.html">Autoverifica · Malattie del motoneurone</a></li><li><a href="domande/autoverifica/malattie-demielinizzanti.html">Autoverifica · Malattie demielinizzanti</a></li><li><a href="domande/autoverifica/malformazioni-cranio-spinali.html">Autoverifica · Malformazioni cranio-spinali</a></li><li><a href="domande/autoverifica/neuropatie-periferiche.html">Autoverifica · Neuropatie periferiche</a></li><li><a href="domande/autoverifica/miopatie.html">Autoverifica · Miopatie</a></li><li><a href="domande/autoverifica/giunzione-neuromuscolare.html">Autoverifica · Malattie della giunzione neuromuscolare</a></li><li><a href="domande/autoverifica/esame-stato-mentale.html">Autoverifica · Introduzione ed esame di stato mentale</a></li><li><a href="domande/autoverifica/difese-psicoterapia-tso.html">Autoverifica · Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="domande/autoverifica/schizofrenia-psicosi.html">Autoverifica · Schizofrenia e altri disturbi psicotici</a></li><li><a href="domande/autoverifica/disturbi-depressivi.html">Autoverifica · Disturbi depressivi</a></li><li><a href="domande/autoverifica/disturbo-bipolare-catatonia.html">Autoverifica · Disturbo bipolare e catatonia</a></li><li><a href="domande/autoverifica/disturbi-ansia.html">Autoverifica · Disturbi d'ansia</a></li><li><a href="domande/autoverifica/psicofarmaci.html">Autoverifica · Psicofarmaci</a></li><li><a href="domande/autoverifica/doc-correlati.html">Autoverifica · Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="domande/autoverifica/trauma-stress.html">Autoverifica · Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="domande/autoverifica/disturbi-dissociativi.html">Autoverifica · Disturbi dissociativi</a></li><li><a href="domande/autoverifica/sintomi-somatici.html">Autoverifica · Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="domande/autoverifica/disturbi-alimentari.html">Autoverifica · Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="domande/autoverifica/disforia-genere.html">Autoverifica · Disforia di genere</a></li><li><a href="domande/autoverifica/impulsi-condotta.html">Autoverifica · Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="domande/autoverifica/disturbi-sostanze.html">Autoverifica · Disturbi correlati a sostanze</a></li><li><a href="domande/autoverifica/disturbi-neurocognitivi.html">Autoverifica · Disturbi neurocognitivi: delirium</a></li><li><a href="domande/autoverifica/disturbi-personalita.html">Autoverifica · Disturbi di personalità</a></li></ul></nav>
+  <main id="contenuto" tabindex="-1"><p class="crumb"><a href="index.html">Home</a> › Professori ed E.O.</p><article id="testo" class="eo-page"><h1 id="professori-ed-e-o">Professori ed E.O.</h1>
+<p>Le esperienze orali (E.O.) raccolte dagli studenti: cosa chiede ogni professore e cosa vuole sentirsi dire, materia per materia e argomento per argomento. Le stesse indicazioni compaiono anche nei capitoli, nei riquadri azzurri <strong>Esperienze orali</strong>.</p>
+<p>Come leggerle:</p>
+<ul>
+<li><strong>DIRE</strong>: cosa il professore vuole sentire o ha apprezzato.</li>
+<li><strong>NON DIRE</strong>: cosa ha considerato sbagliato o lo ha infastidito.</li>
+<li><strong>PRECISAZIONE</strong>: correzioni rispetto a blocco, dispensa o sbobina, dettagli e trabocchetti.</li>
+<li>Quando un&#39;esperienza orale contraddice quello che c&#39;è nel sito, lo trovi in un riquadro rosa <strong>Contraddizione con il sito</strong>: il sito riporta le linee guida, l&#39;E.O. riporta cosa si aspetta quel professore. All&#39;orale conviene sapere entrambe le versioni.</li>
+</ul>
+<aside class="callout c-attenzione"><p class="callout-title">Attenzione: Sono resoconti di studenti</p><p>Vengono da esperienze di anni e giornate diverse: a volte due professori, o lo stesso professore in giorni diversi, dicono cose opposte (sono riportate entrambe). Usale per prepararti all&#39;orale, non come fonte sui contenuti: per quelli vale il testo dei capitoli.</p>
+</aside>
+<h2 id="consigli-generali">Consigli generali</h2>
+<p>Il filo comune: ragionamento clinico a partire da anatomia e semeiotica, poche cose ma precise, mai scena muta. Secondo quasi tutte le esperienze la commissione tende a promuovere: si boccia per scena muta o per errori su definizioni di base, non per qualche imprecisione.</p>
+<h3 id="scritto">Scritto</h3>
+<ul>
+<li>Fai <strong>tutti gli scritti</strong> del drive, di qualsiasi anno: i compiti a volte escono ripetuti (in un appello era identico a giugno 2024) e i concetti ritornano.</li>
+<li>Segna la risposta ricostruita dai file anche se non ti convince, perché la commissione considera quella; ma le correzioni del drive sono spesso sbagliate o contraddittorie: confrontati con i colleghi.</li>
+<li><strong>Rivedi le domande che hai sbagliato</strong>: Mariniello (e altri) partono spesso da lì.</li>
+<li>Uno scritto buono aiuta all&#39;orale; un voto basso pesa soprattutto con Mariniello. In un appello la soglia è stata abbassata a 16.</li>
+<li>Punto dubbio emerso a un orale: la sede più frequente dell&#39;herpes zoster nell&#39;anziano è <strong>toracica</strong>, non trigeminale (coincide con la risposta del sito).</li>
+</ul>
+<h3 id="orale">Orale</h3>
+<ul>
+<li>Gli orali sono 4: neurologia, neurochirurgia, neuroradiologia, psichiatria. Neuroradiologia a volte salta o arriva tardi. <strong>Mariniello è l&#39;orale che pesa di più.</strong></li>
+<li>Non alzarti dalla sedia anche se te lo dicono: tentenna e vai avanti. Presentati sempre.</li>
+<li>Poche cose, precise e sicure. Non citare cose che non hai capito.</li>
+<li>Ragiona ad alta voce, correggiti da solo, mantieni la calma; se non sai, ragiona invece di sparare a caso.</li>
+<li>Organizza per anatomia: sede della lesione, vaso, struttura compressa, deficit. Parti dalla clinica e dal paziente: nessuno vuole &quot;liste della spesa&quot;.</li>
+<li>Preparati la domanda collegata al tuo <strong>internato</strong> e una <strong>domanda a piacere</strong> non troppo comune (Parkinson, SM e Alzheimer vengono spesso rifiutati perché &quot;troppo sentiti&quot;).</li>
+</ul>
+<h3 id="studio">Studio</h3>
+<ul>
+<li><strong>Semeiotica</strong> (dalla valutazione motoria fino al neglect) e <strong>nervi cranici</strong> sono fondamentali per scritto e orale.</li>
+<li>Per Fornaro fatti le <strong>Fornarate</strong>.</li>
+<li>Argomenti da approfondire rispetto al blocco: tumori del tronco encefalico, SMA, MSA, CIDP, glioma del nervo ottico, clinica dei meningiomi dell&#39;ala dello sfenoide, cause ematologiche dell&#39;emorragia tipica, farmaci nuovi della miastenia, sequenze RM dei tumori midollari, classificazione intrassiali/extrassiali, disabilità intellettiva, ADHD dell&#39;adulto, catatonia.</li>
+<li>Tempo realistico: almeno tre mesi. Separa gli argomenti che si confondono (epilessie, traumi cranici, tumori, sintomi dell&#39;ictus), schematizza dall&#39;inizio, trova un compagno di studio, non lasciare neuro come ultimo esame.</li>
+</ul>
+<h2 id="frequenza-degli-argomenti-all-orale">Frequenza degli argomenti all&#39;orale</h2>
+<p>Quanto spesso ogni argomento è stato chiesto, contando le esperienze raccolte in tre file: il foglio <strong>Esperienze orali completo</strong> (conteggi per materia), la raccolta <strong>Esperienze orali neurologia</strong> (dove &quot;x5&quot; vuol dire che l&#39;argomento compare in 5 racconti e &quot;x100&quot; segna gli argomenti chiesti di continuo) e le <strong>E.O. di gennaio 2026</strong>. Sinonimi e voci vicine sono sommati (ictus + stroke + TIA, Alzheimer + altre demenze, idrocefalo + idrocefalo normoteso).</p>
+<ul>
+<li><strong>Molto frequente</strong>: 8 o più racconti, o segnato &quot;x100&quot;.</li>
+<li><strong>Frequente</strong>: 4-7 racconti.</li>
+<li><strong>Occasionale</strong>: 2-3 racconti. Gli argomenti chiesti una volta sola non sono elencati.</li>
+</ul>
+<aside class="callout c-attenzione"><p class="callout-title">Attenzione: Come leggere i numeri</p><p>Contano i racconti che gli studenti hanno scritto, non le domande fatte davvero: gli argomenti di un professore che interroga molti studenti (Mariniello, Iasevoli) pesano di più, e chi ha avuto una domanda insolita la racconta più volentieri. Usali per decidere cosa ripassare per primo, non per saltare il resto del programma.</p>
+</aside>
+<h3 id="neurologia">Neurologia</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Argomento</th>
+<th>Racconti</th>
+<th>Fascia</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="neurologia/demenze.html">Demenze</a>: Alzheimer, Lewy, frontotemporale, diagnosi differenziale</td>
+<td>17</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/patologia-cerebrovascolare.html">Ictus</a> (iter diagnostico, trombolisi, sindromi della cerebrale media e della basilare)</td>
+<td>15</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/malattie-extrapiramidali.html">Parkinson</a> (spesso da caso clinico)</td>
+<td>14, x100</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/malattie-motoneurone.html">SLA</a> e motoneurone</td>
+<td>10, x100</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/giunzione-neuromuscolare.html">Miastenia</a> (con Lambert-Eaton: 3)</td>
+<td>10, x100</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/infezioni-snc.html">Meningiti</a></td>
+<td>x11</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/malattie-demielinizzanti.html">Sclerosi multipla</a></td>
+<td>5, x100</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/neuropatie-periferiche.html">Guillain-Barré e CIDP</a></td>
+<td>5, x100</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/malattie-extrapiramidali.html">PSP</a> e diagnosi differenziale con il Parkinson</td>
+<td>6</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/epilessie.html">Epilessie</a> (tonico-clonica x4, Lennox-Gastaut x4, stato di male x3)</td>
+<td>6</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/trigemino-faciale.html">Nevralgia trigeminale</a></td>
+<td>x7</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/motilita.html">Andature</a></td>
+<td>x7</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/trigemino-faciale.html">Paralisi faciale</a>, spasmo emifacciale (x4)</td>
+<td>4</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/malattie-extrapiramidali.html">Tremori</a></td>
+<td>x4</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/funzioni-cognitive.html">Afasie</a> e aprassie</td>
+<td>x4-5</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/atassie.html">Semeiotica del cervelletto</a></td>
+<td>x4</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/malattie-extrapiramidali.html">Atrofia multisistemica</a></td>
+<td>3-4</td>
+<td>Occasionale</td>
+</tr>
+<tr>
+<td><a href="neurologia/neuropatie-periferiche.html">Polineuropatie</a></td>
+<td>3</td>
+<td>Occasionale</td>
+</tr>
+<tr>
+<td><a href="neurologia/atassie.html">Atassia di Friedreich</a></td>
+<td>3</td>
+<td>Occasionale</td>
+</tr>
+<tr>
+<td><a href="neurologia/miopatie.html">Distrofie</a> (Duchenne, facio-scapolo-omerale)</td>
+<td>2-3</td>
+<td>Occasionale</td>
+</tr>
+<tr>
+<td><a href="neurologia/infezioni-snc.html">Encefaliti</a></td>
+<td>2</td>
+<td>Occasionale</td>
+</tr>
+</tbody></table>
+</div>
+<h3 id="neurochirurgia">Neurochirurgia</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Argomento</th>
+<th>Racconti</th>
+<th>Fascia</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="neurologia/liquor-ipertensione-idrocefalo.html">Idrocefalo e idrocefalo normoteso</a></td>
+<td>12</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/patologia-cerebrovascolare.html">ESA</a> e aneurismi</td>
+<td>9, x100</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/traumi-cranici.html">Ematomi</a>: subdurale (6), extradurale (x7)</td>
+<td>8+</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/trigemino-faciale.html">Paralisi periferica del faciale</a></td>
+<td>6</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/coma-coscienza.html">Coscienza e GCS</a></td>
+<td>6, x5</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/patologia-cerebrovascolare.html">Emorragia cerebrale</a> in sede tipica e atipica</td>
+<td>5</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/tumori-intracranici.html">Adenomi ipofisari</a></td>
+<td>5</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/nervi-bulbari-sindromi-tronco.html">Sindromi alterne</a>: Wallenberg x6, Weber x4</td>
+<td>4</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/epilessie.html">Crisi jacksoniane</a></td>
+<td>4</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td>Sincope</td>
+<td>4</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/trigemino-faciale.html">Nevralgia trigeminale</a></td>
+<td>4</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/liquor-ipertensione-idrocefalo.html">Pseudotumor cerebri</a></td>
+<td>4</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/traumi-cranici.html">Complicanze tardive dei traumi cranici</a>, fistola carotido-cavernosa (x4)</td>
+<td>x5</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/trigemino-faciale.html">Riflesso corneale</a></td>
+<td>2, x5</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/patologia-cerebrovascolare.html">MAV</a></td>
+<td>x5</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/midollo-spinale.html">Ernia lombare</a>, <a href="neurologia/midollo-spinale.html">traumi vertebro-midollari</a></td>
+<td>3</td>
+<td>Occasionale</td>
+</tr>
+<tr>
+<td><a href="neurologia/nervi-cranici-olfattivo-ottico.html">Emianopsie</a></td>
+<td>3</td>
+<td>Occasionale</td>
+</tr>
+<tr>
+<td><a href="neurologia/nervi-bulbari-sindromi-tronco.html">Ipoglosso</a></td>
+<td>3</td>
+<td>Occasionale</td>
+</tr>
+<tr>
+<td>Spondilodiscite</td>
+<td>3</td>
+<td>Occasionale</td>
+</tr>
+<tr>
+<td><a href="neurologia/tumori-intracranici.html">Meningioma</a>, tumori dell&#39;angolo ponto-cerebellare</td>
+<td>2-3</td>
+<td>Occasionale</td>
+</tr>
+<tr>
+<td><a href="neurologia/liquor-ipertensione-idrocefalo.html">Sindromi da impegno</a>, ernia uncale (x3)</td>
+<td>2</td>
+<td>Occasionale</td>
+</tr>
+<tr>
+<td><a href="neurologia/nervi-oculomotori-pupilla.html">Parinaud</a> e paralisi di sguardo</td>
+<td>2</td>
+<td>Occasionale</td>
+</tr>
+<tr>
+<td><a href="neurologia/malattie-extrapiramidali.html">DBS nel Parkinson</a></td>
+<td>2</td>
+<td>Occasionale</td>
+</tr>
+</tbody></table>
+</div>
+<h3 id="neuroradiologia">Neuroradiologia</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Argomento</th>
+<th>Racconti</th>
+<th>Fascia</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="neurologia/patologia-cerebrovascolare.html">ESA</a>: iter, TC, angio-TC, angiografia</td>
+<td>14</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/patologia-cerebrovascolare.html">Ictus</a>: TC, angio-TC, perfusione, TC o RM</td>
+<td>11</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/malattie-demielinizzanti.html">Sclerosi multipla</a> e criteri di McDonald</td>
+<td>10</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/traumi-cranici.html">Traumi cranici</a></td>
+<td>6</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/patologia-cerebrovascolare.html">Aneurismi</a> e trattamento</td>
+<td>5</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/patologia-cerebrovascolare.html">Emorragie cerebrali</a></td>
+<td>4</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/tumori-intracranici.html">Tumori</a> e imaging dei tumori</td>
+<td>4+</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/tumori-intracranici.html">Regione sellare</a> e adenomi</td>
+<td>4</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="neurologia/patologia-cerebrovascolare.html">MAV e cavernomi</a></td>
+<td>3-5</td>
+<td>Occasionale</td>
+</tr>
+<tr>
+<td><a href="neurologia/midollo-spinale.html">Traumi vertebro-midollari</a></td>
+<td>3</td>
+<td>Occasionale</td>
+</tr>
+<tr>
+<td><a href="neurologia/liquor-ipertensione-idrocefalo.html">Idrocefalo normoteso</a>, <a href="neurologia/demenze.html">malattie da prioni</a>, <a href="neurologia/demenze.html">demenze</a></td>
+<td>2</td>
+<td>Occasionale</td>
+</tr>
+<tr>
+<td><a href="neurologia/malattie-motoneurone.html">Criteri di Gold Coast</a>, <a href="neurologia/trigemino-faciale.html">nevralgia trigeminale</a></td>
+<td>2</td>
+<td>Occasionale</td>
+</tr>
+</tbody></table>
+</div>
+<h3 id="psichiatria">Psichiatria</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Argomento</th>
+<th>Racconti</th>
+<th>Fascia</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="psichiatria/disturbi-depressivi.html">Depressione maggiore</a></td>
+<td>17</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="psichiatria/trauma-stress.html">PTSD</a></td>
+<td>15, x100</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="psichiatria/psicofarmaci.html">Antipsicotici</a>, con la clozapina (8)</td>
+<td>14, x100</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="psichiatria/psicofarmaci.html">Antidepressivi</a></td>
+<td>10</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td>Autismo (soprattutto Iasevoli)</td>
+<td>10</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="psichiatria/disturbo-bipolare-catatonia.html">Disturbo bipolare</a> e <a href="psichiatria/psicofarmaci.html">litio</a> (9)</td>
+<td>9</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="psichiatria/schizofrenia-psicosi.html">Schizofrenia</a></td>
+<td>9</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="psichiatria/sintomi-somatici.html">Disturbo di conversione</a></td>
+<td>9, x100</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="psichiatria/doc-correlati.html">DOC</a></td>
+<td>8, x100</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="psichiatria/sintomi-somatici.html">Disturbo fittizio</a></td>
+<td>7, x100</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="psichiatria/psicofarmaci.html">Benzodiazepine</a></td>
+<td>7, x100</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="psichiatria/disturbi-neurocognitivi.html">Delirium</a></td>
+<td>5, x100</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="psichiatria/disturbi-alimentari.html">Anoressia</a>, <a href="psichiatria/disturbi-alimentari.html">bulimia e binge eating</a></td>
+<td>5+4, x100</td>
+<td>Molto frequente</td>
+</tr>
+<tr>
+<td><a href="psichiatria/disturbi-ansia.html">Attacchi di panico</a></td>
+<td>6</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="psichiatria/disturbo-bipolare-catatonia.html">Episodio maniacale</a></td>
+<td>5</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td>ADHD</td>
+<td>5</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="psichiatria/disturbi-ansia.html">Disturbo d&#39;ansia generalizzata</a></td>
+<td>5</td>
+<td>Frequente</td>
+</tr>
+<tr>
+<td><a href="psichiatria/disturbo-bipolare-catatonia.html">Catatonia</a></td>
+<td>3</td>
+<td>Occasionale</td>
+</tr>
+<tr>
+<td><a href="psichiatria/disturbo-bipolare-catatonia.html">Ipomania</a>, <a href="psichiatria/disturbi-ansia.html">ansia sociale</a>, <a href="psichiatria/sintomi-somatici.html">sintomi somatici</a>, disabilità intellettiva</td>
+<td>2</td>
+<td>Occasionale</td>
+</tr>
+<tr>
+<td><a href="psichiatria/difese-psicoterapia-tso.html">TSO</a></td>
+<td>2+</td>
+<td>Occasionale</td>
+</tr>
+</tbody></table>
+</div>
+<h3 id="seconda-classifica-file-argomenti-per-frequenza">Seconda classifica: file &quot;Argomenti per frequenza&quot;</h3>
+<p>Un secondo file conta le <strong>occorrenze</strong> di ogni argomento nei registri d&#39;orale (eo 2026, eo neuro marzo-settembre, Esperienze orali neurologia): sono <strong>menzioni</strong>, comprese le ripetizioni, non studenti interrogati, per questo i numeri sono più alti di quelli sopra. Neurochirurgia e neuroradiologia sono <strong>unite</strong> in un solo blocco. L&#39;ordine coincide in gran parte con la classifica sopra.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Pos.</th>
+<th>Psichiatria</th>
+<th>Occ.</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><a href="psichiatria/schizofrenia-psicosi.html">Schizofrenia e disturbi psicotici</a></td>
+<td>142</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="psichiatria/disturbi-depressivi.html">Disturbi depressivi</a></td>
+<td>121</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="psichiatria/disturbo-bipolare-catatonia.html">Disturbo bipolare ed episodio maniacale</a></td>
+<td>115</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="psichiatria/doc-correlati.html">DOC</a></td>
+<td>82</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="psichiatria/disturbi-ansia.html">Panico e ansia generalizzata</a></td>
+<td>76</td>
+</tr>
+<tr>
+<td>6</td>
+<td><a href="psichiatria/psicofarmaci.html">Litio</a></td>
+<td>59</td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="psichiatria/disturbi-alimentari.html">Disturbi alimentari</a></td>
+<td>55</td>
+</tr>
+<tr>
+<td>8</td>
+<td><a href="psichiatria/psicofarmaci.html">Clozapina</a></td>
+<td>52</td>
+</tr>
+<tr>
+<td>9</td>
+<td><a href="psichiatria/disturbi-neurocognitivi.html">Delirium</a></td>
+<td>44</td>
+</tr>
+<tr>
+<td>10</td>
+<td><a href="psichiatria/difese-psicoterapia-tso.html">TSO</a></td>
+<td>21</td>
+</tr>
+<tr>
+<td>11</td>
+<td><a href="psichiatria/psicofarmaci.html">Benzodiazepine, triciclici, SNRI</a></td>
+<td>18</td>
+</tr>
+<tr>
+<td>12</td>
+<td><a href="psichiatria/sintomi-somatici.html">Conversione, fittizio, somatoformi</a></td>
+<td>14</td>
+</tr>
+</tbody></table>
+</div>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Pos.</th>
+<th>Neurologia</th>
+<th>Occ.</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><a href="neurologia/demenze.html">Demenze</a></td>
+<td>126</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="neurologia/malattie-extrapiramidali.html">Parkinson</a></td>
+<td>114</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="neurologia/malattie-demielinizzanti.html">Sclerosi multipla</a></td>
+<td>84</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="neurologia/malattie-motoneurone.html">SLA</a></td>
+<td>79</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="neurologia/giunzione-neuromuscolare.html">Miastenia</a></td>
+<td>68</td>
+</tr>
+<tr>
+<td>6</td>
+<td><a href="neurologia/infezioni-snc.html">Meningiti ed encefaliti</a></td>
+<td>63</td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="neurologia/malattie-extrapiramidali.html">Parkinsonismi atipici</a></td>
+<td>58</td>
+</tr>
+<tr>
+<td>8</td>
+<td><a href="neurologia/motilita.html">Semeiotica: tono, forza, riflessi, andature</a></td>
+<td>55</td>
+</tr>
+<tr>
+<td>9</td>
+<td><a href="neurologia/atassie.html">Atassie</a></td>
+<td>51</td>
+</tr>
+<tr>
+<td>10</td>
+<td><a href="neurologia/neuropatie-periferiche.html">Guillain-Barré e CIDP</a></td>
+<td>39</td>
+</tr>
+<tr>
+<td>11</td>
+<td><a href="neurologia/epilessie.html">Epilessie</a></td>
+<td>35</td>
+</tr>
+<tr>
+<td>12</td>
+<td><a href="neurologia/miopatie.html">Miopatie e distrofie</a></td>
+<td>29</td>
+</tr>
+<tr>
+<td>13</td>
+<td><a href="neurologia/cefalee.html">Cefalee primarie</a></td>
+<td>18</td>
+</tr>
+</tbody></table>
+</div>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Pos.</th>
+<th>Neurochirurgia e neuroradiologia</th>
+<th>Occ.</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><a href="neurologia/patologia-cerebrovascolare.html">Ictus ischemico ed emorragico</a></td>
+<td>274</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="neurologia/trigemino-faciale.html">Nervi cranici</a> (V, VII, oculomotori) e <a href="neurologia/nervi-bulbari-sindromi-tronco.html">sindromi alterne</a></td>
+<td>251</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="neurologia/traumi-cranici.html">Traumi cranici</a>, GCS e <a href="neurologia/coma-coscienza.html">stati di coscienza</a></td>
+<td>184</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="neurologia/midollo-spinale.html">Patologia vertebro-midollare</a>: tumori, ernie, cauda</td>
+<td>179</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="neurologia/patologia-cerebrovascolare.html">ESA</a></td>
+<td>126</td>
+</tr>
+<tr>
+<td>6</td>
+<td><a href="neurologia/liquor-ipertensione-idrocefalo.html">Idrocefalo ostruttivo e normoteso</a></td>
+<td>92</td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="neurologia/tumori-intracranici.html">Adenomi ipofisari e regione sellare</a></td>
+<td>78</td>
+</tr>
+<tr>
+<td>8</td>
+<td><a href="neurologia/tumori-intracranici.html">Gliomi e glioblastoma</a></td>
+<td>54</td>
+</tr>
+<tr>
+<td>9</td>
+<td><a href="neurologia/tumori-intracranici.html">Meningiomi</a></td>
+<td>49</td>
+</tr>
+</tbody></table>
+</div>
+<h3 id="dal-file-argomenti-per-frequenza-cosa-vuole-sentire-la-commissione">Dal file &quot;Argomenti per frequenza&quot;: cosa vuole sentire la commissione</h3>
+<ul>
+<li><strong>Mariniello e il linguaggio</strong>: vuole i termini dei manuali italiani; non usare parole inglesi se esiste quella italiana; di&#39; &quot;<strong>sezione completa</strong>&quot; del midollo, non &quot;transezione&quot;, e &quot;<strong>impregnazione</strong>&quot; del contrasto alla RM, non &quot;captazione&quot; (è della PET). Se ti corregge, accetta subito, scusati e riprendi il filo.</li>
+<li><strong>Mariniello e Solari: dedurre dall&#39;anatomia</strong>: niente elenchi a memoria; davanti a una struttura o a un caso ricava i sintomi da ciò che passa in quel punto (seno cavernoso: <strong>III, IV, V1, V2, VI</strong> e <strong>carotide interna</strong>; impegno tonsillare: bulbo).</li>
+<li><strong>Ernia discale (Mariniello)</strong>: terapia conservativa per <strong>6 settimane</strong> prima della chirurgia, con FANS e miorilassanti; i cortisonici gli piacciono meno.</li>
+<li><strong>Internato</strong>: Fornaro, Carotenuto, Manganelli e De Divitiis partono quasi sempre da lì. Collegamenti utili: <strong>cardiologia</strong> → QT lungo e torsioni di punta da antipsicotici, miocardite da clozapina, litio e tiazidici, ictus cardioembolico; <strong>gastroenterologia</strong> → sintomi somatici e levosulpiride, <em>Campylobacter</em> nella Guillain-Barré; <strong>oncologia o pediatria</strong> → glioblastoma (protocollo di Stupp), metastasi, medulloblastoma e astrocitoma pilocitico.</li>
+<li><strong>Fornaro e il DSM-5</strong>: niente &quot;filosofia&quot;; criteri esposti in modo schematico con i <strong>paletti temporali</strong>: disturbo psicotico breve da 1 giorno a 1 mese, schizofreniforme 1-6 mesi, schizofrenia almeno 6 mesi; episodio depressivo almeno 2 settimane; mania almeno 7 giorni, ipomania almeno 4.</li>
+<li><strong>DOC</strong>: gli SSRI si usano a dosi <strong>più alte</strong> che nella depressione; DOC <strong>egodistonico</strong>, disturbo ossessivo-compulsivo di personalità <strong>egosintonico</strong>.</li>
+<li><strong>Panico in pronto soccorso</strong>: DD con infarto, feocromocitoma, tireotossicosi; l&#39;iperventilazione dà <strong>alcalosi respiratoria</strong>.</li>
+</ul>
+<aside class="callout c-attenzione"><p class="callout-title">Attenzione: Nozioni del file da non ripetere</p><p>Confrontando la colonna &quot;Focus e azzecchi&quot; con la teoria, alcune frasi sono <strong>sbagliate o imprecise</strong>. La versione corretta è quella dei capitoli:</p>
+<ul>
+<li><strong>GCS M3</strong>: la decorticazione <strong>non</strong> è la flessione di tutti e quattro gli arti: arti superiori flessi e <strong>inferiori estesi</strong>, anche asimmetrica (<a href="neurologia/traumi-cranici.html">Traumi cranici</a>).</li>
+<li><strong>Miastenia</strong>: la stimolazione ripetitiva (decremento al 4°-5° stimolo) e l&#39;<strong>EMG di singola fibra</strong> (jitter) sono due esami diversi; il timo è alterato in molti pazienti (<strong>iperplasia</strong> nei giovani, <strong>timoma</strong> nel 10-15%), ma l&#39;associazione <strong>non è obbligatoria</strong> (<a href="neurologia/giunzione-neuromuscolare.html">Giunzione neuromuscolare</a>).</li>
+<li><strong>Riflesso corneale</strong>: l&#39;assenza bilaterale non si ha &quot;solo nella morte cerebrale&quot;: anche nel coma profondo, con sedativi o con lesioni bilaterali.</li>
+<li><strong>Wallenberg</strong>: è la sindrome <strong>laterale</strong> del bulbo (vertebrale o PICA), non &quot;posteriore&quot;; il singhiozzo dipende dalla lesione dei centri bulbari, non dalla compressione di vago e frenico (<a href="neurologia/nervi-bulbari-sindromi-tronco.html">Nervi bulbari</a>).</li>
+<li><strong>Weber</strong>: la causa più frequente è l&#39;<strong>infarto</strong> dei rami paramediani della cerebrale posteriore; l&#39;ernia uncale è solo una delle cause.</li>
+<li><strong>Morte cerebrale</strong>: in Italia si accerta con coma, assenza dei riflessi del tronco, test dell&#39;apnea ed <strong>EEG piatto</strong>, ripetuti nel periodo di osservazione; gli esami di flusso servono solo in casi particolari (<a href="neurologia/coma-coscienza.html">Coma e coscienza</a>).</li>
+<li><strong>Idrocefalo normoteso</strong>: la dilatazione ventricolare è <strong>sproporzionata rispetto all&#39;atrofia</strong> (non &quot;associata ad atrofia&quot;); il tap test <strong>predice</strong> la risposta alla derivazione, e se è negativo non esclude la diagnosi (<a href="neurologia/liquor-ipertensione-idrocefalo.html">Liquor e idrocefalo</a>).</li>
+<li><strong>Ematoma subdurale cronico</strong>: oggi l&#39;espansione si spiega con i <strong>microsanguinamenti</strong> dalle membrane dell&#39;ematoma, non solo con il richiamo osmotico.</li>
+<li><strong>ESA</strong>: la prova delle <strong>tre provette</strong> distingue la puntura traumatica (sangue che si schiarisce); la <strong>xantocromia</strong> è un&#39;altra cosa (bilirubina nel surnatante).</li>
+<li><strong>Guillain-Barré</strong>: gli anti-GQ1b riguardano la <strong>Miller Fisher</strong>; dopo <em>Campylobacter</em> sono tipici gli anti-GM1 e GD1a delle forme assonali.</li>
+<li><strong>Adiadococinesia</strong>: è l&#39;incapacità di eseguire rapidamente <strong>movimenti alternati</strong> (prova delle marionette), non di coordinare i due lati.</li>
+<li><strong>Glioblastoma</strong>: l&#39;edema peritumorale è <strong>vasogenico</strong>.</li>
+<li><strong>Clozapina</strong>: emocromo ogni settimana per le prime <strong>18 settimane</strong> (non mesi), poi almeno ogni mese.</li>
+<li><strong>Litio</strong>: la dose si dà in mg, la <strong>litiemia</strong> si misura in mEq/L. L&#39;ipotiroidismo dipende dall&#39;<strong>inibizione</strong> della captazione dello iodio e del rilascio degli ormoni; l&#39;iperparatiroidismo da un&#39;alterata soglia del sensore del calcio, non da una &quot;competizione&quot;.</li>
+<li><strong>Mania</strong>: la &quot;totale perdita di insight&quot; non è un criterio: mania e ipomania si distinguono per <strong>durata</strong>, <strong>compromissione</strong> del funzionamento, ricovero e sintomi psicotici.</li>
+<li><strong>Benzodiazepine nell&#39;anziano</strong>: non sono &quot;controindicate&quot;, vanno usate con <strong>cautela</strong> (meglio a emivita breve e senza metaboliti attivi, come lorazepam e oxazepam), per il rischio di cadute da sedazione, atassia e miorilassamento.</li>
+<li><strong>Sindrome dell&#39;arteria mesenterica superiore</strong> nell&#39;anoressia: dipende dal <strong>dimagrimento</strong>, non dal vomito autoindotto (<a href="psichiatria/disturbi-alimentari.html">Disturbi alimentari</a>).</li>
+</ul>
+</aside>
+<h2 id="profili-dei-professori">Profili dei professori</h2>
+<h3 id="neurochirurgia-2">Neurochirurgia</h3>
+<p><strong>Mariniello</strong></p>
+<ul>
+<li>Parte spessissimo dalle <strong>domande sbagliate dello scritto</strong>: chiede la risposta giusta e perché le altre sono sbagliate. Lo scritto pesa sul suo giudizio iniziale, ma lascia margine per migliorare; sa quando uno scritto era ripetuto.</li>
+<li>Il suo voto pesa più degli altri.</li>
+<li>Vuole un <strong>ragionamento organico</strong>: aree del SNC, funzioni, vie; &quot;quale vaso è danneggiato, cosa vascolarizza, che deficit dà&quot;; &quot;se un tumore cresce nel lobo x, schiaccia il nervo y&quot;. Anatomia, semeiotica e nervi cranici fanno la differenza.</li>
+<li>Contestualizza partendo dalla clinica (&quot;un paziente per strada ha un idrocefalo normoteso: come te ne accorgi?&quot;) e descrivi i <strong>sintomi come li riferiscono paziente e familiari</strong>, non con termini tecnici (&quot;quelli sono i segni!&quot;).</li>
+<li>Chiede il significato di ogni parola e incalza, ma la risposta che vuole è semplice, la più ovvia.</li>
+<li>Spesso rifà una domanda a cui hai già risposto: ripeti quello che hai detto, senza aggiungere.</li>
+<li>Fa facce perplesse e dice spesso &quot;no&quot;: non vuol dire che sia sbagliato, non farti condizionare.</li>
+<li><strong>Mai contraddirlo</strong>: lascialo parlare, scusati e vai avanti.</li>
+<li>Boccia quasi solo per scena muta o errori su definizioni di base; perdona molto se ragioni e ti correggi. Se vede che sai l&#39;argomento ti tiene pochi minuti.</li>
+<li>Il clima cambia molto da una giornata all&#39;altra. A lezione mostra casi specifici: segui le sue lezioni.</li>
+</ul>
+<p><strong>Solari</strong></p>
+<ul>
+<li>Chiede quasi sempre un <strong>&quot;tumore a piacere&quot;</strong> (o una sindrome alterna o del tronco a piacere); interessa soprattutto la clinica. Se vai bene sceglie lui il tumore.</li>
+<li>Tiene molto alla <strong>neuroanatomia</strong> (fasci midollari, fori cranici, seno cavernoso, strutture compresse nella triade di Cushing). Fa domande &quot;per premiarti&quot; (cosa passa nei fori rotondo, ovale, spinoso): se non rispondi non succede niente.</li>
+<li>Pragmatico: vuole risposte pratiche e sintetiche; se sei spedito passa oltre. Apprezza un &quot;scusi, prof&quot;.</li>
+</ul>
+<p><strong>Esposito</strong>: tranquillo, parte dall&#39;internato, orale guidato e ragionato.</p>
+<p><strong>De Divitiis</strong>: tranquillo, parte dall&#39;internato, segue la dispensa.</p>
+<p>Citati anche: Somma, Bove, Tortora, neurochirurghi giovani.</p>
+<h3 id="neurologia-2">Neurologia</h3>
+<ul>
+<li><strong>Carotenuto</strong>: gentile, aiuta a ragionare per indizi; fa domande articolate o fuori programma ma vuole una risposta semplice: prima la risposta diretta, poi i concetti collegati. Chiede anche parti considerate &quot;saltabili&quot; (CMT, nervi periferici); se fai scena muta non cambia domanda. Puntiglioso sulla diagnosi (test elettrofisiologici) e sui farmaci nuovi.</li>
+<li><strong>Ruggiero</strong>: parte dall&#39;internato o da una domanda a piacere, ma rifiuta argomenti troppo comuni come il Parkinson. Molto precisa, si sofferma sulle classificazioni, stretta di voti secondo alcuni.</li>
+<li><strong>Dubbioso</strong>: parte dall&#39;internato; clinica e diagnosi; aiuta nel ragionamento ma è puntiglioso, anche sui segni radiologici (topolino, colibrì, croce). Va nel dettaglio su <strong>SMA</strong> (il suo campo) e <strong>Guillain-Barré</strong>.</li>
+<li><strong>Nolano</strong>: vuole la clinica e l&#39;<strong>iter diagnostico</strong>, non la ripetizione del libro; insiste sull&#39;ipotensione ortostatica nella MSA.</li>
+<li><strong>De Rosa</strong>: molto precisa sulle <strong>definizioni</strong>, tiene tantissimo alla clinica.</li>
+<li><strong>Lanzillo</strong>: raffiche di domande, anche di fisiologia (unità motoria, neurotrasmissione).</li>
+<li><strong>Manganelli</strong>: chiede dove sei interno e un argomento a piacere; domande dirette, botta e risposta. Tranquillo.</li>
+<li><strong>Brescia Morra</strong>: domande a piacere; interrompe spesso e vuole le cose come le pensa lui: lascialo fare. Generoso col voto.</li>
+<li>Iodice, Salvatore, Tozza, Moccia, Saccà, Senerchia, dottorandi e specializzandi: in genere tranquilli.</li>
+</ul>
+<h3 id="neuroradiologia-2">Neuroradiologia</h3>
+<ul>
+<li><strong>Tedeschi</strong>: tantissime domande, gentile; se non sai, te lo spiega; a volte molto tecnico (sequenze, traccianti). Parte dall&#39;internato.</li>
+<li><strong>Tortora</strong>: esame rapido, casi clinici.</li>
+<li><strong>Elefante</strong>: vuole i nomi e le cose essenziali.</li>
+<li>Un neuroradiologo non accetta la classificazione dei tumori del blocco e vuole <strong>intrassiali/extrassiali</strong>.</li>
+</ul>
+<h3 id="psichiatria-2">Psichiatria</h3>
+<ul>
+<li><strong>Fornaro</strong>: chiede sempre dove sei interno; parla molto, si rivolge anche agli altri studenti, contesta, ma non boccia (se non sai ti chiede un argomento a piacere). Vuole <strong>risposte dirette</strong>: definizioni, <strong>criteri DSM-5 punto per punto</strong>, <strong>tempistiche</strong> delle malattie, <strong>nomi dei recettori</strong> senza giri di parole. I <strong>farmaci</strong> sono spesso la prima domanda. Niente discorsi psicodinamici. Chiede le stesse cose delle <strong>Fornarate</strong>. Poche cose ma giuste, parlare piano; se non sai, prenditi un momento invece di sparare a caso. Non parlargli sopra.</li>
+<li><strong>De Bartolomeis</strong>: chiede soprattutto <strong>diagnosi differenziali</strong>: prima le cose <strong>in comune</strong>, poi le <strong>differenze</strong>; ragionamento, non &quot;una malattia e poi l&#39;altra&quot;. Non interrompe. Sui farmaci di base (litio) è severo: &quot;tre farmaci dovete saperli&quot;.</li>
+<li><strong>Iasevoli</strong>: gentilissimo; contento con criteri DSM-5 e diagnosi differenziali; spiega a lezione i <strong>disturbi del neurosviluppo</strong> e ci tiene (disabilità intellettiva); non crede nei meccanismi di difesa; per alcuni puntiglioso su cose poco frequenti.</li>
+<li><strong>Vitelli, Vellucci, Barone, Alinovi</strong>, assistenti e specializzandi: tranquilli; spesso la specializzanda esamina e il professore fa una domanda di conferma.</li>
+</ul>
+<h2 id="neurochirurgia-per-argomento">Neurochirurgia per argomento</h2>
+<p>Gli argomenti più chiesti da Mariniello: idrocefalo e Parinaud, ESA, nevralgia del trigemino, sindromi da impegno e Weber, riflesso corneale, GCS, ematomi, angolo pontocerebellare. Solari: &quot;tumore a piacere&quot;.</p>
+<h3 id="ipertensione-endocranica">Ipertensione endocranica</h3>
+<ul>
+<li>Chiesta da Mariniello (spesso), Esposito, De Divitiis, Solari.</li>
+<li><strong>Mariniello</strong>: cause e iter diagnostico; che tipo di cefalea dà. Nel <strong>bambino di 4-5 anni</strong> non citare fontanelle e diastasi delle suture (sono del lattante) né la triade cefalea-vomito-papilledema (è dell&#39;adulto); nel bambino con idrocefalo, oltre alla fontanella tesa, i segni d&#39;allarme sono <strong>calo dell&#39;acuità visiva</strong> e <strong>acufeni</strong>.</li>
+<li><strong>De Divitiis</strong>: perché si chiama &quot;segno della sella vuota&quot;; ernia uncale: <strong>non</strong> c&#39;è diplopia, il sintomo cardine è la <strong>midriasi omolaterale</strong>; nell&#39;immediato rimuovere la causa, poi farmaci osmotici.</li>
+<li><strong>Esposito</strong>: manifestazioni cardiovascolari (perché ipertensione, bradicardia, bradipnea). &quot;I gliomi di basso grado danno IE tardi&quot; è relativo: dipende dal compenso; oltre un certo volume la pressione sale bruscamente.</li>
+<li><strong>Solari</strong>: cause; <strong>triade di Cushing</strong> con <strong>tutte</strong> le strutture compresse e il meccanismo.</li>
+</ul>
+<h3 id="ipertensione-endocranica-idiopatica-pseudotumor">Ipertensione endocranica idiopatica (pseudotumor)</h3>
+<ul>
+<li><strong>Mariniello</strong>: non c&#39;è amaurosi ma <strong>ambliopia</strong>; si vede l&#39;<strong>ingrossamento del nervo ottico</strong>, anche con l&#39;<strong>ecografia</strong> dell&#39;oculista; la RM è positiva per l&#39;ingrossamento del nervo ottico. Iter: eco del nervo ottico, RM per escludere le cause tipiche, poi rachicentesi (beneficio temporaneo, poi derivazione). Il sintomo più importante per lui è la <strong>cefalea</strong>. NON DIRE che la causa è l&#39;obesità.</li>
+<li><strong>Solari</strong>: paziente tipo <strong>giovane donna obesa</strong> o che prende la pillola; prima della rachicentesi agisci sul <strong>peso</strong>.</li>
+</ul>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Obesità e sella vuota nel pseudotumor</p><p><strong>Nel sito</strong>: l&#39;obesità è il principale fattore di rischio, il calo ponderale è la terapia di fondo e la <strong>sella vuota</strong> è tra i segni RM indiretti.</p>
+<p><strong>Alle E.O.</strong>: Mariniello dice di <strong>non</strong> indicare l&#39;obesità come causa (la patogenesi non è chiarita) e che <strong>non</strong> si vede la sella vuota; Solari invece vuole la giovane donna obesa e il calo di peso.</p>
+<p><strong>Cosa fare</strong>: con Mariniello parla di fattore di rischio e di patogenesi non chiarita; con Solari parti da peso e paziente tipo.</p>
+</aside>
+<h3 id="idrocefalo">Idrocefalo</h3>
+<ul>
+<li><strong>Mariniello</strong>: classificazione per <strong>numero di ventricoli</strong> coinvolti (mono-, bi-, tri-, tetraventricolare), specificando ogni volta quali; anatomia dei ventricoli; quanto liquor c&#39;è e quanto se ne produce al giorno; se gli interventi d&#39;urgenza sono risolutivi; diagnostica e terapia. Idrocefalo da ESA: da alterato riassorbimento, <strong>dopo 72 ore</strong>. Tumori che lo causano: cisti colloide (drenaggio, ma recidiva), medulloblastoma, plessi corioidei, adenoma ipofisario, tumore talamico.</li>
+<li>NON DIRE: la classificazione per età; &quot;in base al coinvolgimento ventricolare&quot; senza spiegare; che la <strong>stenosi dell&#39;acquedotto è una malformazione</strong>; le infezioni come causa lo hanno lasciato perplesso.</li>
+<li><strong>Triventricolare, stenosi dell&#39;acquedotto e Parinaud</strong> (chiestissimo): paralisi dello sguardo verticale → stenosi dell&#39;acquedotto (escludendo ipotalamo e talamo) → idrocefalo. Nella Parinaud <strong>non</strong> c&#39;è la pupilla di Argyll Robertson (coincide con il sito).</li>
+<li><strong>Solari</strong>: idrocefalo come complicanza tardiva dell&#39;ESA: di che tipo e perché.</li>
+</ul>
+<h3 id="idrocefalo-normoteso">Idrocefalo normoteso</h3>
+<ul>
+<li><strong>Mariniello</strong>: triade con <strong>demenza</strong> (non &quot;deficit cognitivo&quot;); diagnosi con <strong>tap test</strong> e RM (non basta la dilatazione ventricolare: descrivi tutto; un altro professore voleva anche l&#39;atrofia, che spiega perché non c&#39;è ipertensione); terapia con derivazione se il tap test ha migliorato la marcia; complicanze della derivazione (ipotensione liquorale, infezioni e altre); fisiologia di incontinenza, minzione imperiosa e iscuria paradossa. &quot;Marcia magnetica&quot; va bene.</li>
+<li>NON DIRE: che è &quot;l&#39;unica demenza reversibile&quot; o che la demenza regredisce (per lui l&#39;unico sintomo reversibile è la <strong>marcia</strong>); che la marcia è atasso-spastica: per lui è <strong>a piccoli passi</strong>, come nel Parkinson.</li>
+<li><strong>Solari</strong>: cos&#39;è, in chi, clinica, terapia, diagnosi differenziale con il Parkinson.</li>
+<li><strong>Elefante</strong> (neuroradiologia) invece accetta &quot;l&#39;unica demenza reversibile nel mio ambito&quot;.</li>
+</ul>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Idrocefalo normoteso: demenza reversibile e tipo di marcia</p><p><strong>Nel sito</strong>: è una delle cause <strong>potenzialmente reversibili</strong> di deterioramento cognitivo (non l&#39;unica); la marcia è &quot;magnetica, a piccoli passi&quot; nel capitolo sul liquor, ma nella tabella delle andature del capitolo sulla motilità compare tra le <strong>atasso-spastiche</strong>.</p>
+<p><strong>Alle E.O.</strong>: per Mariniello la demenza <strong>non</strong> regredisce, migliora solo la marcia, che non è atasso-spastica ma a piccoli passi; per Elefante &quot;unica demenza reversibile nel mio ambito&quot; è la risposta giusta.</p>
+<p><strong>Cosa fare</strong>: con Mariniello di&#39; che è reversibile il disturbo della marcia; con Elefante usa la sua formula.</p>
+</aside>
+<h3 id="sindromi-da-impegno-e-anisocoria">Sindromi da impegno e anisocoria</h3>
+<ul>
+<li><strong>Ernia uncale</strong> (Mariniello): l&#39;uncus si sposta in basso e medialmente e si incunea nel forame tentoriale; poi anisocoria, emiplegia, sindrome di Weber. Causa: condizioni di ipertensione endocranica (per esempio un ematoma <strong>epidurale</strong>). Domanda tipica: &quot;anisocoria o midriasi bilaterale, chi scegli?&quot; → l&#39;anisocoria (l&#39;altro è già in coma).</li>
+<li><strong>Anisocoria</strong> (Mariniello): pupille normali = isocoriche, isocicliche, normoreagenti; quando citi il fotomotore specifica se è perso il diretto o il consensuale; lesione del ponte = miosi bilaterale. Ragiona ad alta voce sulla sede.</li>
+<li><strong>Ernia tonsillare</strong> (Mariniello): non dire solo &quot;crisi respiratoria e morte&quot;. Comprime il bulbo: primi sintomi disfagia, disartria, <strong>singhiozzo</strong> (segno che vedi subito), dolore cervicale, opistotono, cerebellar fits, alterazioni respiratorie, meningismo. Cause: Chiari, idrocefalo, emorragia cerebellare; nell&#39;anziano soprattutto metastasi.</li>
+<li><strong>Ernia subfalcina</strong>: causa tipica il meningioma della falce.</li>
+<li><strong>De Divitiis</strong>: ernia transtentoriale come causa post-traumatica di lesione del III; ernia uncale = midriasi omolaterale, niente diplopia.</li>
+</ul>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Sindrome di Weber e nervo faciale</p><p><strong>Nel sito</strong>: Weber = III omolaterale + emiplegia controlaterale <strong>con paralisi faciale centrale</strong>.</p>
+<p><strong>Alle E.O.</strong>: Mariniello in una giornata voleva &quot;emiplegia facio-brachio-crurale&quot; senza specificare che il faciale è centrale; a un altro studente ha detto che il faciale &quot;non c&#39;è&quot;.</p>
+<p><strong>Cosa fare</strong>: di&#39; &quot;emiplegia controlaterale facio-brachio-crurale&quot; e precisa il faciale solo se te lo chiede.</p>
+</aside>
+<h3 id="sindromi-alterne-e-del-tronco">Sindromi alterne e del tronco</h3>
+<ul>
+<li><strong>Mariniello</strong>: cosa sono e perché si chiamano così; almeno una per livello con cause e manifestazioni; tutti i sintomi di <strong>Wallenberg</strong> e <strong>Millard-Gubler</strong>; Weber; sindromi pontine con valutazione delle pupille.</li>
+<li><strong>Solari</strong>: sindrome del tronco a scelta; <strong>Foville</strong> come da dispensa; <strong>sindrome del seno cavernoso</strong> (la chiede spesso).</li>
+<li><strong>Tumori del tronco</strong> (Mariniello): non sono nella sbobina. Apprezza l&#39;esposizione <strong>per sezione</strong> (bulbo, ponte, mesencefalo) e cosa comprimono posteriormente (IV ventricolo → idrocefalo; ponte e mesencefalo → triventricolare e Parinaud).</li>
+</ul>
+<h3 id="motilita-oculare-pupilla-e-nervo-ottico">Motilità oculare, pupilla e nervo ottico</h3>
+<ul>
+<li><strong>Mariniello</strong>: diplopia (cos&#39;è e tutte le cause), paralisi del VI, motilità coniugata, Parinaud, paralisi internucleare (oftalmoplegia internucleare anteriore = lesione del FLM → pensa alla <strong>SM</strong>) e come distinguerla dalla paralisi del IV (convergenza conservata); crisi oculogire (coinvolgono <strong>entrambi</strong> gli occhi); III, IV, VI con componenti parasimpatica e simpatica; Horner e &quot;sindrome inversa&quot;.</li>
+<li><strong>Solari</strong>: motilità intrinseca, funzioni del III; apprezza &quot;diplopia <strong>in adduzione</strong>&quot; invece di &quot;crociata&quot;.</li>
+<li><strong>Nervo ottico</strong> (Mariniello): decorso, foro ottico, esame (acuità, fondo, campo visivo), <strong>ambliopia vs amaurosi</strong>, fotomotore in ogni sede di lesione, papilla in atrofia e papilledema; cause di calo visivo (papilledema, glioma del nervo ottico nel bambino, meningioma del terzo interno dell&#39;ala dello sfenoide); il nervo ottico è fragile perché di derivazione <strong>diencefalica</strong> e rivestito da <strong>oligodendrociti</strong>. Chiasma = emianopsia bitemporale (&quot;sbatte contro le porte&quot; va bene), causa principale gli adenomi ipofisari.</li>
+</ul>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Enoftalmo nella sindrome di Horner</p><p><strong>Nel sito</strong>: ptosi, miosi, anidrosi e <strong>(pseudo)enoftalmo</strong>, cioè un enoftalmo apparente dovuto alla rima palpebrale ristretta.</p>
+<p><strong>Alle E.O.</strong>: per Mariniello nella Horner <strong>non</strong> c&#39;è enoftalmo; Saccà invece lo inserisce tra i segni.</p>
+<p><strong>Cosa fare</strong>: con Mariniello niente enoftalmo; altrimenti di&#39; &quot;enoftalmo apparente&quot;.</p>
+</aside>
+<h3 id="riflesso-corneale-faciale-trigemino-ipoglosso-olfattivo">Riflesso corneale, faciale, trigemino, ipoglosso, olfattivo</h3>
+<ul>
+<li><strong>Riflesso corneale</strong> (Mariniello, chiestissimo): cotone o setole di von Frey, afferenza V, efferenza VII, ammiccamento <strong>degli occhi</strong> (entrambi). NON DIRE &quot;dell&#39;occhio&quot;.</li>
+<li><strong>Faciale</strong> (Mariniello): paralisi periferica con decorso, cause, clinica; centrale da lesioni vascolari o tumore frontale (meningioma con crisi jacksoniane); apprezza &quot;il bolo resta tra le guance per il buccinatore&quot;. <strong>De Divitiis</strong>: corregge &quot;orbicolare della bocca&quot;. <strong>Spasmo emifacciale</strong>: non dire carbamazepina, si fa direttamente la <strong>tossina botulinica</strong> (effetto collaterale: debolezza, da spiegare prima alla paziente).</li>
+<li><strong>Nevralgia del trigemino</strong> (Mariniello): <strong>anziano, 7ª-8ª decade</strong>; dolore &quot;<strong>come una scossa elettrica</strong>&quot;; <strong>15-20 attacchi al giorno</strong> (non una volta al mese, non centinaia), di 30-40 secondi; dosaggi della carbamazepina; termocoagulazione del ganglio di Gasser dal forame ovale e sue complicanze; il paziente non è cachettico. Forma atipica (per lui = secondaria): cause, dolore sordo e continuo; NON DIRE aneurisma della basilare come causa. Semeiotica: valuta la <strong>forza</strong> (non la &quot;motilità&quot;) di temporale, massetere e pterigoidei.</li>
+<li><strong>Solari</strong>: terapia, differenze tipica/atipica, tumori dell&#39;angolo pontocerebellare.</li>
+<li><strong>Ipoglosso</strong> (Mariniello): decorso, centrale vs periferica; nella periferica atrofia e fascicolazioni, che &quot;a un occhio preciso&quot; si vedono di lato e in controluce (nella lingua spiccano). Carotenuto accetta la stessa versione.</li>
+<li><strong>Olfattivo</strong> (Mariniello): cause di anosmia (anche abuso di cocaina, frattura dell&#39;etmoide con rinoliquorrea, che si distingue dal muco per il <strong>glucosio</strong>); meningioma della doccia olfattoria: primo sintomo la <strong>moria frontale</strong>, RM con dural tail, Foster-Kennedy. <strong>Solari</strong>: Foster-Kennedy con localizzazione.</li>
+</ul>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Nevralgia del trigemino: età, esame obiettivo, zone trigger e baclofene</p><p><strong>Nel sito</strong>: donne oltre i 50 anni; <strong>esame obiettivo normale</strong> tra le crisi; zone trigger, con il paziente che <strong>evita di mangiare e lavarsi</strong>; il <strong>baclofene</strong> tra i farmaci di seconda linea; tra le cause di lesione del ganglio anche gli aneurismi.</p>
+<p><strong>Alle E.O.</strong>: per Mariniello è dell&#39;anziano (7ª-8ª decade); non dire che l&#39;esame obiettivo è negativo né che il paziente non riesce a mangiare o lavarsi; il baclofene &quot;non si usa&quot;; non citare l&#39;aneurisma della basilare; sulle zone trigger due studenti hanno ricevuto risposte opposte.</p>
+<p><strong>Cosa fare</strong>: con Mariniello segui la sua versione; negli altri orali vale quella del capitolo (linee guida EAN).</p>
+</aside>
+<h3 id="tumori">Tumori</h3>
+<ul>
+<li><strong>Meningiomi</strong> (Mariniello): base cranica per fossa; ala dello sfenoide <strong>laterale</strong> = proptosi, diplopia, dolore retro-orbitario; <strong>mediale</strong> = compressione del nervo ottico; meningioma del seno cavernoso; della falce = crisi jacksoniane. <strong>Solari</strong>: tubercolo della sella (iperprolattinemia da compressione del peduncolo). <strong>De Divitiis</strong>: classificazione per sede e istologica, RM, scelta chirurgica, differenza neurinoma-meningioma.</li>
+<li><strong>Glioblastoma</strong> (Mariniello): temporale posteriore = deficit campimetrici, anteriore = crisi psicomotorie; corpo calloso = aprassia ideomotoria a sinistra, solo radio e chemioterapia; protocollo <strong>Stupp</strong> (temozolomide); sopravvivenza poco più di un anno. <strong>Solari</strong>: grado WHO, mutazioni, IDH (peggio wild-type); di&#39; &quot;<strong>diffusione liquorale</strong>&quot;, non &quot;metastasi per via liquorale&quot;; vuole il glioblastoma, non una panoramica sui gliomi. <strong>De Divitiis</strong>: glioblastoma frontale (disinibizione), &quot;a farfalla&quot;, RM con impregnazione disomogenea.</li>
+<li><strong>Glioma del nervo ottico</strong> (Mariniello): si tratta solo quando la vista è quasi persa; i primi sintomi nel bambino sono <strong>discromatopsie</strong>, macchie, scintille; diagnosi differenziale con il meningioma (dural tail).</li>
+<li><strong>Medulloblastoma</strong> (Solari): il primo sintomo è il <strong>vomito</strong> (area del vomito nel pavimento del IV ventricolo); radioterapia su massa e rachide; rischio di meningioma radioindotto. <strong>Mariniello</strong>: tumori della fossa posteriore distinguendo sintomi vermiani ed emisferici.</li>
+<li><strong>Angolo pontocerebellare</strong> (Mariniello): limiti e strutture; sintomi in <strong>ordine cronologico</strong> e come li racconta il paziente; verso il tronco = idrocefalo <strong>triventricolare</strong>, verso il cervelletto = sintomi cerebellari (disartria &quot;esplosiva&quot;); prove acumetriche. <strong>De Divitiis</strong>: si chiama <strong>schwannoma</strong> vestibolare.</li>
+<li><strong>Adenomi ipofisari</strong> (Solari): adenoma non secernente, apoplessia, prolattinoma, cabergolina, Cushing con cateterismo dei seni petrosi; seno cavernoso: il VI lo attraversa per intero. <strong>De Divitiis</strong>: anche nell&#39;uomo il prolattinoma dà galattorrea.</li>
+<li><strong>Metastasi</strong> (Mariniello): via ematica, giunzione cortico-sottocorticale, carcinomatosi meningea, scale prognostiche.</li>
+<li><strong>Tumori spinali</strong> (Mariniello): &quot;dall&#39;esterno verso l&#39;interno&quot; (extradurali, intradurali-extramidollari, intramidollari); tra gli extradurali anche i <strong>linfomi</strong>; gli piace chiedere i dermatomeri e i livelli (a C5 flaccidità degli arti superiori e spasticità degli inferiori).</li>
+</ul>
+<h3 id="midollo-colonna-e-nervi-periferici">Midollo, colonna e nervi periferici</h3>
+<ul>
+<li><strong>Mariniello</strong>: trauma aperto o chiuso dipende solo dalla <strong>dura</strong>; quando chiede &quot;i quadri&quot; vuole lo <strong>shock spinale</strong>; lesione completa a D6 = anestesia sottolesionale con livello che lui chiama &quot;mammario&quot;; trauma di C2: non dire coinvolgimento del frenico; Brown-Séquard, compressione midollare, mielite trasversa.</li>
+<li><strong>Solari</strong>: disposizione dei fasci; frattura dell&#39;impiccato (corpo dell&#39;epistrofeo); cono e cauda; fratture per età (osteoporosi nell&#39;anziano, tumori nell&#39;adulto, traumi nel giovane).</li>
+<li><strong>Ernie e stenosi</strong> (Mariniello): ernia lombare L4-L5, manovre, RM; ernia C5-C6 con test di Spurling; stenosi; nella mielopatia cervicale NON DIRE &quot;facile stancabilità degli arti inferiori&quot; ma <strong>paraparesi spastica</strong>; tunnel carpale: ipotrofia dell&#39;eminenza tenar, RM cervicale per escludere un&#39;ernia. <strong>Esposito</strong>: lombosciatalgia, terapia medica per almeno <strong>6 settimane</strong> prima della chirurgia.</li>
+</ul>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Cause congenite della mielopatia cervicale</p><p><strong>Nel sito</strong>: tra le cause c&#39;è la <strong>stenosi congenita</strong> del canale (canale stretto, malformazioni della cerniera, Klippel-Feil), oltre a quelle acquisite.</p>
+<p><strong>Alle E.O.</strong>: Mariniello chiede di <strong>cancellare</strong> le cause congenite.</p>
+<p><strong>Cosa fare</strong>: con lui parti dalle cause acquisite (spondilosi, osteofiti, ernie, legamento giallo).</p>
+</aside>
+<h3 id="traumi-cranici-ed-ematomi">Traumi cranici ed ematomi</h3>
+<ul>
+<li><strong>Mariniello</strong>: complicanze precoci (fratture, ematomi) e tardive (la prima è l&#39;<strong>ematoma subdurale cronico</strong>, poi l&#39;epilessia); fistola carotido-cavernosa (esoftalmo pulsante); segno di Battle; trauma lieve con i 3 livelli di rischio e i criteri di ricovero; paziente incosciente: vie aeree, <strong>intubazione</strong>, pressione adeguata. NON DIRE che la commozione per definizione dura meno di 6 ore, né che la pressione alta favorisce i sanguinamenti.</li>
+<li><strong>Epidurale</strong> (Mariniello): l&#39;arteria meningea media origina dalla mascellare (carotide esterna); la causa è la <strong>frattura</strong>; intervallo lucido e quanto dura; all&#39;esame neurologico parti dalla forza (Mingazzini).</li>
+<li><strong>Subdurale</strong> (Mariniello): acuto nel giovane da incidente (ma può capitare anche nell&#39;anziano); cronico <strong>più frequente nell&#39;anziano</strong> con traumi lievi; NON DIRE crisi convulsive nel cronico. <strong>Solari</strong> apprezza &quot;anziani con traumi lievi sottovalutati o dimenticati&quot;.</li>
+<li><strong>Danno assonale diffuso</strong> (Solari): cadute dal motorino anche col casco (movimenti rotatori); craniectomia decompressiva.</li>
+</ul>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Origine del sangue nell&#39;ematoma subdurale acuto</p><p><strong>Nel sito</strong>: rottura delle <strong>vene a ponte</strong>.</p>
+<p><strong>Alle E.O.</strong>: per Tortora non solo le vene a ponte ma anche l&#39;arteria meningea media; per un altro neuroradiologo le vene a ponte nel subdurale acuto non c&#39;entrano.</p>
+<p><strong>Cosa fare</strong>: di&#39; vene a ponte (la causa classica) e, se l&#39;esaminatore insiste, aggiungi le possibili sorgenti arteriose corticali.</p>
+</aside>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: &quot;Non esistono aneurismi della cerebrale media&quot;</p><p><strong>Nel sito</strong>: gli aneurismi della <strong>biforcazione della cerebrale media</strong> sono circa il 20% degli aneurismi intracranici.</p>
+<p><strong>Alle E.O.</strong>: uno studente riporta che Mariniello, a proposito dell&#39;ematoma epidurale, ha detto che &quot;non esistono aneurismi della cerebrale media&quot;.</p>
+<p><strong>Cosa fare</strong>: probabilmente intendeva l&#39;arteria <strong>meningea</strong> media (che non dà aneurismi come causa dell&#39;epidurale). Per l&#39;epidurale di&#39; &quot;frattura con lesione della meningea media&quot;; gli aneurismi della cerebrale media esistono.</p>
+</aside>
+<h3 id="esa-malformazioni-vascolari-emorragie">ESA, malformazioni vascolari, emorragie</h3>
+<ul>
+<li><strong>ESA</strong> (Mariniello): non ama &quot;a rombo di tuono&quot;; scala di <strong>Hunt-Hess</strong>; angiografia dei 4 vasi; fattori scatenanti (ponzamento, attività sessuale, stress); il <strong>risanguinamento</strong> è la prima cosa da dire (quando e con che percentuali); antipertensivi sì, <strong>antifibrinolitici no</strong>; vasospasmo con <strong>nimodipina</strong>, non più la tripla H; idrocefalo dopo 72 ore.</li>
+<li><strong>Esposito</strong>: prima causa di ESA = <strong>trauma cranico</strong>; per distinguere l&#39;ESA da una puntura traumatica guarda le provette (nella traumatica il sangue diminuisce).</li>
+<li><strong>Solari</strong>: MAV, il rischio è la <strong>vena</strong> (flusso alto); malformazioni cavernose piccole, che si vedono meglio dopo il riassorbimento del sangue (Mariniello).</li>
+<li><strong>Emorragia tipica</strong> (Mariniello): arterie perforanti; vuole anche <strong>cause ematologiche</strong> (emofilia e altre); clinica capsulo-nucleare con <strong>compromissione della coscienza</strong>; disturbi sfinterici (incontinenza in acuto); definizioni di forza con Mingazzini e MRC. <strong>Atipica</strong>: sostanza bianca, cause (cavernomi, gliomi), clinica per sede.</li>
+</ul>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Cefalea &quot;a rombo di tuono&quot;</p><p><strong>Nel sito</strong>: è la descrizione classica della cefalea da ESA (picco in meno di un minuto).</p>
+<p><strong>Alle E.O.</strong>: Mariniello non ama l&#39;espressione e ha giudicato scorrette tutte le descrizioni della cefalea proposte.</p>
+<p><strong>Cosa fare</strong>: con lui descrivi la cefalea come la racconta il paziente: improvvisa, violentissima, &quot;la peggiore della mia vita&quot;.</p>
+</aside>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Emorragie talamiche e inondazione ventricolare</p><p><strong>Nel sito</strong>: le emorragie del talamo (circa 20% delle profonde) si estendono <strong>spesso</strong> nei ventricoli.</p>
+<p><strong>Alle E.O.</strong>: Mariniello dice che associarle alle intraventricolari &quot;non è vero&quot;.</p>
+<p><strong>Cosa fare</strong>: con lui non insistere su questa associazione.</p>
+</aside>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: TIA e alterazioni all&#39;imaging</p><p><strong>Nel sito</strong>: definizione tissutale: TIA = disfunzione transitoria <strong>senza infarto acuto</strong> alla RM in diffusione (se l&#39;infarto c&#39;è, è un ictus minore).</p>
+<p><strong>Alle E.O.</strong>: Mariniello ha bocciato la risposta &quot;non ci sono alterazioni, non c&#39;è necrosi&quot; come &quot;diagnostica di 20 anni fa&quot;; Saccà chiede la differenza TIA-ictus proprio su &quot;necrosi sì o no&quot;.</p>
+<p><strong>Cosa fare</strong>: spiega la definizione tissutale e aggiungi che fino a metà dei &quot;TIA&quot; clinici mostra una piccola lesione in DWI.</p>
+</aside>
+<h3 id="coscienza-semeiotica-epilessia">Coscienza, semeiotica, epilessia</h3>
+<ul>
+<li><strong>Coscienza</strong> (Mariniello): vigile (occhi aperti), soporoso, stuporoso, coma; GCS, FOUR, AVPU; ti chiede di <strong>imitare</strong> il paziente per ogni punteggio; decorticato = braccia flesse e gambe estese (NON tutti e 4 gli arti in flessione); nel bambino al posto della risposta verbale vocalizzazioni e pianto. <strong>De Divitiis</strong>: la &quot;T&quot; accanto al punteggio negli intubati.</li>
+<li><strong>Cervelletto e andature</strong> (Mariniello): prove (indice-naso, Romberg, marcia a stella, diadococinesia); di&#39; &quot;<strong>marcia</strong> in tandem&quot;, non &quot;camminata&quot;; Chiari: prima la <strong>cervicalgia</strong>; falciante doppia: non dire &quot;varismo&quot;; steppante (ernia L4-L5, peroneo, SLA).</li>
+<li><strong>Tono</strong>: per l&#39;ipertono piramidale Mariniello vuole il &quot;<strong>fenomeno del coltello a serramanico</strong>&quot;.</li>
+<li><strong>Crisi</strong> (Mariniello): crisi jacksoniana (mano, meningioma, marcia jacksoniana); tonico-clonica: NON dire &quot;il paziente è proiettato a terra&quot;; sappi <strong>imitare</strong> la fase clonica; il <strong>clono</strong> è un movimento di pochissima ampiezza; sincope: il paziente è pallido e suda, il massaggio del seno carotideo per lui è inutile.</li>
+<li><strong>Solari</strong>: aprassie, stereognosia, Gerstmann, prosopagnosia, anosognosia, fori cranici.</li>
+</ul>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: &quot;Coltello a serramanico&quot;</p><p><strong>Nel sito</strong>: nella tabella del tono c&#39;è il &quot;coltello a serramanico&quot;, ma un riquadro avverte che alcuni docenti non amano l&#39;espressione.</p>
+<p><strong>Alle E.O.</strong>: Mariniello vuole proprio &quot;fenomeno del coltello a serramanico&quot;.</p>
+<p><strong>Cosa fare</strong>: con Mariniello usa l&#39;espressione; con gli altri descrivi il fenomeno.</p>
+</aside>
+<h2 id="neurologia-per-argomento">Neurologia per argomento</h2>
+<p>I più chiesti: SLA, miastenia, Guillain-Barré, SM, Parkinson e parkinsonismi atipici, demenze, epilessie, ictus. Quasi tutti partono dall&#39;internato o da una domanda a piacere.</p>
+<h3 id="sla-sma-e-motoneurone">SLA, SMA e motoneurone</h3>
+<ul>
+<li><strong>Nolano</strong>: caso tipico piede cadente con riflessi vivaci = SLA. Vuole l&#39;<strong>iter</strong>, soprattutto l&#39;<strong>EMG</strong>: a riposo <strong>fibrillazioni</strong>; in contrazione potenziali di unità motoria di <strong>ampiezza e durata aumentate</strong>, <strong>polifasici</strong>. Possibile demenza frontotemporale. DD con la malattia di Kennedy (ginecomastia).</li>
+<li><strong>Ruggiero</strong>: fenotipi, criteri di <strong>Gold Coast</strong>, prognosi, geni; &quot;perché si presenta in ambulatorio?&quot; → non riesce ad aprire una porta (muscoli tenar e ipotenar).</li>
+<li><strong>Dubbioso</strong>: criteri (anche i <strong>nuovi</strong>), EMG, DD con la <strong>SMA</strong> (il suo campo: vuole più del blocco, compresa la terapia).</li>
+<li><strong>Carotenuto</strong>: eziopatogenesi, RM e rachicentesi per la DD, legame con la FTD; geni della SMA (SMN1 e SMN2).</li>
+<li>Una professoressa: genetica e counseling, farmaco per la forma <strong>SOD1</strong> (tofersen).</li>
+<li><strong>Iodice</strong>: mano cadente: radiale (nel giovane), radicolopatia C7, SLA. Andatura steppante genetica: <strong>HNPP</strong>.</li>
+</ul>
+<h3 id="miastenia-e-placca">Miastenia e placca</h3>
+<ul>
+<li><strong>Carotenuto</strong>: test elettrofisiologici e tecniche per gli anticorpi; vuole i <strong>farmaci nuovi</strong>, non solo quelli del blocco. Tumore polmonare: problema compressivo (Horner) e paraneoplastico (Lambert-Eaton).</li>
+<li><strong>Iodice, Brescia Morra</strong>: oggi si usano gli <strong>inibitori del complemento</strong> (eculizumab, anti-C5); per la forma anti-MuSK volevano i farmaci più recenti, non solo il rituximab.</li>
+<li><strong>Manganelli</strong>: debolezza che peggiora la sera; crisi miastenica; stimolazione ripetitiva, EMG di singola fibra, anticorpi, TC del torace.</li>
+<li><strong>Dubbioso</strong>: nella MG il decremento è massimo al 4°-5° stimolo, poi parziale recupero (&quot;a U&quot;); nella LEMS facilitazione ad alta frequenza.</li>
+</ul>
+<h3 id="guillain-barre-cidp-e-neuropatie">Guillain-Barré, CIDP e neuropatie</h3>
+<ul>
+<li><strong>Lanzillo</strong>: la DD con la mielite trasversa è <strong>clinica</strong> (polineuropatia contro lesione cordonale), NON DIRE che si fa con rachicentesi e RM; per lei la GBS è <strong>subacuta</strong>.</li>
+<li><strong>Ruggiero</strong>: il primo sintomo non è la debolezza ma le <strong>parestesie</strong>.</li>
+<li><strong>Dubbioso</strong>: tutte le varianti, compresa quella <strong>autonomica</strong>; anti-GQ1b in Miller Fisher e Bickerstaff; l&#39;atassia viene dai <strong>gangli spinali</strong>; DD liquorale con meningite.</li>
+<li><strong>Nolano</strong>: parametro da monitorare = saturazione e funzione respiratoria. <strong>Tozza</strong>: paziente tetraplegico dopo gastroenterite. Una professoressa: GBS contro mielite soprattutto per il <strong>coinvolgimento vescicale</strong>; significato di AIDP, AMAN, AMSAN.</li>
+<li><strong>CIDP</strong> (Carotenuto, Ruggiero): differenze con la GBS, terapia acuta e cronica, elettrofisiologia; aggiungi qualcosa rispetto al blocco.</li>
+<li><strong>Neuropatie</strong> (Nolano, Ruggiero): classificazione con un esempio per tipo; <strong>Charcot-Marie-Tooth</strong> (Carotenuto: né RM né rachicentesi, si fa con EMG ed ENG).</li>
+</ul>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Guillain-Barré: acuta o subacuta, e come si distingue dalla mielite</p><p><strong>Nel sito</strong>: poliradicolonevrite <strong>acuta</strong> (picco entro 4 settimane); nella DD con la mielite si usano anche RM e liquor.</p>
+<p><strong>Alle E.O.</strong>: per Lanzillo è <strong>subacuta</strong> e la DD con la mielite è <strong>solo clinica</strong>.</p>
+<p><strong>Cosa fare</strong>: con Lanzillo parti dalla clinica (deficit da polineuropatia, areflessia, assenza di livello sensitivo e di disturbi vescicali precoci) e cita gli esami solo dopo.</p>
+</aside>
+<h3 id="distrofie-e-miopatie">Distrofie e miopatie</h3>
+<ul>
+<li><strong>De Rosa, Brescia Morra</strong>: Duchenne non è steppante: andatura prima <strong>digitigrada</strong>, poi <strong>anserina</strong> (Trendelenburg positivo); confronto con Becker.</li>
+<li><strong>Carotenuto</strong>: trasmissione e tipo di mutazione; Steinert con <strong>cataratta</strong> e problemi cardiaci.</li>
+<li><strong>Ruggiero</strong>: distrofie dell&#39;adulto (Steinert la più comune), facio-scapolo-omerale; miopatie infiammatorie nel dettaglio (necrotizzante da statine, corpi inclusi, anti-Jo1 con interstiziopatia).</li>
+</ul>
+<h3 id="sclerosi-multipla">Sclerosi multipla</h3>
+<ul>
+<li><strong>Carotenuto</strong>: neurite ottica con la semeiotica del nervo ottico; per la disseminazione spaziale vuole <strong>tutte</strong> le sedi dei criteri; terapie di seconda linea nel dettaglio.</li>
+<li><strong>Manganelli</strong>: differenze fra McDonald 2017 e <strong>2024</strong> (apprezzata). Una professoressa: nei criteri 2024 la CIS perde centralità e la diagnosi si fa con la RM; esiste la <strong>RIS</strong>.</li>
+<li><strong>Dubbioso, De Rosa</strong>: criteri, RM, DD con la neuromielite ottica; liquor nella SM e nella GBS.</li>
+<li><strong>Lanzillo</strong>: EDSS.</li>
+</ul>
+<h3 id="parkinson-e-parkinsonismi-atipici">Parkinson e parkinsonismi atipici</h3>
+<ul>
+<li><strong>Nolano</strong>: esordio sfumato e <strong>asimmetrico</strong> (atipici più simmetrici); il tremore non è necessario; MSA: NON usare la vecchia classificazione &quot;nigrostriatale/olivopontocerebellare&quot;, e insiste sull&#39;<strong>ipotensione ortostatica</strong>.</li>
+<li><strong>De Rosa</strong>: bradicinesia = <strong>riduzione progressiva di ampiezza e velocità</strong>, non &quot;rallentamento&quot;; DD Lewy-Parkinson: la scintigrafia miocardica non aiuta (alterata in entrambe), mentre aiuta con gli altri atipici; il parkinsonismo della Lewy non è quasi mai simmetrico.</li>
+<li><strong>Dubbioso</strong>: PSP e MSA con i segni RM (topolino, colibrì, croce: in che sequenze e perché); ipotensione ortostatica = calo di 20 mmHg sistolica e 10 diastolica.</li>
+<li><strong>Carotenuto</strong>: disegna via diretta e indiretta; MSA con sottotipi.</li>
+<li><strong>Manganelli</strong>: caso clinico; RM per il parkinsonismo vascolare, DaTscan, MIBG.</li>
+<li>Una neurologa: peduncoli più coinvolti nella PSP = <strong>superiori</strong>.</li>
+</ul>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: PSP: &quot;cade sempre all&#39;indietro&quot;</p><p><strong>Nel sito</strong>: instabilità posturale con <strong>cadute all&#39;indietro</strong> nel primo anno.</p>
+<p><strong>Alle E.O.</strong>: una neurologa ha detto che è sbagliato che il paziente con PSP cada sempre all&#39;indietro: può cadere anche in avanti.</p>
+<p><strong>Cosa fare</strong>: di&#39; &quot;cadute precoci, tipicamente all&#39;indietro&quot;.</p>
+</aside>
+<h3 id="tremore-huntington-demenze">Tremore, Huntington, demenze</h3>
+<ul>
+<li><strong>Tremore</strong> (Carotenuto, Dubbioso): tipi, asterixis, tremore essenziale contro parkinsoniano e sua terapia.</li>
+<li><strong>Huntington</strong>: corea e <strong>depressione</strong>, mutazione, variante giovanile (Westphal); DD con neuroacantocitosi (Ruggiero).</li>
+<li><strong>Demenze</strong>: <strong>Ruggiero</strong>: MCI contro disturbo neurocognitivo maggiore; tra le cause reversibili vuole anche le <strong>malattie infettive</strong>; Lewy con allucinazioni visive fluttuanti; sclerosi combinata da B12. <strong>Lanzillo</strong>: anticorpi monoclonali anti-amiloide. <strong>Dottorando</strong>: il gegenhalten è tardivo; la diagnosi di Alzheimer è clinica, gli esami servono per la DD.</li>
+</ul>
+<h3 id="epilessie-cefalee-infezioni-ictus-atassie">Epilessie, cefalee, infezioni, ictus, atassie</h3>
+<ul>
+<li><strong>Epilessie</strong>: <strong>Carotenuto</strong>: fisiopatologia, West (sclerosi tuberosa), Lennox-Gastaut, <strong>Dravet</strong> nel dettaglio. <strong>Ruggiero</strong>: West e Lennox-Gastaut, convulsioni febbrili. <strong>Manganelli</strong>: ILAE 2017 va bene; nella revisione 2025 le focali si classificano per <strong>consapevolezza</strong>. <strong>Dubbioso</strong>: DD sincope-epilessia.</li>
+<li><strong>Cefalee</strong>: <strong>Carotenuto</strong>: importantissima la <strong>fisiopatologia</strong>. <strong>Nolano</strong>: in un caso voleva solo le <strong>secondarie</strong>.</li>
+<li><strong>Meningiti</strong>: <strong>Ruggiero</strong>: eziologia, liquor (anche della TBC), terapia; <strong>Carotenuto</strong>: DD di base, encefaliti autoimmuni e paraneoplastiche.</li>
+<li><strong>Ictus</strong>: <strong>Ruggiero</strong>: FAST/BE-FAST (la paralisi faciale è <strong>centrale</strong>), NIHSS 0-42. <strong>Saccà</strong>: TIA contro ictus. <strong>Nolano</strong>: cause ereditarie (Fabry, CADASIL). Ictus del circolo posteriore: meglio la <strong>RM</strong> (DWI e FLAIR per datarlo).</li>
+<li><strong>Atassie</strong> (Nolano): classificazione eziologica (spinale, cerebellare, vestibolare); Friedreich.</li>
+<li><strong>Nervi cranici</strong>: <strong>Carotenuto</strong>: perché la paralisi faciale centrale risparmia la fronte (innervazione bilaterale); <strong>Ruggiero</strong>: nel VII non c&#39;è ptosi ma <strong>lagoftalmo</strong>; <strong>Iodice</strong>: ipoestesia &quot;a cipolla&quot; = lesione nucleare; <strong>Saccà</strong>: ptosi (III, Horner, miastenia).</li>
+</ul>
+<h2 id="neuroradiologia-per-argomento">Neuroradiologia per argomento</h2>
+<ul>
+<li><strong>Traumi</strong> (Elefante): parti da ABCDE ed E-FAST; dall&#39;esterno verso l&#39;interno solo i <strong>nomi</strong> (subgaleale, epidurale, subdurale...); <strong>DAI</strong> in 3 gradi (sostanza bianca periferica, corpo calloso, tronco). <strong>Tortora</strong>: per il DAI la <strong>RM</strong>.</li>
+<li><strong>Ictus</strong>: TC senza mezzo di contrasto (perdita della differenziazione grigio-bianca da edema citotossico), angio-TC, <strong>TC di perfusione</strong> (core e penombra), ASPECTS; ictus al risveglio con RM DWI e PWI. Trombectomia seguita con l&#39;angiografia. Le finestre temporali &quot;cambiano di continuo&quot;.</li>
+<li><strong>ESA</strong>: TC e angio-TC; Tortora: dopo un trauma non serve l&#39;angio-TC perché la causa è il trauma.</li>
+<li><strong>Emorragie e MAV</strong> (Tedeschi): cause soprattutto ipertensione e MAV; il cavernoma non si vede all&#39;angiografia; microemorragie in SWI; nelle MAV di&#39; &quot;<strong>letto capillare</strong>&quot;, non &quot;arteriole&quot;. Sul trattamento delle MAV Tedeschi in orali diversi ha chiesto l&#39;endovascolare e il solo chirurgico o radiochirurgico. <strong>Elefante</strong>: angiopatia amiloide.</li>
+<li><strong>SM</strong> (Tedeschi): per la disseminazione temporale basta <strong>una sola RM</strong> (lesione che capta in T1 con mezzo di contrasto e lesioni in T2 non captanti); DD con ADEM e neuromielite.</li>
+<li><strong>Tumori</strong>: classificazione <strong>intrassiali/extrassiali</strong>; di&#39; &quot;<strong>impregnazione</strong>&quot; del contrasto, non &quot;captazione&quot; (è un termine della PET); diffusione per la DD con l&#39;ascesso; adenomi che impregnano più lentamente.</li>
+<li><strong>Demenze</strong> (Tedeschi): RM, PET-FDG, PET amiloide; nell&#39;idrocefalo normoteso per lui si va direttamente alla derivazione.</li>
+<li><strong>Colonna</strong> (Tortora): nel tratto cervicale <strong>solo RM</strong> (valuti il midollo); nel lombare anche TC.</li>
+</ul>
+<h2 id="psichiatria-per-argomento">Psichiatria per argomento</h2>
+<p>I più chiesti: clozapina, litio, SSRI e antidepressivi, DOC, panico e DAG, disturbi alimentari, schizofrenia, mania e bipolare, delirium, catatonia, ADHD dell&#39;adulto. Fornaro e gli assistenti partono quasi sempre dall&#39;<strong>internato</strong>: cardiologia → effetti cardiaci degli antipsicotici; ginecologia → stabilizzanti in gravidanza; endocrinologia → litio; oncologia → olanzapina antiemetica; ematologia → clozapina; gastroenterologia → somatoformi o SSRI; infettive → delirium; pediatria → ADHD; cardiochirurgia → panico contro infarto.</p>
+<h3 id="psicofarmaci">Psicofarmaci</h3>
+<ul>
+<li><strong>Clozapina</strong> (Fornaro): resistenza = mancata risposta a <strong>due</strong> trial adeguati; effetti collaterali acuti (crisi epilettiche, miocardite, agranulocitosi) e cronici (cardiomiopatia); importante l&#39;abbassamento della soglia epilettica; monitoraggio dell&#39;emocromo; ecocardio ed ECG. Una ricercatrice: la scialorrea conta per il rischio di <strong>polmonite ab ingestis</strong>. <strong>Alinovi</strong>: come sai se il paziente prende il farmaco? Caregiver o ricovero.</li>
+<li><strong>Antipsicotici</strong> (Fornaro): niente discorso tipici/atipici, vuole i <strong>nomi dei recettori</strong>; effetti metabolici da H1 e 5-HT2C; olanzapina antiemetica (5-HT3), anche nel borderline. <strong>De Bartolomeis</strong>: psicosi acuta → benzodiazepina + <strong>amisulpride o quetiapina</strong>; all&#39;esordio olanzapina, aripiprazolo (approfondiscilo). Farmaci cardiotossici: aloperidolo, tioridazina, clozapina.</li>
+<li><strong>Litio</strong> (De Bartolomeis): indicazioni, controindicazioni, effetti collaterali e dosaggi: è considerato un minimo indispensabile. <strong>Fornaro</strong>: effetti cardiaci, gravidanza (<strong>anomalia di Ebstein</strong>), danno renale tratto per tratto del nefrone, ipotiroidismo e iperparatiroidismo. Intossicazione: idratazione e dialisi.</li>
+<li><strong>Valproato</strong>: si usa soprattutto per le recidive maniacali (Iasevoli); nella donna fertile da evitare (citata la PCOS).</li>
+<li><strong>SSRI</strong>: dosi più alte nel DOC; NON dire piastrinopenia né calo ponderale tra gli effetti collaterali; mai con i triciclici; fluoxetina 60 mg nella bulimia; prima di un SSRI escludi il bipolare.</li>
+<li><strong>IMAO</strong>: nella cheese reaction di&#39; <strong>vino</strong>, non &quot;alcol&quot; in generale.</li>
+<li><strong>Desvenlafaxina</strong>: per Fornaro gli effetti collaterali del blocco erano sbagliati.</li>
+<li><strong>Benzodiazepine</strong>: nell&#39;anziano l&#39;effetto più temuto è la <strong>caduta</strong>; panico in acuto benzodiazepina poi SSRI. <strong>Flumazenil</strong>: per Fornaro basta &quot;antidoto nelle intossicazioni da benzodiazepine&quot;.</li>
+</ul>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Durata del monitoraggio settimanale della clozapina</p><p><strong>Nel sito</strong>: emocromo <strong>ogni settimana per 18 settimane</strong>, poi mensile (schema europeo).</p>
+<p><strong>Alle E.O.</strong>: un resoconto riporta per Fornaro &quot;settimanale per i primi <strong>18 mesi</strong>&quot;.</p>
+<p><strong>Cosa fare</strong>: quasi certamente è un errore di trascrizione: di&#39; 18 settimane.</p>
+</aside>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Litio e SIADH</p><p><strong>Nel sito</strong>: il litio provoca <strong>diabete insipido nefrogenico</strong> (poliuria), cioè l&#39;opposto della SIADH; la SIADH è tipica di SSRI e carbamazepina.</p>
+<p><strong>Alle E.O.</strong>: un resoconto riporta che Fornaro, parlando del litio, ha chiesto &quot;il meccanismo della SIADH&quot;.</p>
+<p><strong>Cosa fare</strong>: se te lo chiedono, precisa che il litio dà diabete insipido nefrogenico e spiega la differenza.</p>
+</aside>
+<h3 id="depressione-bipolare-psicosi">Depressione, bipolare, psicosi</h3>
+<ul>
+<li><strong>Depressione</strong>: <strong>Fornaro</strong>: criteri DSM-5; NON citare la <strong>triade di Beck</strong>. <strong>De Bartolomeis</strong>: unipolare contro bipolare (nel bipolare <strong>irascibilità</strong>); depressione tardiva contro Alzheimer. <strong>Alinovi</strong>: forma e contenuto del pensiero. Assistenti: oggi il delirio depressivo è più di <strong>inadeguatezza</strong> che di colpa; sindrome di Cotard (TEC e antipsicotici).</li>
+<li><strong>Mania</strong> (Fornaro): nell&#39;episodio maniacale manca l&#39;<strong>insight</strong>, a differenza dell&#39;ipomania; ciclotimia. <strong>Iasevoli</strong>: mania contro ipomania; se il paziente rifiuta le cure si agisce per stato di necessità; psicoeducazione. Assistenti: l&#39;aumento dell&#39;attività finalizzata non raggiunge gli obiettivi (distraibilità); anche i corticosteroidi inducono mania.</li>
+<li><strong>Schizofrenia</strong> (Fornaro): criterio A e criterio temporale; psicotico breve (da 1 giorno a 1 mese) e schizofreniforme (da 1 a 6 mesi); sintomi negativi con definizione di ciascuno; criteri dello <strong>schizoaffettivo</strong>. Specializzanda: teoria del doppio colpo, cannabis.</li>
+<li><strong>Psicopatologia</strong> (Fornaro): allucinazione, pseudoallucinazione (manca di corporeità), illusione, confabulazione; ossessione contro delirio (De Bartolomeis). Idea ossessiva contro prevalente = egodistonia contro egosintonia; delirio contro prevalente = non criticabilità.</li>
+</ul>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Triade di Beck</p><p><strong>Nel sito</strong>: la triade cognitiva di Beck è nel quadro clinico della depressione e nel capitolo sulle psicoterapie.</p>
+<p><strong>Alle E.O.</strong>: Fornaro dice di <strong>non</strong> citarla (per lui è troppo specialistica).</p>
+<p><strong>Cosa fare</strong>: con Fornaro limitati ai criteri DSM-5; con gli altri puoi usarla.</p>
+</aside>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Rischio suicidario nel disturbo bipolare</p><p><strong>Nel sito</strong>: il rischio è massimo negli episodi <strong>depressivi</strong> e soprattutto <strong>misti</strong>, non nella mania pura.</p>
+<p><strong>Alle E.O.</strong>: un assistente ha detto che è maggiore in fase maniacale (&quot;in quella depressiva non hanno le forze&quot;).</p>
+<p><strong>Cosa fare</strong>: di&#39; depressione e stati misti, spiegando che l&#39;energia che torna (stati misti, uscita dalla depressione) è il momento più pericoloso.</p>
+</aside>
+<h3 id="ansia-doc-disturbi-alimentari-somatoformi">Ansia, DOC, disturbi alimentari, somatoformi</h3>
+<ul>
+<li><strong>Panico</strong> (Fornaro): di&#39; prima la <strong>paura intensa</strong>; &quot;<strong>corte</strong> di sintomi&quot;, non &quot;corteo&quot;; sintomi <strong>neurovegetativi</strong>, non &quot;autonomici&quot;; basta un attacco più la paura che si ripeta. <strong>De Bartolomeis</strong>: panico contro ansia acuta (DAG): esordio improvviso e sintomi somatici nel panico, preoccupazione continua nel DAG; in pronto soccorso benzodiazepine.</li>
+<li><strong>DOC</strong>: <strong>Iasevoli</strong>: CBT con <strong>esposizione e prevenzione della risposta</strong>, SSRI a dosi alte. <strong>Barone</strong>: anche le azioni mentali sono compulsioni; PANDAS. <strong>De Bartolomeis</strong>: DOC contro schizofrenia (il DOC può diventare egosintonico).</li>
+<li><strong>Disturbi alimentari</strong>: complicanza da dire: <strong>ipokaliemia</strong> con QT lungo e aritmie; specificatori. <strong>Fornaro</strong>: differenze fra anoressia, bulimia e BED; nel BED apprezza &quot;terapia del discontrollo degli impulsi con stabilizzanti&quot;. <strong>De Bartolomeis</strong>: prima ciò che hanno in comune (immagine corporea distorta), poi le differenze.</li>
+<li><strong>Somatoformi</strong> (Fornaro): se dici <strong>benzamidi sostituite</strong> (levosulpiride) è contentissimo; conversione con la <strong>belle indifférence</strong>. <strong>Iasevoli</strong>: la simulazione non è una patologia psichiatrica.</li>
+</ul>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Insight nel DOC</p><p><strong>Nel sito</strong>: all&#39;inizio il paziente è egodistonico e l&#39;insight è conservato, poi con il tempo può ridursi.</p>
+<p><strong>Alle E.O.</strong>: Vellucci dice di non generalizzare: un paziente può non avere insight fin dall&#39;inizio, o conservarlo sempre.</p>
+<p><strong>Cosa fare</strong>: di&#39; che di solito l&#39;insight c&#39;è all&#39;inizio, ma va specificato (DSM-5: buono, scarso, assente).</p>
+</aside>
+<h3 id="catatonia-delirium-sostanze-altri">Catatonia, delirium, sostanze, altri</h3>
+<ul>
+<li><strong>Catatonia</strong> (Fornaro, ci tiene): terapia con <strong>test</strong> (midazolam), poi lorazepam, se fallisce TEC; definizione come sindrome neuropsichiatrica con <strong>ipertono</strong>; non elencare insieme stupor, negativismo e catalessia; flessibilità cerea, verbigerazione e manierismi vanno bene; impara la definizione di <strong>catalessia</strong> e la DD con la catatonia.</li>
+<li><strong>Delirium</strong> (Fornaro): la definizione del blocco non gli va bene; usa &quot;<strong>disturbo quantitativo della coscienza</strong>&quot;; cause intra ed extracraniche, terapia.</li>
+<li><strong>Alcol</strong>: delirium tremens con benzodiazepine; tiamina e disulfiram; Wernicke-Korsakoff: i <strong>corpi mammillari</strong> del circuito di Papez.</li>
+<li><strong>PTSD</strong> (Iasevoli): sintomo principale il <strong>flashback</strong>; DD con l&#39;epilessia del lobo temporale. <strong>TSO</strong>: come si richiede e criteri (De Bartolomeis).</li>
+<li><strong>ADHD dell&#39;adulto</strong> (Fornaro): è nel programma; sintomi prima dei 12 anni; impara un paio di farmaci.</li>
+<li><strong>Disabilità intellettiva</strong> (Iasevoli): criteri e test standardizzato nell&#39;adulto.</li>
+<li><strong>Borderline</strong> (Fornaro): niente parti &quot;filosofiche&quot;, vuole l&#39;<strong>elenco dei criteri</strong>.</li>
+<li><strong>Meccanismi di difesa</strong>: per Iasevoli &quot;non esistono&quot; (è una teoria superata); per Alinovi sono centrali.</li>
+</ul>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Catatonia: definizione, segni e farmaco del test</p><p><strong>Nel sito</strong>: sindrome psicomotoria con almeno 3 dei 12 segni DSM-5 (fra cui stupor, catalessia e negativismo insieme); test con <strong>lorazepam</strong>.</p>
+<p><strong>Alle E.O.</strong>: Fornaro vuole &quot;sindrome neuropsichiatrica con ipertono muscolare&quot;, non vuole stupor, negativismo e catalessia nello stesso elenco e indica il test con <strong>midazolam</strong>, poi lorazepam.</p>
+<p><strong>Cosa fare</strong>: con Fornaro usa la sua definizione; il test si fa con una benzodiazepina a rapida azione (lorazepam nelle linee guida, midazolam per lui).</p>
+</aside>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Delirium: disturbo dell&#39;attenzione o della coscienza?</p><p><strong>Nel sito</strong>: segue il DSM-5: il nucleo è il <strong>disturbo dell&#39;attenzione</strong> e della consapevolezza; un riquadro ricorda che per Iasevoli va descritto come alterazione quantitativa della coscienza.</p>
+<p><strong>Alle E.O.</strong>: anche Fornaro rifiuta la definizione del blocco e vuole &quot;disturbo quantitativo della coscienza&quot;.</p>
+<p><strong>Cosa fare</strong>: con Fornaro e Iasevoli parti dalla coscienza, poi aggiungi l&#39;attenzione.</p>
+</aside>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Meccanismi di difesa</p><p><strong>Nel sito</strong>: un capitolo intero, perché Alinovi ci tiene molto.</p>
+<p><strong>Alle E.O.</strong>: Iasevoli li considera una teoria superata.</p>
+<p><strong>Cosa fare</strong>: citali con Alinovi, evitali con Iasevoli.</p>
+</aside>
+<h2 id="dalle-altre-raccolte-di-e-o">Dalle altre raccolte di E.O.</h2>
+<p>Indicazioni trovate nel foglio <strong>Esperienze orali completo</strong>, nella raccolta <strong>Esperienze orali neurologia</strong> e nelle <strong>E.O. di gennaio 2026</strong> che mancavano nelle sezioni precedenti.</p>
+<h3 id="neurologia-2-2">Neurologia</h3>
+<ul>
+<li><strong>Ictus</strong>: <strong>Nolano</strong> e <strong>Rosa Iodice</strong> partono dalla <strong>definizione generale</strong>. <strong>Ruggiero</strong>: differenza tra ictus <strong>aterotrombotico</strong> ed <strong>embolico</strong>, iter diagnostico completo e <strong>tutte le controindicazioni dell&#39;alteplase</strong>, glicemia compresa (fuori dall&#39;intervallo 50-400 mg/dL): conviene farsi una tabella. <strong>Bresciamorra</strong>: ictus <strong>lacunare</strong>, fattori di rischio nel <strong>giovane</strong> e nell&#39;<strong>anziano</strong>, quadro della <strong>cerebrale media</strong> e della <strong>basilare</strong>, definizione di <strong>sindrome alterna</strong>. Gennaio 2026: ictus a partire dal reparto di internato.</li>
+<li><strong>SLA</strong>: <strong>Nolano</strong>: esami per la diagnosi. <strong>Bresciamorra</strong>: <strong>geni</strong> coinvolti, forme <strong>spinale</strong> e <strong>bulbare</strong>, clinica distretto per distretto; vuole sentire che coinvolge <strong>sempre primo e secondo motoneurone</strong>. <strong>Dubbioso</strong>: fenotipi, criteri, diagnosi differenziale con <strong>mielopatia spondilogenetica</strong> e <strong>SMA</strong>.</li>
+<li><strong>Miastenia</strong> (Dubbioso): può chiederla come &quot;malattia neurologica con implicazioni <strong>respiratorie</strong>&quot;; poi <strong>Lambert-Eaton</strong> e le differenze, soprattutto i <strong>sintomi autonomici</strong> (bocca secca, stipsi, disfunzione erettile, ipotensione ortostatica), e un&#39;altra malattia a prevalente interessamento autonomico (<strong>atrofia multisistemica</strong>). Caso clinico: donna con due soli episodi di <strong>diplopia</strong>.</li>
+<li><strong>Parkinson</strong>: <strong>Nolano</strong>: attenzione ai <strong>sintomi iniziali sfumati</strong> e alla DD con le altre <strong>sinucleinopatie</strong>. <strong>Saccà</strong> può fare una domanda &quot;ultraspecialistica&quot;: se la sai prendi 30, altrimenti si passa oltre. <strong>Manganelli</strong> (gennaio 2026): caso clinico, elencando via via i sintomi e come si fa la diagnosi.</li>
+<li><strong>PSP</strong> (Nolano, De Rosa, Manganelli): <strong>interessamento oculare</strong>, clinica, RM e DD con il Parkinson, <strong>scarsa risposta alla levodopa</strong>.</li>
+<li><strong>Alzheimer</strong>: <strong>Manganelli</strong>: dopo la RM, <strong>SPECT</strong> o <strong>PET</strong>; esame più invasivo: <strong>rachicentesi</strong>, con <strong>tau aumentata</strong> e <strong>β-amiloide 1-42 ridotta</strong> nel liquor. <strong>De Rosa</strong>: differenze cliniche tra Alzheimer, Lewy e frontotemporale. <strong>Dubbioso</strong>: dove altro si trova la demenza frontotemporale (<strong>SLA</strong> e <strong>PSP</strong>).</li>
+<li><strong>Guillain-Barré</strong> (Bresciamorra, Manganelli): tutto, DD con la <strong>mielite trasversa</strong> e terapia di entrambe.</li>
+<li><strong>Sclerosi multipla</strong> (Manganelli): cenni di eziologia e fisiopatologia; sintomi motori, sensitivi e oculari; diagnosi con RM, criteri e <strong>bande oligoclonali</strong>.</li>
+</ul>
+<h3 id="neurochirurgia-2-2">Neurochirurgia</h3>
+<ul>
+<li><strong>Spondilodiscite</strong> (Mariniello, chiesta a molti nella stessa giornata): vedi il riquadro sotto, perché nel sito non c&#39;è.</li>
+<li><strong>Sincope</strong> (Mariniello, spesso dopo una domanda sbagliata allo scritto): le <strong>cause</strong> (riflessa o vasovagale, ortostatica, cardiaca) e la DD con la crisi epilettica.</li>
+<li><strong>Crisi jacksoniane</strong> (Mariniello): la <strong>marcia jacksoniana</strong> lungo l&#39;homunculus motorio, poi domande a raffica sulle epilessie e sugli <strong>stati di coscienza</strong>.</li>
+<li><strong>Coscienza e GCS</strong> (Mariniello, gennaio 2026): è molto esigente e risponde spesso solo &quot;no&quot;; conviene saperle alla lettera.</li>
+<li><strong>Ematoma subdurale</strong>: <strong>cronico</strong>: prognosi ottima, intervento semplice (&quot;lo facciamo fare agli specializzandi del primo anno&quot;). <strong>Acuto</strong>: TC <strong>subito</strong> a tutti i pazienti che arrivano in PS. Gennaio 2026: anche la <strong>commozione cerebrale</strong>.</li>
+<li><strong>Ematoma extradurale</strong>: il paziente può avere <strong>GCS 15</strong> e peggiorare all&#39;improvviso dopo l&#39;<strong>intervallo lucido</strong>, con emiplegia.</li>
+<li><strong>Emorragia in sede tipica</strong> (Mariniello): per la clinica non dire &quot;afasia globale&quot; ma <strong>disartria</strong>; come si presenta il paziente dopo un mese (<strong>ipertono piramidale</strong>, <strong>andatura falciante</strong>). Chiede anche le cause dell&#39;emorragia in <strong>sede atipica</strong>.</li>
+<li><strong>Paralisi periferica del faciale</strong> (Mariniello): cause, segni e <strong>muscoli</strong> coinvolti; oltre a tumori e traumi vuole il <strong>freddo</strong> (paralisi &quot;<strong>a frigore</strong>&quot;); perché si vede il <strong>segno di Bell</strong>.</li>
+<li><strong>Adenomi ipofisari</strong> (Mariniello): clinica endocrina <strong>e</strong> neurologica; disturbo visivo: <strong>emianopsia bitemporale</strong> (eteronima) da compressione del chiasma, e la differenza con l&#39;omonima; esami: <strong>dosaggi ormonali</strong>, <strong>RM della sella con mezzo di contrasto</strong> (il microadenoma senza contrasto non si vede), <strong>campimetria</strong>.</li>
+<li><strong>Idrocefalo normoteso</strong> (Mariniello): con il tap test si toglie <strong>30-40 mL</strong> di liquor; si attende il miglioramento prima di passare alla derivazione.</li>
+<li><strong>DBS nel Parkinson</strong> (De Vitis): differenze tra DBS e radiochirurgia stereotassica e dove si agisce (vedi il riquadro sotto).</li>
+<li><strong>Aneurismi</strong> (Mariniello, gennaio 2026): <strong>quanti tipi</strong> conosci (sacculari, fusiformi, dissecanti, micotici).</li>
+</ul>
+<aside class="callout c-clinica"><p class="callout-title">Perla clinica: Spondilodiscite: cosa sapere</p><p>È l&#39;<strong>infezione del disco intervertebrale e dei corpi vertebrali vicini</strong>. Quasi sempre è <strong>batterica</strong> (soprattutto <strong>Staphylococcus aureus</strong>), per via ematogena o dopo interventi e procedure sul rachide; la forma tubercolare è il <strong>morbo di Pott</strong>, più rara la brucellosi. Dà <strong>dolore rachideo</strong> ingravescente, anche notturno e a riposo, febbre (non sempre), <strong>VES e PCR</strong> elevate; nei casi gravi ascesso epidurale con deficit neurologici. Diagnosi con <strong>RM con contrasto</strong>, emocolture e, se servono, biopsia TC-guidata; terapia <strong>antibiotica prolungata</strong> (settimane), riposo o ortesi, chirurgia se c&#39;è compressione midollare, instabilità o ascesso.</p>
+</aside>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Dove agiscono DBS e radiochirurgia nel Parkinson</p><p><strong>Nel sito</strong>: la DBS stimola il <strong>nucleo subtalamico</strong> o il <strong>globo pallido interno</strong>; le tecniche lesionali (talamotomia, pallidotomia, ultrasuoni focalizzati) servono soprattutto per il tremore.</p>
+<p><strong>Alle E.O.</strong>: De Vitis vuole sentire che <strong>in entrambi i casi</strong> (DBS e radiochirurgia stereotassica) si agisce sul <strong>nucleo subtalamico</strong>.</p>
+<p><strong>Cosa fare</strong>: con De Vitis metti al centro il nucleo subtalamico; sappi che la radiochirurgia per il tremore colpisce di solito il <strong>nucleo ventrale intermedio del talamo</strong>.</p>
+</aside>
+<h3 id="neuroradiologia-2-2">Neuroradiologia</h3>
+<ul>
+<li><strong>ESA</strong>: <strong>Tedeschi</strong>: caso clinico della &quot;cefalea più forte della vita&quot; (<strong>thunderclap</strong>), poi TC senza contrasto, rachicentesi, causa principale e trattamento degli aneurismi. <strong>Elefante</strong>: domande specifiche su <strong>angio-TC</strong> e <strong>angiografia</strong>.</li>
+<li><strong>ESA traumatica o spontanea</strong> (Tedeschi): nella spontanea il sangue si raccoglie soprattutto nelle <strong>cisterne della base</strong>, nella traumatica negli <strong>spazi subaracnoidei della convessità</strong>.</li>
+<li><strong>Danno assonale diffuso</strong> (Tedeschi): le sequenze migliori per le petecchie emorragiche sono <strong>T2*</strong> (gradient echo) e <strong>SWI</strong>.</li>
+<li><strong>Ictus</strong>: TC senza contrasto in urgenza (<strong>segni precoci</strong>), angio-TC, <strong>TC di perfusione</strong> (mismatch tra core e penombra). <strong>Elefante</strong>: differenza tra TC e RM e quando usare l&#39;una o l&#39;altra.</li>
+<li><strong>Aneurismi</strong> (Elefante): trattamento endovascolare e chirurgico; apprezza gli <strong>stent a diversione di flusso</strong> (colletto largo, rischio che le spire escano). Dove vedi l&#39;iperdensità ti dice quale vaso: nella <strong>cisterna interpeduncolare</strong> c&#39;è l&#39;<strong>apice della basilare</strong>.</li>
+</ul>
+<h3 id="psichiatria-2-2">Psichiatria</h3>
+<ul>
+<li><strong>PTSD</strong>: un&#39;assistente chiede cosa vuol dire <strong>arousal</strong> (iperattivazione della vigilanza), in chi è stato descritto per primo (<strong>veterani del Vietnam</strong>) e sottolinea che oggi è più frequente nelle <strong>donne dopo violenza sessuale</strong>; comorbidità soprattutto <strong>abuso di sostanze e alcol</strong>; terapia: <strong>paroxetina</strong> (o sertralina) e psicoterapia focalizzata sul trauma, <strong>EMDR</strong>. Vogliono i nomi inglesi: <strong>nightmares</strong> e <strong>flashbacks</strong>. <strong>Iasevoli</strong>: DD con il <strong>disturbo acuto da stress</strong> (meno di un mese) e il <strong>disturbo dell&#39;adattamento</strong> (stressor non traumatico). Gennaio 2026: Iasevoli si è fermato alla sola definizione.</li>
+<li><strong>Disturbo di conversione</strong>: con un <strong>tremore funzionale</strong> valuta se varia con ansia e agitazione, se si riduce quando il paziente si distrae o crede di non essere osservato. Distingui il <strong>vantaggio primario</strong> (riduzione inconscia del conflitto) dal <strong>secondario</strong> (benefici esterni).</li>
+<li><strong>Disturbo fittizio</strong> (Iasevoli): DD con la <strong>simulazione</strong> (nella simulazione c&#39;è un incentivo esterno); esiste la forma <strong>imposta a un altro</strong>, anche da parte della badante sull&#39;assistito.</li>
+<li><strong>Antipsicotici</strong>: <strong>De Bartolomeis</strong>: DD tra Parkinson e parkinsonismo da antipsicotici: nel parkinsonismo da farmaci il tremore è <strong>simmetrico</strong> e la <strong>DaT-SCAN</strong> è normale; antipsicotico selettivo per D2/D3: <strong>amisulpride</strong>; si chiamano &quot;atipici&quot; perché danno <strong>meno effetti extrapiramidali</strong>. <strong>Iasevoli</strong>: perché il <strong>risperidone</strong> alza molto la prolattina (supera poco la barriera ematoencefalica e si concentra nell&#39;ipofisi, che ne è fuori). Un&#39;assistente: effetti extrapiramidali e loro DD con il Parkinson.</li>
+<li><strong>Clozapina</strong> (De Bartolomeis): il termine giusto per il suo effetto minore sui D2 è <strong>affinità</strong> (bassa affinità, rapida dissociazione).</li>
+<li><strong>Antidepressivi</strong>: <strong>Fornaro</strong>: farmacodinamica degli SSRI con nomi e dosi; in un depresso con <strong>rettocolite ulcerosa</strong> preferisce i <strong>triciclici</strong>, perché gli SSRI aumentano la peristalsi. <strong>Iasevoli</strong>: perché si usano antidepressivi anche senza depressione (ansia, DOC, dolore).</li>
+<li><strong>Litio</strong>: <strong>Iasevoli</strong>: effetti collaterali, intossicazione, meccanismi d&#39;azione intracellulari, e l&#39;uso per <strong>prevenire il suicidio</strong> nei disturbi dell&#39;umore. <strong>Fornaro</strong>: effetti <strong>cutanei</strong> (acne, peggioramento della psoriasi) e un altro farmaco che ne dà (per esempio la <strong>lamotrigina</strong>, con il rischio di Stevens-Johnson).</li>
+<li><strong>Disturbo bipolare</strong> (Barone): terapia con litio, antipsicotici e antiepilettici; insiste sul <strong>valproato teratogeno</strong>, da evitare in gravidanza.</li>
+<li><strong>Schizofrenia</strong>: <strong>Barone</strong>: sintomi positivi e negativi, <strong>allucinazioni e pseudoallucinazioni</strong>. <strong>De Bartolomeis</strong>: DD tra sintomi negativi e depressione: il depresso conserva l&#39;<strong>insight</strong> e un contatto con la realtà.</li>
+<li><strong>DOC</strong> (Iasevoli): le compulsioni rispondono alle ossessioni ma <strong>non sono per forza collegate per tema</strong> (ossessione di contaminazione, compulsione di conta).</li>
+<li><strong>Benzodiazepine</strong> (Barone): la sospensione si fa <strong>scalando</strong> la dose o passando a una molecola a <strong>emivita più lunga</strong>; conosci l&#39;<strong>effetto rebound</strong>.</li>
+<li><strong>Binge eating</strong> (Fornaro): almeno <strong>una abbuffata a settimana per 3 mesi</strong>; gravità <strong>1-3</strong> lieve, <strong>4-7</strong> moderata, <strong>8-13</strong> grave, <strong>14 o più</strong> estrema; terapia con SSRI e farmaci &quot;anti-impulsivi&quot; sul tono dopaminergico e noradrenergico (<strong>lisdexamfetamina</strong>). Chiede anche la differenza tra <strong>compulsione e impulso</strong>.</li>
+<li><strong>Catatonia</strong>: DD con la <strong>sindrome neurolettica maligna</strong> e terapia (benzodiazepine, TEC). Una professoressa preferisce <strong>mutacismo</strong> a &quot;mutismo&quot;.</li>
+<li><strong>ADHD</strong> (Iasevoli): sintomi nell&#39;<strong>adulto</strong>, farmaci, test, psicoterapia e comorbidità (abuso di sostanze, ansia, bulimia, depressione).</li>
+<li><strong>Depressione</strong>: <strong>Barone</strong>: forme che non rispondono agli SSRI, esame di stato mentale nel depresso, criteri e modalità del <strong>TSO</strong>. Altri chiedono le forme <strong>mista</strong>, <strong>atipica</strong> e <strong>melanconica</strong>. <strong>Fornaro</strong> (gennaio 2026): DD tra depressione maggiore e <strong>disturbo bipolare</strong>.</li>
+<li><strong>Fornaro</strong> (gennaio 2026): definizione di <strong>delirio</strong> e patologie in cui si trova; <strong>delirium tremens</strong> e <strong>olanzapina</strong>: prima scelta restano le benzodiazepine, l&#39;antipsicotico è un&#39;aggiunta per agitazione e allucinazioni, non va usato da solo perché abbassa la soglia convulsiva.</li>
+<li><strong>Gennaio 2026</strong>: <strong>TSO</strong> e <strong>attacco di panico</strong>.</li>
+</ul>
+<h2 id="argomenti-non-trattati-nel-sito">Argomenti non trattati nel sito</h2>
+<p>Le E.O. citano alcuni argomenti che nel sito mancano o sono solo accennati: <strong>disturbo dello spettro autistico</strong> (chiesto spesso da Iasevoli: 10 racconti), <strong>ADHD dell&#39;adulto</strong>, <strong>disabilità intellettiva</strong> e disturbi del neurosviluppo, tumori del tronco encefalico, glioma del nervo ottico, farmaci recenti della miastenia (inibitori del complemento, anti-FcRn), SMA nel dettaglio. Vanno studiati su altro materiale.</p>
+</article></main>
+  <nav class="toc" aria-label="In questa pagina"><p>In questa pagina</p><ul><li><a href="#consigli-generali">Consigli generali</a></li><li><a href="#frequenza-degli-argomenti-all-orale">Frequenza degli argomenti all'orale</a></li><li><a href="#profili-dei-professori">Profili dei professori</a></li><li><a href="#neurochirurgia-per-argomento">Neurochirurgia per argomento</a></li><li><a href="#neurologia-per-argomento">Neurologia per argomento</a></li><li><a href="#neuroradiologia-per-argomento">Neuroradiologia per argomento</a></li><li><a href="#psichiatria-per-argomento">Psichiatria per argomento</a></li><li><a href="#dalle-altre-raccolte-di-e-o">Dalle altre raccolte di E.O.</a></li><li><a href="#argomenti-non-trattati-nel-sito">Argomenti non trattati nel sito</a></li></ul></nav>
+</div>
+<footer class="site-footer"><p>Materiale di studio rielaborato da appunti universitari (Neurobreak, Neuro 2Plus, Psyconion, Psichia 2Plus). Non è un consiglio clinico: verifica sempre su testi, linee guida e materiale della cattedra.</p></footer>
+</body>
+</html>

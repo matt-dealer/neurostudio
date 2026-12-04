@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traumi cranici · NeuroStudio</title>
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/search-index.js" defer></script>
+<script src="../assets/app.js" defer></script>
+<script src="../assets/cerca.js" defer></script>
+<script src="../assets/study.js" defer></script>
+<script src="../assets/schemi.js" defer></script>
+<script src="../assets/visite.js" defer></script>
+<script src="../assets/backup.js" defer></script>
+<script src="../assets/pdf.js" defer></script>
+</head>
+<body data-root="../" data-page="neurologia/traumi-cranici.html">
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+<header class="topbar">
+  <button class="menu-btn" aria-expanded="false" aria-controls="sidebar">Menu</button>
+  <a class="brand" href="../index.html">NeuroStudio</a>
+  <div class="search">
+    <label for="q" class="sr-only">Cerca un argomento</label>
+    <input id="q" type="search" placeholder="Cerca… (es. Wernicke, SLA, litio)" autocomplete="off" spellcheck="false" aria-controls="risultati">
+    <ul id="risultati" class="results" hidden></ul>
+  </div>
+</header>
+<div class="shell">
+  <nav id="sidebar" class="sidebar" aria-label="Argomenti"><a class="nav-sim" href="../simulazione.html">Simulazione d'esame scritto</a><a class="nav-sim" href="../ripasso.html">Ripasso di oggi<span class="st-count"></span></a><a class="nav-sim" href="../ripasso-rapido.html">Ripasso rapido: mnemoniche</a><a class="nav-sim" href="../piano.html">Piano di studio</a><p class="nav-sec">Strumenti</p><ul><li><a href="../professori-eo.html">Professori ed E.O.</a></li><li><a href="../casi-clinici.html">Casi clinici</a></li><li><a href="../confronti.html">Tabelle di confronto</a></li><li><a href="../farmaci.html">Schede farmaci</a></li><li><a href="../fornarate.html">Fornarate</a></li><li><a href="../animazioni.html">Animazioni</a></li></ul><p class="nav-sec">Neurologia</p><ul><li><a href="../neurologia/sensibilita.html">Sensibilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/motilita.html">Motilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/sistema-nervoso-autonomo.html">Sistema nervoso autonomo</a></li><li><a href="../neurologia/funzioni-cognitive.html">Funzioni cognitive: afasie, aprassie, agnosie, memoria</a></li><li><a href="../neurologia/nervi-cranici-olfattivo-ottico.html">Nervi cranici I e II: olfatto e vista</a></li><li><a href="../neurologia/nervi-oculomotori-pupilla.html">Nervi oculomotori (III, IV, VI), pupilla e sguardo coniugato</a></li><li><a href="../neurologia/trigemino-faciale.html">Trigemino (V) e faciale (VII)</a></li><li><a href="../neurologia/nervo-stato-acustico.html">Nervo stato-acustico (VIII): udito, vertigine e nistagmo</a></li><li><a href="../neurologia/nervi-bulbari-sindromi-tronco.html">Nervi bulbari (IX-XII) e sindromi del tronco encefalico</a></li><li><a href="../neurologia/midollo-spinale.html">Midollo spinale e patologie correlate</a></li><li><a href="../neurologia/atassie.html">Atassie</a></li><li><a href="../neurologia/epilessie.html">Epilessie</a></li><li><a href="../neurologia/cefalee.html">Cefalee</a></li><li><a href="../neurologia/traumi-cranici.html" aria-current="page">Traumi cranici</a></li><li><a href="../neurologia/coma-coscienza.html">Coma e alterazioni della coscienza</a></li><li><a href="../neurologia/patologia-cerebrovascolare.html">Patologia cerebrovascolare</a></li><li><a href="../neurologia/tumori-intracranici.html">Tumori intracranici</a></li><li><a href="../neurologia/liquor-ipertensione-idrocefalo.html">Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../neurologia/infezioni-snc.html">Infezioni del sistema nervoso centrale</a></li><li><a href="../neurologia/demenze.html">Demenze</a></li><li><a href="../neurologia/malattie-extrapiramidali.html">Malattie extrapiramidali</a></li><li><a href="../neurologia/malattie-motoneurone.html">Malattie del motoneurone</a></li><li><a href="../neurologia/malattie-demielinizzanti.html">Malattie demielinizzanti</a></li><li><a href="../neurologia/malformazioni-cranio-spinali.html">Malformazioni cranio-spinali</a></li><li><a href="../neurologia/neuropatie-periferiche.html">Neuropatie periferiche</a></li><li><a href="../neurologia/miopatie.html">Miopatie</a></li><li><a href="../neurologia/giunzione-neuromuscolare.html">Malattie della giunzione neuromuscolare</a></li><li><a href="../neurologia/sonno.html">Sonno e disturbi del sonno</a></li></ul><p class="nav-sec">Psichiatria</p><ul><li><a href="../psichiatria/esame-stato-mentale.html">Introduzione ed esame di stato mentale</a></li><li><a href="../psichiatria/difese-psicoterapia-tso.html">Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../psichiatria/schizofrenia-psicosi.html">Schizofrenia e altri disturbi psicotici</a></li><li><a href="../psichiatria/disturbi-depressivi.html">Disturbi depressivi</a></li><li><a href="../psichiatria/disturbo-bipolare-catatonia.html">Disturbo bipolare e catatonia</a></li><li><a href="../psichiatria/disturbi-ansia.html">Disturbi d'ansia</a></li><li><a href="../psichiatria/psicofarmaci.html">Psicofarmaci</a></li><li><a href="../psichiatria/doc-correlati.html">Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../psichiatria/trauma-stress.html">Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../psichiatria/disturbi-dissociativi.html">Disturbi dissociativi</a></li><li><a href="../psichiatria/sintomi-somatici.html">Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../psichiatria/disturbi-alimentari.html">Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../psichiatria/disforia-genere.html">Disforia di genere</a></li><li><a href="../psichiatria/impulsi-condotta.html">Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../psichiatria/disturbi-sostanze.html">Disturbi correlati a sostanze</a></li><li><a href="../psichiatria/disturbi-neurocognitivi.html">Disturbi neurocognitivi: delirium</a></li><li><a href="../psichiatria/disturbi-personalita.html">Disturbi di personalità</a></li><li><a href="../psichiatria/disturbi-neurosviluppo.html">Disturbi del neurosviluppo: disabilità intellettiva, autismo, ADHD</a></li></ul><p class="nav-sec">Domande · Scritti d'esame 2020-2026</p><ul><li><a href="../domande/scritti/semeiotica-motoria-tono-riflessi-movimenti-anomali.html">Semeiotica motoria: tono, riflessi, movimenti anomali</a></li><li><a href="../domande/scritti/sensibilita-e-dolore.html">Sensibilità e dolore</a></li><li><a href="../domande/scritti/nervi-cranici.html">Nervi cranici</a></li><li><a href="../domande/scritti/vista-e-campo-visivo.html">Vista e campo visivo</a></li><li><a href="../domande/scritti/epilessia-e-crisi.html">Epilessia e crisi</a></li><li><a href="../domande/scritti/cefalee.html">Cefalee</a></li><li><a href="../domande/scritti/malattie-cerebrovascolari.html">Malattie cerebrovascolari</a></li><li><a href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html">Tumori, ipertensione endocranica, idrocefalo</a></li><li><a href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html">Traumi cranici e vertebro-midollari</a></li><li><a href="../domande/scritti/midollo-spinale-radici-e-plessi.html">Midollo spinale, radici e plessi</a></li><li><a href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html">Nervi periferici, muscolo e placca neuromuscolare</a></li><li><a href="../domande/scritti/infezioni-e-malattie-demielinizzanti.html">Infezioni e malattie demielinizzanti</a></li><li><a href="../domande/scritti/disturbi-del-movimento-malattie-degenerative-e-demenze.html">Disturbi del movimento, malattie degenerative e demenze</a></li><li><a href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html">Coscienza, sonno, funzioni corticali e neuroanatomia</a></li><li><a href="../domande/scritti/psicopatologia-generale-e-diagnosi-dsm-5.html">Psicopatologia generale e diagnosi (DSM-5)</a></li><li><a href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html">Schizofrenia, psicosi e antipsicotici</a></li><li><a href="../domande/scritti/disturbi-dell-umore.html">Disturbi dell'umore</a></li><li><a href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html">Ansia, DOC, trauma e disturbi somatici</a></li><li><a href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html">Personalità, disturbi alimentari e neurosviluppo</a></li><li><a href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html">Sostanze, delirium e psicofarmacologia</a></li></ul><p class="nav-sec">Domande · Autoverifica per capitolo</p><ul><li><a href="../domande/autoverifica/sensibilita.html">Autoverifica · Sensibilità</a></li><li><a href="../domande/autoverifica/motilita.html">Autoverifica · Motilità</a></li><li><a href="../domande/autoverifica/sistema-nervoso-autonomo.html">Autoverifica · Sistema nervoso autonomo</a></li><li><a href="../domande/autoverifica/funzioni-cognitive.html">Autoverifica · Funzioni cognitive</a></li><li><a href="../domande/autoverifica/nervi-cranici-olfattivo-ottico.html">Autoverifica · Nervi cranici I e II</a></li><li><a href="../domande/autoverifica/nervi-oculomotori-pupilla.html">Autoverifica · Nervi oculomotori e pupilla</a></li><li><a href="../domande/autoverifica/trigemino-faciale.html">Autoverifica · Trigemino e faciale</a></li><li><a href="../domande/autoverifica/nervo-stato-acustico.html">Autoverifica · Nervo VIII</a></li><li><a href="../domande/autoverifica/nervi-bulbari-sindromi-tronco.html">Autoverifica · Nervi bulbari e sindromi del tronco</a></li><li><a href="../domande/autoverifica/midollo-spinale.html">Autoverifica · Midollo spinale</a></li><li><a href="../domande/autoverifica/atassie.html">Autoverifica · Atassie</a></li><li><a href="../domande/autoverifica/epilessie.html">Autoverifica · Epilessie</a></li><li><a href="../domande/autoverifica/cefalee.html">Autoverifica · Cefalee</a></li><li><a href="../domande/autoverifica/traumi-cranici.html">Autoverifica · Traumi cranici</a></li><li><a href="../domande/autoverifica/coma-coscienza.html">Autoverifica · Coma e coscienza</a></li><li><a href="../domande/autoverifica/patologia-cerebrovascolare.html">Autoverifica · Patologia cerebrovascolare</a></li><li><a href="../domande/autoverifica/tumori-intracranici.html">Autoverifica · Tumori intracranici</a></li><li><a href="../domande/autoverifica/liquor-ipertensione-idrocefalo.html">Autoverifica · Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../domande/autoverifica/infezioni-snc.html">Autoverifica · Infezioni del sistema nervoso</a></li><li><a href="../domande/autoverifica/demenze.html">Autoverifica · Demenze</a></li><li><a href="../domande/autoverifica/malattie-extrapiramidali.html">Autoverifica · Malattie extrapiramidali</a></li><li><a href="../domande/autoverifica/malattie-motoneurone.html">Autoverifica · Malattie del motoneurone</a></li><li><a href="../domande/autoverifica/malattie-demielinizzanti.html">Autoverifica · Malattie demielinizzanti</a></li><li><a href="../domande/autoverifica/malformazioni-cranio-spinali.html">Autoverifica · Malformazioni cranio-spinali</a></li><li><a href="../domande/autoverifica/neuropatie-periferiche.html">Autoverifica · Neuropatie periferiche</a></li><li><a href="../domande/autoverifica/miopatie.html">Autoverifica · Miopatie</a></li><li><a href="../domande/autoverifica/giunzione-neuromuscolare.html">Autoverifica · Malattie della giunzione neuromuscolare</a></li><li><a href="../domande/autoverifica/esame-stato-mentale.html">Autoverifica · Introduzione ed esame di stato mentale</a></li><li><a href="../domande/autoverifica/difese-psicoterapia-tso.html">Autoverifica · Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../domande/autoverifica/schizofrenia-psicosi.html">Autoverifica · Schizofrenia e altri disturbi psicotici</a></li><li><a href="../domande/autoverifica/disturbi-depressivi.html">Autoverifica · Disturbi depressivi</a></li><li><a href="../domande/autoverifica/disturbo-bipolare-catatonia.html">Autoverifica · Disturbo bipolare e catatonia</a></li><li><a href="../domande/autoverifica/disturbi-ansia.html">Autoverifica · Disturbi d'ansia</a></li><li><a href="../domande/autoverifica/psicofarmaci.html">Autoverifica · Psicofarmaci</a></li><li><a href="../domande/autoverifica/doc-correlati.html">Autoverifica · Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../domande/autoverifica/trauma-stress.html">Autoverifica · Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../domande/autoverifica/disturbi-dissociativi.html">Autoverifica · Disturbi dissociativi</a></li><li><a href="../domande/autoverifica/sintomi-somatici.html">Autoverifica · Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../domande/autoverifica/disturbi-alimentari.html">Autoverifica · Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../domande/autoverifica/disforia-genere.html">Autoverifica · Disforia di genere</a></li><li><a href="../domande/autoverifica/impulsi-condotta.html">Autoverifica · Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../domande/autoverifica/disturbi-sostanze.html">Autoverifica · Disturbi correlati a sostanze</a></li><li><a href="../domande/autoverifica/disturbi-neurocognitivi.html">Autoverifica · Disturbi neurocognitivi: delirium</a></li><li><a href="../domande/autoverifica/disturbi-personalita.html">Autoverifica · Disturbi di personalità</a></li></ul></nav>
+  <main id="contenuto" tabindex="-1"><p class="crumb"><a href="../index.html">Home</a> › <a href="../index.html#neurologia">Neurologia</a> <a class="crumb-jump" href="#domande-correlate">Vai alle domande ↓</a></p><article id="testo"><h1 id="traumi-cranici">Traumi cranici</h1>
+<p><strong>Epidemiologia</strong>: incidenza ~200-500/100.000/anno, M &gt; F; prima causa di <strong>morte e disabilità sotto i 40 anni</strong>. Cause: <strong>incidenti stradali</strong> (~50%), cadute (prima causa nell&#39;anziano e nel bambino), infortuni sul lavoro, aggressioni, sport.</p>
+<h2 id="inquadramento-iniziale">Inquadramento iniziale</h2>
+<p><strong>1. Trauma isolato o politrauma?</strong> Nel <strong>politraumatizzato</strong> (frequente negli incidenti stradali) vanno cercate lesioni toraco-addominali e <strong>vertebrali</strong>: Rx torace, eco-FAST addominale, <strong>immobilizzazione del rachide cervicale</strong> (trasportare senza flettere il collo) fino all&#39;esclusione di lesioni (TC).</p>
+<p><strong>2. Meccanismo</strong>:</p>
+<ul>
+<li><strong>trauma chiuso</strong> (dura integra, con o senza frattura): incidenti, cadute, corpi contundenti;</li>
+<li><strong>trauma aperto/penetrante</strong> (lesione della dura): armi da fuoco o da taglio; il proiettile può essere <strong>tangenziale</strong> (contusione senza penetrare), <strong>penetrante</strong> (resta nel cranio) o <strong>trafittivo/perforante</strong> (entra ed esce, frammenti ossei e più tragitti).</li>
+<li><strong>Diretto</strong>:<ul>
+<li>capo fermo e oggetto in movimento → lesioni soprattutto nel <strong>punto d&#39;impatto</strong>;</li>
+<li><strong>capo in movimento contro un oggetto fermo</strong> (traumi della strada, cadute) → lesioni nel punto d&#39;impatto (<strong>colpo</strong>) e nel lato opposto (<strong>contraccolpo</strong>), più gravi.</li>
+</ul>
+</li>
+<li><strong>Indiretto</strong> (caduta sui piedi o sui glutei): la forza si trasmette lungo la colonna alla <strong><a class="qref" id="qr1" href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html#q443" data-q="domande/scritti/traumi-cranici-e-vertebro-midollari.html#q443" title="Chiesto allo scritto: 1 quesito">base cranica</a></strong> → fratture della base.</li>
+<li><strong>Accelerazione-decelerazione rotazionale</strong> → danno assonale diffuso, ematomi subdurali.</li>
+</ul>
+<p><strong>3. Coscienza</strong>: traumi <strong>commotivi</strong> (con perdita di coscienza, anche breve) e <strong>non commotivi</strong>.</p>
+<h2 id="glasgow-coma-scale-gcs">Glasgow Coma Scale (GCS)</h2>
+<p>Scala per valutare e <strong>monitorare</strong> il livello di coscienza (affidabile tra osservatori diversi). Si riporta come somma e per componenti (es. &quot;GCS 9 = E2 V3 M4&quot;).</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Punti</th>
+<th><strong>Apertura degli occhi (E)</strong></th>
+<th><strong>Risposta verbale (V)</strong></th>
+<th><strong>Risposta motoria (M)</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>6</strong></td>
+<td>—</td>
+<td>—</td>
+<td><strong>esegue ordini</strong></td>
+</tr>
+<tr>
+<td><strong>5</strong></td>
+<td>—</td>
+<td><strong>orientata</strong></td>
+<td><strong>localizza</strong> lo stimolo doloroso</td>
+</tr>
+<tr>
+<td><strong>4</strong></td>
+<td><strong>spontanea</strong></td>
+<td><strong>confusa</strong></td>
+<td><strong>retrae</strong> (flessione normale, si allontana)</td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td><strong>alla chiamata</strong></td>
+<td><strong>parole inappropriate</strong></td>
+<td><strong>flessione anomala (decorticazione)</strong></td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td><strong>al dolore</strong></td>
+<td><strong>suoni incomprensibili</strong></td>
+<td><strong>estensione (decerebrazione)</strong></td>
+</tr>
+<tr>
+<td><strong>1</strong></td>
+<td><strong>nessuna</strong></td>
+<td><strong>nessuna</strong></td>
+<td><strong>nessuna</strong></td>
+</tr>
+</tbody></table>
+</div>
+<ul>
+<li>Punteggio da <strong>3</strong> (minimo) a <strong>15</strong>.</li>
+<li><strong>Trauma lieve: 13(14)-15</strong>; <strong>moderato: 9-12(13)</strong>; <strong>grave: ≤ 8</strong>.</li>
+<li><strong>GCS ≤ 8 = coma</strong> → indicazione a proteggere le vie aeree (<strong>intubazione</strong>): &quot;<strong>8, intubate</strong>&quot;.</li>
+<li>La <strong>risposta motoria</strong> è la componente più predittiva della prognosi.</li>
+<li>Differenza <strong>M5 vs M4</strong>: nel <strong>5</strong> il paziente porta la mano <strong>esattamente</strong> sul punto stimolato (scaccia la mosca con la mano); nel <strong>4</strong> si <strong>allontana</strong> dallo stimolo con un movimento grossolano. Con uno stimolo <strong>centrale</strong> (capo-collo) localizza se la mano <strong>supera la clavicola</strong> o attraversa la linea mediana.</li>
+<li>Si registra sempre la <strong>migliore risposta</strong> ottenuta.</li>
+<li><strong>Decorticazione (M3)</strong>: arti superiori in flessione (adduzione, flessione di gomito e polso) e <strong>inferiori in estensione</strong>, non tutti e quattro gli arti flessi; può essere <strong>asimmetrica</strong>. <strong>Decerebrazione (M2)</strong>: estensione, adduzione e intrarotazione degli arti superiori con pronazione dell&#39;avambraccio, inferiori in estensione.</li>
+<li><strong>Stimolo doloroso</strong> (solo se il paziente non risponde ai comandi): <strong>periferico</strong> con pressione sul letto ungueale (lato di un dito); <strong>centrale</strong> con pizzicamento del <strong>trapezio</strong> o pressione <strong>sopraorbitaria</strong> o all&#39;angolo della mandibola. Lo sfregamento dello <strong>sterno</strong> oggi è sconsigliato perché lede la cute.</li>
+<li><strong>&quot;T&quot;</strong> accanto al punteggio = paziente <strong>intubato</strong> (verbale non valutabile); <strong>&quot;NT&quot;</strong> (non testabile) per un componente non valutabile, per esempio occhi chiusi dall&#39;edema: non si inventa un punteggio.</li>
+<li><strong>GCS pediatrica</strong> (bambini che non parlano, indicativamente sotto i 2 anni), risposta verbale: 5 lallazione e sorriso sociale, 4 pianto consolabile, 3 pianto inconsolabile o irritabilità persistente, 2 gemiti e lamenti, 1 nessuna.</li>
+</ul>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: GCS e osservatori diversi</p><p><strong>Nel sito</strong>: la GCS è descritta come scala <strong>affidabile tra osservatori diversi</strong>.</p>
+<p><strong>Alle E.O.</strong>: è <strong>standardizzata</strong> ma ha una <strong>variabilità tra osservatori</strong>, soprattutto per le risposte motoria e verbale.</p>
+<p><strong>Cosa fare</strong>: di&#39; che è pensata per essere riproducibile, ma che resta una certa variabilità tra osservatori, soprattutto per motoria e verbale.</p>
+</aside>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: GCS: &quot;4-5-6&quot;</p><p><strong>Occhi 4</strong>, <strong>Verbale 5</strong>, <strong>Motoria 6</strong> → &quot;<strong>E</strong>yes <strong>4</strong>, <strong>V</strong>oice <strong>5</strong> (come le 5 lettere di <em>Voice</em>), <strong>M</strong>otor <strong>6</strong>&quot;.
+Verbale: &quot;<strong>O</strong>rientato, <strong>C</strong>onfuso, <strong>P</strong>arole, <strong>S</strong>uoni, <strong>N</strong>ulla&quot; = &quot;<strong>OCPSN</strong>&quot; (5-4-3-2-1).
+Motoria: &quot;<strong>E</strong>segue, <strong>L</strong>ocalizza, <strong>R</strong>etrae, <strong>F</strong>lette, <strong>E</strong>stende, <strong>N</strong>ulla&quot; (6→1): &quot;<strong>E</strong>lla <strong>L</strong>o <strong>R</strong>itrova <strong>F</strong>ermo, <strong>E</strong>ra <strong>N</strong>ervoso&quot;.</p>
+</aside>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti GCS 3 è indicato come &quot;morte cerebrale&quot;: <strong>GCS 3 è il punteggio minimo</strong> (nessuna risposta) e indica un coma profondo, ma <strong>non</strong> equivale alla morte cerebrale, che richiede l&#39;accertamento formale (assenza dei riflessi del tronco, test dell&#39;apnea, EEG: vedi capitolo <em>Coma</em>). Inoltre il &quot;coma&quot; corrisponde a <strong>GCS ≤ 8</strong>, non a un intervallo 4-8.</p>
+</aside>
+<h2 id="gestione-per-gravita">Gestione per gravità</h2>
+<h3 id="trauma-cranico-lieve-gcs-14-15-o-13-15-secondo-le-classificazioni-internazionali">Trauma cranico lieve (GCS 14-15, o 13-15 secondo le classificazioni internazionali)</h3>
+<p>La gestione si basa sul <strong>rischio di complicanze neurochirurgiche</strong> (soprattutto ematomi), stratificato in basso, intermedio e alto in base ai <strong>fattori di rischio</strong>.</p>
+<p><strong>Fattori di rischio</strong> che indicano <strong>TC encefalo</strong> e osservazione:</p>
+<ul>
+<li><strong>perdita di coscienza</strong> o <strong><a class="qref" id="qr2" href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html#q435" data-q="domande/scritti/traumi-cranici-e-vertebro-midollari.html#q435" title="Chiesto allo scritto: 1 quesito">amnesia</a></strong> post-traumatica;</li>
+<li><strong>cefalea</strong> diffusa o ingravescente, <strong>vomito</strong> ripetuto;</li>
+<li><strong>crisi epilettica</strong> post-traumatica;</li>
+<li>GCS &lt; 15 a 2 ore dal trauma, confusione, deficit neurologici focali;</li>
+<li><strong>segni di frattura</strong> della volta o della <strong>base</strong> (segno di Battle, occhi da procione, otoliquorrea/rinoliquorrea, emotimpano);</li>
+<li><strong>dinamica ad alta energia</strong> (pedone investito, sbalzato dal veicolo, caduta da &gt; 1 m o &gt; 5 gradini);</li>
+<li><strong>età &gt; 65 anni</strong>;</li>
+<li><strong>terapia anticoagulante o antiaggregante</strong>, coagulopatie;</li>
+<li>intossicazione da <strong>alcol o droghe</strong>, epilessia, pregressi interventi neurochirurgici (derivazioni), difficoltà di valutazione.</li>
+</ul>
+<aside class="callout c-esame"><p class="callout-title">All'esame</p><p>&quot;Non si rimanda a casa un paziente con GCS 15 senza aver valutato in anamnesi <strong>comorbidità</strong>, <strong>farmaci</strong> (anticoagulanti!), <strong>intossicazioni</strong>.&quot; Versione semplificata richiesta da alcuni docenti: <strong>osservazione di 6 ore</strong> se non c&#39;è stata commozione, <strong>24 ore</strong> se c&#39;è stata commozione.</p>
+</aside>
+<ul>
+<li><strong>Basso rischio</strong> (nessun fattore): dimissione con un <strong>foglio di istruzioni</strong> e un accompagnatore che lo sorvegli nelle 24 ore (ritornare se compaiono sonnolenza, vomito, cefalea ingravescente, confusione, deficit, crisi).</li>
+<li><strong>Rischio intermedio-alto</strong>: <strong>TC</strong> e osservazione (6-24 h), ripetendo la TC se peggiora; nei pazienti <strong>anticoagulati</strong> spesso TC di controllo a 24 h (rischio di emorragie tardive).</li>
+</ul>
+<h3 id="trauma-cranico-moderato-gcs-9-13">Trauma cranico moderato (GCS 9-13)</h3>
+<ul>
+<li>Spesso con commozione: <strong>ricovero</strong> e <strong>TC urgente</strong>.</li>
+<li>TC <strong>negativa</strong> all&#39;ingresso → ripetere <strong>entro 24 ore</strong> (entro 12 se ipotensione, coagulopatia, frattura cranica).</li>
+<li>TC <strong>positiva</strong>: se eseguita entro 3-6 ore dal trauma, ripetere <strong>entro 12 ore</strong> (le emorragie possono crescere nelle ore successive, le contusioni possono &quot;sbocciare&quot; in 24-48 h); se eseguita dopo 6 ore, ripetere entro 24 ore. TC di controllo prima della dimissione.</li>
+</ul>
+<h3 id="trauma-cranico-grave-gcs-8">Trauma cranico grave (GCS ≤ 8)</h3><p class="qref-h"><a class="qref" href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html#q439" data-q="domande/scritti/traumi-cranici-e-vertebro-midollari.html#q439" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<p><strong>Sul luogo e nel trasporto</strong> (prevenire il <strong><a class="qref" id="qr3" href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html#q436" data-q="domande/scritti/traumi-cranici-e-vertebro-midollari.html#q436" title="Chiesto allo scritto: 1 quesito">danno secondario</a></strong> da ipossia e ipotensione, che raddoppiano la mortalità):</p>
+<ol>
+<li><strong>Ossigenazione</strong>: vie aeree pervie e protette → <strong>intubazione</strong> tracheale (con immobilizzazione cervicale); obiettivi: <strong>SpO2 &gt; 95%</strong>, <strong>PaCO2 35-40 mmHg</strong> (normocapnia). L&#39;<strong>iperventilazione</strong> (PaCO2 30-35) va usata <strong>solo</strong> temporaneamente in caso di segni di erniazione (comparsa/aumento di anisocoria, decerebrazione): riduce la PIC con vasocostrizione ma rischia l&#39;ischemia.</li>
+<li><strong>Perfusione</strong>: <strong>PAS ≥ 100-110 mmHg</strong> (≥100 tra 50 e 69 anni, ≥110 negli altri adulti); accessi venosi di grosso calibro, <strong>soluzioni isotoniche</strong> (evitare le ipotoniche e le glucosate); <strong>noradrenalina</strong> se la PA non si corregge con i liquidi e il controllo delle emorragie.</li>
+<li>Trasporto nel centro più vicino dotato di <strong>TC, terapia intensiva e neurochirurgia</strong> (trauma center).</li>
+</ol>
+<p><strong>In ospedale</strong>: <strong>TC urgente</strong>; chirurgia delle lesioni con effetto massa; <strong>monitoraggio della PIC</strong> (catetere intraventricolare, che consente anche di drenare liquor, o intraparenchimale) nei pazienti in coma con TC patologica; obiettivi: <strong>PIC &lt; 22 mmHg</strong>, <strong>pressione di perfusione cerebrale (PPC = PAM − PIC) 60-70 mmHg</strong>.</p>
+<p><strong>Trattamento dell&#39;ipertensione endocranica</strong> (a gradini):</p>
+<ul>
+<li>capo sollevato a <strong>30°</strong>, collo in asse (non ostacolare il deflusso giugulare), normotermia, normoglicemia, normonatriemia, trattare febbre, crisi, dolore e agitazione (<strong>sedazione e analgesia</strong>);</li>
+<li><strong>drenaggio di liquor</strong> (derivazione ventricolare esterna);</li>
+<li><strong>osmoterapia</strong>: <strong>mannitolo</strong> 0,25-1 g/kg e.v. o <strong>soluzione salina ipertonica</strong>;</li>
+<li>iperventilazione moderata e transitoria;</li>
+<li><strong>coma barbiturico</strong>, ipotermia moderata (casi selezionati);</li>
+<li><strong>craniectomia decompressiva</strong> nella PIC refrattaria.</li>
+</ul>
+<aside class="callout c-attenzione"><p class="callout-title">Attenzione: Niente corticosteroidi nel trauma cranico</p><p>I <strong>corticosteroidi</strong> sono <strong>controindicati</strong> nel trauma cranico: lo studio <strong>CRASH</strong> ha mostrato un <strong>aumento della mortalità</strong>. L&#39;<strong>acido tranexamico</strong> entro 3 ore dal trauma riduce la mortalità nei traumi lievi-moderati (trial CRASH-3). Gli steroidi servono invece nell&#39;<strong>edema vasogenico peritumorale</strong>. Gli appunti, a proposito delle contusioni, citano i &quot;cortisonici&quot; tra gli antiedemigeni: nel trauma vanno usati solo <strong>mannitolo/ipertonica</strong>.</p>
+</aside>
+<h2 id="fratture-craniche">Fratture craniche</h2>
+<h3 id="fratture-della-volta">Fratture della volta</h3>
+<ul>
+<li><strong>Lineari</strong> (senza diastasi né affossamento): da impatto su superfici ampie; dolore ed ecchimosi locale; guariscono spontaneamente. Pericolose se attraversano il decorso dell&#39;<strong>arteria meningea media</strong> (squama temporale) o un <strong>seno venoso</strong> → rischio di <strong><a class="qref" id="qr4" href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html#q426" data-q="domande/scritti/traumi-cranici-e-vertebro-midollari.html#q426" title="Chiesto allo scritto: 1 quesito">ematoma epidurale</a></strong>: ricovero, osservazione e TC.</li>
+<li><strong>Affossate (depresse)</strong>: frammenti ossei spinti verso l&#39;interno da corpi contundenti o appuntiti; possono lacerare dura e corteccia (contusione, ematomi, <strong>epilessia tardiva</strong>, infezioni).<ul>
+<li><strong>Chirurgia</strong> (sollevamento/rimozione dei frammenti, riparazione della dura, cranioplastica) se: affossamento <strong>&gt; 8-10 mm</strong> (o maggiore dello spessore della teca), <strong>frattura esposta</strong> (aperta: pulizia, antibiotici, profilassi antitetanica), lacerazione durale, pneumoencefalo, ematoma sottostante, deficit neurologici, interessamento dei seni frontali, problema estetico.</li>
+<li>Le fratture affossate chiuse, senza lacerazione durale né compressione, possono essere trattate in modo conservativo.</li>
+</ul>
+</li>
+</ul>
+<h3 id="fratture-della-base-cranica">Fratture della base cranica</h3>
+<p>Spesso da trauma indiretto o contraccolpo; più gravi ma di solito <strong>non chirurgiche</strong>. Sedi: rocca petrosa (la più frequente), fosse cranica anteriore e media, orbita.</p>
+<p><strong>Segni clinici</strong>:</p>
+<ul>
+<li><strong><a class="qref" id="qr5" href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html#q442" data-q="domande/scritti/traumi-cranici-e-vertebro-midollari.html#q442" title="Chiesto allo scritto: 1 quesito">segno di Battle</a></strong>: ecchimosi <strong>retroauricolare/mastoidea</strong> (frattura della rocca, compare dopo 1-2 giorni);</li>
+<li><strong>occhi da procione</strong> (<em>raccoon eyes</em>): ecchimosi <strong>periorbitaria bilaterale</strong> (fossa anteriore);</li>
+<li><strong>otorragia</strong> ed <strong>emotimpano</strong>;</li>
+<li><strong>rinorragia</strong>;</li>
+<li><strong>liquorrea</strong> (oto- o rino-liquorrea);</li>
+<li><strong>deficit dei nervi cranici</strong>: <strong>paralisi faciale periferica</strong> (la più frequente: rocca petrosa, spesso tardiva per edema), <strong>ipoacusia</strong> (trasmissiva nelle fratture longitudinali, neurosensoriale nelle trasversali), anosmia (lamina cribrosa), lesioni degli oculomotori (orbita, apice della rocca: <strong>sindrome di Gradenigo</strong> con VI + V1), raramente amaurosi (canale ottico).</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Frattura della base: &quot;BORLE&quot;</p><p><strong>B</strong>attle (retroauricolare) · <strong>O</strong>cchi da procione · <strong>R</strong>ino/otoliquorrea · <strong>L</strong>esioni dei nervi cranici (VII, VIII, I) · <strong>E</strong>motimpano.</p>
+</aside>
+<p><strong>Fistola liquorale (liquorrea)</strong>:</p>
+<ul>
+<li>2-3% dei traumi cranici e circa il 10-30% delle fratture della base (meno nelle casistiche recenti), più spesso dopo fratture dell&#39;<strong>etmoide/lamina cribrosa</strong> (<strong><a class="qref" id="qr6" href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html#q443" data-q="domande/scritti/traumi-cranici-e-vertebro-midollari.html#q443" title="Chiesto allo scritto: 1 quesito">rinoliquorrea</a></strong>: il liquido cola dal naso, aumenta <strong>chinando il capo in avanti</strong>) o della <strong>rocca</strong> (otoliquorrea, o rinoliquorrea attraverso la tuba di Eustachio). Può comparire anche <strong>mesi</strong> dopo il trauma.</li>
+<li><strong>Riconoscimento</strong>: secrezione limpida, monolaterale, che aumenta piegandosi in avanti; il <strong>segno dell&#39;alone</strong> (<em>halo sign</em>: su una garza il sangue resta al centro circondato da un anello chiaro di liquor); <strong>glucosio</strong> presente nel liquor (assente nel muco nasale; test poco specifico); dosaggio della <strong>β2-transferrina</strong> o della proteina beta-trace (test più specifici).</li>
+<li><strong>Rischi</strong>: <strong>meningite</strong> (soprattutto pneumococcica), ascesso, <strong>pneumoencefalo</strong> (aria intracranica).</li>
+<li><strong>Diagnosi di sede</strong>: TC a strato sottile della base, cisternografia TC o RM.</li>
+<li><strong>Terapia</strong>: riposo a letto con capo sollevato, evitare sforzi e soffiarsi il naso; <strong>otoliquorrea</strong> di solito si chiude spontaneamente; se la <strong>rinoliquorrea</strong> persiste oltre 7-10 giorni → <strong>riparazione chirurgica</strong> della dura (endoscopica transnasale o craniotomica); vaccinazione antipneumococcica. La profilassi antibiotica di routine è controversa.</li>
+</ul>
+<h2 id="lesioni-focali">Lesioni focali</h2><p class="qref-h"><a class="qref" href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html#q440" data-q="domande/scritti/traumi-cranici-e-vertebro-midollari.html#q440" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Lesione</th>
+<th>Sede e meccanismo</th>
+<th>Clinica</th>
+<th>TC</th>
+<th>Terapia</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Ematoma epidurale (extradurale)</strong></td>
+<td>tra osso e dura; <strong>arteria meningea media</strong> (~85%, frattura della squama temporale); meno spesso venoso (diploe, seni)</td>
+<td>perdita di coscienza iniziale (commozione) → <strong>intervallo lucido</strong> (ore) → rapido deterioramento: cefalea, vomito, sopore, <strong>midriasi omolaterale</strong>, emiparesi controlaterale, erniazione uncale</td>
+<td><strong>lente biconvessa</strong> iperdensa, <strong>non supera le suture</strong> (la dura è aderente alle suture)</td>
+<td><strong>craniotomia urgente</strong> ed evacuazione (entro 1-2 h dal deterioramento): la prognosi dipende quasi solo dalla <strong>rapidità</strong>; secondo le linee guida BTF si evacua ogni epidurale <strong>&gt;30 cm³</strong> indipendentemente dal GCS; si possono osservare quelli &lt;30 cm³, spessore &lt;15 mm, shift &lt;5 mm, GCS &gt;8 senza deficit focali</td>
+</tr>
+<tr>
+<td><strong>Ematoma sottodurale acuto</strong></td>
+<td>tra dura e aracnoide; rottura delle <strong><a class="qref" id="qr7" href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html#q429" data-q="domande/scritti/traumi-cranici-e-vertebro-midollari.html#q429" title="Chiesto allo scritto: 1 quesito">vene a ponte</a></strong> (corteccia → seni durali) per accelerazione-decelerazione; spesso con <strong><a class="qref" id="qr8" href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html#q437" data-q="domande/scritti/traumi-cranici-e-vertebro-midollari.html#q437" title="Chiesto allo scritto: 1 quesito">contusioni</a></strong> sottostanti</td>
+<td>traumi ad alta energia; coma spesso dall&#39;inizio, a volte intervallo lucido; anisocoria, deficit focali</td>
+<td><strong>mezzaluna</strong> iperdensa (falce), <strong>supera le suture</strong>, non la falce; effetto massa sproporzionato (edema)</td>
+<td>craniotomia se spessore &gt;10 mm o shift &gt; 5 mm o peggioramento; prognosi severa (mortalità 40-60%)</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr9" href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html#q428" data-q="domande/scritti/traumi-cranici-e-vertebro-midollari.html#q428" title="Chiesto allo scritto: 1 quesito">Ematoma sottodurale cronico</a></strong></td>
+<td><strong>anziani</strong> (VI-VIII decade) con <strong>atrofia</strong> cerebrale che stira le vene a ponte; <strong>anticoagulanti/antiaggreganti</strong>, <strong>alcol</strong>, epilessia, derivazioni; spesso trauma minimo o dimenticato</td>
+<td>dopo <strong>settimane</strong> (in media 3-6) dal trauma: <strong>cefalea</strong>, <strong>deterioramento cognitivo</strong> e confusione fluttuante, sonnolenza, <strong>emiparesi</strong> lieve, afasia, crisi; può simulare una demenza o un ictus; tardivamente erniazione</td>
+<td><strong>mezzaluna ipodensa</strong> (o isodensa nella fase subacuta, mista se risanguinamento)</td>
+<td><strong>evacuazione</strong> con <strong>fori di trapano</strong> (<em>burr holes</em>) e drenaggio; il <strong>desametasone non è raccomandato</strong> (trial Dex-CSDH 2020); embolizzazione dell&#39;arteria meningea media per le recidive; ematomi piccoli asintomatici: osservazione</td>
+</tr>
+<tr>
+<td><strong>Emorragia subaracnoidea traumatica</strong></td>
+<td>la più frequente lesione emorragica traumatica</td>
+<td>cefalea, rigidità nucale</td>
+<td>sangue nei solchi della <strong>convessità</strong> (nell&#39;ESA aneurismatica è nelle <strong>cisterne della base</strong>)</td>
+<td>conservativa; rischio di vasospasmo minore</td>
+</tr>
+<tr>
+<td><strong>Contusione / ematoma intracerebrale</strong></td>
+<td><strong>colpo e contraccolpo</strong>: urto del cervello contro le asperità ossee → poli e superficie inferiore dei lobi <strong>frontali</strong> e <strong>temporali</strong> (fino all&#39;80% multipli e bilaterali)</td>
+<td>confusione, sopore, deficit focali, crisi</td>
+<td>aree iperdense (sangue) circondate da ipodensità (edema, necrosi); tendono ad <strong>aumentare nelle prime 24-72 h</strong> (<em>blossoming</em>)</td>
+<td>osservazione e terapia dell&#39;ipertensione endocranica; chirurgia se effetto massa (shift &gt; 5 mm, compressione delle cisterne, PIC refrattaria), lesione non in area eloquente</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Perché l&#39;epidurale ha l&#39;intervallo lucido</strong>: il sangue è <strong>arterioso</strong> e a pressione alta, ma per raccogliersi deve <strong>scollare la dura dalla teca</strong>, a cui è saldamente aderente (nell&#39;anziano l&#39;aderenza è maggiore: l&#39;epidurale è più rara) → la raccolta cresce con un certo ritardo. Finché l&#39;aumento di volume è compensato dallo spostamento di <strong>liquor e sangue venoso</strong>, il paziente — ripresosi dalla commozione iniziale — è <strong>lucido</strong>; esaurita la compliance, pochi millilitri in più fanno salire la <strong>PIC</strong> in modo ripido → cefalea, vomito, sopore, <strong>midriasi omolaterale</strong>, emiparesi controlaterale in <strong>minuti-ore</strong>. Le <strong>suture</strong>, dove la dura è ancorata, impediscono all&#39;ematoma di allargarsi in superficie: cresce <strong>verso l&#39;interno</strong> (lente biconvessa) e comprime presto l&#39;encefalo. L&#39;intervallo lucido <strong>non è patognomonico</strong> (può darlo ogni lesione espansiva).</p>
+<figure class="schema"><svg role="img" aria-label="Ematoma epidurale (lente biconvessa, arterioso) e sottodurale (mezzaluna, venoso) in sezione assiale." viewBox="0 0 680 345" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<defs><marker id="em-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="redf"/></marker></defs>
+<text x="150" y="18" class="mut" text-anchor="middle" font-size="11.5">tra osso e dura madre</text><text x="500" y="18" class="mut" text-anchor="middle" font-size="11.5">tra dura madre e aracnoide</text>
+<circle cx="150" cy="130" r="95" fill="none" stroke="currentColor" stroke-width="7" opacity=".55"/>
+<circle cx="150" cy="130" r="87" class="soft"/>
+<line x1="150" y1="38" x2="150" y2="118" stroke="currentColor" stroke-width="2.5"/>
+<path d="M70 75 Q38 130 70 185 Q118 130 70 75Z" class="redf" opacity=".8"/>
+<line x1="66" y1="72" x2="56" y2="65" stroke="currentColor" stroke-width="3"/><line x1="66" y1="188" x2="56" y2="195" stroke="currentColor" stroke-width="3"/>
+<text x="14" y="60" font-size="10.5">sutura</text><text x="14" y="212" font-size="10.5">sutura</text>
+<text x="158" y="70" font-size="10.5">falce</text>
+<line x1="180" y1="160" x2="104" y2="140" class="red" stroke-width="2" marker-end="url(#em-a)"/><text x="150" y="178" class="red-t" font-size="11">arteria meningea media</text>
+<circle cx="500" cy="130" r="95" fill="none" stroke="currentColor" stroke-width="7" opacity=".55"/>
+<circle cx="500" cy="130" r="87" class="soft"/>
+<line x1="500" y1="38" x2="500" y2="118" stroke="currentColor" stroke-width="2.5"/>
+<path d="M447.8 55.5 A91 91 0 0 0 447.8 204.5 A170 170 0 0 1 447.8 55.5Z" class="redf" opacity=".8"/>
+<text x="508" y="70" font-size="10.5">falce</text>
+<line x1="540" y1="160" x2="436" y2="135" class="red" stroke-width="2" marker-end="url(#em-a)"/><text x="500" y="178" class="red-t" font-size="11">vene a ponte</text>
+<text x="20" y="252" font-weight="700" font-size="11.5">Ematoma epidurale</text>
+<text x="20" y="267" class="acc-t" font-size="11.5">lente biconvessa: non supera le suture</text>
+<text x="20" y="282" font-size="11.5">arteria meningea media (frattura temporale)</text>
+<text x="20" y="297" font-size="11.5">intervallo lucido → midriasi omolaterale,</text>
+<text x="20" y="312" font-size="11.5">emiparesi controlaterale</text>
+<text x="20" y="327" class="red-t" font-size="11.5">craniotomia urgente</text>
+<text x="360" y="252" font-weight="700" font-size="11.5">Ematoma sottodurale</text>
+<text x="360" y="267" class="acc-t" font-size="11.5">mezzaluna: supera le suture, non la falce</text>
+<text x="360" y="282" font-size="11.5">vene a ponte (accelerazione-decelerazione)</text>
+<text x="360" y="297" font-size="11.5">acuto: traumi gravi, contusioni, prognosi severa</text>
+<text x="360" y="312" font-size="11.5">cronico: anziano, atrofia, anticoagulanti,</text>
+<text x="360" y="327" font-size="11.5">settimane dopo; fori di trapano</text>
+</svg><figcaption>Ematoma epidurale (lente biconvessa, arterioso) e sottodurale (mezzaluna, venoso) in sezione assiale.</figcaption></figure>
+
+
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Epidurale vs sottodurale</p><p><strong>E</strong>pidurale = <strong>E</strong>llisse (lente <strong>biconvessa</strong>), <strong>E</strong>splosivo (arterioso), <strong>E</strong>ccezionale l&#39;intervallo lucido; non attraversa le suture.
+<strong>S</strong>ottodurale = <strong>S</strong>ickle/<strong>S</strong>picchio di luna (<strong>mezzaluna</strong>), <strong>S</strong>low (venoso), <strong>S</strong>enile (cronico); attraversa le suture.
+Detto da esame: &quot;<strong>L&#39;epidurale viene a te</strong> (giovane con frattura temporale), <strong>il sottodurale acuto viene a tua madre</strong>, <strong>il sottodurale cronico viene a tua nonna</strong>&quot;.</p>
+</aside>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti l&#39;espansione del sottodurale cronico è spiegata solo con il <strong>richiamo osmotico</strong> dell&#39;acqua: oggi la teoria prevalente è quella dei <strong>microsanguinamenti ripetuti</strong> da neocapillari fragili delle <strong>membrane</strong> dell&#39;ematoma, con infiammazione e iperfibrinolisi locale. La terapia di scelta è il drenaggio con <strong>fori di trapano</strong>, non una craniotomia estesa.</p>
+</aside>
+<h3 id="commozione-cerebrale-concussione">Commozione cerebrale (concussione)</h3><p class="qref-h"><a class="qref" href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html#q427" data-q="domande/scritti/traumi-cranici-e-vertebro-midollari.html#q427 domande/scritti/traumi-cranici-e-vertebro-midollari.html#q438" title="Chiesto allo scritto: 2 quesiti">Allo scritto su questo argomento: 2 quesiti</a></p>
+<ul>
+<li><strong>Alterazione transitoria della funzione cerebrale</strong> al momento del trauma: perdita di coscienza (di solito secondi-minuti; nel trauma lieve &lt; 30 minuti) <strong>e/o</strong> confusione, <strong>amnesia</strong>, con <strong>recupero completo</strong>. Secondo le definizioni attuali (es. consensus di Amsterdam 2022) la commozione/concussione <strong>non richiede</strong> la perdita di coscienza.</li>
+<li>Danno <strong>funzionale</strong> (depolarizzazione diffusa e crisi metabolica neuronale) senza lesioni visibili alla TC e alla RM convenzionale.</li>
+<li><strong><a class="qref" id="qr10" href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html#q435" data-q="domande/scritti/traumi-cranici-e-vertebro-midollari.html#q435" title="Chiesto allo scritto: 1 quesito">Amnesia post-traumatica</a></strong>: <strong>retrograda</strong> (eventi prima del trauma, per mancato consolidamento) e <strong>anterograda</strong> (dopo il trauma); la sua durata correla con la gravità del trauma; più estesa negli anziani.</li>
+<li>Possibile <strong>sindrome post-commotiva</strong> (cefalea, vertigini, difficoltà di concentrazione, irritabilità, insonnia) per settimane-mesi.</li>
+<li><strong>Commozioni ripetute</strong> (sport da contatto, pugili) → rischio di <strong>encefalopatia traumatica cronica</strong> (deterioramento cognitivo, disturbi del comportamento e parkinsonismo; patologia <strong>tau</strong>: &quot;demenza pugilistica&quot;); nello sport: ritorno graduale all&#39;attività solo dopo la scomparsa dei sintomi (&quot;<strong>se hai dubbi, fermalo</strong>&quot;).</li>
+</ul>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Commozione</p><p><strong>Frequenza all&#39;orale</strong>: <strong>occasionale</strong> (chiesta insieme agli ematomi). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li><strong>Mariniello</strong>: NON DIRE che per definizione dura meno di 6 ore; nel paziente incosciente vie aeree, <strong>intubazione</strong>, pressione adeguata; trauma lieve con i 3 livelli di rischio. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Ematomi</p><p><strong>Frequenza all&#39;orale</strong>: <strong>molto frequente</strong> (subdurale 6, extradurale x7). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li><strong>Mariniello</strong>: epidurale da <strong>frattura</strong> (meningea media, ramo della mascellare); intervallo lucido; subdurale cronico <strong>più frequente nell&#39;anziano</strong>, senza crisi convulsive.</li>
+<li><strong>Elefante</strong>: dall&#39;esterno verso l&#39;interno solo i <strong>nomi</strong> (subgaleale, epidurale, subdurale...). Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Sangue nel subdurale acuto</p><p><strong>Nel sito</strong>: rottura delle <strong>vene a ponte</strong>.</p>
+<p><strong>Alle E.O.</strong>: per Tortora anche l&#39;arteria meningea media; per un altro neuroradiologo le vene a ponte non c&#39;entrano.</p>
+<p><strong>Cosa fare</strong>: di&#39; vene a ponte e, se insistono, le sorgenti arteriose corticali.</p>
+</aside>
+<h2 id="lesioni-diffuse">Lesioni diffuse</h2><p class="qref-h"><a class="qref" href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html#q441" data-q="domande/scritti/traumi-cranici-e-vertebro-midollari.html#q441" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<p><strong>Danno assonale diffuso (DAI)</strong>:</p>
+<ul>
+<li><strong>accelerazioni rotazionali</strong> → stiramento e taglio degli assoni nelle zone di passaggio tra tessuti di diversa densità: <strong>giunzione corticale-sottocorticale</strong>, <strong>corpo calloso</strong> (splenio), <strong>tronco</strong> dorsolaterale;</li>
+<li>forme lievi: breve perdita di coscienza e amnesia; forme gravi: <strong>coma immediato e prolungato</strong> (&gt; 6 ore) <strong>senza</strong> lesioni con effetto massa alla TC, che spesso è quasi normale (&quot;<strong>coma con TC sproporzionatamente buona</strong>&quot;); evoluzione possibile verso lo <strong>stato vegetativo/di veglia non responsiva</strong>, lo stato di minima coscienza o recuperi parziali;</li>
+<li>diagnosi: <strong>RM</strong> con sequenze sensibili ai prodotti ematici (<strong>SWI</strong>, gradient echo: <strong>microemorragie puntiformi</strong>) e DWI; TC con petecchie;</li>
+<li><strong>catena del danno</strong>: l&#39;<strong>assotomia primaria</strong> (assone reciso subito) è rara; più spesso lo stiramento disorganizza i <strong>microtubuli</strong> → blocco del <strong>trasporto assoplasmico</strong> → rigonfiamento focale dell&#39;assone, ingresso di <strong>calcio</strong> e disfunzione mitocondriale → <strong>assotomia secondaria</strong> nelle ore-giorni successivi e degenerazione walleriana. Per questo il quadro può <strong>peggiorare dopo il trauma</strong> e una RM troppo precoce sottostima le lesioni;</li>
+<li><strong>perché il coma</strong>: la disconnessione colpisce le fibre che collegano <strong>tronco (ARAS), diencefalo e corteccia</strong>; più il danno scende nel <strong>tronco</strong>, più il coma è profondo e prolungato e peggiore la prognosi. Poiché le lesioni sono <strong>microscopiche e diffuse</strong>, senza ematoma né shift, non c&#39;è nulla da &quot;vedere&quot; in TC: da qui il coma con TC quasi normale;</li>
+<li>terapia di supporto, controllo della PIC; prognosi spesso sfavorevole.</li>
+</ul>
+<p><strong>Edema cerebrale diffuso (<em>brain swelling</em>)</strong>: rigonfiamento acuto da edema <strong>vasogenico</strong> (rottura della barriera emato-encefalica), <strong>citotossico</strong> (danno cellulare), iperemia; più frequente e grave nei <strong>bambini</strong>. TC: ipodensità diffusa, <strong>ventricoli e cisterne compressi</strong>, solchi cancellati. Coma profondo con PIC refrattaria.</p>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti l&#39;edema alla RM è descritto come &quot;ipointenso in T1 e iperdenso in T2&quot;: in RM si parla di <strong>intensità</strong> (non densità): l&#39;edema è <strong>ipointenso in T1 e iperintenso in T2/FLAIR</strong>; alla TC è <strong>ipodenso</strong>.</p>
+</aside>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Danno assonale diffuso</p><p><strong>Frequenza all&#39;orale</strong>: <strong>frequente</strong> (dentro i traumi cranici, 6 in neuroradiologia). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li><strong>Elefante</strong>: 3 gradi (sostanza bianca periferica, corpo calloso, tronco). <strong>Tortora</strong>: si vede con la <strong>RM</strong>. <strong>Solari</strong>: cadute dal motorino col casco, craniectomia decompressiva. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<h2 id="complicanze-tardive">Complicanze tardive</h2>
+<ul>
+<li><strong>Epilessia post-traumatica</strong>:<ul>
+<li>crisi <strong>immediate</strong> (&lt; 24 h) e <strong>precoci</strong> (&lt; 7 giorni): sintomatiche acute;</li>
+<li>crisi <strong>tardive</strong> (&gt; 7 giorni) = epilessia post-traumatica; rischio maggiore nei traumi <strong>gravi</strong>, con <strong>ematomi</strong>, <strong>contusioni</strong>, fratture <strong>affossate</strong>, ferite <strong>penetranti</strong>, crisi precoci.</li>
+<li>La <strong>profilassi</strong> con antiepilettici (levetiracetam, fenitoina) per <strong>7 giorni</strong> riduce solo le crisi <strong>precoci</strong>, <strong>non</strong> l&#39;epilessia tardiva.</li>
+</ul>
+</li>
+<li><strong>Ematoma sottodurale cronico</strong> (vedi sopra).</li>
+<li><strong><a class="qref" id="qr11" href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html#q430" data-q="domande/scritti/traumi-cranici-e-vertebro-midollari.html#q430 domande/scritti/traumi-cranici-e-vertebro-midollari.html#q433" title="Chiesto allo scritto: 2 quesiti">Fistola liquorale</a></strong> e <strong>meningite</strong> (la meningite è conseguenza della fistola).</li>
+<li><strong>Idrocefalo</strong> post-traumatico (per lo più comunicante, da ridotto riassorbimento liquorale).</li>
+<li><strong>Fistola carotido-cavernosa</strong>: comunicazione anomala tra carotide interna e seno cavernoso.<ul>
+<li><strong>meccanismo</strong>: lo shunt immette sangue <strong>arterioso</strong> in un collettore <strong>venoso a bassa pressione</strong> (seno cavernoso), senza letto capillare interposto → la pressione venosa orbitaria sale e il flusso nella <strong>vena oftalmica superiore</strong> (<strong>priva di valvole</strong>) si <strong>inverte</strong> verso l&#39;orbita → congestione venosa: <strong>esoftalmo</strong> (pulsante nelle forme dirette ad alto flusso), <strong>chemosi</strong> e vasi congiuntivali dilatati &quot;a cavatappi&quot; <strong>arterializzati</strong> fino al limbus, aumento della <strong>pressione intraoculare</strong> per congestione delle vene episclerali e calo visivo; il flusso turbolento dà il <strong>soffio</strong>, e i nervi che decorrono <strong>dentro</strong> il seno (soprattutto il <strong>VI</strong>, il più esposto) soffrono per distensione → diplopia;</li>
+<li><strong>diretta</strong> (ad alto flusso, di solito <strong><a class="qref" id="qr12" href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html#q435" data-q="domande/scritti/traumi-cranici-e-vertebro-midollari.html#q435" title="Chiesto allo scritto: 1 quesito">post-traumatica</a></strong>, lacerazione della carotide intracavernosa): <strong>esoftalmo pulsante</strong>, <strong>soffio</strong> orbitario/cranico, <strong>chemosi</strong> e congiuntiva arterializzata (&quot;occhio rosso a testa di medusa&quot;), oftalmoplegia (VI soprattutto), calo visivo, aumento della pressione intraoculare;</li>
+<li><strong>indiretta</strong> (durale, a basso flusso, spesso spontanea in donne anziane): quadro sfumato (occhio rosso cronico, lieve proptosi, aumento della pressione intraoculare, paresi del VI);</li>
+<li>diagnosi: <strong>angio-TC/angio-RM</strong> (vena oftalmica superiore dilatata), eco-color-doppler orbitario (flusso invertito nella vena oftalmica superiore), <strong>angiografia digitale sottrattiva (DSA)</strong> (gold standard; classificazione di <strong>Barrow</strong>: A diretta, B-C-D indirette/durali);</li>
+<li>terapia: <strong>embolizzazione endovascolare</strong> (via arteriosa o venosa); le forme indirette possono chiudersi spontaneamente o con compressioni carotidee.</li>
+</ul>
+</li>
+<li><strong>Deficit neurologici e cognitivi</strong> permanenti, disturbi psichiatrici (depressione, <strong>disturbo post-traumatico da stress</strong>, disturbi di personalità frontali), <strong>sindrome post-commotiva</strong>, disturbi a scopo di indennizzo (nevrosi da indennizzo).</li>
+</ul>
+<aside class="callout c-esame"><p class="callout-title">All'esame</p><p>Complicanze più frequenti da citare secondo alcuni docenti: <strong>ematoma sottodurale cronico</strong>, <strong>epilessia</strong>, <strong>liquorrea</strong>, <strong>fistola carotido-cavernosa</strong>, <strong>disturbo post-traumatico da stress</strong> e <strong>disturbi da indennizzo</strong>.</p>
+</aside>
+<aside class="callout c-clinica"><p class="callout-title">Perla clinica: Caso tipico all&#39;orale: &quot;paziente caduto qualche giorno fa&quot;</p><p>Domande: età, <strong>farmaci</strong> (anticoagulanti, antiaggreganti, sedativi), dinamica e <strong>perché è caduto</strong> (sincope? crisi?), perdita di coscienza, amnesia, cefalea, vomito, vertigini, confusione. Esami: <strong>TC encefalo</strong> (ematoma sottodurale!), ECG e Holter (aritmie), EEG (crisi), esami ematici. Se si conclude per una crisi epilettica: consigli di sicurezza (non fare il bagno al largo, non fare escursioni in solitaria in montagna, <strong>sospendere la guida</strong> secondo la normativa).</p>
+</aside>
+</article><aside class="related" id="domande-correlate" aria-labelledby="rel-13">
+<p class="related-title" id="rel-13">Mettiti alla prova</p><ul><li><a href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html"><span>Scritti d'esame 2020-2026 (dal PDF)</span>Traumi cranici e vertebro-midollari <em>(18 domande)</em></a></li><li><a href="../domande/autoverifica/traumi-cranici.html"><span>Autoverifica per capitolo</span>Traumi cranici <em>(37 domande)</em></a></li></ul></aside><nav class="pager" aria-label="Capitoli">
+<a rel="prev" href="../neurologia/cefalee.html"><span>← Precedente</span>Cefalee</a>
+<a rel="next" href="../neurologia/coma-coscienza.html"><span>Successivo →</span>Coma e alterazioni della coscienza</a>
+</nav><script src="../assets/explain.js" defer></script></main>
+  <nav class="toc" aria-label="In questa pagina"><p>In questa pagina</p><ul><li><a href="#inquadramento-iniziale">Inquadramento iniziale</a></li><li><a href="#glasgow-coma-scale-gcs">Glasgow Coma Scale (GCS)</a></li><li><a href="#gestione-per-gravita">Gestione per gravità</a></li><li><a href="#fratture-craniche">Fratture craniche</a></li><li><a href="#lesioni-focali">Lesioni focali</a></li><li><a href="#lesioni-diffuse">Lesioni diffuse</a></li><li><a href="#complicanze-tardive">Complicanze tardive</a></li></ul></nav>
+</div>
+<footer class="site-footer"><p>Materiale di studio rielaborato da appunti universitari (Neurobreak, Neuro 2Plus, Psyconion, Psichia 2Plus). Non è un consiglio clinico: verifica sempre su testi, linee guida e materiale della cattedra.</p></footer>
+</body>
+</html>

@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disturbi di personalità · NeuroStudio</title>
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/search-index.js" defer></script>
+<script src="../assets/app.js" defer></script>
+<script src="../assets/cerca.js" defer></script>
+<script src="../assets/study.js" defer></script>
+<script src="../assets/schemi.js" defer></script>
+<script src="../assets/visite.js" defer></script>
+<script src="../assets/backup.js" defer></script>
+<script src="../assets/pdf.js" defer></script>
+</head>
+<body data-root="../" data-page="psichiatria/disturbi-personalita.html">
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+<header class="topbar">
+  <button class="menu-btn" aria-expanded="false" aria-controls="sidebar">Menu</button>
+  <a class="brand" href="../index.html">NeuroStudio</a>
+  <div class="search">
+    <label for="q" class="sr-only">Cerca un argomento</label>
+    <input id="q" type="search" placeholder="Cerca… (es. Wernicke, SLA, litio)" autocomplete="off" spellcheck="false" aria-controls="risultati">
+    <ul id="risultati" class="results" hidden></ul>
+  </div>
+</header>
+<div class="shell">
+  <nav id="sidebar" class="sidebar" aria-label="Argomenti"><a class="nav-sim" href="../simulazione.html">Simulazione d'esame scritto</a><a class="nav-sim" href="../ripasso.html">Ripasso di oggi<span class="st-count"></span></a><a class="nav-sim" href="../ripasso-rapido.html">Ripasso rapido: mnemoniche</a><a class="nav-sim" href="../piano.html">Piano di studio</a><p class="nav-sec">Strumenti</p><ul><li><a href="../professori-eo.html">Professori ed E.O.</a></li><li><a href="../casi-clinici.html">Casi clinici</a></li><li><a href="../confronti.html">Tabelle di confronto</a></li><li><a href="../farmaci.html">Schede farmaci</a></li><li><a href="../fornarate.html">Fornarate</a></li><li><a href="../animazioni.html">Animazioni</a></li></ul><p class="nav-sec">Neurologia</p><ul><li><a href="../neurologia/sensibilita.html">Sensibilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/motilita.html">Motilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/sistema-nervoso-autonomo.html">Sistema nervoso autonomo</a></li><li><a href="../neurologia/funzioni-cognitive.html">Funzioni cognitive: afasie, aprassie, agnosie, memoria</a></li><li><a href="../neurologia/nervi-cranici-olfattivo-ottico.html">Nervi cranici I e II: olfatto e vista</a></li><li><a href="../neurologia/nervi-oculomotori-pupilla.html">Nervi oculomotori (III, IV, VI), pupilla e sguardo coniugato</a></li><li><a href="../neurologia/trigemino-faciale.html">Trigemino (V) e faciale (VII)</a></li><li><a href="../neurologia/nervo-stato-acustico.html">Nervo stato-acustico (VIII): udito, vertigine e nistagmo</a></li><li><a href="../neurologia/nervi-bulbari-sindromi-tronco.html">Nervi bulbari (IX-XII) e sindromi del tronco encefalico</a></li><li><a href="../neurologia/midollo-spinale.html">Midollo spinale e patologie correlate</a></li><li><a href="../neurologia/atassie.html">Atassie</a></li><li><a href="../neurologia/epilessie.html">Epilessie</a></li><li><a href="../neurologia/cefalee.html">Cefalee</a></li><li><a href="../neurologia/traumi-cranici.html">Traumi cranici</a></li><li><a href="../neurologia/coma-coscienza.html">Coma e alterazioni della coscienza</a></li><li><a href="../neurologia/patologia-cerebrovascolare.html">Patologia cerebrovascolare</a></li><li><a href="../neurologia/tumori-intracranici.html">Tumori intracranici</a></li><li><a href="../neurologia/liquor-ipertensione-idrocefalo.html">Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../neurologia/infezioni-snc.html">Infezioni del sistema nervoso centrale</a></li><li><a href="../neurologia/demenze.html">Demenze</a></li><li><a href="../neurologia/malattie-extrapiramidali.html">Malattie extrapiramidali</a></li><li><a href="../neurologia/malattie-motoneurone.html">Malattie del motoneurone</a></li><li><a href="../neurologia/malattie-demielinizzanti.html">Malattie demielinizzanti</a></li><li><a href="../neurologia/malformazioni-cranio-spinali.html">Malformazioni cranio-spinali</a></li><li><a href="../neurologia/neuropatie-periferiche.html">Neuropatie periferiche</a></li><li><a href="../neurologia/miopatie.html">Miopatie</a></li><li><a href="../neurologia/giunzione-neuromuscolare.html">Malattie della giunzione neuromuscolare</a></li><li><a href="../neurologia/sonno.html">Sonno e disturbi del sonno</a></li></ul><p class="nav-sec">Psichiatria</p><ul><li><a href="../psichiatria/esame-stato-mentale.html">Introduzione ed esame di stato mentale</a></li><li><a href="../psichiatria/difese-psicoterapia-tso.html">Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../psichiatria/schizofrenia-psicosi.html">Schizofrenia e altri disturbi psicotici</a></li><li><a href="../psichiatria/disturbi-depressivi.html">Disturbi depressivi</a></li><li><a href="../psichiatria/disturbo-bipolare-catatonia.html">Disturbo bipolare e catatonia</a></li><li><a href="../psichiatria/disturbi-ansia.html">Disturbi d'ansia</a></li><li><a href="../psichiatria/psicofarmaci.html">Psicofarmaci</a></li><li><a href="../psichiatria/doc-correlati.html">Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../psichiatria/trauma-stress.html">Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../psichiatria/disturbi-dissociativi.html">Disturbi dissociativi</a></li><li><a href="../psichiatria/sintomi-somatici.html">Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../psichiatria/disturbi-alimentari.html">Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../psichiatria/disforia-genere.html">Disforia di genere</a></li><li><a href="../psichiatria/impulsi-condotta.html">Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../psichiatria/disturbi-sostanze.html">Disturbi correlati a sostanze</a></li><li><a href="../psichiatria/disturbi-neurocognitivi.html">Disturbi neurocognitivi: delirium</a></li><li><a href="../psichiatria/disturbi-personalita.html" aria-current="page">Disturbi di personalità</a></li><li><a href="../psichiatria/disturbi-neurosviluppo.html">Disturbi del neurosviluppo: disabilità intellettiva, autismo, ADHD</a></li></ul><p class="nav-sec">Domande · Scritti d'esame 2020-2026</p><ul><li><a href="../domande/scritti/semeiotica-motoria-tono-riflessi-movimenti-anomali.html">Semeiotica motoria: tono, riflessi, movimenti anomali</a></li><li><a href="../domande/scritti/sensibilita-e-dolore.html">Sensibilità e dolore</a></li><li><a href="../domande/scritti/nervi-cranici.html">Nervi cranici</a></li><li><a href="../domande/scritti/vista-e-campo-visivo.html">Vista e campo visivo</a></li><li><a href="../domande/scritti/epilessia-e-crisi.html">Epilessia e crisi</a></li><li><a href="../domande/scritti/cefalee.html">Cefalee</a></li><li><a href="../domande/scritti/malattie-cerebrovascolari.html">Malattie cerebrovascolari</a></li><li><a href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html">Tumori, ipertensione endocranica, idrocefalo</a></li><li><a href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html">Traumi cranici e vertebro-midollari</a></li><li><a href="../domande/scritti/midollo-spinale-radici-e-plessi.html">Midollo spinale, radici e plessi</a></li><li><a href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html">Nervi periferici, muscolo e placca neuromuscolare</a></li><li><a href="../domande/scritti/infezioni-e-malattie-demielinizzanti.html">Infezioni e malattie demielinizzanti</a></li><li><a href="../domande/scritti/disturbi-del-movimento-malattie-degenerative-e-demenze.html">Disturbi del movimento, malattie degenerative e demenze</a></li><li><a href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html">Coscienza, sonno, funzioni corticali e neuroanatomia</a></li><li><a href="../domande/scritti/psicopatologia-generale-e-diagnosi-dsm-5.html">Psicopatologia generale e diagnosi (DSM-5)</a></li><li><a href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html">Schizofrenia, psicosi e antipsicotici</a></li><li><a href="../domande/scritti/disturbi-dell-umore.html">Disturbi dell'umore</a></li><li><a href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html">Ansia, DOC, trauma e disturbi somatici</a></li><li><a href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html">Personalità, disturbi alimentari e neurosviluppo</a></li><li><a href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html">Sostanze, delirium e psicofarmacologia</a></li></ul><p class="nav-sec">Domande · Autoverifica per capitolo</p><ul><li><a href="../domande/autoverifica/sensibilita.html">Autoverifica · Sensibilità</a></li><li><a href="../domande/autoverifica/motilita.html">Autoverifica · Motilità</a></li><li><a href="../domande/autoverifica/sistema-nervoso-autonomo.html">Autoverifica · Sistema nervoso autonomo</a></li><li><a href="../domande/autoverifica/funzioni-cognitive.html">Autoverifica · Funzioni cognitive</a></li><li><a href="../domande/autoverifica/nervi-cranici-olfattivo-ottico.html">Autoverifica · Nervi cranici I e II</a></li><li><a href="../domande/autoverifica/nervi-oculomotori-pupilla.html">Autoverifica · Nervi oculomotori e pupilla</a></li><li><a href="../domande/autoverifica/trigemino-faciale.html">Autoverifica · Trigemino e faciale</a></li><li><a href="../domande/autoverifica/nervo-stato-acustico.html">Autoverifica · Nervo VIII</a></li><li><a href="../domande/autoverifica/nervi-bulbari-sindromi-tronco.html">Autoverifica · Nervi bulbari e sindromi del tronco</a></li><li><a href="../domande/autoverifica/midollo-spinale.html">Autoverifica · Midollo spinale</a></li><li><a href="../domande/autoverifica/atassie.html">Autoverifica · Atassie</a></li><li><a href="../domande/autoverifica/epilessie.html">Autoverifica · Epilessie</a></li><li><a href="../domande/autoverifica/cefalee.html">Autoverifica · Cefalee</a></li><li><a href="../domande/autoverifica/traumi-cranici.html">Autoverifica · Traumi cranici</a></li><li><a href="../domande/autoverifica/coma-coscienza.html">Autoverifica · Coma e coscienza</a></li><li><a href="../domande/autoverifica/patologia-cerebrovascolare.html">Autoverifica · Patologia cerebrovascolare</a></li><li><a href="../domande/autoverifica/tumori-intracranici.html">Autoverifica · Tumori intracranici</a></li><li><a href="../domande/autoverifica/liquor-ipertensione-idrocefalo.html">Autoverifica · Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../domande/autoverifica/infezioni-snc.html">Autoverifica · Infezioni del sistema nervoso</a></li><li><a href="../domande/autoverifica/demenze.html">Autoverifica · Demenze</a></li><li><a href="../domande/autoverifica/malattie-extrapiramidali.html">Autoverifica · Malattie extrapiramidali</a></li><li><a href="../domande/autoverifica/malattie-motoneurone.html">Autoverifica · Malattie del motoneurone</a></li><li><a href="../domande/autoverifica/malattie-demielinizzanti.html">Autoverifica · Malattie demielinizzanti</a></li><li><a href="../domande/autoverifica/malformazioni-cranio-spinali.html">Autoverifica · Malformazioni cranio-spinali</a></li><li><a href="../domande/autoverifica/neuropatie-periferiche.html">Autoverifica · Neuropatie periferiche</a></li><li><a href="../domande/autoverifica/miopatie.html">Autoverifica · Miopatie</a></li><li><a href="../domande/autoverifica/giunzione-neuromuscolare.html">Autoverifica · Malattie della giunzione neuromuscolare</a></li><li><a href="../domande/autoverifica/esame-stato-mentale.html">Autoverifica · Introduzione ed esame di stato mentale</a></li><li><a href="../domande/autoverifica/difese-psicoterapia-tso.html">Autoverifica · Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../domande/autoverifica/schizofrenia-psicosi.html">Autoverifica · Schizofrenia e altri disturbi psicotici</a></li><li><a href="../domande/autoverifica/disturbi-depressivi.html">Autoverifica · Disturbi depressivi</a></li><li><a href="../domande/autoverifica/disturbo-bipolare-catatonia.html">Autoverifica · Disturbo bipolare e catatonia</a></li><li><a href="../domande/autoverifica/disturbi-ansia.html">Autoverifica · Disturbi d'ansia</a></li><li><a href="../domande/autoverifica/psicofarmaci.html">Autoverifica · Psicofarmaci</a></li><li><a href="../domande/autoverifica/doc-correlati.html">Autoverifica · Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../domande/autoverifica/trauma-stress.html">Autoverifica · Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../domande/autoverifica/disturbi-dissociativi.html">Autoverifica · Disturbi dissociativi</a></li><li><a href="../domande/autoverifica/sintomi-somatici.html">Autoverifica · Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../domande/autoverifica/disturbi-alimentari.html">Autoverifica · Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../domande/autoverifica/disforia-genere.html">Autoverifica · Disforia di genere</a></li><li><a href="../domande/autoverifica/impulsi-condotta.html">Autoverifica · Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../domande/autoverifica/disturbi-sostanze.html">Autoverifica · Disturbi correlati a sostanze</a></li><li><a href="../domande/autoverifica/disturbi-neurocognitivi.html">Autoverifica · Disturbi neurocognitivi: delirium</a></li><li><a href="../domande/autoverifica/disturbi-personalita.html">Autoverifica · Disturbi di personalità</a></li></ul></nav>
+  <main id="contenuto" tabindex="-1"><p class="crumb"><a href="../index.html">Home</a> › <a href="../index.html#psichiatria">Psichiatria</a> <a class="crumb-jump" href="#domande-correlate">Vai alle domande ↓</a></p><article id="testo"><h1 id="disturbi-di-personalita">Disturbi di personalità</h1>
+<h2 id="definizioni">Definizioni</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Termine</th>
+<th>Significato</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Personalità</strong></td>
+<td>l&#39;insieme <strong>stabile</strong> dei modi di <strong>pensare</strong>, <strong>sentire</strong>, <strong>comportarsi</strong> e <strong>relazionarsi</strong> di una persona</td>
+</tr>
+<tr>
+<td><strong>Temperamento</strong></td>
+<td>la componente <strong>biologica</strong> e <strong>innata</strong> (predisposizione a certi comportamenti: reattività emotiva, ricerca di novità, evitamento del danno)</td>
+</tr>
+<tr>
+<td><strong>Carattere</strong></td>
+<td>la componente <strong>acquisita</strong> durante la crescita, attraverso l&#39;esperienza e l&#39;educazione</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr1" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q968" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q968 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q977 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q978 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q980 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q986 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q987 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q991" title="Chiesto allo scritto: 7 quesiti">Disturbo di personalità</a></strong></td>
+<td>un <strong>pattern abituale</strong> di esperienza interiore e di comportamento che <strong>devia marcatamente</strong> dalle aspettative culturali ed è <strong>pervasivo</strong>, <strong>inflessibile</strong> e <strong>duraturo</strong>, con <strong>esordio</strong> nell&#39;<strong>adolescenza</strong> o nella <strong>prima età adulta</strong>, e che causa <strong><a class="qref" id="qr2" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q977" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q977" title="Chiesto allo scritto: 1 quesito">disagio</a></strong> o <strong>compromissione</strong></td>
+</tr>
+</tbody></table>
+</div>
+<p>I <strong>tratti</strong> di personalità sono <strong>varianti</strong> della <strong>normalità</strong>: diventano un <strong>disturbo</strong> quando sono <strong>rigidi</strong>, <strong>non adattivi</strong> e causano <strong>compromissione funzionale</strong> o <strong>sofferenza</strong> soggettiva (spesso più agli <strong>altri</strong> che al paziente, perché molti disturbi di personalità sono <strong><a class="qref" id="qr3" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q967" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q967" title="Chiesto allo scritto: 1 quesito">egosintonici</a></strong>).</p>
+<p>In alcuni disturbi di personalità (<strong><a class="qref" id="qr4" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q977" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q977 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q980 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q993" title="Chiesto allo scritto: 3 quesiti">schizotipico</a></strong>, <strong><a class="qref" id="qr5" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q978" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q978 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q980 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q986" title="Chiesto allo scritto: 3 quesiti">schizoide</a></strong>, <strong><a class="qref" id="qr6" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q976" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q976 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q978 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q980" title="Chiesto allo scritto: 3 quesiti">borderline</a></strong>, <strong><a class="qref" id="qr7" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q980" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q980" title="Chiesto allo scritto: 1 quesito">paranoide</a></strong>) si possono osservare sintomi <strong>psicotici transitori</strong> o simil-allucinatori, soprattutto sotto stress.</p>
+<h3 id="criteri-generali-dsm-5">Criteri generali DSM-5</h3>
+<ul>
+<li><strong>A.</strong> Pattern di esperienza interiore e di comportamento che <strong>devia</strong> marcatamente dalle aspettative della <strong>cultura</strong> di appartenenza, in <strong>almeno 2</strong> delle aree seguenti:<ol>
+<li><strong>cognitività</strong> (modo di percepire e interpretare sé, gli altri e gli eventi);</li>
+<li><strong>affettività</strong> (gamma, intensità, labilità e appropriatezza delle emozioni);</li>
+<li><strong>funzionamento interpersonale</strong>;</li>
+<li><strong>controllo degli impulsi</strong>.</li>
+</ol>
+</li>
+<li><strong>B.</strong> Il pattern è <strong>inflessibile</strong> e <strong>pervasivo</strong> in molte situazioni personali e sociali.</li>
+<li><strong>C.</strong> Causa <strong>disagio</strong> clinicamente significativo o <strong>compromissione</strong> del funzionamento.</li>
+<li><strong>D.</strong> È <strong>stabile</strong> e di <strong>lunga durata</strong>, con <strong>esordio</strong> che risale almeno all&#39;<strong>adolescenza</strong> o alla <strong>prima età adulta</strong>.</li>
+<li><strong>E.</strong> Non è meglio spiegato da un altro disturbo mentale.</li>
+<li><strong>F.</strong> Non è dovuto a sostanze o a condizioni mediche (per esempio un trauma cranico).</li>
+</ul>
+<aside class="callout c-clinica"><p class="callout-title">Perla clinica: Il modello alternativo del DSM-5 (sezione III)</p><p>Gli appunti citano il <strong>criterio B</strong> del <strong>modello alternativo</strong> dei disturbi di personalità, presente nella sezione III del DSM-5. Questo modello valuta:</p>
+<ul>
+<li><strong>A</strong>: il <strong>funzionamento della personalità</strong> (identità, autodirezionalità, empatia, intimità);</li>
+<li><strong>B</strong>: uno o più <strong>tratti patologici</strong>, organizzati in <strong>5 domini</strong> (<strong>affettività negativa</strong>, <strong>distacco</strong>, <strong>antagonismo</strong>, <strong>disinibizione</strong>, <strong>psicoticismo</strong>), con <strong>25 sfaccettature</strong>.</li>
+</ul>
+<p>Il modello <strong>ufficiale</strong> usato per la diagnosi resta quello <strong>categoriale</strong> a 10 disturbi in 3 cluster.</p>
+</aside>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Età della diagnosi e disturbo antisociale</p><p>Gli appunti dicono che i disturbi di personalità non si diagnosticano mai prima dei 18 anni, &quot;<strong>ad eccezione del disturbo antisociale</strong>, che si può diagnosticare dai 14 anni&quot;. È il <strong>contrario</strong>:</p>
+<ul>
+<li>un disturbo di personalità <strong>si può</strong> diagnosticare prima dei 18 anni (con prudenza), se i tratti sono presenti da <strong>almeno 1 anno</strong>;</li>
+<li>l&#39;<strong>unica eccezione</strong> è proprio il <strong>disturbo antisociale</strong>, che <strong>non</strong> si può diagnosticare <strong>prima dei 18 anni</strong>. Richiede inoltre evidenza di un <strong>disturbo della condotta</strong> con esordio <strong>prima dei 15 anni</strong>. Prima dei 18 anni si diagnostica il <strong>disturbo della condotta</strong>.</li>
+</ul>
+<p>Inoltre gli appunti chiamano il disturbo antisociale anche &quot;disturbo dissociativo&quot;: il termine corretto (ICD-10) è &quot;disturbo <strong>dissociale</strong>&quot;, da non confondere con i disturbi <strong>dissociativi</strong>.</p>
+</aside>
+<h2 id="i-tre-cluster">I tre cluster</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Cluster</th>
+<th>Disturbi</th>
+<th>Caratteristiche</th>
+<th>Spettro correlato</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>A</strong> (&quot;<strong>strani</strong>, eccentrici&quot;)</td>
+<td><strong>paranoide</strong>, <strong>schizoide</strong>, <strong>schizotipico</strong></td>
+<td>bizzarri, sospettosi, <strong>isolati</strong></td>
+<td><strong>psicotico</strong> (schizofrenia)</td>
+</tr>
+<tr>
+<td><strong>B</strong> (&quot;<strong>drammatici</strong>&quot;, emotivi, imprevedibili)</td>
+<td><strong><a class="qref" id="qr8" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q980" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q980" title="Chiesto allo scritto: 1 quesito">antisociale</a></strong>, <strong>borderline</strong>, <strong>istrionico</strong>, <strong><a class="qref" id="qr9" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q980" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q980" title="Chiesto allo scritto: 1 quesito">narcisistico</a></strong></td>
+<td>instabili, impulsivi, <strong>teatrali</strong>, litigiosi, a volte socievoli</td>
+<td><strong>affettivo</strong>, uso di sostanze, disturbi somatoformi</td>
+</tr>
+<tr>
+<td><strong>C</strong> (&quot;<strong>ansiosi</strong>&quot;, timorosi)</td>
+<td><strong>evitante</strong>, <strong><a class="qref" id="qr10" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q980" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q980" title="Chiesto allo scritto: 1 quesito">dipendente</a></strong>, <strong>ossessivo-compulsivo</strong></td>
+<td>timidi, insicuri, <strong>passivi</strong></td>
+<td><strong>ansioso-ossessivo</strong></td>
+</tr>
+</tbody></table>
+</div>
+<figure class="schema"><svg role="img" aria-label="I tre cluster dei disturbi di personalità." viewBox="0 0 680 213" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<rect x="111" y="4" width="188" height="30" rx="5" class="soft"/>
+<text x="205" y="23" font-weight="700" text-anchor="middle">Cluster A</text>
+<rect x="301" y="4" width="188" height="30" rx="5" class="soft"/>
+<text x="395" y="23" font-weight="700" text-anchor="middle">Cluster B</text>
+<rect x="491" y="4" width="188" height="30" rx="5" class="soft"/>
+<text x="585" y="23" font-weight="700" text-anchor="middle">Cluster C</text>
+<rect x="1" y="37" width="108" height="24.5" rx="5" class="box"/>
+<text x="8" y="54" font-weight="700">Parola chiave</text>
+<rect x="111" y="37" width="188" height="24.5" rx="5" class="box"/>
+<text x="118" y="54" class="acc-t" font-size="11.5">"strani" (weird)</text>
+<rect x="301" y="37" width="188" height="24.5" rx="5" class="box"/>
+<text x="308" y="54" class="red-t" font-size="11.5">"drammatici" (wild)</text>
+<rect x="491" y="37" width="188" height="24.5" rx="5" class="box"/>
+<text x="498" y="54" font-size="11.5">"ansiosi" (worried)</text>
+<rect x="1" y="64.5" width="108" height="68" rx="5" class="box"/>
+<text x="8" y="81.5" font-weight="700">Disturbi</text>
+<rect x="111" y="64.5" width="188" height="68" rx="5" class="box"/>
+<text x="118" y="81.5" font-size="11.5">paranoide</text>
+<text x="118" y="96" font-size="11.5">schizoide</text>
+<text x="118" y="110.5" font-size="11.5">schizotipico</text>
+<rect x="301" y="64.5" width="188" height="68" rx="5" class="box"/>
+<text x="308" y="81.5" font-size="11.5">antisociale</text>
+<text x="308" y="96" font-size="11.5">borderline</text>
+<text x="308" y="110.5" font-size="11.5">istrionico</text>
+<text x="308" y="125" font-size="11.5">narcisistico</text>
+<rect x="491" y="64.5" width="188" height="68" rx="5" class="box"/>
+<text x="498" y="81.5" font-size="11.5">evitante</text>
+<text x="498" y="96" font-size="11.5">dipendente</text>
+<text x="498" y="110.5" font-size="11.5">ossessivo-compulsivo</text>
+<rect x="1" y="135.5" width="108" height="39" rx="5" class="box"/>
+<text x="8" y="152.5" font-weight="700">Tratti</text>
+<rect x="111" y="135.5" width="188" height="39" rx="5" class="box"/>
+<text x="118" y="152.5" font-size="11.5">bizzarri, sospettosi,</text>
+<text x="118" y="167" font-size="11.5">isolati</text>
+<rect x="301" y="135.5" width="188" height="39" rx="5" class="box"/>
+<text x="308" y="152.5" font-size="11.5">instabili, impulsivi,</text>
+<text x="308" y="167" font-size="11.5">teatrali</text>
+<rect x="491" y="135.5" width="188" height="39" rx="5" class="box"/>
+<text x="498" y="152.5" font-size="11.5">timidi, insicuri,</text>
+<text x="498" y="167" font-size="11.5">passivi</text>
+<rect x="1" y="177.5" width="108" height="24.5" rx="5" class="box"/>
+<text x="8" y="194.5" font-weight="700">Spettro vicino</text>
+<rect x="111" y="177.5" width="188" height="24.5" rx="5" class="box"/>
+<text x="118" y="194.5" font-size="11.5">psicotico (schizofrenia)</text>
+<rect x="301" y="177.5" width="188" height="24.5" rx="5" class="box"/>
+<text x="308" y="194.5" font-size="11.5">affettivo, sostanze</text>
+<rect x="491" y="177.5" width="188" height="24.5" rx="5" class="box"/>
+<text x="498" y="194.5" font-size="11.5">ansioso-ossessivo</text>
+</svg><figcaption>I tre cluster dei disturbi di personalità.</figcaption></figure>
+
+
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: I cluster: &quot;<strong>Weird, Wild, Worried</strong>&quot; (&quot;<strong>strani, selvaggi, preoccupati</strong>&quot;)</p><ul>
+<li>Cluster <strong>A</strong> = <strong>W</strong>eird (strani): <strong>P</strong>aranoide, <strong>S</strong>chizoide, <strong>S</strong>chizotipico.</li>
+<li>Cluster <strong>B</strong> = <strong>W</strong>ild (selvaggi): <strong>A</strong>ntisociale, <strong>B</strong>orderline, <strong>I</strong>strionico, <strong>N</strong>arcisistico.</li>
+<li>Cluster <strong>C</strong> = <strong>W</strong>orried (preoccupati): <strong>E</strong>vitante, <strong>D</strong>ipendente, <strong>O</strong>ssessivo-compulsivo.</li>
+</ul>
+<p>In italiano: cluster A &quot;<strong>A</strong>ccidenti che strani&quot;, B &quot;<strong>B</strong>urrascosi&quot;, C &quot;<strong>C</strong>agasotto&quot; (ansiosi).</p>
+</aside>
+<h2 id="cluster-a">Cluster A</h2>
+<h3 id="disturbo-paranoide-di-personalita">Disturbo paranoide di personalità</h3>
+<ul>
+<li><strong><a class="qref" id="qr11" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q986" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q986" title="Chiesto allo scritto: 1 quesito">Sfiducia</a></strong> e <strong><a class="qref" id="qr12" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q986" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q986" title="Chiesto allo scritto: 1 quesito">sospettosità</a></strong> pervasive: interpreta le intenzioni altrui come <strong>malevole</strong> e le relazioni come <strong>danni</strong> o <strong>aggressioni</strong>.</li>
+<li><strong>Ipersensibile</strong> alle offese, <strong>serba rancore</strong>, è <strong>possessivo</strong>; vede <strong>cospirazioni</strong> senza fondamento; <strong>sospetta l&#39;infedeltà</strong> del partner; non si confida per paura che le informazioni vengano usate contro di lui; legge <strong>significati nascosti</strong> e minacciosi in frasi innocue.</li>
+<li>Più frequente nei <strong>maschi</strong>; prevalenza circa <strong>0,5-2,5%</strong> (fino al 4% in alcuni studi).</li>
+<li><strong>Meccanismo di difesa</strong>: <strong>proiezione</strong>.</li>
+<li><strong>Diagnosi differenziale con la schizofrenia</strong> (e con il disturbo delirante): il pensiero del paranoide <strong>non è delirante</strong> (non c&#39;è certezza assoluta né incorreggibilità) e <strong>mancano</strong> allucinazioni e disorganizzazione.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Paranoide: &quot;<strong>SUSPECT</strong>&quot;</p><p><strong>S</strong>pouse fidelity suspected (sospetta il partner), <strong>U</strong>nforgiving (serba rancore), <strong>S</strong>uspicious (sospettoso), <strong>P</strong>erceives attacks (percepisce attacchi), <strong>E</strong>nemy or friend? (dubita della lealtà degli amici), <strong>C</strong>onfiding in others is feared (non si confida), <strong>T</strong>hreats perceived in benign remarks (minacce in frasi innocue).</p>
+</aside>
+<h3 id="disturbo-schizoide-di-personalita">Disturbo schizoide di personalità</h3>
+<ul>
+<li><strong><a class="qref" id="qr13" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q978" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q978" title="Chiesto allo scritto: 1 quesito">Distacco</a></strong> dalle relazioni sociali e <strong>gamma emotiva ristretta</strong>: è <strong>isolato</strong> e <strong>non desidera</strong> relazioni (nemmeno familiari o sessuali).</li>
+<li>Preferisce attività <strong>solitarie</strong>, prova poco <strong>piacere</strong>, è <strong>indifferente</strong> a lodi e critiche, <strong>emotivamente freddo</strong> e distaccato.</li>
+<li><strong>Raro</strong>; correlato geneticamente e clinicamente alla schizofrenia.</li>
+<li><strong>Diagnosi differenziale</strong>:</li>
+</ul>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Disturbo</th>
+<th>Differenza</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Spettro autistico</strong></td>
+<td>compromissione <strong>più grave</strong> dell&#39;interazione sociale, comportamenti <strong>ristretti e ripetitivi</strong></td>
+</tr>
+<tr>
+<td><strong>Schizotipico</strong></td>
+<td>lo schizoide <strong>non</strong> ha <strong>distorsioni cognitive e percettive</strong> né eccentricità</td>
+</tr>
+<tr>
+<td><strong>Paranoide</strong></td>
+<td>lo schizoide <strong>non</strong> ha <strong>sospettosità</strong> né ideazione paranoide</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr14" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q977" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q977 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q980" title="Chiesto allo scritto: 2 quesiti">Evitante</a></strong></td>
+<td>lo schizoide <strong>non desidera</strong> le relazioni (distacco più pervasivo); l&#39;evitante le <strong><a class="qref" id="qr15" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q977" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q977" title="Chiesto allo scritto: 1 quesito">desidera</a></strong> ma <strong>teme</strong> il rifiuto e il giudizio</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Schizoide: &quot;<strong>DISTANT</strong>&quot;</p><p><strong>D</strong>etached (distaccato, affettività piatta), <strong>I</strong>ndifferent (indifferente a lodi e critiche), <strong>S</strong>exual experiences of little interest (poco interesse sessuale), <strong>T</strong>asks done solitarily (attività solitarie), <strong>A</strong>bsence of close friends (nessun amico intimo), <strong>N</strong>either desires nor enjoys close relations (non desidera relazioni), <strong>T</strong>akes pleasure in few activities (pochi piaceri).</p>
+</aside>
+<h3 id="disturbo-schizotipico-di-personalita">Disturbo schizotipico di personalità</h3>
+<ul>
+<li><strong>Deficit sociali e interpersonali</strong> (il paziente <strong>vorrebbe</strong> relazionarsi, ma <strong>non ci riesce</strong> ed è a disagio nelle relazioni strette, con <strong>ansia sociale</strong> che non diminuisce con la familiarità).</li>
+<li><strong>Distorsioni cognitive e percettive</strong> vicine alla psicosi:<ul>
+<li><strong>idee di riferimento</strong> (non deliranti);</li>
+<li><strong>credenze strane</strong> e <strong>pensiero magico</strong> (superstizione, chiaroveggenza, telepatia, &quot;sesto senso&quot;), interesse per l&#39;<strong>esoterico</strong> e il soprannaturale;</li>
+<li><strong>esperienze percettive insolite</strong> (illusioni corporee);</li>
+<li><strong>pensiero e linguaggio strani</strong> (vago, metaforico, iperelaborato);</li>
+<li><strong>sospettosità</strong>, ideazione paranoide;</li>
+<li>affettività <strong>inappropriata</strong> o coartata;</li>
+<li>comportamento e aspetto <strong>eccentrici</strong>.</li>
+</ul>
+</li>
+<li>Prevalenza circa <strong>3%</strong> (con ampie variazioni negli studi).</li>
+<li>Il DSM-5 lo elenca <strong>anche</strong> nello <strong>spettro della schizofrenia</strong>: una parte dei pazienti evolve verso la schizofrenia.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Schizotipico: &quot;<strong>ME PECULIAR</strong>&quot;</p><p><strong>M</strong>agical thinking (pensiero magico), <strong>E</strong>xperiences unusual perceptions (percezioni insolite), <strong>P</strong>aranoid ideation (sospettosità), <strong>E</strong>ccentric (eccentrico), <strong>C</strong>onstricted affect (affettività coartata), <strong>U</strong>nusual speech (linguaggio strano), <strong>L</strong>acks close friends (niente amici intimi), <strong>I</strong>deas of reference (idee di riferimento), <strong>A</strong>nxiety in social situations (ansia sociale), <strong>R</strong>ule out psychosis (escludere la psicosi).</p>
+</aside>
+<h2 id="cluster-b">Cluster B</h2>
+<p>Soggetti <strong>instabili</strong>, <strong>immaturi</strong>, <strong>drammatici</strong>, con rapidi cambi d&#39;umore (la <strong>brevità</strong> delle oscillazioni aiuta la diagnosi differenziale con il disturbo bipolare). Spesso in comorbidità con <strong>disturbi dell&#39;umore</strong>, <strong>uso di sostanze</strong> e <strong><a class="qref" id="qr16" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q968" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q968" title="Chiesto allo scritto: 1 quesito">disturbi somatoformi</a></strong>.</p>
+<h3 id="disturbo-antisociale-di-personalita">Disturbo antisociale di personalità</h3>
+<ul>
+<li>Chiamato anche <strong>psicopatia</strong> o <strong>sociopatia</strong> (la psicopatia, nel senso di Hare, è una forma più grave, con marcata freddezza emotiva).</li>
+<li><strong>Disprezzo</strong> e <strong>violazione dei diritti</strong> altrui <strong>dai 15 anni</strong> in poi, con <strong>almeno 3</strong> fra:<ul>
+<li><strong>mancato rispetto delle norme</strong> sociali e legali (arresti ripetuti);</li>
+<li><strong>disonestà</strong>: menzogne, falsi nomi, <strong>truffe</strong> per profitto o piacere;</li>
+<li><strong><a class="qref" id="qr17" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q976" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q976 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q978" title="Chiesto allo scritto: 2 quesiti">impulsività</a></strong>, incapacità di pianificare;</li>
+<li><strong>irritabilità</strong> e <strong>aggressività</strong> (risse, aggressioni);</li>
+<li><strong>noncuranza</strong> per la sicurezza propria e altrui;</li>
+<li><strong>irresponsabilità</strong> (lavoro, debiti);</li>
+<li><strong>mancanza di rimorso</strong>: indifferenza o razionalizzazione dopo aver ferito, maltrattato o derubato qualcuno.</li>
+</ul>
+</li>
+<li><strong>Età di almeno 18 anni</strong>, con <strong>disturbo della condotta</strong> prima dei <strong>15 anni</strong>: bugie, assenze ingiustificate da scuola, fughe da casa, furti, risse, uso di sostanze e attività illegali sono abituali <strong>già dall&#39;infanzia</strong>.</li>
+<li><strong>Scarsa risposta alla punizione</strong>; relazioni basate sullo <strong>sfruttamento</strong>, freddezza affettiva, <strong>nessuna empatia</strong>.</li>
+<li>Molto più frequente nei <strong>maschi</strong>; alta prevalenza nella popolazione <strong>carceraria</strong>. Spesso con <strong>uso di sostanze</strong>. Tende ad <strong>attenuarsi</strong> dopo i 40 anni.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Antisociale: &quot;<strong>CORRUPT</strong>&quot;</p><p><strong>C</strong>annot conform to law (non rispetta la legge), <strong>O</strong>bligations ignored (irresponsabile), <strong>R</strong>eckless disregard for safety (noncurante dei rischi), <strong>R</strong>emorseless (senza rimorso), <strong>U</strong>nderhanded (disonesto, truffatore), <strong>P</strong>lanning insufficient (impulsivo), <strong>T</strong>emper (irritabile, aggressivo).</p>
+</aside>
+<h3 id="disturbo-borderline-di-personalita">Disturbo borderline di personalità</h3>
+<p><strong>Elemento centrale</strong>: l&#39;<strong><a class="qref" id="qr18" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q976" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q976 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q978" title="Chiesto allo scritto: 2 quesiti">instabilità</a></strong> delle <strong><a class="qref" id="qr19" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q977" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q977" title="Chiesto allo scritto: 1 quesito">relazioni</a></strong>, dell&#39;<strong>immagine di sé</strong> e dell&#39;<strong>affettività</strong>, con marcata <strong>impulsività</strong>.</p>
+<p><strong>Eziopatogenesi</strong> (modello <strong>biosociale</strong> di <strong>Linehan</strong>, il più accreditato):</p>
+<ul>
+<li><strong>vulnerabilità biologica</strong> alla disregolazione emotiva (i tratti borderline sono ereditabili per circa il <strong>30-50%</strong>): emozioni che si attivano <strong>in fretta</strong>, molto <strong>intense</strong> e che tornano <strong>lentamente</strong> alla linea di base;</li>
+<li><strong>ambiente invalidante</strong>: le emozioni del bambino vengono ignorate, punite o giudicate esagerate → non impara a <strong>riconoscerle</strong> né a <strong>regolarle</strong>, e impara che servono reazioni <strong>estreme</strong> per essere preso sul serio;</li>
+<li>i due fattori si <strong>rinforzano</strong> a vicenda nel tempo (il comportamento del bambino rende l&#39;ambiente ancora più invalidante) → nell&#39;adulto <strong><a class="qref" id="qr20" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q976" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q976" title="Chiesto allo scritto: 1 quesito">autolesionismo</a></strong>, abbuffate, fughe e minacce funzionano come <strong>regolazione rapida</strong> dell&#39;emozione: danno sollievo <strong>immediato</strong>, quindi si <strong>rinforzano</strong> e si ripetono; da qui l&#39;instabilità delle relazioni e il <strong>vuoto</strong> cronico;</li>
+<li>i <strong>traumi</strong> infantili (abuso, trascuratezza, separazioni precoci) sono <strong>frequenti</strong> ma oggi <strong>non</strong> si considerano né necessari né sufficienti.</li>
+</ul>
+<p><strong>Criteri DSM-5</strong>: <strong>almeno 5 dei 9</strong> seguenti:</p>
+<ol>
+<li><strong>sforzi disperati</strong> per evitare un <strong><a class="qref" id="qr21" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q976" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q976" title="Chiesto allo scritto: 1 quesito">abbandono</a></strong> reale o immaginario;</li>
+<li><strong>relazioni instabili e intense</strong>, che alternano <strong>idealizzazione</strong> e <strong><a class="qref" id="qr22" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q987" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q987" title="Chiesto allo scritto: 1 quesito">svalutazione</a></strong> estreme (la stessa persona è &quot;<strong>tutta buona</strong>&quot; o &quot;<strong>tutta cattiva</strong>&quot;);</li>
+<li><strong>disturbo dell&#39;identità</strong>: immagine di sé <strong><a class="qref" id="qr23" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q976" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q976" title="Chiesto allo scritto: 1 quesito">instabile</a></strong>;</li>
+<li><strong>impulsività</strong> in almeno 2 aree potenzialmente dannose (spese, sesso, <strong>sostanze</strong>, guida spericolata, <strong>abbuffate</strong>);</li>
+<li><strong>comportamenti suicidari</strong> ricorrenti, gesti o minacce, o <strong>autolesionismo</strong> (tagli, bruciature);</li>
+<li><strong><a class="qref" id="qr24" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q976" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q976 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q978" title="Chiesto allo scritto: 2 quesiti">instabilità affettiva</a></strong> per una marcata <strong>reattività dell&#39;umore</strong> (disforia intensa, irritabilità o ansia che durano <strong>qualche ora</strong>, raramente più di pochi giorni);</li>
+<li><strong>sentimenti cronici di vuoto</strong>;</li>
+<li><strong>rabbia</strong> inappropriata e intensa, difficile da controllare;</li>
+<li><strong>ideazione paranoide</strong> transitoria legata allo stress, o gravi <strong>sintomi dissociativi</strong>.</li>
+</ol>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Borderline: &quot;<strong>IMPULSIVE</strong>&quot; (o &quot;<strong>AM SUICIDE</strong>&quot;)</p><p><strong>I</strong>mpulsivo, <strong>M</strong>oody (umore instabile), <strong>P</strong>aranoia o dissociazione sotto stress, <strong>U</strong>nstable self-image (identità instabile), <strong>L</strong>abile and intense relationships (relazioni instabili), <strong>S</strong>uicidal gestures (gesti suicidari, autolesionismo), <strong>I</strong>nappropriate anger (rabbia), <strong>V</strong>ulnerable to abandonment (terrore dell&#39;abbandono), <strong>E</strong>mptiness (vuoto cronico).</p>
+</aside>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Dato</th>
+<th>Valore</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Prevalenza</td>
+<td>circa <strong>1,6-6%</strong> nella popolazione generale (gli appunti riportano circa il 2%), fino al 10-20% dei pazienti psichiatrici</td>
+</tr>
+<tr>
+<td>Sesso</td>
+<td>nelle casistiche cliniche prevalgono le <strong>donne</strong>, ma nella popolazione generale la distribuzione è più simile</td>
+</tr>
+<tr>
+<td>Suicidio</td>
+<td>circa l&#39;<strong>8-10%</strong> muore per suicidio; gli <strong>autolesionismi</strong> sono ripetuti</td>
+</tr>
+<tr>
+<td>Comorbidità</td>
+<td><strong>PTSD</strong> (traumi infantili frequenti), <strong>depressione</strong>, <strong>disturbo bipolare</strong>, <strong>uso di sostanze</strong>, <strong>disturbi alimentari</strong> (bulimia), ADHD</td>
+</tr>
+<tr>
+<td>Decorso</td>
+<td>le manifestazioni più eclatanti (impulsività, autolesionismo) <strong>tendono a diminuire con l&#39;età</strong>, con miglioramento del funzionamento; i sentimenti di vuoto e la paura dell&#39;abbandono persistono più a lungo</td>
+</tr>
+</tbody></table>
+</div>
+<ul>
+<li><strong>Meccanismi di difesa</strong>: <strong>scissione</strong> (il principale), <strong>idealizzazione</strong> e <strong>svalutazione</strong>, <strong>identificazione proiettiva</strong>, acting out.</li>
+<li>Sono possibili <strong>brevi episodi psicotici</strong> sotto stress.</li>
+<li>Gli appunti segnalano che <strong>non c&#39;è clinofilia</strong> (la difficoltà ad alzarsi dal letto al mattino, tipica della depressione).</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Il meccanismo di difesa principale del borderline</p><p>Gli appunti indicano come meccanismo di difesa l&#39;<strong>idealizzazione</strong>. Il meccanismo <strong>cardine</strong> del borderline è la <strong>scissione</strong> (<em>splitting</em>), da cui derivano l&#39;alternanza <strong>idealizzazione/svalutazione</strong> e la visione &quot;tutto bianco o tutto nero&quot; di sé e degli altri.</p>
+</aside>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Borderline e TSO</p><p>Gli appunti indicano il TSO per le <strong>crisi</strong> con grave ripercussione sulla vita del paziente o sull&#39;ambiente, con pericolo per sé o per gli altri. In Italia il TSO richiede i <strong>tre criteri di legge</strong> (alterazioni psichiche che richiedono <strong>interventi urgenti</strong>, <strong>rifiuto</strong> delle cure, <strong>impossibilità</strong> di misure extraospedaliere): la <strong>pericolosità</strong> in sé <strong>non</strong> è un criterio. Nella crisi borderline si preferiscono <strong>interventi brevi</strong>, possibilmente <strong>volontari</strong>, perché i ricoveri lunghi possono favorire la <strong>regressione</strong> e peggiorare il decorso.</p>
+</aside>
+<p><strong>Diagnosi differenziale</strong>:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Disturbo</th>
+<th>Distinzione</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Disturbi dell&#39;umore</strong> (soprattutto <strong>bipolare</strong>)</td>
+<td>nel borderline il comportamento è <strong>pervasivo</strong>, a <strong>esordio precoce</strong> e <strong>persistente</strong>, senza la <strong>periodicità</strong> e la ciclicità dei disturbi dell&#39;umore. Le oscillazioni dell&#39;umore durano <strong>ore</strong> e sono <strong>reattive</strong> a eventi <strong>interpersonali</strong></td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr25" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q978" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q978 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q980 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q991" title="Chiesto allo scritto: 3 quesiti">Istrionico</a></strong></td>
+<td>il borderline ha in più <strong>autodistruttività</strong>, <strong>rotture rabbiose</strong> delle relazioni strette e <strong>vuoto cronico</strong></td>
+</tr>
+<tr>
+<td><strong>Schizotipico</strong></td>
+<td>nel borderline l&#39;ideazione paranoide e le illusioni sono più <strong>transitorie</strong>, <strong>reattive</strong> alle relazioni e <strong>sensibili</strong> alla struttura esterna</td>
+</tr>
+<tr>
+<td><strong>Paranoide</strong> e <strong>narcisistico</strong></td>
+<td>hanno un&#39;immagine di sé relativamente <strong>stabile</strong> e meno <strong>autodistruttività</strong>, <strong>impulsività</strong> e paura dell&#39;<strong>abbandono</strong></td>
+</tr>
+<tr>
+<td><strong>Antisociale</strong></td>
+<td>la manipolazione dell&#39;antisociale mira al <strong>profitto</strong>, al potere o ad altri vantaggi materiali; quella del borderline mira a ottenere l&#39;<strong><a class="qref" id="qr26" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q978" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q978 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q991" title="Chiesto allo scritto: 2 quesiti">attenzione</a></strong> e la <strong>vicinanza</strong> delle persone di riferimento</td>
+</tr>
+<tr>
+<td><strong>Dipendente</strong></td>
+<td>davanti all&#39;<strong>abbandono</strong> il borderline reagisce con <strong>rabbia</strong>, vuoto e richieste; il dipendente con <strong>sottomissione</strong> e la ricerca <strong>urgente</strong> di una relazione <strong>sostitutiva</strong></td>
+</tr>
+<tr>
+<td><strong>PTSD complesso</strong></td>
+<td>spesso coesiste; il borderline ha più instabilità dell&#39;identità e paura dell&#39;abbandono</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Terapia</strong>:</p>
+<ul>
+<li><strong><a class="qref" id="qr27" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q981" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q981" title="Chiesto allo scritto: 1 quesito">psicoterapia</a></strong> (prima scelta): <strong>DBT</strong> (terapia dialettico-comportamentale di <strong>Linehan</strong>: regolazione delle emozioni, tolleranza della sofferenza, abilità interpersonali, mindfulness), <strong>MBT</strong> (basata sulla mentalizzazione), <strong>TFP</strong> (focalizzata sul transfert), <em>schema therapy</em>;</li>
+<li><strong>farmaci</strong>: <strong>nessuno</strong> è approvato per il disturbo; si usano per sintomi bersaglio e per brevi periodi (antipsicotici atipici a basse dosi per rabbia, impulsività e sintomi psicotici transitori; stabilizzanti come la lamotrigina; antidepressivi per la depressione in comorbidità). Va evitata la <strong>politerapia</strong>. Le <strong>benzodiazepine</strong> sono <strong>sconsigliate</strong> (disinibizione, abuso); attenzione ai farmaci <strong>letali in sovradosaggio</strong> (TCA, litio).</li>
+</ul>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Borderline</p><p><strong>Frequenza all&#39;orale</strong>: <strong>raro</strong> (disturbi di personalità 1). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li><strong>Fornaro</strong>: niente parti &quot;filosofiche&quot;: vuole l&#39;<strong>elenco dei criteri</strong>. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<h3 id="disturbo-istrionico-di-personalita">Disturbo istrionico di personalità</h3>
+<ul>
+<li><strong><a class="qref" id="qr28" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q978" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q978 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q991" title="Chiesto allo scritto: 2 quesiti">Emotività eccessiva</a></strong> e <strong><a class="qref" id="qr29" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q978" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q978 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q991" title="Chiesto allo scritto: 2 quesiti">ricerca di attenzione</a></strong>: vuole essere sempre <strong>al centro dell&#39;attenzione</strong>.</li>
+<li>Espressione delle emozioni <strong>drammatica</strong>, <strong>teatrale</strong> ma <strong>superficiale</strong> e rapidamente mutevole.</li>
+<li>Atteggiamento <strong>seduttivo</strong> e provocante, uso dell&#39;<strong>aspetto fisico</strong> per attirare l&#39;attenzione.</li>
+<li>Eloquio <strong>impressionistico</strong>, povero di dettagli.</li>
+<li>Molto <strong>suggestionabile</strong>, influenzato dagli altri e dalle mode.</li>
+<li>Considera le relazioni <strong>più intime</strong> di quanto siano.</li>
+<li><strong>Manipola</strong> gli altri (a volte senza rendersene conto, usando la <strong>seduzione</strong> per controllare il partner) per ottenere adulazione.</li>
+<li>Diagnosticato più spesso nelle <strong>donne</strong>, ma non è chiaro se esista una vera differenza di genere; prevalenza circa <strong>2-3%</strong>.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Istrionico: &quot;<strong>PRAISE ME</strong>&quot; (&quot;lodami&quot;)</p><p><strong>P</strong>rovocative (seduttivo), <strong>R</strong>elationships considered more intimate (relazioni sopravvalutate), <strong>A</strong>ttention seeking (cerca attenzione), <strong>I</strong>nfluenced easily (suggestionabile), <strong>S</strong>peech impressionistic (eloquio vago), <strong>E</strong>motional lability and shallowness (emozioni superficiali), <strong>M</strong>ake-up (usa l&#39;aspetto fisico), <strong>E</strong>xaggerated emotions (teatralità).</p>
+</aside>
+<h3 id="disturbo-narcisistico-di-personalita">Disturbo narcisistico di personalità</h3>
+<ul>
+<li><strong>Grandiosità</strong> (nelle fantasie o nel comportamento), <strong>bisogno di ammirazione</strong>, <strong>mancanza di empatia</strong>.</li>
+<li><strong>Senso di superiorità</strong> e di <strong>unicità</strong>, fantasie di successo e potere illimitati.</li>
+<li>Pensa di poter essere capito solo da persone <strong>speciali</strong>; pretende <strong>trattamenti di favore</strong> (<em>entitlement</em>).</li>
+<li><strong>Sfrutta</strong> gli altri e li <strong>manipola</strong>; è <strong>invidioso</strong> (o crede che gli altri lo invidino); è <strong>arrogante</strong> e presuntuoso.</li>
+<li>Sotto la facciata c&#39;è un&#39;<strong>autostima fragile</strong>, molto sensibile alle <strong>critiche</strong> (reazioni di rabbia o umiliazione: &quot;ferita narcisistica&quot;).</li>
+<li>Prevalenza variabile (meno dell&#39;1% fino al 6% a seconda degli studi); più frequente nei <strong>maschi</strong>.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Narcisistico: &quot;<strong>SPECIAL</strong>&quot;</p><p><strong>S</strong>pecial (si sente speciale e unico), <strong>P</strong>reoccupied with fantasies of success (fantasie di successo), <strong>E</strong>ntitlement (pretese), <strong>C</strong>onceited (arrogante), <strong>I</strong>nterpersonally exploitative (sfrutta gli altri), <strong>A</strong>dmiration required (bisogno di ammirazione), <strong>L</strong>acks empathy (manca di empatia).</p>
+</aside>
+<h2 id="cluster-c">Cluster C</h2>
+<p>Soggetti <strong>timidi</strong>, <strong>insicuri</strong>, <strong>ansiosi</strong>, tendenti alla <strong>passività</strong>. Sono correlati ai <strong>disturbi d&#39;ansia</strong>.</p>
+<h3 id="disturbo-evitante-di-personalita">Disturbo evitante di personalità</h3>
+<ul>
+<li><strong>Inibizione sociale</strong>, sentimenti di <strong>inadeguatezza</strong> e <strong>ipersensibilità</strong> al giudizio negativo.</li>
+<li><strong>Desidera</strong> le relazioni ma si sente <strong>insicuro</strong> e ha <strong><a class="qref" id="qr30" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q976" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q976" title="Chiesto allo scritto: 1 quesito">paura</a></strong> di essere rifiutato o ridicolizzato: evita lavori e attività che comportano contatti interpersonali, si lega solo se è <strong>certo</strong> di piacere.</li>
+<li><strong>Bassa autostima</strong>; evita qualsiasi situazione <strong>rischiosa</strong> o nuova.</li>
+<li><strong><a class="qref" id="qr31" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q989" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q989" title="Chiesto allo scritto: 1 quesito">Correlato</a></strong> (e spesso sovrapposto) all&#39;<strong>ansia sociale</strong>.</li>
+<li>Prevalenza circa <strong>1-2%</strong> (gli appunti indicano lo 0,5-1%); nessuna differenza di genere.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Evitante: &quot;<strong>CRINGES</strong>&quot;</p><p><strong>C</strong>ertain to be liked before engaging (si lega solo se sicuro di piacere), <strong>R</strong>ejection preoccupation (paura del rifiuto), <strong>I</strong>ntimate relationships restrained (riservato nell&#39;intimità), <strong>N</strong>ew interpersonal situations inhibited (inibito nelle situazioni nuove), <strong>G</strong>ets around occupational activity (evita i lavori con contatti), <strong>E</strong>mbarrassment fear (paura dell&#39;imbarazzo), <strong>S</strong>elf viewed as inferior (si sente inferiore).</p>
+</aside>
+<h3 id="disturbo-dipendente-di-personalita">Disturbo dipendente di personalità</h3>
+<ul>
+<li><strong>Bisogno eccessivo di essere accuditi</strong>, con comportamento <strong>sottomesso</strong> e &quot;<strong>appiccicoso</strong>&quot; e <strong>paura della separazione</strong>.</li>
+<li><strong>Delega</strong> le decisioni e le responsabilità a una figura in cui si <strong>rifugia</strong> completamente; ha difficoltà a prendere decisioni quotidiane senza <strong>rassicurazioni</strong>.</li>
+<li>Non esprime <strong>disaccordo</strong> per paura di perdere sostegno; arriva a fare cose spiacevoli pur di ottenere accudimento.</li>
+<li>Si sente a <strong>disagio</strong> e <strong>indifeso</strong> da solo; quando una relazione finisce, ne cerca <strong>urgentemente</strong> un&#39;altra.</li>
+<li>Difficoltà nella <strong>cura di sé</strong>, nell&#39;<strong>autonomia</strong> e nel lavoro; molto ansioso nelle situazioni di impegno sociale.</li>
+<li>Correlato all&#39;<strong>ansia da separazione</strong> dell&#39;infanzia.</li>
+<li>Diagnosticato più nelle <strong>donne</strong>, ma la differenza di genere non è certa.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Dipendente: &quot;<strong>RELIANCE</strong>&quot; (&quot;affidamento&quot;)</p><p><strong>R</strong>eassurance needed for decisions (rassicurazioni per decidere), <strong>E</strong>xpressing disagreement difficult (non esprime disaccordo), <strong>L</strong>ife responsibilities assumed by others (gli altri si prendono le responsabilità), <strong>I</strong>nitiating projects difficult (non avvia progetti), <strong>A</strong>lone (si sente indifeso da solo), <strong>N</strong>urturance (fa di tutto per essere accudito), <strong>C</strong>ompanionship sought urgently (cerca subito una nuova relazione), <strong>E</strong>xaggerated fear of being left to care for self (terrore di doversi arrangiare).</p>
+</aside>
+<h3 id="disturbo-ossessivo-compulsivo-anancastico-di-personalita">Disturbo ossessivo-compulsivo (anancastico) di personalità</h3>
+<ul>
+<li><strong>Preoccupazione</strong> per l&#39;<strong>ordine</strong>, il <strong><a class="qref" id="qr32" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q968" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q968" title="Chiesto allo scritto: 1 quesito">perfezionismo</a></strong> e il <strong><a class="qref" id="qr33" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q971" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q971" title="Chiesto allo scritto: 1 quesito">controllo</a></strong> (mentale e interpersonale), a scapito della <strong>flessibilità</strong>, dell&#39;<strong>apertura</strong> e dell&#39;<strong>efficienza</strong>.</li>
+<li>Si perde nei <strong>dettagli</strong>, nelle regole e negli elenchi fino a perdere di vista lo scopo; il <strong>perfezionismo</strong> impedisce di <strong>finire</strong> i compiti.</li>
+<li><strong>Dedizione eccessiva al lavoro</strong> e alla <strong>produttività</strong>, a scapito del tempo libero e delle amicizie.</li>
+<li><strong>Iperscrupolosità</strong> morale, <strong>inflessibilità</strong>, <strong>testardaggine</strong>, poca spontaneità.</li>
+<li>Non riesce a <strong>buttare</strong> oggetti inutili; non <strong>delega</strong> se gli altri non fanno le cose esattamente a modo suo; è <strong>avaro</strong>.</li>
+<li>È correlato al <strong>DOC</strong> ma <strong>diverso</strong>: i tratti sono <strong>egosintonici</strong> e <strong>non</strong> ci sono vere ossessioni e compulsioni (vedi il capitolo sul DOC).</li>
+<li>È il disturbo di personalità <strong>più frequente</strong> nella popolazione generale: circa il <strong>2-8%</strong>; più frequente negli <strong>uomini</strong> (circa il doppio).</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Prevalenza del disturbo ossessivo-compulsivo di personalità</p><p>Gli appunti riportano una prevalenza dell&#39;<strong>1%</strong>. Gli studi epidemiologici indicano circa il <strong>2-8%</strong>, il che ne fa il disturbo di personalità <strong>più comune</strong> nella popolazione generale.</p>
+</aside>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Ossessivo-compulsivo di personalità: &quot;<strong>LAW FIRMS</strong>&quot; (uno studio legale)</p><p><strong>L</strong>oses point of activity (si perde nei dettagli), <strong>A</strong>bility to complete tasks compromised by perfectionism (il perfezionismo impedisce di finire), <strong>W</strong>orthless objects not discarded (non butta niente), <strong>F</strong>riendships excluded by work (il lavoro prima degli amici), <strong>I</strong>nflexible about morals (rigidità morale), <strong>R</strong>eluctant to delegate (non delega), <strong>M</strong>iserly (avaro), <strong>S</strong>tubborn (testardo).</p>
+</aside>
+<h2 id="terapia-dei-disturbi-di-personalita">Terapia dei disturbi di personalità</h2>
+<ul>
+<li>È come se lo <strong>sviluppo</strong> della personalità si fosse <strong>bloccato</strong>: <strong><a class="qref" id="qr34" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q981" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q981" title="Chiesto allo scritto: 1 quesito">nessun farmaco</a></strong> modifica la personalità.</li>
+<li>I <strong>farmaci</strong> servono a gestire alcune manifestazioni <strong>eclatanti</strong> (rabbia, impulsività, ansia, depressione, sintomi psicotici transitori): agiscono sugli <strong>effetti</strong>, non sulle <strong>cause</strong>.</li>
+<li>Le <strong>cause</strong> si affrontano con la <strong>psicoterapia</strong>, che porta la persona a <strong>prendere coscienza</strong> delle alterazioni della propria struttura di personalità e a <strong>lavorarci</strong> gradualmente. È un percorso verso la <strong>conoscenza di sé</strong>, non semplice: se una persona non vuole vedere alcune parti di sé, il problema resta.</li>
+<li>Servono sia l&#39;approccio <strong>psicodinamico</strong> sia quello <strong>cognitivo-comportamentale</strong>, <strong>calibrati sul singolo paziente</strong> più che sulla categoria diagnostica.</li>
+<li>Per il <strong>borderline</strong> ci sono le prove migliori (DBT, MBT, TFP, schema therapy).</li>
+<li>Vanno trattate le <strong><a class="qref" id="qr35" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q981" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q981" title="Chiesto allo scritto: 1 quesito">comorbidità</a></strong> (depressione, ansia, sostanze, disturbi alimentari).</li>
+</ul>
+<aside class="callout c-esame"><p class="callout-title">All'esame: Uno schema per l&#39;orale</p><p>Per ogni disturbo di personalità sappi dire:</p>
+<ol>
+<li>il <strong><a class="qref" id="qr36" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q979" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q979 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q988 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q993" title="Chiesto allo scritto: 3 quesiti">cluster</a></strong>;</li>
+<li>il <strong>tratto centrale</strong> (in una parola);</li>
+<li>una <strong>diagnosi differenziale</strong>;</li>
+<li>il <strong>meccanismo di difesa</strong>.</li>
+</ol>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Disturbo</th>
+<th>Tratto centrale</th>
+<th>Difesa tipica</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Paranoide</td>
+<td>sfiducia</td>
+<td><strong>proiezione</strong></td>
+</tr>
+<tr>
+<td>Schizoide</td>
+<td>distacco</td>
+<td>fantasia schizoide, ritiro</td>
+</tr>
+<tr>
+<td>Schizotipico</td>
+<td>eccentricità e pensiero magico</td>
+<td></td>
+</tr>
+<tr>
+<td>Antisociale</td>
+<td>violazione dei diritti, nessun rimorso</td>
+<td>acting out</td>
+</tr>
+<tr>
+<td>Borderline</td>
+<td>instabilità, paura dell&#39;abbandono</td>
+<td><strong>scissione</strong>, idealizzazione e svalutazione, identificazione proiettiva</td>
+</tr>
+<tr>
+<td>Istrionico</td>
+<td>ricerca di attenzione, teatralità</td>
+<td>rimozione, dissociazione</td>
+</tr>
+<tr>
+<td>Narcisistico</td>
+<td>grandiosità, bisogno di ammirazione</td>
+<td>idealizzazione e svalutazione</td>
+</tr>
+<tr>
+<td>Evitante</td>
+<td>paura del rifiuto</td>
+<td>evitamento</td>
+</tr>
+<tr>
+<td>Dipendente</td>
+<td>bisogno di essere accudito</td>
+<td>regressione</td>
+</tr>
+<tr>
+<td>Ossessivo-compulsivo</td>
+<td>perfezionismo e controllo</td>
+<td><strong>isolamento dell&#39;affetto</strong>, formazione reattiva, intellettualizzazione</td>
+</tr>
+</tbody></table>
+</div>
+</aside>
+</article><aside class="related" id="domande-correlate" aria-labelledby="rel-44">
+<p class="related-title" id="rel-44">Mettiti alla prova</p><ul><li><a href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html"><span>Scritti d'esame 2020-2026 (dal PDF)</span>Personalità, disturbi alimentari e neurosviluppo <em>(27 domande)</em></a></li><li><a href="../domande/autoverifica/disturbi-personalita.html"><span>Autoverifica per capitolo</span>Disturbi di personalità <em>(31 domande)</em></a></li></ul></aside><nav class="pager" aria-label="Capitoli">
+<a rel="prev" href="../psichiatria/disturbi-neurocognitivi.html"><span>← Precedente</span>Disturbi neurocognitivi: delirium</a>
+<a rel="next" href="../psichiatria/disturbi-neurosviluppo.html"><span>Successivo →</span>Disturbi del neurosviluppo: disabilità intellettiva, autismo, ADHD</a>
+</nav><script src="../assets/explain.js" defer></script></main>
+  <nav class="toc" aria-label="In questa pagina"><p>In questa pagina</p><ul><li><a href="#definizioni">Definizioni</a></li><li><a href="#i-tre-cluster">I tre cluster</a></li><li><a href="#cluster-a">Cluster A</a></li><li><a href="#cluster-b">Cluster B</a></li><li><a href="#cluster-c">Cluster C</a></li><li><a href="#terapia-dei-disturbi-di-personalita">Terapia dei disturbi di personalità</a></li></ul></nav>
+</div>
+<footer class="site-footer"><p>Materiale di studio rielaborato da appunti universitari (Neurobreak, Neuro 2Plus, Psyconion, Psichia 2Plus). Non è un consiglio clinico: verifica sempre su testi, linee guida e materiale della cattedra.</p></footer>
+</body>
+</html>

@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patologia cerebrovascolare · NeuroStudio</title>
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/search-index.js" defer></script>
+<script src="../assets/app.js" defer></script>
+<script src="../assets/cerca.js" defer></script>
+<script src="../assets/study.js" defer></script>
+<script src="../assets/schemi.js" defer></script>
+<script src="../assets/visite.js" defer></script>
+<script src="../assets/backup.js" defer></script>
+<script src="../assets/pdf.js" defer></script>
+</head>
+<body data-root="../" data-page="neurologia/patologia-cerebrovascolare.html">
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+<header class="topbar">
+  <button class="menu-btn" aria-expanded="false" aria-controls="sidebar">Menu</button>
+  <a class="brand" href="../index.html">NeuroStudio</a>
+  <div class="search">
+    <label for="q" class="sr-only">Cerca un argomento</label>
+    <input id="q" type="search" placeholder="Cerca… (es. Wernicke, SLA, litio)" autocomplete="off" spellcheck="false" aria-controls="risultati">
+    <ul id="risultati" class="results" hidden></ul>
+  </div>
+</header>
+<div class="shell">
+  <nav id="sidebar" class="sidebar" aria-label="Argomenti"><a class="nav-sim" href="../simulazione.html">Simulazione d'esame scritto</a><a class="nav-sim" href="../ripasso.html">Ripasso di oggi<span class="st-count"></span></a><a class="nav-sim" href="../ripasso-rapido.html">Ripasso rapido: mnemoniche</a><a class="nav-sim" href="../piano.html">Piano di studio</a><p class="nav-sec">Strumenti</p><ul><li><a href="../professori-eo.html">Professori ed E.O.</a></li><li><a href="../casi-clinici.html">Casi clinici</a></li><li><a href="../confronti.html">Tabelle di confronto</a></li><li><a href="../farmaci.html">Schede farmaci</a></li><li><a href="../fornarate.html">Fornarate</a></li><li><a href="../animazioni.html">Animazioni</a></li></ul><p class="nav-sec">Neurologia</p><ul><li><a href="../neurologia/sensibilita.html">Sensibilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/motilita.html">Motilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/sistema-nervoso-autonomo.html">Sistema nervoso autonomo</a></li><li><a href="../neurologia/funzioni-cognitive.html">Funzioni cognitive: afasie, aprassie, agnosie, memoria</a></li><li><a href="../neurologia/nervi-cranici-olfattivo-ottico.html">Nervi cranici I e II: olfatto e vista</a></li><li><a href="../neurologia/nervi-oculomotori-pupilla.html">Nervi oculomotori (III, IV, VI), pupilla e sguardo coniugato</a></li><li><a href="../neurologia/trigemino-faciale.html">Trigemino (V) e faciale (VII)</a></li><li><a href="../neurologia/nervo-stato-acustico.html">Nervo stato-acustico (VIII): udito, vertigine e nistagmo</a></li><li><a href="../neurologia/nervi-bulbari-sindromi-tronco.html">Nervi bulbari (IX-XII) e sindromi del tronco encefalico</a></li><li><a href="../neurologia/midollo-spinale.html">Midollo spinale e patologie correlate</a></li><li><a href="../neurologia/atassie.html">Atassie</a></li><li><a href="../neurologia/epilessie.html">Epilessie</a></li><li><a href="../neurologia/cefalee.html">Cefalee</a></li><li><a href="../neurologia/traumi-cranici.html">Traumi cranici</a></li><li><a href="../neurologia/coma-coscienza.html">Coma e alterazioni della coscienza</a></li><li><a href="../neurologia/patologia-cerebrovascolare.html" aria-current="page">Patologia cerebrovascolare</a></li><li><a href="../neurologia/tumori-intracranici.html">Tumori intracranici</a></li><li><a href="../neurologia/liquor-ipertensione-idrocefalo.html">Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../neurologia/infezioni-snc.html">Infezioni del sistema nervoso centrale</a></li><li><a href="../neurologia/demenze.html">Demenze</a></li><li><a href="../neurologia/malattie-extrapiramidali.html">Malattie extrapiramidali</a></li><li><a href="../neurologia/malattie-motoneurone.html">Malattie del motoneurone</a></li><li><a href="../neurologia/malattie-demielinizzanti.html">Malattie demielinizzanti</a></li><li><a href="../neurologia/malformazioni-cranio-spinali.html">Malformazioni cranio-spinali</a></li><li><a href="../neurologia/neuropatie-periferiche.html">Neuropatie periferiche</a></li><li><a href="../neurologia/miopatie.html">Miopatie</a></li><li><a href="../neurologia/giunzione-neuromuscolare.html">Malattie della giunzione neuromuscolare</a></li><li><a href="../neurologia/sonno.html">Sonno e disturbi del sonno</a></li></ul><p class="nav-sec">Psichiatria</p><ul><li><a href="../psichiatria/esame-stato-mentale.html">Introduzione ed esame di stato mentale</a></li><li><a href="../psichiatria/difese-psicoterapia-tso.html">Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../psichiatria/schizofrenia-psicosi.html">Schizofrenia e altri disturbi psicotici</a></li><li><a href="../psichiatria/disturbi-depressivi.html">Disturbi depressivi</a></li><li><a href="../psichiatria/disturbo-bipolare-catatonia.html">Disturbo bipolare e catatonia</a></li><li><a href="../psichiatria/disturbi-ansia.html">Disturbi d'ansia</a></li><li><a href="../psichiatria/psicofarmaci.html">Psicofarmaci</a></li><li><a href="../psichiatria/doc-correlati.html">Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../psichiatria/trauma-stress.html">Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../psichiatria/disturbi-dissociativi.html">Disturbi dissociativi</a></li><li><a href="../psichiatria/sintomi-somatici.html">Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../psichiatria/disturbi-alimentari.html">Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../psichiatria/disforia-genere.html">Disforia di genere</a></li><li><a href="../psichiatria/impulsi-condotta.html">Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../psichiatria/disturbi-sostanze.html">Disturbi correlati a sostanze</a></li><li><a href="../psichiatria/disturbi-neurocognitivi.html">Disturbi neurocognitivi: delirium</a></li><li><a href="../psichiatria/disturbi-personalita.html">Disturbi di personalità</a></li><li><a href="../psichiatria/disturbi-neurosviluppo.html">Disturbi del neurosviluppo: disabilità intellettiva, autismo, ADHD</a></li></ul><p class="nav-sec">Domande · Scritti d'esame 2020-2026</p><ul><li><a href="../domande/scritti/semeiotica-motoria-tono-riflessi-movimenti-anomali.html">Semeiotica motoria: tono, riflessi, movimenti anomali</a></li><li><a href="../domande/scritti/sensibilita-e-dolore.html">Sensibilità e dolore</a></li><li><a href="../domande/scritti/nervi-cranici.html">Nervi cranici</a></li><li><a href="../domande/scritti/vista-e-campo-visivo.html">Vista e campo visivo</a></li><li><a href="../domande/scritti/epilessia-e-crisi.html">Epilessia e crisi</a></li><li><a href="../domande/scritti/cefalee.html">Cefalee</a></li><li><a href="../domande/scritti/malattie-cerebrovascolari.html">Malattie cerebrovascolari</a></li><li><a href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html">Tumori, ipertensione endocranica, idrocefalo</a></li><li><a href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html">Traumi cranici e vertebro-midollari</a></li><li><a href="../domande/scritti/midollo-spinale-radici-e-plessi.html">Midollo spinale, radici e plessi</a></li><li><a href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html">Nervi periferici, muscolo e placca neuromuscolare</a></li><li><a href="../domande/scritti/infezioni-e-malattie-demielinizzanti.html">Infezioni e malattie demielinizzanti</a></li><li><a href="../domande/scritti/disturbi-del-movimento-malattie-degenerative-e-demenze.html">Disturbi del movimento, malattie degenerative e demenze</a></li><li><a href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html">Coscienza, sonno, funzioni corticali e neuroanatomia</a></li><li><a href="../domande/scritti/psicopatologia-generale-e-diagnosi-dsm-5.html">Psicopatologia generale e diagnosi (DSM-5)</a></li><li><a href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html">Schizofrenia, psicosi e antipsicotici</a></li><li><a href="../domande/scritti/disturbi-dell-umore.html">Disturbi dell'umore</a></li><li><a href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html">Ansia, DOC, trauma e disturbi somatici</a></li><li><a href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html">Personalità, disturbi alimentari e neurosviluppo</a></li><li><a href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html">Sostanze, delirium e psicofarmacologia</a></li></ul><p class="nav-sec">Domande · Autoverifica per capitolo</p><ul><li><a href="../domande/autoverifica/sensibilita.html">Autoverifica · Sensibilità</a></li><li><a href="../domande/autoverifica/motilita.html">Autoverifica · Motilità</a></li><li><a href="../domande/autoverifica/sistema-nervoso-autonomo.html">Autoverifica · Sistema nervoso autonomo</a></li><li><a href="../domande/autoverifica/funzioni-cognitive.html">Autoverifica · Funzioni cognitive</a></li><li><a href="../domande/autoverifica/nervi-cranici-olfattivo-ottico.html">Autoverifica · Nervi cranici I e II</a></li><li><a href="../domande/autoverifica/nervi-oculomotori-pupilla.html">Autoverifica · Nervi oculomotori e pupilla</a></li><li><a href="../domande/autoverifica/trigemino-faciale.html">Autoverifica · Trigemino e faciale</a></li><li><a href="../domande/autoverifica/nervo-stato-acustico.html">Autoverifica · Nervo VIII</a></li><li><a href="../domande/autoverifica/nervi-bulbari-sindromi-tronco.html">Autoverifica · Nervi bulbari e sindromi del tronco</a></li><li><a href="../domande/autoverifica/midollo-spinale.html">Autoverifica · Midollo spinale</a></li><li><a href="../domande/autoverifica/atassie.html">Autoverifica · Atassie</a></li><li><a href="../domande/autoverifica/epilessie.html">Autoverifica · Epilessie</a></li><li><a href="../domande/autoverifica/cefalee.html">Autoverifica · Cefalee</a></li><li><a href="../domande/autoverifica/traumi-cranici.html">Autoverifica · Traumi cranici</a></li><li><a href="../domande/autoverifica/coma-coscienza.html">Autoverifica · Coma e coscienza</a></li><li><a href="../domande/autoverifica/patologia-cerebrovascolare.html">Autoverifica · Patologia cerebrovascolare</a></li><li><a href="../domande/autoverifica/tumori-intracranici.html">Autoverifica · Tumori intracranici</a></li><li><a href="../domande/autoverifica/liquor-ipertensione-idrocefalo.html">Autoverifica · Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../domande/autoverifica/infezioni-snc.html">Autoverifica · Infezioni del sistema nervoso</a></li><li><a href="../domande/autoverifica/demenze.html">Autoverifica · Demenze</a></li><li><a href="../domande/autoverifica/malattie-extrapiramidali.html">Autoverifica · Malattie extrapiramidali</a></li><li><a href="../domande/autoverifica/malattie-motoneurone.html">Autoverifica · Malattie del motoneurone</a></li><li><a href="../domande/autoverifica/malattie-demielinizzanti.html">Autoverifica · Malattie demielinizzanti</a></li><li><a href="../domande/autoverifica/malformazioni-cranio-spinali.html">Autoverifica · Malformazioni cranio-spinali</a></li><li><a href="../domande/autoverifica/neuropatie-periferiche.html">Autoverifica · Neuropatie periferiche</a></li><li><a href="../domande/autoverifica/miopatie.html">Autoverifica · Miopatie</a></li><li><a href="../domande/autoverifica/giunzione-neuromuscolare.html">Autoverifica · Malattie della giunzione neuromuscolare</a></li><li><a href="../domande/autoverifica/esame-stato-mentale.html">Autoverifica · Introduzione ed esame di stato mentale</a></li><li><a href="../domande/autoverifica/difese-psicoterapia-tso.html">Autoverifica · Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../domande/autoverifica/schizofrenia-psicosi.html">Autoverifica · Schizofrenia e altri disturbi psicotici</a></li><li><a href="../domande/autoverifica/disturbi-depressivi.html">Autoverifica · Disturbi depressivi</a></li><li><a href="../domande/autoverifica/disturbo-bipolare-catatonia.html">Autoverifica · Disturbo bipolare e catatonia</a></li><li><a href="../domande/autoverifica/disturbi-ansia.html">Autoverifica · Disturbi d'ansia</a></li><li><a href="../domande/autoverifica/psicofarmaci.html">Autoverifica · Psicofarmaci</a></li><li><a href="../domande/autoverifica/doc-correlati.html">Autoverifica · Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../domande/autoverifica/trauma-stress.html">Autoverifica · Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../domande/autoverifica/disturbi-dissociativi.html">Autoverifica · Disturbi dissociativi</a></li><li><a href="../domande/autoverifica/sintomi-somatici.html">Autoverifica · Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../domande/autoverifica/disturbi-alimentari.html">Autoverifica · Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../domande/autoverifica/disforia-genere.html">Autoverifica · Disforia di genere</a></li><li><a href="../domande/autoverifica/impulsi-condotta.html">Autoverifica · Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../domande/autoverifica/disturbi-sostanze.html">Autoverifica · Disturbi correlati a sostanze</a></li><li><a href="../domande/autoverifica/disturbi-neurocognitivi.html">Autoverifica · Disturbi neurocognitivi: delirium</a></li><li><a href="../domande/autoverifica/disturbi-personalita.html">Autoverifica · Disturbi di personalità</a></li></ul></nav>
+  <main id="contenuto" tabindex="-1"><p class="crumb"><a href="../index.html">Home</a> › <a href="../index.html#neurologia">Neurologia</a> <a class="crumb-jump" href="#domande-correlate">Vai alle domande ↓</a></p><article id="testo"><h1 id="patologia-cerebrovascolare">Patologia cerebrovascolare</h1>
+<h2 id="circolo-cerebrale">Circolo cerebrale</h2>
+<p>L&#39;encefalo riceve circa il <strong>15-20% della gittata cardiaca</strong> (~750 mL/min). Flusso ematico cerebrale normale: <strong>~50-55 mL/100 g/min</strong> (la sostanza grigia riceve un flusso 3-4 volte maggiore della bianca).</p>
+<h3 id="circolo-anteriore-carotideo-80-del-flusso">Circolo anteriore (carotideo, ~80% del flusso)</h3><p class="qref-h"><a class="qref" href="../domande/scritti/malattie-cerebrovascolari.html#q290" data-q="domande/scritti/malattie-cerebrovascolari.html#q290" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<p><strong>Carotide interna (ACI)</strong>: origina dalla biforcazione della carotide comune (circa a livello della cartilagine tiroidea, C3-C4), sale senza rami nel collo, entra nel <strong>canale carotico</strong> della rocca petrosa, attraversa il <strong><a class="qref" id="qr1" href="../domande/scritti/malattie-cerebrovascolari.html#q318" data-q="domande/scritti/malattie-cerebrovascolari.html#q318" title="Chiesto allo scritto: 1 quesito">seno cavernoso</a></strong> (sifone carotideo), perfora la dura e dà:</p>
+<ul>
+<li><strong><a class="qref" id="qr2" href="../domande/scritti/malattie-cerebrovascolari.html#q283" data-q="domande/scritti/malattie-cerebrovascolari.html#q283 domande/scritti/malattie-cerebrovascolari.html#q299" title="Chiesto allo scritto: 2 quesiti">arteria oftalmica</a></strong> (retina: amaurosi fugace nelle embolie carotidee);</li>
+<li><strong>arteria comunicante posteriore</strong> (unisce ACI e ACP; rami per talamo, ipotalamo, braccio posteriore della capsula interna);</li>
+<li><strong>arteria corioidea anteriore</strong> (tratto ottico, CGL, braccio posteriore della capsula interna, coda del caudato, ippocampo, amigdala, plessi corioidei);</li>
+<li>rami terminali: <strong><a class="qref" id="qr3" href="../domande/scritti/malattie-cerebrovascolari.html#q317" data-q="domande/scritti/malattie-cerebrovascolari.html#q317" title="Chiesto allo scritto: 1 quesito">arteria cerebrale anteriore</a></strong> e <strong><a class="qref" id="qr4" href="../domande/scritti/malattie-cerebrovascolari.html#q304" data-q="domande/scritti/malattie-cerebrovascolari.html#q304 domande/scritti/malattie-cerebrovascolari.html#q328" title="Chiesto allo scritto: 2 quesiti">arteria cerebrale media</a></strong>.</li>
+</ul>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Arteria</th>
+<th>Territorio corticale</th>
+<th>Rami profondi</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Cerebrale anteriore (ACA)</strong></td>
+<td><strong>faccia mediale</strong> dei lobi frontale e parietale (fino al precuneo), incluso il <strong>lobulo paracentrale</strong> (arto inferiore), parte del corpo calloso, faccia orbitaria</td>
+<td><strong>arteria ricorrente di Heubner</strong>: testa del caudato, parte anteriore del putamen, <strong>braccio anteriore</strong> della capsula interna</td>
+</tr>
+<tr>
+<td><strong>Cerebrale media (ACM, silviana)</strong></td>
+<td><strong><a class="qref" id="qr5" href="../domande/scritti/malattie-cerebrovascolari.html#q293" data-q="domande/scritti/malattie-cerebrovascolari.html#q293" title="Chiesto allo scritto: 1 quesito">faccia laterale</a></strong> degli emisferi: <strong>ramo superiore</strong> (frontale: area motoria per volto e arto superiore, <strong>Broca</strong>, campo oculare frontale) e <strong>ramo inferiore</strong> (parietale inferiore e temporale: <strong>Wernicke</strong>, radiazioni ottiche, aree parietali)</td>
+<td><strong>arterie lenticolo-striate</strong>: putamen, pallido esterno, corpo del caudato, capsula esterna, gran parte del <strong>braccio posteriore</strong> della capsula interna (rami piccoli, ad angolo retto, terminali → <strong>lipoialinosi</strong>, lacune, emorragie ipertensive)</td>
+</tr>
+</tbody></table>
+</div>
+<h3 id="circolo-posteriore-vertebro-basilare-20">Circolo posteriore (vertebro-basilare, ~20%)</h3><p class="qref-h"><a class="qref" href="../domande/scritti/malattie-cerebrovascolari.html#q313" data-q="domande/scritti/malattie-cerebrovascolari.html#q313 domande/scritti/malattie-cerebrovascolari.html#q340" title="Chiesto allo scritto: 2 quesiti">Allo scritto su questo argomento: 2 quesiti</a></p>
+<ul>
+<li><strong><a class="qref" id="qr6" href="../domande/scritti/malattie-cerebrovascolari.html#q281" data-q="domande/scritti/malattie-cerebrovascolari.html#q281" title="Chiesto allo scritto: 1 quesito">Arterie vertebrali</a></strong> (dalle succlavie): risalgono nei <strong>forami trasversari</strong> delle vertebre cervicali (C6-C1), entrano dal forame magno; danno l&#39;<strong>arteria spinale anteriore</strong>, le spinali posteriori e la <strong>PICA</strong> (cerebellare postero-inferiore: bulbo laterale, faccia inferiore del cervelletto).</li>
+<li><strong><a class="qref" id="qr7" href="../domande/scritti/malattie-cerebrovascolari.html#q328" data-q="domande/scritti/malattie-cerebrovascolari.html#q328" title="Chiesto allo scritto: 1 quesito">Arteria basilare</a></strong> (fusione delle vertebrali alla giunzione bulbo-pontina): rami <strong>paramediani</strong>, circonferenziali brevi e lunghi per il <strong><a class="qref" id="qr8" href="../domande/scritti/malattie-cerebrovascolari.html#q297" data-q="domande/scritti/malattie-cerebrovascolari.html#q297" title="Chiesto allo scritto: 1 quesito">ponte</a></strong>; <strong>AICA</strong> (cerebellare antero-inferiore: ponte laterale, cervelletto, <strong>arteria uditiva interna</strong>); <strong>SCA</strong> (cerebellare superiore: mesencefalo, faccia superiore del cervelletto); termina biforcandosi nelle due <strong>arterie cerebrali posteriori</strong>.</li>
+<li><strong>Cerebrali posteriori (ACP)</strong>: lobi <strong><a class="qref" id="qr9" href="../domande/scritti/malattie-cerebrovascolari.html#q281" data-q="domande/scritti/malattie-cerebrovascolari.html#q281" title="Chiesto allo scritto: 1 quesito">occipitali</a></strong> (corteccia calcarina), faccia inferiore e mediale dei <strong>temporali</strong> (ippocampo), splenio del corpo calloso; rami profondi per <strong>talamo</strong> (talamo-perforanti, talamo-genicolate), mesencefalo, ipotalamo.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Cervelletto: &quot;PICA, AICA, SCA dal basso in alto&quot;</p><p><strong>PICA</strong> (vertebrale) → bulbo laterale (<strong><a class="qref" id="qr10" href="../domande/scritti/malattie-cerebrovascolari.html#q292" data-q="domande/scritti/malattie-cerebrovascolari.html#q292 domande/scritti/malattie-cerebrovascolari.html#q308 domande/scritti/malattie-cerebrovascolari.html#q350" title="Chiesto allo scritto: 3 quesiti">Wallenberg</a></strong>). <strong>AICA</strong> (basilare bassa) → ponte laterale + <strong>orecchio interno</strong> (sordità!). <strong>SCA</strong> (basilare alta) → cervelletto superiore e mesencefalo.</p>
+</aside>
+<h3 id="circoli-collaterali">Circoli collaterali</h3>
+<ul>
+<li><strong><a class="qref" id="qr11" href="../domande/scritti/malattie-cerebrovascolari.html#q328" data-q="domande/scritti/malattie-cerebrovascolari.html#q328" title="Chiesto allo scritto: 1 quesito">Poligono di Willis</a></strong> (alla base, attorno alla sella turcica): <strong>ACA</strong> di destra e sinistra unite dalla <strong><a class="qref" id="qr12" href="../domande/scritti/malattie-cerebrovascolari.html#q328" data-q="domande/scritti/malattie-cerebrovascolari.html#q328" title="Chiesto allo scritto: 1 quesito">comunicante anteriore</a></strong>; <strong><a class="qref" id="qr13" href="../domande/scritti/malattie-cerebrovascolari.html#q328" data-q="domande/scritti/malattie-cerebrovascolari.html#q328" title="Chiesto allo scritto: 1 quesito">comunicanti posteriori</a></strong> tra ACI e ACP; tratto iniziale delle <strong>ACP</strong>. È completo solo in una minoranza della popolazione.</li>
+<li><strong>Anastomosi extracraniche-intracraniche</strong>: carotide esterna → <strong>arteria oftalmica</strong> (rami di mascellare interna e facciale) in caso di occlusione della ACI; tronchi tireo- e costo-cervicale con vertebrale e carotide esterna.</li>
+<li><strong>Anastomosi leptomeningee</strong> (piali) tra i rami terminali di ACA, ACM e ACP: importanti per la sopravvivenza della <strong>penombra</strong>; le zone <strong>&quot;spartiacque&quot;</strong> (<em>watershed</em>, &quot;ultimi prati&quot;) tra due territori sono le più vulnerabili all&#39;<strong>ipoperfusione</strong> (ipotensione, stenosi critiche).</li>
+</ul>
+<h3 id="sistema-venoso">Sistema venoso</h3>
+<ul>
+<li><strong>Vene superficiali</strong> (corteccia) → <strong>seno sagittale superiore</strong> → <strong>torculare (confluente dei seni)</strong> → <strong>seni trasversi</strong> → <strong>sigmoidei</strong> → <strong>vene giugulari interne</strong>.</li>
+<li><strong>Vene profonde</strong> (cerebrali interne, basali di Rosenthal) → <strong>grande vena di Galeno</strong> + <strong>seno sagittale inferiore</strong> → <strong>seno retto</strong> → torculare.</li>
+<li><strong>Seno cavernoso</strong> (ai lati della sella; contiene ACI e VI, nella parete III, IV, V1, V2): riceve le vene oftalmiche (comunicazione con il volto: tromboflebiti settiche) e drena nei seni petrosi.</li>
+</ul>
+<h2 id="ictus-definizioni-ed-epidemiologia">Ictus: definizioni ed epidemiologia</h2><p class="qref-h"><a class="qref" href="../domande/scritti/malattie-cerebrovascolari.html#q303" data-q="domande/scritti/malattie-cerebrovascolari.html#q303" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<p><strong>Ictus (stroke)</strong>: deficit neurologico <strong>focale</strong> (talvolta globale) a <strong>esordio improvviso</strong>, di origine <strong>vascolare</strong>, che dura <strong>più di 24 ore</strong> o porta a morte (definizione OMS). Le definizioni moderne sono &quot;tissutali&quot;: l&#39;ictus ischemico è un <strong>infarto</strong> documentato dall&#39;imaging, indipendentemente dalla durata.</p>
+<ul>
+<li><strong>Seconda causa di morte</strong> nel mondo e <strong>prima causa di disabilità</strong> a lungo termine nell&#39;adulto; incidenza crescente con l&#39;età (età media ~70 anni negli uomini, ~75 nelle donne).</li>
+<li><strong><a class="qref" id="qr14" href="../domande/scritti/malattie-cerebrovascolari.html#q339" data-q="domande/scritti/malattie-cerebrovascolari.html#q339" title="Chiesto allo scritto: 1 quesito">Ischemico</a></strong> ~80-85% (incluso un piccolo contributo della trombosi venosa); <strong><a class="qref" id="qr15" href="../domande/scritti/malattie-cerebrovascolari.html#q295" data-q="domande/scritti/malattie-cerebrovascolari.html#q295" title="Chiesto allo scritto: 1 quesito">emorragico</a></strong> ~15-20% (intraparenchimale ~10-15%, subaracnoideo ~5%).</li>
+</ul>
+<p><strong><a class="qref" id="qr16" href="../domande/scritti/malattie-cerebrovascolari.html#q349" data-q="domande/scritti/malattie-cerebrovascolari.html#q349" title="Chiesto allo scritto: 1 quesito">Fattori di rischio</a></strong>:</p>
+<ul>
+<li><strong>non modificabili</strong>: età, sesso maschile, familiarità, etnia, pregresso ictus/TIA;</li>
+<li><strong>modificabili</strong>: <strong>ipertensione</strong> (il più importante), <strong>fumo</strong>, <strong><a class="qref" id="qr17" href="../domande/scritti/malattie-cerebrovascolari.html#q338" data-q="domande/scritti/malattie-cerebrovascolari.html#q338 domande/scritti/malattie-cerebrovascolari.html#q349" title="Chiesto allo scritto: 2 quesiti">diabete</a></strong>, <strong><a class="qref" id="qr18" href="../domande/scritti/malattie-cerebrovascolari.html#q338" data-q="domande/scritti/malattie-cerebrovascolari.html#q338 domande/scritti/malattie-cerebrovascolari.html#q349" title="Chiesto allo scritto: 2 quesiti">dislipidemia</a></strong>, <strong><a class="qref" id="qr19" href="../domande/scritti/malattie-cerebrovascolari.html#q322" data-q="domande/scritti/malattie-cerebrovascolari.html#q322 domande/scritti/malattie-cerebrovascolari.html#q349" title="Chiesto allo scritto: 2 quesiti">fibrillazione atriale</a></strong>, <strong>obesità addominale</strong>, <strong>sedentarietà</strong>, dieta scorretta, <strong>alcol</strong>, stress/depressione, cardiopatie, stenosi carotidea, apnee notturne, contraccettivi estroprogestinici (con fumo ed emicrania con aura), droghe (cocaina).</li>
+<li>Circa il <strong>90%</strong> del rischio di ictus è attribuibile a <strong>10 fattori modificabili</strong> (studio INTERSTROKE).</li>
+</ul>
+<h2 id="ictus-ischemico">Ictus ischemico</h2>
+<h3 id="eziologia-classificazione-toast">Eziologia: classificazione TOAST</h3><p class="qref-h"><a class="qref" href="../domande/scritti/malattie-cerebrovascolari.html#q302" data-q="domande/scritti/malattie-cerebrovascolari.html#q302" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Sottotipo</th>
+<th>Frequenza</th>
+<th>Meccanismo e caratteristiche</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Aterosclerosi dei grandi vasi</strong></td>
+<td>~15-25%</td>
+<td>placche all&#39;origine della <strong>ACI</strong>, all&#39;origine delle vertebrali, sifone carotideo, ACM prossimale, basilare; meccanismi: <strong>trombosi in situ</strong>, <strong>embolia arterio-arteriosa</strong> (frammenti di trombo/placca, il meccanismo più frequente), <strong>emodinamico</strong> (stenosi critica &gt; 70% con ipoperfusione delle zone <strong>spartiacque</strong>)</td>
+</tr>
+<tr>
+<td><strong>Cardioembolico</strong></td>
+<td>~20-30%</td>
+<td><strong>fibrillazione atriale</strong> (la causa più frequente), infarto miocardico recente (trombo ventricolare nelle prime settimane), cardiomiopatie dilatative, valvulopatie (stenosi mitralica, protesi meccaniche), <strong>endocardite</strong>, mixoma atriale, <strong>forame ovale pervio</strong> (embolia paradossa); infarti <strong>corticali</strong>, spesso <strong>multipli</strong> in territori diversi, esordio <strong>brusco</strong> con deficit massimo subito, rischio di <strong>trasformazione emorragica</strong></td>
+</tr>
+<tr>
+<td><strong>Malattia dei piccoli vasi (lacunare)</strong></td>
+<td>~20-25%</td>
+<td><strong>lipoialinosi</strong> e microateromi delle <strong>arterie perforanti</strong> (lenticolo-striate, talamo-perforanti, paramediane del tronco) da <strong>ipertensione</strong> e <strong>diabete</strong> → infarti &lt; 15-20 mm nei gangli della base, capsula interna, talamo, ponte, corona radiata</td>
+</tr>
+<tr>
+<td><strong>Altre cause determinate</strong></td>
+<td>~5%</td>
+<td><strong>dissezioni</strong> arteriose (la prima causa nei <strong>giovani</strong>), vasculiti, trombofilie (anticorpi antifosfolipidi), anemia falciforme, <strong>CADASIL</strong>, malattia di Fabry, <strong>MELAS</strong>, droghe (cocaina), displasia fibromuscolare, moyamoya, policitemia</td>
+</tr>
+<tr>
+<td><strong>Causa indeterminata (criptogenetico)</strong></td>
+<td>~25-30%</td>
+<td>nessuna causa nonostante gli accertamenti o più cause concorrenti; molti sono <strong>ESUS</strong> (<em>embolic stroke of undetermined source</em>)</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-clinica"><p class="callout-title">Perla clinica: Ictus nel giovane (&lt; 50 anni)</p><p>Pensa a: <strong>dissezione</strong> carotidea/vertebrale (dolore cervicale, Horner), <strong>forame ovale pervio</strong> (embolia paradossa), <strong>sindrome da anticorpi antifosfolipidi</strong>, <strong>droghe</strong> (cocaina, anfetamine), cardiopatie congenite, trombofilie, vasculiti, CADASIL, Fabry, MELAS, <strong>trombosi venosa cerebrale</strong>, contraccettivi + fumo + emicrania con aura. Esami: emocromo ed <strong>ematocrito</strong> (policitemia), coagulazione e screening trombofilico, eco-cardio con <strong>bubble test</strong>, angio-RM dei vasi del collo, esami per vasculiti.</p>
+</aside>
+<h3 id="fisiopatologia-core-e-penombra">Fisiopatologia: core e penombra</h3>
+<ul>
+<li>Il neurone non ha riserve energetiche: dopo pochi secondi di ischemia si perde l&#39;attività elettrica; in pochi minuti si esaurisce l&#39;ATP → blocco della <strong>pompa Na⁺/K⁺</strong> → depolarizzazione → ingresso di Na⁺, Ca²⁺ e acqua (<strong>edema citotossico</strong>) → rilascio di <strong>glutammato</strong> (<strong>eccitotossicità</strong> via NMDA/AMPA) → sovraccarico di <strong>Ca²⁺</strong> → attivazione di proteasi, lipasi, radicali liberi → morte cellulare (necrosi e apoptosi); poi infiammazione e danno della barriera (<strong>edema vasogenico</strong>).</li>
+<li>Soglie di flusso:<ul>
+<li><strong>&lt; 20 mL/100 g/min</strong>: perdita della funzione elettrica (deficit clinico) ma tessuto ancora vitale → <strong>penombra ischemica</strong>;</li>
+<li><strong>&lt; 10-12 mL/100 g/min</strong>: perdita dell&#39;omeostasi ionica e morte cellulare rapida → <strong>core</strong> (necrosi).</li>
+</ul>
+</li>
+<li>La <strong>penombra</strong> (tessuto ipoperfuso, non funzionante ma <strong>recuperabile</strong>, sostenuto dai circoli collaterali) progredisce verso l&#39;infarto con il passare del tempo: è il <strong>bersaglio della riperfusione</strong>.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: &quot;Time is brain&quot;</p><p>In un ictus ischemico non trattato si perdono circa <strong>1,9 milioni di neuroni al minuto</strong>. Ogni minuto conta.</p>
+</aside>
+<h3 id="sindromi-cliniche-per-territorio">Sindromi cliniche per territorio</h3><p class="qref-h"><a class="qref" href="../domande/scritti/semeiotica-motoria-tono-riflessi-movimenti-anomali.html#q39" data-q="domande/scritti/semeiotica-motoria-tono-riflessi-movimenti-anomali.html#q39 domande/scritti/malattie-cerebrovascolari.html#q329" title="Chiesto allo scritto: 2 quesiti">Allo scritto su questo argomento: 2 quesiti</a></p>
+<p><strong>Classificazione dell&#39;Oxfordshire (OCSP)</strong>: TACI (infarto totale del circolo anteriore), PACI (parziale del circolo anteriore), LACI (lacunare), POCI (circolo posteriore).</p>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: TACI = &quot;tutti e tre&quot;</p><p><strong>TACI</strong> = <strong>3 su 3</strong>: (1) deficit motorio e/o sensitivo di almeno 2 tra volto, braccio e gamba; (2) <strong>emianopsia</strong> omonima; (3) <strong>disturbo di una funzione corticale superiore</strong> (afasia, neglect). <strong>PACI</strong> = 2 su 3 o solo il disturbo corticale. <strong>LACI</strong> = sindrome lacunare senza segni corticali. <strong>POCI</strong> = segni del tronco, cerebellari, emianopsia isolata.</p>
+</aside>
+<p>Le arterie più colpite: <strong>ACM</strong> (~2/3), poi ACP, ACA.</p>
+<figure class="schema"><svg role="img" aria-label="Territori di ACA, ACM e ACP in sezione coronale, con la rappresentazione somatotopica: perché l'ACA dà la gamba e l'ACM volto e braccio." viewBox="0 0 680 296" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<defs><clipPath id="ta-c"><path d="M260 30 C150 30 50 80 45 160 C42 220 90 265 160 262 L260 250 Z"/></clipPath></defs>
+<g clip-path="url(#ta-c)">
+<rect x="30" y="20" width="240" height="260" class="accf" opacity=".28"/>
+<polygon points="260,20 172,20 205,98 260,118" class="pyrf" opacity=".5"/>
+<polygon points="260,198 200,214 150,280 260,280" class="redf" opacity=".38"/>
+</g>
+<path d="M260 30 C150 30 50 80 45 160 C42 220 90 265 160 262 L260 250 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+<ellipse cx="215" cy="165" rx="16" ry="22" class="accf" opacity=".55"/>
+<path d="M248 128 Q232 140 246 156 L258 150Z" class="bgf" stroke="currentColor"/>
+<text x="212" y="52" font-weight="700" font-size="11">gamba</text><text x="98" y="82" font-weight="700" font-size="11">braccio, mano</text><text x="56" y="152" font-weight="700" font-size="11">volto</text>
+<text x="150" y="196" font-size="10.5">capsula interna</text><text x="150" y="209" font-size="10.5">(lenticolo-striate)</text>
+<text x="264" y="24" class="mut" font-size="10.5">mediale</text><text x="40" y="26" class="mut" font-size="10.5">laterale</text>
+<rect x="320" y="20" width="12" height="12" rx="2" class="pyrf" opacity=".6"/><text x="340" y="30" class="pyr-t" font-weight="700" font-size="11.5">ACA (cerebrale anteriore)</text>
+<text x="340" y="45" font-size="11.5">arto inferiore controlaterale,</text>
+<text x="340" y="60" font-size="11.5">incontinenza, abulia,</text>
+<text x="340" y="75" font-size="11.5">afasia transcorticale motoria</text>
+<rect x="320" y="92" width="12" height="12" rx="2" class="accf" opacity=".5"/><text x="340" y="102" class="acc-t" font-weight="700" font-size="11.5">ACM (cerebrale media)</text>
+<text x="340" y="117" font-size="11.5">volto e braccio (facio-brachiale),</text>
+<text x="340" y="132" font-size="11.5">sguardo verso la lesione, emianopsia,</text>
+<text x="340" y="147" font-size="11.5">afasia (dominante) o neglect</text>
+<rect x="320" y="164" width="12" height="12" rx="2" class="redf" opacity=".5"/><text x="340" y="174" class="red-t" font-weight="700" font-size="11.5">ACP (cerebrale posteriore)</text>
+<text x="340" y="189" font-size="11.5">emianopsia con risparmio maculare,</text>
+<text x="340" y="204" font-size="11.5">alessia senza agrafia, amnesia,</text>
+<text x="340" y="219" font-size="11.5">sindrome talamica (Dejerine-Roussy)</text>
+<text x="340" y="246" font-weight="700" font-size="11.5">Occlusione prossimale dell'ACM (M1)</text>
+<text x="340" y="261" font-size="11.5">anche le lenticolo-striate: emiplegia</text>
+<text x="340" y="276" font-size="11.5">proporzionale (capsula interna)</text>
+</svg><figcaption>Territori di ACA, ACM e ACP in sezione coronale, con la rappresentazione somatotopica: perché l'ACA dà la gamba e l'ACM volto e braccio.</figcaption></figure>
+
+
+<h4 id="arteria-cerebrale-media-acm">Arteria cerebrale media (ACM)</h4>
+<ul>
+<li><strong>Emiparesi ed emipoestesia controlaterali</strong>, prevalenti a <strong>volto e braccio</strong> (facio-brachiale); se l&#39;occlusione è <strong><a class="qref" id="qr20" href="../domande/scritti/malattie-cerebrovascolari.html#q346" data-q="domande/scritti/malattie-cerebrovascolari.html#q346" title="Chiesto allo scritto: 1 quesito">prossimale</a></strong> (tronco principale, con le lenticolo-striate) l&#39;emiplegia è <strong>proporzionale</strong> facio-brachio-crurale (capsula interna).</li>
+<li><strong>Deviazione dello sguardo e del capo verso la lesione</strong> (&quot;il paziente guarda la lesione&quot;), paresi dello sguardo verso il lato opposto (campo oculare frontale, area 8), di solito transitoria.</li>
+<li><strong>Emianopsia</strong> omonima controlaterale (radiazioni ottiche).</li>
+<li><strong><a class="qref" id="qr21" href="../domande/scritti/malattie-cerebrovascolari.html#q304" data-q="domande/scritti/malattie-cerebrovascolari.html#q304" title="Chiesto allo scritto: 1 quesito">Emisfero dominante</a></strong>: <strong><a class="qref" id="qr22" href="../domande/scritti/malattie-cerebrovascolari.html#q304" data-q="domande/scritti/malattie-cerebrovascolari.html#q304" title="Chiesto allo scritto: 1 quesito">afasia</a></strong> (globale nelle occlusioni prossimali, evolve spesso verso una forma motoria), <strong>aprassia</strong> ideomotoria; giro angolare → <strong>sindrome di Gerstmann</strong>.</li>
+<li><strong>Emisfero non dominante</strong>: <strong>neglect</strong>, <strong>anosognosia</strong>, emisomatoagnosia, aprassia costruttiva e dell&#39;abbigliamento, disprosodia.</li>
+</ul>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Sede dell&#39;occlusione</th>
+<th>Quadro</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Tronco principale (M1, prima delle lenticolo-striate)</strong></td>
+<td>quadro completo: emiplegia proporzionale ed emipoestesia, deviazione dello sguardo, emianopsia, afasia globale o neglect; edema massivo possibile (&quot;ACM maligna&quot;)</td>
+</tr>
+<tr>
+<td><strong>Dopo le lenticolo-striate</strong></td>
+<td>infarto corticale esteso (risparmio dei nuclei della base)</td>
+</tr>
+<tr>
+<td><strong>Lenticolo-striate (profondo)</strong></td>
+<td>infarto capsulo-nucleare: emiplegia proporzionale ± afasia sottocorticale</td>
+</tr>
+<tr>
+<td><strong>Ramo superiore</strong></td>
+<td>emiparesi <strong>facio-brachiale</strong> (gamba risparmiata), deviazione dello sguardo, <strong>afasia di Broca</strong> (dominante)</td>
+</tr>
+<tr>
+<td><strong>Ramo inferiore</strong></td>
+<td><strong>afasia di Wernicke</strong> (dominante) o neglect/aprassia costruttiva (non dominante), <strong>emianopsia o quadrantanopsia superiore</strong>, deficit motorio scarso o assente</td>
+</tr>
+<tr>
+<td><strong>Rami parietali</strong> (area parasilviana)</td>
+<td>deficit sensitivo a mano e volto, Gerstmann (dominante) o aprassia costruttiva (non dominante)</td>
+</tr>
+</tbody></table>
+</div>
+<h4 id="arteria-cerebrale-anteriore-aca">Arteria cerebrale anteriore (ACA)</h4>
+<ul>
+<li><strong>Emiparesi controlaterale prevalente all&#39;arto inferiore</strong> (lobulo paracentrale) ± arto superiore prossimale; ipoestesia dell&#39;arto inferiore.</li>
+<li><strong>Incontinenza urinaria</strong> (centro corticale della minzione, faccia mediale).</li>
+<li><strong>Abulia, apatia, mutismo acinetico</strong> (soprattutto se bilaterale: cingolo anteriore e corteccia prefrontale mediale), disinibizione.</li>
+<li><strong>Riflessi arcaici</strong> (prensione, suzione), aprassia della marcia (lesioni bilaterali).</li>
+<li>Emisfero dominante: <strong>afasia transcorticale motoria</strong> (area motoria supplementare).</li>
+<li>Corpo calloso: <strong>sindrome da disconnessione</strong> anteriore (aprassia ideomotoria della mano sinistra, agrafia e anomia tattile a sinistra, &quot;mano aliena&quot;).</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti tra i deficit dell&#39;ACA compare l&#39;&quot;afasia di Broca&quot;: l&#39;area di Broca è irrorata dalla <strong>ACM</strong> (ramo superiore). La lesione dell&#39;ACA dominante dà un&#39;<strong>afasia transcorticale motoria</strong> (area motoria supplementare), con ripetizione conservata.</p>
+</aside>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: ACA vs ACM</p><p><strong>ACA</strong> = <strong>A</strong>rto inferiore (<strong>A</strong>bbasso, la gamba), <strong>A</strong>bulia, <strong>A</strong>ttenzione alla pipì (incontinenza).
+<strong>ACM</strong> = <strong>M</strong>ano e <strong>M</strong>uso (volto e braccio), <strong>M</strong>ancano le parole (afasia) o lo spazio (neglect).</p>
+</aside>
+<h4 id="arteria-corioidea-anteriore">Arteria corioidea anteriore</h4>
+<p>Emiplegia ed emipoestesia controlaterali (braccio posteriore della capsula interna) ed <strong>emianopsia</strong> omonima (tratto ottico/CGL) con risparmio settoriale caratteristico; senza deficit corticali.</p>
+<h4 id="carotide-interna-aci">Carotide interna (ACI)</h4>
+<ul>
+<li>L&#39;<strong><a class="qref" id="qr23" href="../domande/scritti/malattie-cerebrovascolari.html#q292" data-q="domande/scritti/malattie-cerebrovascolari.html#q292 domande/scritti/malattie-cerebrovascolari.html#q317" title="Chiesto allo scritto: 2 quesiti">occlusione</a></strong> può essere <strong>asintomatica</strong> se i circoli collaterali (Willis, oftalmica) sono efficienti.</li>
+<li>Altrimenti quadro simile all&#39;ACM (o ACM + ACA se il poligono è incompleto).</li>
+<li><strong>Sindrome ottico-piramidale</strong>: <strong><a class="qref" id="qr24" href="../domande/scritti/malattie-cerebrovascolari.html#q283" data-q="domande/scritti/malattie-cerebrovascolari.html#q283" title="Chiesto allo scritto: 1 quesito">amaurosi</a></strong> (o amaurosi fugace) <strong>omolaterale</strong> (arteria oftalmica) + <strong>emiparesi controlaterale</strong> (ACM): è il segno di una lesione <strong><a class="qref" id="qr25" href="../domande/scritti/malattie-cerebrovascolari.html#q283" data-q="domande/scritti/malattie-cerebrovascolari.html#q283 domande/scritti/malattie-cerebrovascolari.html#q285" title="Chiesto allo scritto: 2 quesiti">carotidea</a></strong>.</li>
+<li>Infarti dei territori spartiacque in caso di stenosi critica con ipotensione.</li>
+</ul>
+<h4 id="arteria-cerebrale-posteriore-acp">Arteria cerebrale posteriore (ACP)</h4>
+<ul>
+<li><strong>Emianopsia omonima controlaterale</strong> con <strong>risparmio maculare</strong> (corteccia calcarina; il polo occipitale riceve anche dall&#39;ACM) o quadrantanopsia; il paziente è spesso consapevole del deficit.</li>
+<li>Emisfero <strong><a class="qref" id="qr26" href="../domande/scritti/malattie-cerebrovascolari.html#q294" data-q="domande/scritti/malattie-cerebrovascolari.html#q294 domande/scritti/malattie-cerebrovascolari.html#q304" title="Chiesto allo scritto: 2 quesiti">dominante</a></strong> + <strong>splenio</strong>: <strong>alessia senza agrafia</strong>, anomia per i colori; emisfero <strong>non dominante</strong>: neglect visivo, prosopagnosia, disorientamento topografico.</li>
+<li><strong>Lesioni bilaterali occipitali</strong>: <strong><a class="qref" id="qr27" href="../domande/scritti/malattie-cerebrovascolari.html#q281" data-q="domande/scritti/malattie-cerebrovascolari.html#q281 domande/scritti/malattie-cerebrovascolari.html#q310" title="Chiesto allo scritto: 2 quesiti">cecità corticale</a></strong> con pupille reagenti, a volte negata (<strong>sindrome di Anton</strong>); <strong>sindrome di Balint</strong> (parieto-occipitali bilaterali).</li>
+<li>Lobo temporale mediale/<strong><a class="qref" id="qr28" href="../domande/scritti/malattie-cerebrovascolari.html#q293" data-q="domande/scritti/malattie-cerebrovascolari.html#q293" title="Chiesto allo scritto: 1 quesito">ippocampo</a></strong>: <strong>amnesia</strong> anterograda (grave se bilaterale).</li>
+<li><strong>Rami talamici</strong>: <strong>sindrome talamica di Dejerine-Roussy</strong> (emianestesia controlaterale completa, poi <strong>dolore talamico</strong> urente, iperpatia, mano talamica, movimenti coreo-atetosici o ballici, emiparesi transitoria); infarti talamici paramediani bilaterali (arteria di Percheron): sonnolenza/coma, amnesia, paralisi dello sguardo verticale.</li>
+<li><strong>Rami mesencefalici</strong>: <strong><a class="qref" id="qr29" href="../domande/scritti/malattie-cerebrovascolari.html#q316" data-q="domande/scritti/malattie-cerebrovascolari.html#q316 domande/scritti/malattie-cerebrovascolari.html#q335 domande/scritti/malattie-cerebrovascolari.html#q343" title="Chiesto allo scritto: 3 quesiti">Weber</a></strong> (III + emiplegia controlaterale), <strong>Claude</strong> (III + atassia controlaterale), <strong>Benedikt</strong> (III + tremore/coreoatetosi ± emiparesi controlaterale), <strong>Parinaud</strong> (tetto).</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti la sindrome &quot;III omolaterale + atassia controlaterale&quot; è chiamata Nothnagel: è la <strong>sindrome di Claude</strong> (tegmento con nucleo rosso e peduncolo cerebellare superiore). La <strong>sindrome di Nothnagel</strong> riguarda il <strong>tetto</strong> mesencefalico (paralisi del III, spesso bilaterale, con atassia). Inoltre la lesione ippocampale dell&#39;ACP dà un&#39;<strong>amnesia</strong> anterograda, non una vera sindrome di Korsakoff (che è da carenza di tiamina con lesioni diencefaliche).</p>
+</aside>
+<h4 id="circolo-vertebro-basilare">Circolo vertebro-basilare</h4>
+<p><strong>Segni da circolo posteriore</strong>: vertigine, nausea e vomito, <strong>diplopia</strong>, <strong><a class="qref" id="qr30" href="../domande/scritti/malattie-cerebrovascolari.html#q321" data-q="domande/scritti/malattie-cerebrovascolari.html#q321" title="Chiesto allo scritto: 1 quesito">disartria</a></strong>, <strong>disfagia</strong>, <strong>atassia</strong> e disturbi dell&#39;equilibrio, <strong>deficit dei nervi cranici</strong> omolaterali con deficit motori/sensitivi controlaterali (<strong>sindromi alterne</strong>), deficit <strong><a class="qref" id="qr31" href="../domande/scritti/malattie-cerebrovascolari.html#q281" data-q="domande/scritti/malattie-cerebrovascolari.html#q281 domande/scritti/malattie-cerebrovascolari.html#q310" title="Chiesto allo scritto: 2 quesiti">bilaterali</a></strong> o alternanti, <strong>alterazioni della coscienza</strong> (ARAS), <strong>emianopsia</strong> o cecità corticale, amnesia, drop attack. Spesso più difficili da riconoscere (FAST li manca).</p>
+<ul>
+<li><strong>Arteria vertebrale / PICA</strong> → <strong><a class="qref" id="qr32" href="../domande/scritti/malattie-cerebrovascolari.html#q292" data-q="domande/scritti/malattie-cerebrovascolari.html#q292 domande/scritti/malattie-cerebrovascolari.html#q308 domande/scritti/malattie-cerebrovascolari.html#q350" title="Chiesto allo scritto: 3 quesiti">sindrome di Wallenberg</a></strong> (bulbare laterale; vedi <em>Sindromi del tronco</em>); più raramente <strong>sindrome bulbare mediale</strong> (Dejerine: XII omolaterale, emiplegia e deficit lemniscale controlaterali) o infarto cerebellare isolato.</li>
+<li><strong>Infarto cerebellare (PICA, SCA)</strong>: vertigine, vomito, cefalea occipitale, <strong>atassia</strong> degli arti e del tronco omolaterale, lateropulsione, nistagmo. Rischio di <strong>edema</strong> con compressione del tronco e <strong>idrocefalo</strong> ostruttivo nei giorni 2-4 → monitoraggio, eventuale <strong>craniectomia suboccipitale decompressiva</strong> o derivazione.</li>
+<li><strong>Arteria basilare</strong>:<ul>
+<li><strong>sindromi pontine</strong> alterne mediali (VI, OIN, emiplegia e deficit lemniscale controlaterali) e laterali (V, VII, VIII, Horner, atassia, deficit termodolorifico controlaterale);</li>
+<li><strong>occlusione della basilare</strong>: coma, tetraplegia, paralisi oculari, pupille puntiformi, <strong>sindrome locked-in</strong>; mortalità altissima senza ricanalizzazione;</li>
+<li><strong>sindrome dell&#39;apice della basilare</strong> (&quot;top of the basilar&quot;): alterazioni della coscienza, paralisi dello sguardo verticale, alterazioni pupillari, allucinazioni (&quot;allucinosi peduncolare&quot;), deficit visivi bilaterali, amnesia.</li>
+</ul>
+</li>
+</ul>
+<h4 id="sindromi-lacunari">Sindromi lacunari</h4>
+<p>Da occlusione di una singola <strong>arteria perforante</strong> (lipoialinosi da <strong>ipertensione</strong>, diabete): infarti piccoli, profondi; esordio spesso <strong>subacuto/a gradini</strong>; <strong>nessun segno corticale</strong> (no afasia, neglect, emianopsia, deviazione dello sguardo), coscienza conservata; prognosi buona, ma lacune multiple portano a <strong>demenza vascolare</strong>, <strong>parkinsonismo vascolare</strong>, <strong>sindrome pseudobulbare</strong> (&quot;stato lacunare&quot;).</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Sindrome</th>
+<th>Sede</th>
+<th>Clinica</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Ictus motorio puro</strong> (la più frequente)</td>
+<td><strong>braccio posteriore della capsula interna</strong>, corona radiata, base del ponte</td>
+<td>emiparesi <strong>proporzionale</strong> (volto, braccio, gamba) senza deficit sensitivi</td>
+</tr>
+<tr>
+<td><strong>Ictus sensitivo puro</strong></td>
+<td><strong>talamo (VPL)</strong></td>
+<td>emipoestesia/parestesie controlaterali di volto, braccio e gamba</td>
+</tr>
+<tr>
+<td><strong>Ictus sensitivo-motorio</strong></td>
+<td>talamo + capsula interna</td>
+<td>deficit motorio e sensitivo dell&#39;emilato</td>
+</tr>
+<tr>
+<td><strong>Emiparesi atassica</strong></td>
+<td>base del ponte, capsula interna</td>
+<td>emiparesi (soprattutto <strong>crurale</strong>) + <strong>atassia</strong> omolaterale</td>
+</tr>
+<tr>
+<td><strong>Disartria-mano goffa</strong></td>
+<td>base del ponte, ginocchio della capsula</td>
+<td><strong>disartria</strong> + goffaggine di una mano, paresi faciale centrale</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Le 5 lacune: &quot;MS-MS-AD&quot;</p><p><strong>M</strong>otoria pura · <strong>S</strong>ensitiva pura · <strong>M</strong>otorio-<strong>S</strong>ensitiva · <strong>A</strong>tassica emiparesi · <strong>D</strong>isartria-mano goffa.</p>
+</aside>
+<h3 id="diagnosi-in-acuto">Diagnosi in acuto</h3>
+<p><strong>Riconoscimento pre-ospedaliero</strong>: <strong>FAST</strong> (Face, Arm, Speech, Time) / <strong>Cincinnati Prehospital Stroke Scale</strong>; <strong>BE-FAST</strong> aggiunge <strong>B</strong>alance ed <strong>E</strong>yes per il circolo posteriore. Allertare il <strong>118</strong> e il &quot;codice ictus&quot; verso una <strong>stroke unit</strong> (in particolare un centro in grado di eseguire la trombectomia per le occlusioni dei grossi vasi).</p>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: BE-FAST</p><p><strong>B</strong>alance (equilibrio) · <strong>E</strong>yes (vista, diplopia) · <strong>F</strong>ace (bocca storta) · <strong>A</strong>rms (braccio che cade) · <strong>S</strong>peech (difficoltà a parlare) · <strong>T</strong>ime (chiama subito il 118 e annota l&#39;ora di esordio).</p>
+</aside>
+<p><strong>In ospedale</strong> (obiettivo: &quot;porta-ago&quot; &lt; 60 minuti, idealmente &lt; 30):</p>
+<ol>
+<li><strong>ABC</strong>, parametri vitali, <strong>glicemia capillare</strong> (l&#39;ipoglicemia mima un ictus!), accesso venoso, ECG.</li>
+<li><strong>Ora di esordio</strong> (o <strong>ultima volta visto bene</strong>: nei <em>wake-up stroke</em> è l&#39;ora in cui si è addormentato).</li>
+<li><strong>NIHSS</strong> (<em>National Institutes of Health Stroke Scale</em>, 0-42): livello di coscienza, sguardo, campo visivo, paresi faciale, forza degli arti, atassia, sensibilità, linguaggio, disartria, neglect; quantifica la gravità e guida le decisioni.</li>
+<li><strong>TC encefalo senza mdc</strong>: per <strong>escludere l&#39;emorragia</strong> (iperdensità) e le controindicazioni; nelle prime ore l&#39;ischemia è spesso <strong>invisibile</strong>; segni precoci: <strong>iperdensità spontanea dell&#39;arteria</strong> (segno dell&#39;ACM iperdensa = trombo), <strong>perdita della differenziazione grigio-bianca</strong> (nastro insulare, nucleo lenticolare), <strong>cancellazione dei solchi</strong>, edema; l&#39;ipodensità netta compare dopo 6-24 ore. <strong>ASPECTS</strong> (0-10, punteggio sul territorio dell&#39;ACM; ogni regione con segni precoci toglie un punto: valori bassi = core esteso).</li>
+<li><strong><a class="qref" id="qr33" href="../domande/scritti/malattie-cerebrovascolari.html#q284" data-q="domande/scritti/malattie-cerebrovascolari.html#q284" title="Chiesto allo scritto: 1 quesito">Angio-TC</a></strong> (subito dopo, nello stesso tempo): ricerca dell&#39;<strong>occlusione di un grosso vaso</strong> (ACI, M1-M2, basilare) per la <strong>trombectomia</strong>; valuta collaterali e vasi del collo.</li>
+<li><strong>TC perfusionale</strong> o <strong>RM</strong> (DWI-PWI) nei pazienti fuori dalle finestre standard o con esordio ignoto: stima del <strong>core</strong> e della <strong>penombra</strong> (<em>mismatch</em>). La <strong>RM in diffusione (DWI)</strong> è positiva già dopo minuti (edema citotossico: DWI iperintensa con ADC ridotto) ed è la più sensibile (circolo posteriore, piccoli infarti).</li>
+<li><strong>Esami di laboratorio</strong> (senza ritardare la trombolisi, salvo sospetto di coagulopatia o terapia anticoagulante): <strong>emocromo</strong> (piastrine, ematocrito: policitemia, trombocitemia), glicemia, elettroliti, funzionalità renale ed epatica, <strong>PT/INR, aPTT</strong>, troponina, gruppo sanguigno; test di gravidanza nelle donne in età fertile.</li>
+</ol>
+<aside class="callout c-esame"><p class="callout-title">All'esame</p><p>Alcuni docenti vogliono sentir dire &quot;<strong>esame emocromocitometrico</strong>&quot; (non &quot;emocromo&quot;). L&#39;ictus acuto può aumentare CK e CK-MB per un danno miocardico neurogeno (attivazione simpatica), ma la troponina aiuta a distinguere un vero infarto.</p>
+</aside>
+<p><strong>Diagnosi differenziale (stroke mimics)</strong>: <strong>ipoglicemia</strong>, <strong>crisi epilettica con paralisi di Todd</strong>, <strong>emicrania con aura</strong> (emiplegica), <strong>tumori</strong> e <strong>ematoma sottodurale cronico</strong>, <strong>sclerosi multipla</strong>, encefaliti e ascessi, sincope, encefalopatie metaboliche e tossiche, paralisi di Bell, vertigine periferica, <strong>disturbo neurologico funzionale</strong>.</p>
+<h3 id="terapia-in-acuto">Terapia in acuto</h3>
+<p><strong>Riperfusione</strong> (le due terapie <strong>non si escludono</strong>: si possono associare, <em>bridging</em>):</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Terapia</th>
+<th>Finestra e indicazioni</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Trombolisi e.v.</strong></td>
+<td>entro <strong>4,5 ore</strong> dall&#39;esordio, deficit invalidante, nessuna controindicazione; <strong>4,5-9 ore</strong> o <strong>esordio ignoto/al risveglio</strong> se l&#39;imaging mostra <strong>penombra salvabile</strong> (mismatch alla perfusione) o mismatch <strong>DWI-FLAIR</strong> alla RM</td>
+<td><strong>alteplase (rt-PA) 0,9 mg/kg</strong> (max 90 mg): <strong>10% in bolo</strong> e il resto in <strong>60 minuti</strong>; oppure <strong>tenecteplase 0,25 mg/kg</strong> in bolo unico; rischio di <strong>emorragia sintomatica</strong> ~6%; PA &lt; 185/110 prima e &lt; 180/105 per 24 h dopo; niente antiaggreganti/anticoagulanti per 24 h</td>
+</tr>
+<tr>
+<td><strong>Trombectomia meccanica</strong></td>
+<td><strong>occlusione di un grosso vaso</strong> del circolo anteriore (ACI, M1, M2 prossimale) entro <strong>6 ore</strong>; <strong>6-24 ore</strong> se mismatch clinico-radiologico favorevole (core piccolo, deficit grave: studi DAWN, DEFUSE-3); occlusione della <strong><a class="qref" id="qr34" href="../domande/scritti/malattie-cerebrovascolari.html#q281" data-q="domande/scritti/malattie-cerebrovascolari.html#q281 domande/scritti/malattie-cerebrovascolari.html#q310 domande/scritti/malattie-cerebrovascolari.html#q319 domande/scritti/malattie-cerebrovascolari.html#q321 domande/scritti/malattie-cerebrovascolari.html#q346" title="Chiesto allo scritto: 5 quesiti">basilare</a></strong> fino a 12-24 ore; oggi anche core estesi in casi selezionati</td>
+<td><strong>stent retriever</strong> e/o <strong>tromboaspirazione</strong> per via femorale; NNT molto basso (~3); va eseguita in centri dotati di neuroradiologia interventistica</td>
+</tr>
+</tbody></table>
+</div>
+<figure class="schema"><svg role="img" aria-label="Finestre temporali della trombolisi e della trombectomia nell'ictus ischemico." viewBox="0 0 680 306" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<line x1="120" y1="40" x2="120" y2="200" stroke="currentColor" opacity=".25" stroke-dasharray="3 3"/><text x="120" y="218" text-anchor="middle" font-size="11.5">0</text>
+<line x1="360" y1="40" x2="360" y2="200" stroke="currentColor" opacity=".25" stroke-dasharray="3 3"/><text x="360" y="218" text-anchor="middle" font-size="11.5">6 h</text>
+<line x1="460" y1="40" x2="460" y2="200" stroke="currentColor" opacity=".25" stroke-dasharray="3 3"/><text x="460" y="218" text-anchor="middle" font-size="11.5">9 h</text>
+<line x1="660" y1="40" x2="660" y2="200" stroke="currentColor" opacity=".25" stroke-dasharray="3 3"/><text x="660" y="218" text-anchor="middle" font-size="11.5">24 h</text>
+<line x1="300" y1="40" x2="300" y2="200" stroke="currentColor" opacity=".25" stroke-dasharray="3 3"/><text x="300" y="218" text-anchor="middle" font-size="11.5">4,5 h</text>
+<line x1="120" y1="200" x2="660" y2="200" stroke="currentColor" stroke-width="2"/>
+<text x="10" y="66" font-weight="700">Trombolisi</text>
+<text x="10" y="81" font-weight="700">e.v.</text>
+<rect x="120" y="48" width="180" height="42" rx="6" class="accf"/><text x="130" y="74" class="bgf" font-weight="700" font-size="11">entro 4,5 h: deficit invalidante</text>
+<rect x="300" y="48" width="160" height="42" rx="6" class="soft" stroke-dasharray="4 3" stroke="currentColor"/><text x="308" y="65" font-size="11">se penombra salvabile</text>
+<text x="308" y="80" font-size="11">o esordio al risveglio</text>
+<text x="10" y="128" font-weight="700">Trombectomia</text>
+<text x="10" y="143" font-weight="700">meccanica</text>
+<rect x="120" y="110" width="240" height="42" rx="6" class="pyrf"/><text x="130" y="136" class="bgf" font-weight="700" font-size="11">entro 6 h: occlusione di grosso vaso</text>
+<rect x="360" y="110" width="300" height="42" rx="6" class="soft" stroke-dasharray="4 3" stroke="currentColor"/><text x="368" y="127" font-size="11">6-24 h se mismatch favorevole</text>
+<text x="368" y="142" font-size="11">(core piccolo, deficit grave: DAWN, DEFUSE-3)</text>
+<text x="120" y="236" class="mut" font-size="10.5">tempo dall'esordio (o dall'ultima volta visto bene); scala non lineare</text>
+<text x="10" y="262" font-size="11.5">Alteplase 0,9 mg/kg (10% in bolo, il resto in 60 min) o tenecteplase 0,25 mg/kg in bolo unico.</text>
+<text x="10" y="277" font-size="11.5">PA &lt; 185/110 prima e &lt; 180/105 per 24 h dopo; le due terapie si associano (bridging).</text>
+<text x="10" y="292" font-size="11.5">Basilare: trombectomia fino a 12-24 h. Senza riperfusione: ASA 160-300 mg entro 48 h.</text>
+</svg><figcaption>Finestre temporali della trombolisi e della trombectomia nell'ictus ischemico.</figcaption></figure>
+
+
+<p><strong>Controindicazioni principali alla trombolisi</strong>: emorragia intracranica (attuale o pregressa), ictus o trauma cranico grave negli ultimi 3 mesi, chirurgia maggiore recente, sanguinamento attivo o diatesi emorragica, <strong>piastrine &lt; 100.000**, **INR &gt; 1,7</strong> o anticoagulanti diretti assunti nelle ultime 48 h (salvo test normali o antidoto), eparina con aPTT allungato, <strong>PA &gt; 185/110</strong> non controllabile, glicemia &lt; 50 mg/dL, infarto esteso già visibile alla TC, endocardite, dissezione aortica, neoplasia intracranica intra-assiale.</p>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti si afferma che la trombectomia si può fare &quot;fino a 9 ore anche senza valutare il mismatch&quot;: secondo le linee guida (ESO/AHA) entro <strong>6 ore</strong> basta l&#39;occlusione di grosso vaso con ASPECTS adeguato; <strong>oltre le 6 ore</strong> (fino a 24) la selezione richiede l&#39;imaging avanzato (mismatch). La <strong>trombolisi e.v.</strong> nelle finestre 4,5-9 ore e nell&#39;ictus al risveglio richiede anch&#39;essa la dimostrazione della penombra.</p>
+</aside>
+<p><strong>Se non c&#39;è indicazione alla riperfusione</strong>: <strong>acido acetilsalicilico</strong> 160-300 mg entro 48 ore (dopo aver escluso l&#39;emorragia); negli <strong>ictus minori</strong> (NIHSS ≤ 3, o ≤ 5 non disabilitante) e nei <strong>TIA ad alto rischio</strong> (ABCD2 ≥ 4): <strong>doppia antiaggregazione</strong> (ASA + <strong>clopidogrel</strong>) iniziata <strong>entro 24 h</strong> per <strong>21 giorni</strong> (trial CHANCE e POINT), poi singolo antiaggregante.</p>
+<p><strong>Terapia di supporto in stroke unit</strong> (riduce mortalità e disabilità):</p>
+<ul>
+<li><strong>Pressione arteriosa</strong>: nei pazienti <strong>non trombolisati</strong> si tollera fino a <strong>220/120 mmHg</strong> (la perfusione della penombra dipende dalla PA); oltre si riduce con cautela (circa <strong>15%</strong> nelle prime 24 h) con <strong>labetalolo</strong>, urapidil, nicardipina; nei <strong>trombolisati</strong> &lt; <strong>180/105</strong> per 24 h. Dopo <strong>trombectomia riuscita</strong> un abbassamento <strong>intensivo</strong> è risultato <strong>dannoso</strong> (PAS &lt; 120 nel trial ENCHANTED2/MT, &lt; 140 in OPTIMAL-BP): il target va individualizzato.</li>
+<li><strong>Glicemia</strong>: mantenere <strong>140-180 mg/dL</strong>; trattare l&#39;iperglicemia con insulina; correggere subito l&#39;<strong>ipoglicemia con glucosio</strong>; evitare le soluzioni glucosate come liquidi di mantenimento (l&#39;iperglicemia aumenta il lattato nella penombra).</li>
+<li><strong>Temperatura</strong>: trattare la febbre (&gt; 37,5 °C) con paracetamolo e cercarne la causa.</li>
+<li><strong>Ossigeno</strong> solo se SpO2 &lt; 94%; posizione, mobilizzazione precoce (non nelle prime 24 h dopo grandi ictus).</li>
+<li><strong>Disfagia</strong>: <strong>test della deglutizione</strong> prima di qualsiasi alimentazione o farmaco per bocca (prevenzione della <strong>polmonite ab ingestis</strong>); sondino naso-gastrico se necessario.</li>
+<li><strong>Prevenzione della TVP</strong>: <strong>compressione pneumatica intermittente</strong> degli arti inferiori ed <strong>eparina a basso peso molecolare</strong> nei pazienti immobilizzati (le calze elastiche a compressione graduata <strong>non</strong> sono efficaci).</li>
+<li>Prevenzione di infezioni urinarie (evitare il catetere a permanenza), <strong>lesioni da decubito</strong>, malnutrizione e disidratazione, cadute; correzione degli elettroliti.</li>
+<li><strong>Riabilitazione precoce</strong> (fisioterapia, logopedia, terapia occupazionale, neuropsicologia).</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti si legge che l&#39;ipoglicemia va corretta con &quot;soluzione ipertonica&quot; invece che con glucosio: l&#39;<strong>ipoglicemia</strong> va sempre corretta <strong>subito con glucosio</strong> (è anche una controindicazione da correggere prima della trombolisi); quello che va evitato è l&#39;uso di <strong>soluzioni glucosate come fluidi di mantenimento</strong>, che peggiora l&#39;iperglicemia. Inoltre per la TVP non sono indicate le calze elastiche, ma la <strong>compressione pneumatica</strong> e l&#39;<strong>EBPM</strong>.</p>
+</aside>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Ictus in acuto</p><p><strong>Frequenza all&#39;orale</strong>: <strong>molto frequente</strong> (26 racconti tra neurologia e neuroradiologia). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li><strong>Ruggiero</strong>: BE-FAST (faciale <strong>centrale</strong>), NIHSS 0-42. Neuroradiologia: TC senza mezzo di contrasto, angio-TC, <strong>TC di perfusione</strong> (core e penombra), ASPECTS; circolo posteriore meglio con RM. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<h3 id="complicanze">Complicanze</h3><p class="qref-h"><a class="qref" href="../domande/scritti/malattie-cerebrovascolari.html#q337" data-q="domande/scritti/malattie-cerebrovascolari.html#q337" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<p><strong>Neurologiche</strong>:</p>
+<ul>
+<li><strong>Edema cerebrale</strong>: citotossico (precoce) e vasogenico (giorni 2-5); nei grandi infarti dell&#39;ACM (<strong>infarto maligno dell&#39;ACM</strong>) e cerebellari può causare <strong>erniazione</strong> → <strong>craniectomia decompressiva</strong> (entro 48 h, nei pazienti &lt; 60 anni riduce la mortalità) o decompressione suboccipitale. Gli osmotici (mannitolo, ipertonica) sono misure ponte; i <strong>corticosteroidi non sono indicati</strong>.</li>
+<li><strong>Trasformazione emorragica</strong> (petecchiale o ematoma), più frequente negli infarti cardioembolici estesi e dopo trombolisi.</li>
+<li><strong>Crisi epilettiche</strong>: precoci (&lt; 7 giorni) e tardive (epilessia post-ictale, più comune negli infarti corticali); si trattano con antiepilettici standard (levetiracetam, lamotrigina) solo dopo una crisi, non in profilassi.</li>
+<li><strong>Recidiva</strong> ischemica precoce, <strong>delirium</strong> (aloperidolo a basse dosi se necessario), <strong>depressione post-ictus</strong> (frequente: SSRI), spasticità, dolore centrale, spalla dolorosa.</li>
+</ul>
+<p><strong>Sistemiche</strong>: <strong>polmonite ab ingestis</strong> (prima causa di morte nelle prime settimane dopo le complicanze neurologiche), infezioni urinarie, <strong>TVP ed embolia polmonare</strong>, aritmie (fibrillazione atriale, anche di nuova diagnosi), infarto miocardico, cardiomiopatia da stress, lesioni da pressione, cadute, malnutrizione.</p>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti per l&#39;epilessia post-ictale si indicano &quot;BDZ per 3-6 mesi&quot;: le benzodiazepine servono per <strong>interrompere</strong> le crisi in acuto; per la terapia di mantenimento si usano <strong>farmaci anticrisi</strong> a lungo termine (levetiracetam, lamotrigina), soprattutto dopo le crisi tardive.</p>
+</aside>
+<aside class="callout c-argeo"><p class="callout-title">Argomento da E.O.: Disturbi sfinterici nell&#39;emorragia tipica e nell&#39;ictus</p><p>Il disturbo più comune è l&#39;<strong>incontinenza urinaria</strong>, spesso <strong>da urgenza</strong> (iperattività detrusoriale neurogena); in acuto anche incontinenza fecale o stipsi.</p>
+<ul>
+<li><strong>Emorragia &quot;tipica&quot;</strong> (ipertensiva: putamen e gangli della base, talamo; anche ponte e cervelletto): corteccia frontale e cingolata e gangli della base normalmente <strong>frenano il centro pontino della minzione</strong>; la lesione toglie il freno e il detrusore si contrae già a basso riempimento → urgenza, minzioni frequenti, incontinenza (il bisogno si sente ma non si può rimandare). Le lesioni del <strong>ponte</strong> possono dare invece <strong>ritenzione</strong> o dissinergia detrusore-sfintere.</li>
+<li><strong>Nell&#39;ictus in generale</strong> concorrono: danno <strong>frontale</strong> (incontinenza &quot;disinibita&quot;, spesso senza urgenza), deficit motori e cognitivi (emiplegia, afasia, neglect: il paziente non raggiunge il bagno o non chiede, incontinenza <strong>funzionale</strong>), infezioni urinarie, farmaci (diuretici, sedativi), catetere, immobilità, stipsi.</li>
+<li><strong>Acuto e cronico</strong>: nelle prime 24-48 ore o più può esserci <strong>ritenzione</strong> (detrusore ipo-areflessico, &quot;shock cerebrale&quot;), poi il quadro evolve spesso verso l&#39;<strong>incontinenza da urgenza</strong>. Escludere sempre una ritenzione con incontinenza da rigurgito (ecografia, residuo post-minzionale).</li>
+<li>Nella maggior parte dei casi l&#39;incontinenza è <strong>transitoria</strong> e migliora in settimane o mesi; se persiste indica un danno più esteso ed è un fattore <strong>prognostico sfavorevole</strong>.</li>
+</ul>
+</aside>
+<h3 id="diagnosi-eziologica">Diagnosi eziologica</h3>
+<ul>
+<li><strong>ECG</strong> e <strong>monitoraggio ECG</strong> prolungato (telemetria 24-72 h, Holter, <em>loop recorder</em> impiantabile negli ESUS) per la <strong>fibrillazione atriale parossistica</strong>.</li>
+<li><strong>Ecocardiogramma</strong> transtoracico ± <strong>transesofageo</strong> (trombi, valvulopatie, endocardite, <strong>FOP</strong> con aneurisma del setto, ateroma dell&#39;arco aortico).</li>
+<li><strong>Eco-color-doppler dei tronchi sovraortici (TSA)</strong>: stenosi carotidea (grado, morfologia della placca: le placche <strong>ipoecogene/ulcerate</strong> sono più instabili) e vertebrali; <strong>angio-TC/angio-RM</strong> per conferma.</li>
+<li><strong>Doppler transcranico</strong>: stenosi intracraniche, segnali microembolici, <strong>bubble test</strong> per lo shunt destro-sinistro (FOP: microbolle di fisiologica agitata iniettate in vena durante una <strong>Valsalva</strong>, che compaiono nelle arterie cerebrali).</li>
+<li><strong><a class="qref" id="qr35" href="../domande/scritti/malattie-cerebrovascolari.html#q323" data-q="domande/scritti/malattie-cerebrovascolari.html#q323" title="Chiesto allo scritto: 1 quesito">Angiografia digitale</a></strong>: gold standard; oggi usata soprattutto in vista di trattamenti endovascolari o quando gli esami non invasivi non sono conclusivi (vasculiti, dissezioni, malformazioni).</li>
+<li>Profilo lipidico, HbA1c, esami per trombofilia, vasculiti, anticorpi antifosfolipidi nei giovani.</li>
+</ul>
+<h3 id="prevenzione">Prevenzione</h3>
+<p><strong>Primaria</strong>: controllo della <strong>pressione</strong> (&lt; <strong>130/80</strong> nella maggior parte dei pazienti se tollerato; linee guida ESC 2024: PAS 120-129), controllo del diabete con <strong>HbA1c ~7%</strong> individualizzata (agonisti GLP-1 e SGLT2-inibitori riducono il rischio cardiovascolare), <strong>stop al fumo</strong>, attività fisica, dieta mediterranea e riduzione del sale, calo ponderale, limitare l&#39;alcol, controllo del <strong>diabete</strong> e dei <strong>lipidi</strong> (statine nei pazienti ad alto rischio), <strong>anticoagulazione</strong> nella fibrillazione atriale.</p>
+<p><strong>Fibrillazione atriale</strong>: rischio stimato con il <strong>CHA₂DS₂-VASc</strong> (oggi in alcune linee guida CHA₂DS₂-VA); anticoagulante orale se ≥ 2 negli uomini (≥ 3 nelle donne), da considerare con 1 punto. Si preferiscono gli <strong>anticoagulanti diretti (DOAC)</strong>: apixaban, rivaroxaban, edoxaban, dabigatran; il <strong>warfarin</strong> (INR 2-3) resta indicato nelle <strong>protesi valvolari meccaniche</strong> e nella <strong>stenosi mitralica</strong> moderata-severa. L&#39;aspirina <strong>non</strong> è un&#39;alternativa efficace. Chiusura percutanea dell&#39;auricola nei pazienti con controindicazioni agli anticoagulanti.</p>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: CHA₂DS₂-VASc</p><p><strong>C</strong>ongestive heart failure (1) · <strong>H</strong>ypertension (1) · <strong>A</strong>ge ≥ 75 (<strong>2</strong>) · <strong>D</strong>iabetes (1) · <strong>S</strong>troke/TIA/embolia (<strong>2</strong>) · <strong>V</strong>ascular disease (1) · <strong>A</strong>ge 65-74 (1) · <strong>S</strong>ex category femminile (1).</p>
+</aside>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti la stratificazione è basata sul <strong>CHADS₂</strong> e la scelta è tra aspirina e warfarin: oggi si usa il <strong>CHA₂DS₂-VASc</strong> e, quando è indicata, l&#39;anticoagulazione si fa di preferenza con i <strong>DOAC</strong>; l&#39;aspirina non va usata per prevenire l&#39;ictus nella fibrillazione atriale.</p>
+</aside>
+<p><strong>Secondaria</strong> (dopo ictus ischemico o TIA):</p>
+<ul>
+<li><strong>Non cardioembolico</strong>: <strong><a class="qref" id="qr36" href="../domande/scritti/malattie-cerebrovascolari.html#q314" data-q="domande/scritti/malattie-cerebrovascolari.html#q314" title="Chiesto allo scritto: 1 quesito">antiaggregante</a></strong> a lungo termine (<strong>ASA</strong> 75-100 mg, <strong>clopidogrel</strong> 75 mg, o ASA + dipiridamolo a rilascio prolungato); doppia antiaggregazione <strong>solo</strong> per 21-30 giorni dopo ictus minore/TIA ad alto rischio (o per 90 giorni nelle stenosi intracraniche sintomatiche).</li>
+<li><strong>Cardioembolico</strong> (FA): <strong>anticoagulante</strong> (DOAC), con inizio <strong>precoce</strong> secondo il trial <strong>ELAN (2023)</strong>: entro <strong>48 h</strong> negli ictus minori-moderati, al <strong>6°-7° giorno</strong> nei maggiori (sicuro ed efficace quanto l&#39;inizio tardivo).</li>
+<li><strong>Statine ad alta intensità</strong> (obiettivo <strong>LDL &lt; 70 mg/dL</strong>, o &lt; 55 secondo le linee guida europee); <strong>antipertensivi</strong> (ACE-inibitore + diuretico, es. perindopril + indapamide), da iniziare dopo la fase acuta; controllo del diabete; stile di vita.</li>
+<li><strong>Stenosi carotidea sintomatica</strong>:<ul>
+<li><strong>70-99%</strong> → <strong>endoarteriectomia carotidea (CEA)</strong> entro <strong>2 settimane</strong> dall&#39;evento (forte beneficio);</li>
+<li><strong>50-69%</strong> → CEA da considerare (beneficio minore, soprattutto negli uomini e con eventi emisferici recenti);</li>
+<li>&lt; 50% → solo terapia medica;</li>
+<li><strong>stenting carotideo (CAS)</strong>: alternativa nei pazienti ad alto rischio chirurgico (gravi comorbidità cardiache), collo &quot;ostile&quot; (radioterapia, pregressa chirurgia, ristenosi, biforcazione alta), occlusione controlaterale; nei più anziani la CEA ha meno ictus periprocedurali.</li>
+</ul>
+</li>
+<li><strong>Stenosi carotidea asintomatica</strong> (60-99%): terapia medica ottimale; CEA in pazienti selezionati con aspettativa di vita &gt; 5 anni, basso rischio chirurgico e placca a rischio.</li>
+<li><strong>Forame ovale pervio</strong>: nei pazienti <strong>&lt; 60 anni</strong> con ictus <strong>criptogenetico</strong> e FOP ad alto rischio (shunt ampio, aneurisma del setto interatriale), la <strong>chiusura percutanea</strong> + antiaggregante riduce le recidive (studi CLOSE, REDUCE, RESPECT); altrimenti antiaggregante; anticoagulante se c&#39;è una TVP o trombofilia.</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti la chiusura del FOP è descritta &quot;senza evidenze certe di superiorità&quot;: dal 2017 gli studi randomizzati hanno dimostrato il <strong>beneficio della chiusura</strong> nei pazienti selezionati (&lt; 60 anni, ictus criptogenetico, FOP ad alto rischio).</p>
+</aside>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Stenosi carotidea sintomatica: &quot;70 → bisturi entro 14&quot;</p><p>Stenosi <strong>≥ 70%</strong> sintomatica → <strong>endoarteriectomia entro 14 giorni</strong>.</p>
+</aside>
+<p><strong>Endoarteriectomia carotidea</strong>: in anestesia generale (con monitoraggio EEG o dei potenziali evocati) o locoregionale (paziente sveglio, valutazione neurologica diretta); clampaggio di carotide comune, esterna e interna, arteriotomia e rimozione della placca; <strong>shunt</strong> temporaneo se c&#39;è intolleranza al clampaggio. Complicanze: ictus perioperatorio, iperperfusione, lesioni dei nervi cranici (XII, ricorrente), ematoma del collo.</p>
+<p><strong>Riabilitazione</strong>: iniziare precocemente, appena stabilizzato; recupero motorio (passaggi posturali, stazione eretta, deambulazione con e senza ausili), controllo della spasticità, prevenzione delle complicanze dell&#39;immobilità; logopedia (afasia, disfagia); riabilitazione neuropsicologica (neglect, aprassia, memoria); supporto psicologico (depressione post-ictus).</p>
+<h2 id="attacco-ischemico-transitorio-tia">Attacco ischemico transitorio (TIA)</h2><p class="qref-h"><a class="qref" href="../domande/scritti/malattie-cerebrovascolari.html#q296" data-q="domande/scritti/malattie-cerebrovascolari.html#q296 domande/scritti/malattie-cerebrovascolari.html#q326 domande/scritti/malattie-cerebrovascolari.html#q334 domande/scritti/malattie-cerebrovascolari.html#q348" title="Chiesto allo scritto: 4 quesiti">Allo scritto su questo argomento: 4 quesiti</a></p>
+<p><strong>Definizione</strong>:</p>
+<ul>
+<li><strong>classica</strong> (basata sul tempo): deficit neurologico focale di origine vascolare che si risolve <strong>entro 24 ore</strong> (la maggior parte entro <strong>1 ora</strong>);</li>
+<li><strong>attuale</strong> (basata sul tessuto, AHA 2009): <strong>episodio transitorio di disfunzione neurologica</strong> dovuto a ischemia focale <strong>cerebrale, spinale o retinica</strong>, <strong>senza evidenza di infarto acuto</strong> all&#39;imaging (RM DWI). Fino al 30-50% dei &quot;TIA&quot; classici mostra in realtà un piccolo infarto in DWI (si parla allora di ictus minore).</li>
+<li><strong>TIA in crescendo</strong>: ≥ 2 episodi in 24 ore o ≥ 3 in 72 ore, con risoluzione completa tra uno e l&#39;altro: rischio molto alto.</li>
+<li>Termini storici: <strong>RIND</strong> (deficit neurologico ischemico reversibile: dura &gt; 24 ore ma si risolve in &lt; 3 settimane).</li>
+</ul>
+<aside class="callout c-esame"><p class="callout-title">All'esame</p><p>Alcuni docenti chiedono spesso la definizione di <strong>RIND</strong> (deficit che dura <strong>più di 24 ore</strong> ma regredisce completamente, di solito entro 3 settimane).</p>
+</aside>
+<p><strong>Il TIA è un&#39;emergenza</strong>: il rischio di ictus è <strong>massimo nelle prime 48 ore</strong> (fino al 5-10% nella prima settimana senza trattamento); una gestione rapida (TIA clinic, &quot;fast track&quot;) riduce il rischio di circa l&#39;80%.</p>
+<p><strong>Eziologia</strong>: come l&#39;ictus ischemico (aterosclerosi dei grossi vasi, cardioembolia, piccoli vasi, cause rare); la ricanalizzazione rapida spiega la reversibilità.</p>
+<p><strong>Clinica</strong>: esordio <strong>improvviso</strong> (deficit massimo in secondi-minuti), sintomi <strong>negativi</strong> (perdita di funzione), risoluzione completa.</p>
+<ul>
+<li><strong><a class="qref" id="qr37" href="../domande/scritti/malattie-cerebrovascolari.html#q299" data-q="domande/scritti/malattie-cerebrovascolari.html#q299" title="Chiesto allo scritto: 1 quesito">Carotideo</a></strong>: <strong><a class="qref" id="qr38" href="../domande/scritti/malattie-cerebrovascolari.html#q283" data-q="domande/scritti/malattie-cerebrovascolari.html#q283" title="Chiesto allo scritto: 1 quesito">amaurosi fugace</a></strong> omolaterale (&quot;tendina che scende&quot; su un occhio), deficit motorio/sensitivo controlaterale (spesso faccia-braccio), <strong>afasia</strong> (dominante) o disturbi visuo-spaziali (non dominante).</li>
+<li><strong><a class="qref" id="qr39" href="../domande/scritti/malattie-cerebrovascolari.html#q281" data-q="domande/scritti/malattie-cerebrovascolari.html#q281 domande/scritti/malattie-cerebrovascolari.html#q310 domande/scritti/malattie-cerebrovascolari.html#q319 domande/scritti/malattie-cerebrovascolari.html#q321" title="Chiesto allo scritto: 4 quesiti">Vertebro-basilare</a></strong>: vertigine con instabilità, diplopia, disartria, disfagia, atassia, emianopsia o cecità bilaterale, deficit motori/sensitivi uni- o bilaterali o alternanti, drop attack; sintomi talvolta scatenati da <strong>rotazione o estensione del capo</strong> o dallo sforzo nelle stenosi critiche (sindrome del furto della succlavia: sintomi vertebro-basilari durante l&#39;esercizio con il braccio).</li>
+<li><strong>Sintomi isolati che NON sono TIA</strong> (se presenti da soli): vertigine isolata, perdita di coscienza, confusione, amnesia, incontinenza, scotomi scintillanti con marcia (emicrania).</li>
+</ul>
+<p><strong>Diagnosi</strong>: anamnesi accurata (l&#39;esame obiettivo è spesso normale), <strong>RM con DWI</strong> (o TC), <strong>angio-TC/eco-TSA</strong>, ECG/monitoraggio, ecocardiogramma, esami ematici con <strong>emocromo ed ematocrito</strong> e <strong>coagulazione</strong> (nei giovani: policitemia, trombofilie come fattore V Leiden, iperviscosità).</p>
+<p><strong>DD</strong>: crisi epilettiche focali (sintomi positivi, marcia rapida, Todd), <strong>emicrania con aura</strong> (marcia lenta, sintomi positivi), <strong>ipoglicemia</strong>, tumori, ematoma sottodurale cronico, MAV, SM, vertigine periferica (Ménière), sincope, disturbi funzionali; per i sintomi monoculari: arterite di Horton, glaucoma, papilledema, patologie retiniche.</p>
+<p><strong>Stratificazione del rischio: ABCD²</strong></p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Elemento</th>
+<th>Punti</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>A</strong>ge ≥ 60 anni</td>
+<td>1</td>
+</tr>
+<tr>
+<td><strong>B</strong>lood pressure ≥ 140/90 alla prima valutazione</td>
+<td>1</td>
+</tr>
+<tr>
+<td><strong>C</strong>linica: deficit motorio unilaterale</td>
+<td>2</td>
+</tr>
+<tr>
+<td><strong>C</strong>linica: disturbo del linguaggio senza deficit motorio</td>
+<td>1</td>
+</tr>
+<tr>
+<td><strong>D</strong>urata ≥ 60 minuti</td>
+<td>2</td>
+</tr>
+<tr>
+<td><strong>D</strong>urata 10-59 minuti</td>
+<td>1</td>
+</tr>
+<tr>
+<td><strong>D</strong>iabete</td>
+<td>1</td>
+</tr>
+</tbody></table>
+</div>
+<ul>
+<li><strong>0-3</strong>: rischio basso (~1% a 2 giorni); <strong>4-5</strong>: intermedio (~4%); <strong>6-7</strong>: alto (~8%).</li>
+<li>Anche con punteggio basso sono ad <strong>alto rischio</strong>: <strong>fibrillazione atriale</strong>, stenosi carotidea sintomatica, TIA in crescendo, infarto alla DWI; il punteggio da solo non deve escludere accertamenti urgenti.</li>
+</ul>
+<p><strong>Terapia</strong>: come la <strong><a class="qref" id="qr40" href="../domande/scritti/malattie-cerebrovascolari.html#q314" data-q="domande/scritti/malattie-cerebrovascolari.html#q314" title="Chiesto allo scritto: 1 quesito">prevenzione secondaria</a></strong> dell&#39;ictus; la domanda chiave è se c&#39;è una <strong>sorgente cardioembolica</strong> (→ <strong>anticoagulante</strong>) o no (→ <strong>antiaggregante</strong>; <strong>doppia antiaggregazione per 21 giorni</strong> se ABCD² ≥ 4); CEA rapida nelle stenosi sintomatiche.</p>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: TIA e imaging</p><p><strong>Nel sito</strong>: definizione tissutale: niente infarto acuto in DWI.</p>
+<p><strong>Alle E.O.</strong>: Mariniello ha bocciato &quot;non c&#39;è necrosi&quot; come &quot;diagnostica di 20 anni fa&quot;; Saccà chiede proprio &quot;necrosi sì o no&quot;.</p>
+<p><strong>Cosa fare</strong>: spiega la definizione tissutale e aggiungi che fino a metà dei TIA clinici mostra una piccola lesione in DWI.</p>
+</aside>
+<h2 id="emorragia-subaracnoidea-esa-spontanea">Emorragia subaracnoidea (ESA) spontanea</h2><p class="qref-h"><a class="qref" href="../domande/scritti/malattie-cerebrovascolari.html#q291" data-q="domande/scritti/malattie-cerebrovascolari.html#q291 domande/scritti/malattie-cerebrovascolari.html#q298 domande/scritti/malattie-cerebrovascolari.html#q312 domande/scritti/malattie-cerebrovascolari.html#q341 domande/scritti/malattie-cerebrovascolari.html#q345" title="Chiesto allo scritto: 5 quesiti">Allo scritto su questo argomento: 5 quesiti</a></p>
+<p><strong>Definizione</strong>: sangue nello <strong>spazio subaracnoideo</strong> (tra aracnoide e pia), che si mescola al liquor e si distribuisce nelle cisterne della base e lungo la convessità.</p>
+<ul>
+<li>La causa più frequente di ESA in assoluto è il <strong>trauma</strong>; tra le <strong>spontanee</strong>:<ul>
+<li><strong>rottura di aneurisma</strong> (~80-85%);</li>
+<li><strong>ESA perimesencefalica non aneurismatica</strong> (~10%): sangue limitato alle cisterne davanti al mesencefalo, angiografia negativa, prognosi <strong>eccellente</strong> (origine venosa);</li>
+<li><strong>MAV</strong> (~5%), dissezioni intracraniche, vasculiti, sindrome da vasocostrizione reversibile, angiopatia amiloide (ESA corticale della convessità nell&#39;anziano), coagulopatie, droghe (cocaina), tumori.</li>
+</ul>
+</li>
+<li>Incidenza ~6-10/100.000/anno, picco <strong>40-60 anni</strong>, F &gt; M; fattori: <strong>ipertensione</strong>, <strong>fumo</strong>, <strong>alcol</strong>, familiarità, rene policistico, malattie del connettivo.</li>
+</ul>
+<p><strong>Clinica</strong>:</p>
+<ul>
+<li><strong>Cefalea improvvisa ed esplosiva</strong> (&quot;<strong>a colpo di pugnale</strong>&quot;, &quot;<strong>il peggior mal di testa della vita</strong>&quot;), che raggiunge il massimo in &lt; 1 minuto, spesso occipitale/nucale; può comparire durante sforzi, rapporti sessuali, defecazione, ma anche a riposo;</li>
+<li><strong>nausea e vomito</strong>, fotofobia;</li>
+<li><strong>sindrome meningea</strong> (rigidità nucale, <strong>Kernig</strong>, <strong>Brudzinski</strong>) che compare dopo alcune ore (anche 3-12 h);</li>
+<li><strong>alterazioni della coscienza</strong> (breve perdita di coscienza all&#39;esordio nel ~50%, fino al coma), crisi epilettiche, deficit focali (ematoma associato, paralisi del III per aneurisma della comunicante posteriore), emorragie retiniche/del vitreo (<strong>sindrome di Terson</strong>);</li>
+<li>ipertensione arteriosa reattiva, alterazioni ECG (onde T invertite, QT lungo), aritmie, edema polmonare neurogeno.</li>
+<li><strong>Cefalea sentinella</strong>: nel 10-40% dei pazienti, giorni o settimane prima, una cefalea improvvisa meno intensa (piccolo sanguinamento): occasione da non perdere.</li>
+<li><strong>Forme frustre/lievi</strong>: cefalea improvvisa con minima rigidità, che migliora: spesso scambiate per <strong>&quot;insolazione&quot;</strong>, cefalea tensiva, cervicalgia o influenza → ritardo diagnostico pericoloso.</li>
+</ul>
+<aside class="callout c-esame"><p class="callout-title">All'esame</p><p>Caso clinico molto chiesto: &quot;paziente al mare che, dopo una giornata al sole e un pranzo abbondante, ha una cefalea improvvisa e viene etichettato come <strong>insolazione</strong>&quot; → ricordare che potrebbe essere una <strong>forma frustra di ESA</strong>: va fatta la TC (e, se negativa, la puntura lombare).</p>
+</aside>
+<p><strong>Scale di gravità</strong> (vanno sapute bene):</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Grado <strong>Hunt-Hess</strong></th>
+<th>Clinica</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>I</strong></td>
+<td>asintomatico o cefalea lieve e lieve rigidità nucale</td>
+</tr>
+<tr>
+<td><strong>II</strong></td>
+<td>cefalea moderata-severa, rigidità nucale, nessun deficit eccetto paralisi di nervi cranici</td>
+</tr>
+<tr>
+<td><strong>III</strong></td>
+<td>sonnolenza, confusione o lieve deficit focale</td>
+</tr>
+<tr>
+<td><strong>IV</strong></td>
+<td>stupor, emiparesi moderata-severa, possibili segni precoci di decerebrazione e disturbi vegetativi</td>
+</tr>
+<tr>
+<td><strong>V</strong></td>
+<td>coma profondo, decerebrazione, aspetto moribondo</td>
+</tr>
+</tbody></table>
+</div>
+<ul>
+<li><strong>WFNS</strong> (World Federation of Neurosurgical Societies): basata sulla <strong>GCS</strong> e sui deficit motori (I = GCS 15; II = 13-14 senza deficit; III = 13-14 con deficit; IV = 7-12; V = 3-6).</li>
+<li><strong>Scala di Fisher (modificata)</strong> alla TC: quantità e distribuzione del sangue → predice il rischio di <strong><a class="qref" id="qr41" href="../domande/scritti/malattie-cerebrovascolari.html#q332" data-q="domande/scritti/malattie-cerebrovascolari.html#q332" title="Chiesto allo scritto: 1 quesito">vasospasmo</a></strong> (maggiore con coaguli spessi nelle cisterne e sangue intraventricolare).</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Hunt-Hess: &quot;1 male alla testa, 2 rigido, 3 confuso, 4 stuporoso, 5 in coma&quot;</p></aside>
+<p><strong>Diagnosi</strong>:</p>
+<ol>
+<li><strong>TC encefalo senza mdc</strong> urgente: iperdensità nelle cisterne della base, scissure, ventricoli; sensibilità <strong>~100% nelle prime 6 ore</strong>, poi cala (~50% dopo una settimana).</li>
+<li>Se la TC è <strong><a class="qref" id="qr42" href="../domande/scritti/malattie-cerebrovascolari.html#q311" data-q="domande/scritti/malattie-cerebrovascolari.html#q311" title="Chiesto allo scritto: 1 quesito">negativa</a></strong> e il sospetto resta (oltre le 6 ore) → <strong>puntura lombare</strong> (almeno <strong><a class="qref" id="qr43" href="../domande/scritti/malattie-cerebrovascolari.html#q339" data-q="domande/scritti/malattie-cerebrovascolari.html#q339" title="Chiesto allo scritto: 1 quesito">12 ore</a></strong> dopo l&#39;esordio): liquor ematico uniforme nelle provette successive e soprattutto <strong><a class="qref" id="qr44" href="../domande/scritti/malattie-cerebrovascolari.html#q331" data-q="domande/scritti/malattie-cerebrovascolari.html#q331" title="Chiesto allo scritto: 1 quesito">xantocromia</a></strong> (bilirubina, colore giallo del surnatante dopo centrifugazione) che distingue l&#39;ESA dalla puntura traumatica. Liquor limpido e normale → ESA esclusa (considerare RCVS, dissezione, cefalea primaria, meningite virale se c&#39;è pleiocitosi).</li>
+<li><strong>Angio-TC</strong> (subito dopo la TC positiva): ricerca dell&#39;aneurisma (o MAV).</li>
+<li><strong>Angiografia digitale</strong> (gold standard): per aneurismi piccoli non visti all&#39;angio-TC e per pianificare il trattamento (spesso eseguita nella stessa seduta del trattamento endovascolare); se negativa e l&#39;ESA non è perimesencefalica, ripeterla dopo 1-2 settimane.</li>
+</ol>
+<p><strong>Complicanze</strong>:</p>
+<ol>
+<li><strong><a class="qref" id="qr45" href="../domande/scritti/malattie-cerebrovascolari.html#q311" data-q="domande/scritti/malattie-cerebrovascolari.html#q311" title="Chiesto allo scritto: 1 quesito">Risanguinamento</a></strong>: la più temibile (mortalità ~50-70%); rischio massimo nelle <strong>prime 24 ore</strong> (4-13%), poi ~1-2%/die nel primo mese → <strong>trattare l&#39;aneurisma il prima possibile</strong> (entro 24-72 ore).</li>
+<li><strong>Vasospasmo e ischemia cerebrale tardiva (DCI)</strong>: restringimento delle arterie della base da prodotti di degradazione del sangue, tra il <strong>4° e il 14° giorno</strong> (picco 7-10); angiografico in ~70%, sintomatico in ~30% (calo della coscienza, deficit focali, cefalea), con infarti. Monitoraggio con <strong>doppler transcranico</strong> (velocità aumentate nell&#39;ACM) ed esame clinico frequente.<ul>
+<li><strong>Meccanismo</strong>: l&#39;<strong>ossiemoglobina</strong> liberata dai globuli rossi lisati nelle cisterne <strong>sequestra l&#39;ossido nitrico</strong> e induce <strong>endotelina-1</strong> → vasocostrizione prolungata dei grossi vasi della base; vi si aggiungono <strong>microtrombosi</strong> del microcircolo e <strong>depolarizzazioni corticali propaganti</strong>. Per questo l&#39;ischemia tardiva può comparire <strong>anche senza vasospasmo angiografico</strong> (si parla di DCI e non solo di vasospasmo): il clazosentan, antagonista dell&#39;endotelina, riduce lo spasmo ma non migliora l&#39;esito, mentre la <strong>nimodipina</strong> lo migliora.</li>
+</ul>
+</li>
+<li><strong>Idrocefalo</strong>: <strong>acuto</strong> (primi giorni, ostruttivo per sangue intraventricolare o comunicante) → <strong>derivazione ventricolare esterna</strong>; <strong>cronico</strong> (settimane, <strong>comunicante</strong> da ridotto riassorbimento nei villi aracnoidei) → derivazione ventricolo-peritoneale.</li>
+<li><strong>Iponatriemia</strong> (sindrome da perdita cerebrale di sale o SIADH): non restringere i liquidi (peggiora l&#39;ischemia), sale/fludrocortisone; <strong><a class="qref" id="qr46" href="../domande/scritti/malattie-cerebrovascolari.html#q315" data-q="domande/scritti/malattie-cerebrovascolari.html#q315" title="Chiesto allo scritto: 1 quesito">crisi epilettiche</a></strong>; complicanze cardiache (cardiomiopatia da stress, aritmie), edema polmonare neurogeno, febbre, TVP, infezioni.</li>
+</ol>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Complicanze dell&#39;ESA: &quot;R-V-I&quot;</p><p><strong>R</strong>isanguinamento (giorno 1) → <strong>V</strong>asospasmo (giorni 4-14) → <strong>I</strong>drocefalo (acuto o tardivo) + <strong>I</strong>ponatriemia.</p>
+</aside>
+<p><strong>Terapia</strong>:</p>
+<ul>
+<li><strong>Terapia intensiva</strong> neurologica; riposo, analgesia (paracetamolo, oppioidi), antiemetici, lassativi; <strong>controllo della PA</strong> prima del trattamento dell&#39;aneurisma (PAS &lt; 160 mmHg); correzione della coagulazione; profilassi della TVP con compressione pneumatica.</li>
+<li><strong>Nimodipina</strong> per os <strong>60 mg ogni 4 ore (360 mg/die) per 21 giorni</strong>: unico farmaco che migliora la prognosi (riduce l&#39;ischemia tardiva).</li>
+<li><strong>Esclusione precoce dell&#39;aneurisma</strong> (entro 24-72 ore): <strong>coiling</strong> endovascolare (preferito quando fattibile: studio ISAT) o <strong>clipping</strong> chirurgico (vedi <em>Aneurismi</em>).</li>
+<li><strong>Vasospasmo/ischemia tardiva</strong>: mantenere <strong>euvolemia</strong> (non ipervolemia), <strong>ipertensione indotta</strong> se compare un deficit (dopo aver trattato l&#39;aneurisma); angioplastica o vasodilatatori intra-arteriosi nei casi refrattari.</li>
+<li>Gli antifibrinolitici (acido tranexamico) <strong>non migliorano l&#39;outcome</strong> (trial ULTRA, 2021) e non sono raccomandati di routine (linee guida AHA/ASA 2023).</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>La &quot;<strong>triplice H</strong>&quot; (ipertensione, <strong>ipervolemia</strong>, <strong>emodiluizione</strong>) degli appunti è stata <strong>abbandonata</strong>: ipervolemia ed emodiluizione non migliorano l&#39;esito e aumentano le complicanze (edema polmonare). Oggi si mantiene l&#39;<strong>euvolemia</strong> e si induce solo l&#39;<strong>ipertensione</strong> in caso di ischemia tardiva. Rimane fondamentale la <strong>nimodipina</strong> (60 mg ogni 4 ore per 21 giorni).</p>
+</aside>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: ESA</p><p><strong>Frequenza all&#39;orale</strong>: <strong>molto frequente</strong> (24 racconti tra neurochirurgia e neuroradiologia, x100). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li><strong>Mariniello</strong>: Hunt-Hess, angiografia dei 4 vasi, fattori scatenanti (ponzamento, sesso, stress), <strong>risanguinamento</strong> come prima cosa; antifibrinolitici no; nimodipina, non più tripla H.</li>
+<li><strong>Esposito</strong>: prima causa di ESA = trauma; provette per distinguere la puntura traumatica. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Cefalea &quot;a rombo di tuono&quot;</p><p><strong>Nel sito</strong>: è la descrizione classica.</p>
+<p><strong>Alle E.O.</strong>: Mariniello non ama l&#39;espressione.</p>
+<p><strong>Cosa fare</strong>: descrivila come la racconta il paziente: improvvisa, violentissima, la peggiore della vita.</p>
+</aside>
+<aside class="callout c-scritto"><p class="callout-title">Integrazione dagli scritti: Vasospasmo diffuso</p><p>Il vasospasmo dipende dalla quantità di sangue nelle cisterne, non solo dalla sede dell&#39;aneurisma: per questo può interessare <strong><a class="qref" id="qr47" href="../domande/scritti/malattie-cerebrovascolari.html#q295" data-q="domande/scritti/malattie-cerebrovascolari.html#q295" title="Chiesto allo scritto: 1 quesito">contemporaneamente più distretti arteriosi</a></strong>, anche lontani dall&#39;aneurisma rotto.</p>
+</aside>
+<h2 id="emorragia-intraparenchimale-intracerebrale">Emorragia intraparenchimale (intracerebrale)</h2><p class="qref-h"><a class="qref" href="../domande/scritti/malattie-cerebrovascolari.html#q305" data-q="domande/scritti/malattie-cerebrovascolari.html#q305 domande/scritti/malattie-cerebrovascolari.html#q336" title="Chiesto allo scritto: 2 quesiti">Allo scritto su questo argomento: 2 quesiti</a></p>
+<p><strong>Definizione</strong>: raccolta di sangue nel parenchima cerebrale per rottura di un vaso, con possibile estensione ai ventricoli o allo spazio subaracnoideo. Circa il 10-15% degli ictus, ma mortalità elevata (~40% a un mese).</p>
+<p><strong>Sede</strong>:</p>
+<ul>
+<li><strong>Profonde</strong> (tipiche dell&#39;ipertensione): <strong>putamen</strong> (la più frequente, ~35%, con coinvolgimento della <strong><a class="qref" id="qr48" href="../domande/scritti/malattie-cerebrovascolari.html#q330" data-q="domande/scritti/malattie-cerebrovascolari.html#q330" title="Chiesto allo scritto: 1 quesito">capsula interna</a></strong>), <strong>talamo</strong> (~20%, spesso con inondazione ventricolare), <strong>cervelletto</strong> (~10%), <strong>ponte</strong> (~5-10%), caudato.</li>
+<li><strong>Lobari</strong> (superficiali, sostanza bianca sottocorticale): ipertensione, ma anche <strong><a class="qref" id="qr49" href="../domande/scritti/malattie-cerebrovascolari.html#q333" data-q="domande/scritti/malattie-cerebrovascolari.html#q333 domande/scritti/malattie-cerebrovascolari.html#q347" title="Chiesto allo scritto: 2 quesiti">angiopatia amiloide</a></strong>, malformazioni, tumori, coagulopatie, farmaci.</li>
+<li>Classificazione attuale: <strong>sopratentoriali</strong> (gangli della base, talamo, lobari) e <strong>sottotentoriali</strong> (cervelletto, tronco).</li>
+</ul>
+<p><strong>Eziologia</strong> (ragionare per età):</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Anziano</th>
+<th>Giovane</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Ipertensione</strong> (~60-70%): <strong>lipoialinosi</strong> e necrosi fibrinoide delle perforanti, microaneurismi di <strong><a class="qref" id="qr50" href="../domande/scritti/malattie-cerebrovascolari.html#q320" data-q="domande/scritti/malattie-cerebrovascolari.html#q320 domande/scritti/malattie-cerebrovascolari.html#q330" title="Chiesto allo scritto: 2 quesiti">Charcot-Bouchard</a></strong></td>
+<td><strong>malformazioni vascolari</strong> (<strong>MAV</strong>, <strong>cavernomi</strong>)</td>
+</tr>
+<tr>
+<td><strong>Angiopatia amiloide cerebrale</strong>: deposito di β-amiloide nella parete dei vasi corticali e leptomeningei → emorragie <strong>lobari</strong> ricorrenti (diagnosi di CAA &quot;probabile&quot; in vita con i <strong>criteri di Boston 2.0</strong>, 2022, alla RM SWI/T2*), <strong>microsanguinamenti</strong> corticali e <strong>siderosi superficiale</strong> alla RM (criteri di Boston), deterioramento cognitivo; non legata all&#39;ipertensione</td>
+<td><strong>droghe</strong> (cocaina, anfetamine)</td>
+</tr>
+<tr>
+<td><strong>Anticoagulanti</strong> (warfarin e DOAC) e antiaggreganti, <strong>trombolisi</strong></td>
+<td>coagulopatie (emofilia, piastrinopenie, leucemie)</td>
+</tr>
+<tr>
+<td>tumori (metastasi di <strong>melanoma</strong>, <strong>coriocarcinoma</strong>, rene, polmone; glioblastoma)</td>
+<td>eclampsia, trombosi venosa cerebrale, vasculiti</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Clinica</strong>: esordio <strong>improvviso</strong>, spesso durante attività, con <strong>deficit focale</strong> che <strong>peggiora in minuti-ore</strong> (l&#39;ematoma cresce nelle prime 3-6 ore), <strong>cefalea</strong>, <strong>vomito</strong>, <strong>ipertensione</strong> marcata, <strong>alterazione della coscienza</strong> (più frequente e precoce che nell&#39;ischemia); crisi epilettiche (soprattutto lobari). Clinicamente <strong>non si distingue con certezza dall&#39;ictus ischemico</strong> → <strong>TC obbligatoria</strong>.</p>
+<ul>
+<li><strong>Putaminale/capsulo-nucleare</strong>: emiplegia ed emipoestesia controlaterali proporzionali (all&#39;inizio flaccide, poi spastiche), paralisi faciale centrale, <strong>deviazione dello sguardo verso la lesione</strong>, afasia (dominante) o neglect, emianopsia, sopore.</li>
+<li><strong>Talamica</strong>: emipoestesia (tutte le modalità), emiparesi, <strong>sguardo deviato verso il basso</strong> e verso il naso, pupille piccole, afasia talamica, idrocefalo.</li>
+<li><strong>Cerebellare</strong>: <strong><a class="qref" id="qr51" href="../domande/scritti/malattie-cerebrovascolari.html#q281" data-q="domande/scritti/malattie-cerebrovascolari.html#q281 domande/scritti/malattie-cerebrovascolari.html#q321" title="Chiesto allo scritto: 2 quesiti">vertigine</a></strong>, <strong>vomito</strong>, cefalea occipitale, <strong>atassia</strong> (impossibile stare in piedi), nistagmo, paralisi dello sguardo verso il lato della lesione, <strong>senza emiparesi</strong>; rischio di <strong>compressione del tronco</strong> e <strong>idrocefalo</strong> ostruttivo → emergenza neurochirurgica.</li>
+<li><strong>Pontina</strong>: <strong>coma</strong> rapido, <strong>tetraplegia</strong>, <strong>pupille a punta di spillo</strong> reagenti, paralisi dello sguardo orizzontale, ocular bobbing, ipertermia, respiro anomalo; prognosi spesso infausta.</li>
+<li><strong><a class="qref" id="qr52" href="../domande/scritti/malattie-cerebrovascolari.html#q333" data-q="domande/scritti/malattie-cerebrovascolari.html#q333" title="Chiesto allo scritto: 1 quesito">Lobare</a></strong>: deficit secondo la sede (emianopsia occipitale, afasia temporale, ecc.), cefalea, crisi.</li>
+</ul>
+<p><strong>Diagnosi</strong>:</p>
+<ul>
+<li><strong><a class="qref" id="qr53" href="../domande/scritti/malattie-cerebrovascolari.html#q323" data-q="domande/scritti/malattie-cerebrovascolari.html#q323" title="Chiesto allo scritto: 1 quesito">TC senza mdc</a></strong>: lesione <strong>iperdensa</strong> (sangue acuto), con edema e effetto massa; poi diventa isodensa e ipodensa in settimane. Il <strong>&quot;spot sign&quot;</strong> all&#39;angio-TC predice l&#39;espansione dell&#39;ematoma. Il <strong>punteggio ICH</strong> stima la mortalità (GCS, volume ≥ 30 mL, sangue intraventricolare, sede sottotentoriale, età ≥ 80).</li>
+<li><strong>Anziano iperteso con emorragia in sede tipica</strong> → di solito basta la TC.</li>
+<li><strong>Giovane</strong> (&lt; 45 anni), <strong>non iperteso</strong>, sede <strong>atipica</strong> (lobare, vicino alle scissure silviana o interemisferica), sangue subaracnoideo associato → <strong>angio-TC/angio-RM</strong> e, se dubbia, <strong><a class="qref" id="qr54" href="../domande/scritti/malattie-cerebrovascolari.html#q311" data-q="domande/scritti/malattie-cerebrovascolari.html#q311 domande/scritti/malattie-cerebrovascolari.html#q323" title="Chiesto allo scritto: 2 quesiti">angiografia</a></strong> (MAV, aneurismi, fistole durali); <strong>RM</strong> (anche a distanza, dopo il riassorbimento) per <strong>cavernomi</strong> (non visibili all&#39;angiografia), tumori, angiopatia amiloide (microemorragie in sequenze T2*/SWI).</li>
+</ul>
+<p><strong>Terapia medica</strong>:</p>
+<ul>
+<li><strong>Evacuazione mini-invasiva</strong> (stereotassica/endoscopica): nel trial <strong>ENRICH (2024)</strong> ha migliorato l&#39;outcome nelle emorragie <strong>lobari di 30-80 ml</strong> trattate entro 24 h.</li>
+<li><strong>Pressione arteriosa</strong>: ridurre rapidamente la <strong>PAS a ~140 mmHg</strong> (tra 130 e 150) nelle prime ore (labetalolo, urapidil, nicardipina), evitando cali bruschi eccessivi;</li>
+<li><strong>inversione della coagulazione</strong> il prima possibile: <strong>warfarin</strong> → <strong>concentrato di complesso protrombinico (PCC) + vitamina K e.v.</strong>; <strong>dabigatran</strong> → <strong>idarucizumab</strong>; <strong>inibitori del fattore Xa</strong> → <strong>andexanet alfa</strong> o PCC; eparina → protamina; le trasfusioni di piastrine non sono indicate nei pazienti in antiaggreganti (peggiorano l&#39;esito);</li>
+<li>controllo della glicemia e della febbre, prevenzione della TVP con compressione pneumatica (eparina a basse dosi dopo 24-48 h se l&#39;ematoma è stabile), trattamento delle crisi (non profilassi);</li>
+<li>trattamento dell&#39;<strong>ipertensione endocranica</strong> (capo a 30°, osmoterapia); <strong>niente corticosteroidi</strong>.</li>
+</ul>
+<p><strong>Terapia chirurgica</strong>:</p>
+<ul>
+<li><strong>Ematoma cerebellare &gt; 3 cm</strong> (o con compressione del tronco o idrocefalo) → <strong>evacuazione chirurgica urgente</strong> (craniectomia suboccipitale): può salvare la vita;</li>
+<li><strong>idrocefalo</strong> da inondazione ventricolare → <strong>derivazione ventricolare esterna</strong> (± fibrinolisi intraventricolare);</li>
+<li><strong>ematomi lobari</strong> superficiali (&lt; 1 cm dalla corteccia), di grandi dimensioni, in pazienti che peggiorano → craniotomia o tecniche <strong>mini-invasive</strong> (aspirazione endoscopica o stereotassica);</li>
+<li><strong>ematomi profondi</strong> (putamen, talamo): di regola <strong>terapia medica</strong> (la chirurgia non migliora l&#39;esito), salvo casi selezionati; craniectomia decompressiva come misura salvavita;</li>
+<li>trattamento della causa (MAV, aneurisma, cavernoma).</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti si dice che le emorragie profonde non sono mai chirurgiche: è vero per putamen e talamo, ma va ricordata l&#39;eccezione dell&#39;<strong>ematoma cerebellare</strong> (&gt; 3 cm o con compressione del tronco/idrocefalo), che richiede <strong>evacuazione urgente</strong>.</p>
+</aside>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Emorragie intracerebrali</p><p><strong>Frequenza all&#39;orale</strong>: <strong>frequente</strong> (9 racconti). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li><strong>Mariniello</strong>: tipica da perforanti, vuole anche le <strong>cause ematologiche</strong>; clinica capsulo-nucleare con compromissione della coscienza; atipica: cavernomi, gliomi.</li>
+<li><strong>Tedeschi</strong>: cause ipertensione e MAV; il cavernoma non si vede all&#39;angiografia; nelle MAV &quot;letto capillare&quot;, non &quot;arteriole&quot;. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Emorragie talamiche e ventricoli</p><p><strong>Nel sito</strong>: le emorragie del talamo si estendono <strong>spesso</strong> nei ventricoli.</p>
+<p><strong>Alle E.O.</strong>: Mariniello dice che &quot;non è vero&quot;.</p>
+<p><strong>Cosa fare</strong>: con lui non insistere su questa associazione.</p>
+</aside>
+<h2 id="trombosi-venosa-cerebrale">Trombosi venosa cerebrale</h2>
+<p>(Non trattata negli appunti originali, ma importante.)</p>
+<ul>
+<li>Trombosi dei <strong>seni durali</strong> (sagittale superiore, trasversi) e/o delle vene cerebrali; <strong>giovani donne</strong> (contraccettivi, <strong>gravidanza e puerperio</strong>), trombofilie, infezioni di orecchio/seni/volto, tumori, disidratazione, malattie infiammatorie.</li>
+<li><strong>Meccanismo</strong>: il trombo ostacola il deflusso → sale la <strong>pressione venosa e capillare</strong> a monte → cade la pressione di perfusione, compare <strong>edema</strong> (prima <strong>vasogenico</strong>, poi anche citotossico) e si rompe la barriera → <strong>infarti venosi spesso emorragici</strong>, che <strong>non rispettano i territori arteriosi</strong> e possono essere <strong>bilaterali</strong> (tipico del seno sagittale superiore e del seno retto). La trombosi dei <strong>seni durali</strong> blocca inoltre il riassorbimento del liquor → <strong>ipertensione endocranica</strong>. Da qui la logica dell&#39;<strong>anticoagulazione anche con infarto emorragico</strong>: si tratta la causa (il trombo che ostruisce), non il sangue già uscito.</li>
+<li>Clinica variabile e spesso subacuta: <strong>cefalea</strong> (90%, a volte unico sintomo, anche a rombo di tuono), <strong>ipertensione endocranica</strong> (papilledema, diplopia da VI), <strong>crisi epilettiche</strong>, deficit focali, encefalopatia; <strong>infarti venosi spesso emorragici</strong>, non rispettano i territori arteriosi, a volte bilaterali.</li>
+<li>Diagnosi: <strong>angio-RM venosa</strong> o <strong>angio-TC venosa</strong>; il D-dimero normale non la esclude.</li>
+<li>Terapia: <strong>anticoagulazione</strong> con eparina <strong>anche in presenza di infarti emorragici</strong>, poi anticoagulante orale (3-12 mesi o a vita secondo la causa); trattamento delle crisi e dell&#39;ipertensione endocranica; terapia endovascolare nei casi che peggiorano.</li>
+</ul>
+<h2 id="malformazioni-vascolari-cerebrali">Malformazioni vascolari cerebrali</h2>
+<p>Anomalie <strong>congenite</strong> dello sviluppo vascolare: <strong>malformazioni artero-venose (MAV)</strong>, <strong>malformazioni cavernose (cavernomi)</strong>, <strong>teleangectasie capillari</strong>, <strong>anomalie venose dello sviluppo (angiomi venosi)</strong>; le <strong>fistole artero-venose durali</strong> sono di solito acquisite.</p>
+<h3 id="malformazioni-cavernose-cavernomi">Malformazioni cavernose (cavernomi)</h3><p class="qref-h"><a class="qref" href="../domande/scritti/malattie-cerebrovascolari.html#q282" data-q="domande/scritti/malattie-cerebrovascolari.html#q282 domande/scritti/malattie-cerebrovascolari.html#q288 domande/scritti/malattie-cerebrovascolari.html#q289 domande/scritti/malattie-cerebrovascolari.html#q324 domande/scritti/malattie-cerebrovascolari.html#q325" title="Chiesto allo scritto: 5 quesiti">Allo scritto su questo argomento: 5 quesiti</a></p>
+<ul>
+<li>Agglomerati di capillari <strong>sinusoidali</strong> dilatati a parete sottile ialinizzata, <strong>senza tessuto nervoso interposto</strong> e <strong>senza arterie afferenti</strong> visibili: flusso lento, spesso <strong>trombizzati</strong>; aspetto a &quot;<strong>mora</strong>&quot;.</li>
+<li>70-80% <strong>sopratentoriali</strong>; sporadici (di solito singoli, spesso associati a un&#39;anomalia venosa) o <strong>familiari AD</strong> (multipli; geni <strong>CCM1/KRIT1, CCM2, CCM3</strong>).</li>
+<li>Clinica: spesso <strong>asintomatici</strong> (reperto occasionale); <strong>crisi epilettiche</strong> (la manifestazione più frequente, nei sopratentoriali); <strong>piccole emorragie</strong> ricorrenti (lobari &quot;atipiche&quot;, di solito lievi); deficit focali progressivi nelle lesioni del <strong>tronco</strong>.</li>
+<li><strong>Diagnosi</strong>: <strong>RM</strong> (con sequenze <em><em>T2</em>/SWI</em>*): aspetto a &quot;<strong>popcorn</strong>&quot; con nucleo a segnale misto (metemoglobina, iperintenso in T1 e T2) e <strong>anello periferico ipointenso</strong> di <strong>emosiderina</strong>; la TC è poco specifica; l&#39;<strong>angiografia è negativa</strong> (malformazione &quot;angiograficamente occulta&quot;).</li>
+<li><strong>Terapia</strong>: osservazione con RM periodiche negli asintomatici; <strong>asportazione chirurgica</strong> (ben delimitati e clivabili) nelle lesioni accessibili che hanno sanguinato, causano crisi farmacoresistenti o deficit progressivi; radiochirurgia in casi selezionati.</li>
+</ul>
+<aside class="callout c-esame"><p class="callout-title">All'esame</p><p>Alcuni docenti preferiscono il termine &quot;<strong>malformazioni cavernose</strong>&quot; a &quot;angiomi&quot; o &quot;cavernomi&quot; (il suffisso <em>-oma</em> richiama un tumore).</p>
+</aside>
+<h3 id="malformazioni-artero-venose-mav">Malformazioni artero-venose (MAV)</h3><p class="qref-h"><a class="qref" href="../domande/scritti/malattie-cerebrovascolari.html#q327" data-q="domande/scritti/malattie-cerebrovascolari.html#q327" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<ul>
+<li><strong>Gomitolo (nido) di vasi anomali</strong> in cui le <strong><a class="qref" id="qr55" href="../domande/scritti/malattie-cerebrovascolari.html#q281" data-q="domande/scritti/malattie-cerebrovascolari.html#q281 domande/scritti/malattie-cerebrovascolari.html#q287 domande/scritti/malattie-cerebrovascolari.html#q293 domande/scritti/malattie-cerebrovascolari.html#q320 domande/scritti/malattie-cerebrovascolari.html#q330" title="Chiesto allo scritto: 5 quesiti">arterie</a></strong> si collegano direttamente alle <strong>vene</strong> <strong>senza letto capillare</strong> → <strong><a class="qref" id="qr56" href="../domande/scritti/malattie-cerebrovascolari.html#q306" data-q="domande/scritti/malattie-cerebrovascolari.html#q306 domande/scritti/malattie-cerebrovascolari.html#q315" title="Chiesto allo scritto: 2 quesiti">shunt</a></strong> ad alto flusso, <strong>vene &quot;arterializzate&quot;</strong> dilatate (pareti ispessite, sangue rosso), <strong><a class="qref" id="qr57" href="../domande/scritti/malattie-cerebrovascolari.html#q307" data-q="domande/scritti/malattie-cerebrovascolari.html#q307" title="Chiesto allo scritto: 1 quesito">furto</a></strong> di sangue dal parenchima circostante (ischemia relativa), gliosi, aneurismi associati sulle arterie afferenti o nel nido.</li>
+<li>Rare; sintomatiche soprattutto tra la <strong>2ª e la 4ª decade</strong>; 85-90% <strong>sopratentoriali</strong>.</li>
+<li><strong>Clinica</strong>:<ul>
+<li><strong>emorragia</strong> (intraparenchimale, subaracnoidea, intraventricolare): la presentazione più frequente (~50%), soprattutto nei <strong>bambini</strong>; rischio di sanguinamento ~2-4%/anno (più alto dopo un primo sanguinamento, con aneurismi associati, drenaggio venoso profondo, sede profonda);</li>
+<li><strong>crisi epilettiche</strong> (~30%);</li>
+<li><strong>cefalea</strong> (a volte emicrania-simile, sempre dallo stesso lato), <strong>deficit focali progressivi</strong> (furto), soffio intracranico;</li>
+<li>nei neonati, MAV della <strong>vena di Galeno</strong> con scompenso cardiaco ad alta portata e idrocefalo.</li>
+</ul>
+</li>
+<li><strong>Diagnosi</strong>: TC (calcificazioni, emorragia), <strong>angio-TC/angio-RM</strong> (RM: &quot;vuoti di flusso&quot; serpiginosi in T2), <strong>angiografia digitale</strong> (indispensabile: arterie afferenti, nido, <strong>vene di drenaggio</strong>, aneurismi; pianificazione).</li>
+<li><strong>Scala di Spetzler-Martin</strong> (rischio chirurgico, da I a V): <strong>dimensioni</strong> (&lt; 3 cm = 1; 3-6 cm = 2; &gt; 6 cm = 3) + <strong>area eloquente</strong> (0/1) + <strong>drenaggio venoso profondo</strong> (0/1).</li>
+<li><strong>Terapia</strong> (spesso combinata, in centri esperti):<ul>
+<li><strong>chirurgia</strong> (microchirurgica): chiusura delle afferenze e asportazione del nido; ideale per MAV di grado I-II; rischi: emorragia, ischemia, <strong>edema da iperperfusione</strong> (<em>normal perfusion pressure breakthrough</em>: il tessuto circostante, privo di autoregolazione, riceve improvvisamente il flusso);</li>
+<li><strong>embolizzazione endovascolare</strong> (colle e liquidi embolizzanti, spirali per le fistole ad alto flusso, particelle): come trattamento unico o per ridurre il nido prima della chirurgia o della radiochirurgia;</li>
+<li><strong>radiochirurgia stereotassica</strong> (Gamma Knife): per MAV <strong>piccole (&lt; 3 cm)</strong> e <strong>profonde</strong>/in aree eloquenti; l&#39;occlusione avviene gradualmente in <strong>2-3 anni</strong> (proliferazione dell&#39;intima), periodo in cui il rischio di emorragia persiste.</li>
+</ul>
+</li>
+<li>Le <strong>MAV non rotte</strong> hanno un rischio di sanguinamento relativamente basso: lo studio ARUBA ha suggerito che nella maggior parte dei casi la terapia medica (osservazione) dia risultati migliori a medio termine; la decisione va individualizzata.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Spetzler-Martin: &quot;SED&quot;</p><p><strong>S</strong>ize (dimensioni) · <strong>E</strong>loquence (area eloquente) · <strong>D</strong>renaggio venoso (profondo). Punteggio 1-5: più alto = più rischiosa la chirurgia.</p>
+</aside>
+<h2 id="aneurismi-intracranici">Aneurismi intracranici</h2><p class="qref-h"><a class="qref" href="../domande/scritti/malattie-cerebrovascolari.html#q309" data-q="domande/scritti/malattie-cerebrovascolari.html#q309" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<figure class="schema"><svg role="img" aria-label="Poligono di Willis visto dal basso: le comunicanti (in colore) chiudono il circolo; i punti rossi sono le sedi più frequenti degli aneurismi sacculari." viewBox="0 0 560 400" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round">
+<line x1="250" y1="70" x2="245" y2="18"/><line x1="290" y1="70" x2="295" y2="18"/>
+<line x1="250" y1="70" x2="290" y2="70" class="acc"/>
+<line x1="200" y1="140" x2="250" y2="70"/><line x1="340" y1="140" x2="290" y2="70"/>
+<path d="M200 140 Q130 120 60 132"/><path d="M340 140 Q410 120 480 132"/>
+<line x1="200" y1="140" x2="212" y2="232" class="acc"/><line x1="340" y1="140" x2="328" y2="232" class="acc"/>
+<line x1="270" y1="245" x2="212" y2="232"/><line x1="270" y1="245" x2="328" y2="232"/>
+<path d="M212 232 Q150 250 90 290"/><path d="M328 232 Q390 250 450 290"/>
+<line x1="270" y1="245" x2="270" y2="335"/>
+<line x1="270" y1="335" x2="230" y2="385"/><line x1="270" y1="335" x2="310" y2="385"/>
+</g>
+<circle cx="200" cy="140" r="9" class="box" stroke-width="2"/><circle cx="340" cy="140" r="9" class="box" stroke-width="2"/>
+<g class="redf"><circle cx="270" cy="70" r="7"/><circle cx="203" cy="166" r="7"/><circle cx="96" cy="126" r="7"/><circle cx="270" cy="245" r="7"/></g>
+<text x="230" y="14" text-anchor="end">ACA (A2)</text><text x="310" y="14">ACA (A2)</text>
+<text x="270" y="58" text-anchor="middle" class="acc-t" font-weight="700">AComA</text>
+<text x="184" y="126" text-anchor="end">ACI</text><text x="356" y="126">ACI</text>
+<text x="60" y="150">ACM</text><text x="470" y="150" text-anchor="end">ACM</text>
+<text x="190" y="196" text-anchor="end" class="acc-t" font-weight="700">PComA</text><text x="350" y="196" class="acc-t" font-weight="700">PComA</text>
+<text x="96" y="306">ACP</text><text x="444" y="306" text-anchor="end">ACP</text>
+<text x="282" y="300">basilare</text>
+<text x="200" y="394" text-anchor="end">vertebrali</text>
+<g transform="translate(372 18)" font-size="11.5">
+<circle cx="6" cy="0" r="6" class="redf"/><text x="18" y="4">sedi di aneurisma più frequenti:</text>
+<text x="18" y="20">AComA ~35% · PComA ~30%</text>
+<text x="18" y="35">biforcazione ACM ~20%</text>
+<text x="18" y="50">apice della basilare ~5%</text>
+</g>
+</svg><figcaption>Poligono di Willis visto dal basso: le comunicanti (in colore) chiudono il circolo; i punti rossi sono le sedi più frequenti degli aneurismi sacculari.</figcaption></figure>
+
+
+<p><strong>Definizione</strong>: dilatazione circoscritta di un&#39;arteria in un punto di minore resistenza della parete. Prevalenza nella popolazione ~3%; più frequenti dopo i 50 anni e nelle donne.</p>
+<p><strong>Tipi</strong>:</p>
+<ol>
+<li><strong>Sacciformi (berry, &quot;a bacca&quot;)</strong> (~90%): debolezza congenita/acquisita della <strong>tonaca media</strong> e della <strong>lamina elastica</strong> alle <strong><a class="qref" id="qr58" href="../domande/scritti/malattie-cerebrovascolari.html#q300" data-q="domande/scritti/malattie-cerebrovascolari.html#q300 domande/scritti/malattie-cerebrovascolari.html#q301" title="Chiesto allo scritto: 2 quesiti">biforcazioni</a></strong> del poligono di Willis; con un <strong>colletto</strong> (definito &quot;largo&quot; se il rapporto cupola/colletto &lt; 2 o colletto &gt; 4 mm) e una <strong>cupola</strong>. Multipli nel ~20-30%.<ul>
+<li><strong>Sedi</strong>: <strong>comunicante anteriore</strong> (~30-35%), <strong><a class="qref" id="qr59" href="../domande/scritti/malattie-cerebrovascolari.html#q286" data-q="domande/scritti/malattie-cerebrovascolari.html#q286" title="Chiesto allo scritto: 1 quesito">comunicante posteriore</a></strong>/ACI (~30%), <strong>biforcazione dell&#39;ACM</strong> (~20%), <strong>apice della basilare</strong> (~5-10%), altre (PICA, vertebrali).</li>
+<li><strong>Fattori di rischio</strong>: <strong>fumo</strong>, <strong>ipertensione</strong>, alcol, familiarità (≥ 2 parenti di primo grado), <strong>rene policistico autosomico dominante</strong>, <strong>Ehlers-Danlos</strong> (tipo vascolare), Marfan, <strong>displasia fibromuscolare</strong>, <strong>coartazione aortica</strong>, deficit di α1-antitripsina.</li>
+</ul>
+</li>
+<li><strong><a class="qref" id="qr60" href="../domande/scritti/malattie-cerebrovascolari.html#q300" data-q="domande/scritti/malattie-cerebrovascolari.html#q300" title="Chiesto allo scritto: 1 quesito">Fusiformi</a></strong> (aterosclerotici o dissecanti): dilatazione dell&#39;intera circonferenza, senza colletto, spesso vertebro-basilari, nell&#39;anziano.</li>
+<li><strong>Micotici (infettivi)</strong>: da emboli settici (<strong>endocardite</strong>), sulle diramazioni <strong>distali</strong> dell&#39;ACM; immunodepressi.</li>
+<li><strong>Traumatici</strong>: da traumi penetranti o chirurgici, spesso distali.</li>
+</ol>
+<p><strong>Clinica</strong>:</p>
+<ul>
+<li>spesso <strong>asintomatici</strong> (scoperti casualmente);</li>
+<li><strong>rottura → ESA</strong> (vedi sopra), a volte con ematoma intraparenchimale (ACM, ACA) o inondazione ventricolare; precipitata da sforzi, rapporti sessuali, aumenti pressori (anche lo stress emotivo); <strong>emorragie sentinella</strong>;</li>
+<li><strong>effetto massa</strong> (aneurismi in crescita o <strong>giganti &gt; 25 mm</strong>):<ul>
+<li><strong>comunicante posteriore</strong> → <strong>paralisi del III</strong> omolaterale <strong><a class="qref" id="qr61" href="../domande/scritti/malattie-cerebrovascolari.html#q286" data-q="domande/scritti/malattie-cerebrovascolari.html#q286" title="Chiesto allo scritto: 1 quesito">con midriasi</a></strong> (fibre pupillari superficiali, coinvolte per prime), poi ptosi e oftalmoplegia, con dolore retro-orbitario/sopraccigliare: da trattare come un&#39;<strong><a class="qref" id="qr62" href="../domande/scritti/malattie-cerebrovascolari.html#q286" data-q="domande/scritti/malattie-cerebrovascolari.html#q286" title="Chiesto allo scritto: 1 quesito">emergenza</a></strong> (rischio di rottura imminente);</li>
+<li><strong>ACI intracavernosa</strong> → paralisi del <strong>VI</strong> (o sindrome del seno cavernoso), fistola carotido-cavernosa se si rompe;</li>
+<li><strong>ACI sopraclinoidea / oftalmica</strong> → compressione del <strong>nervo ottico</strong> o del <strong>chiasma</strong> (deficit del campo visivo);</li>
+<li>aneurismi giganti → deficit focali, crisi, ischemie da trombi nella sacca.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Rischio di rottura</strong> degli aneurismi non rotti: aumenta con <strong>dimensioni</strong> (&gt; 7 mm), sede (<strong><a class="qref" id="qr63" href="../domande/scritti/malattie-cerebrovascolari.html#q292" data-q="domande/scritti/malattie-cerebrovascolari.html#q292" title="Chiesto allo scritto: 1 quesito">circolo posteriore</a></strong>, comunicanti), <strong>crescita</strong> nel tempo, <strong>forma irregolare</strong> (lobulazioni, <em>daughter sac</em>), ipertensione, fumo, precedente ESA da un altro aneurisma, popolazione (giapponesi, finlandesi). Scala <strong>PHASES</strong>. Gli aneurismi <strong>&lt; 7 mm del circolo anteriore</strong> hanno un rischio molto basso (studio ISUIA): spesso si sceglie l&#39;<strong>osservazione</strong> con angio-RM periodiche e il controllo dei fattori di rischio (stop al fumo, PA).</p>
+<p><strong>Trattamento</strong> (degli aneurismi rotti, sempre, e di quelli non rotti a rischio):</p>
+<ul>
+<li><strong>Coiling endovascolare</strong> (spirali di platino rilasciate nella sacca tramite microcatetere dalla femorale, inducono la trombosi): <strong>prima scelta</strong> nella maggior parte degli aneurismi rotti quando fattibile (studio <strong>ISAT</strong>: meno morte e disabilità a 1 anno rispetto al clipping), ideale per il <strong>circolo posteriore</strong> (basilare) e nei pazienti anziani o in cattive condizioni. Limiti: aneurismi a <strong>colletto largo</strong> (rischio di migrazione delle spire: si usano palloncini, stent o <em>flow diverter</em>), occlusioni incomplete e ricanalizzazioni (follow-up angiografico).</li>
+<li><strong>Clipping microchirurgico</strong> (craniotomia, clip in titanio sul <strong>colletto</strong> preservando il vaso): occlusione <strong>più completa e duratura</strong>; preferito negli aneurismi dell&#39;<strong>ACM</strong> (spesso a colletto largo con rami che originano dal colletto), in quelli con <strong><a class="qref" id="qr64" href="../domande/scritti/malattie-cerebrovascolari.html#q342" data-q="domande/scritti/malattie-cerebrovascolari.html#q342" title="Chiesto allo scritto: 1 quesito">ematoma intraparenchimale</a></strong> voluminoso da evacuare e nei pazienti giovani con aneurismi favorevoli.</li>
+<li><strong>Flow diverter</strong> (stent a maglie fitte che deviano il flusso): aneurismi grandi, fusiformi, a colletto largo, non rotti.</li>
+<li>La scelta dipende da <strong>sede, morfologia</strong>, età, condizioni cliniche ed esperienza del centro (decisione multidisciplinare).</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Coil o clip?</p><p><strong>Coil</strong> = <strong>C</strong>ircolo posteriore, <strong>C</strong>olletto stretto, <strong>C</strong>ondizioni cliniche scadenti.
+<strong>Clip</strong> = arteria cerebrale <strong>M</strong>edia, colletto largo, <strong>ematoma</strong> da evacuare, giovane.</p>
+</aside>
+<h2 id="sindromi-lobari-danno-focale-corticale">Sindromi lobari (danno focale corticale)</h2><p class="qref-h"><a class="qref" href="../domande/scritti/vista-e-campo-visivo.html#q191" data-q="domande/scritti/vista-e-campo-visivo.html#q191" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<p>Riepilogo utile per la diagnosi di sede (deficitarie e irritative).</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Lobo</th>
+<th>Sindrome deficitaria</th>
+<th>Sindrome irritativa</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Frontale – prefrontale</strong> (aree 9, 10, 46, orbitarie 11-13, cingolo anteriore)</td>
+<td><strong>sindrome frontale</strong>: deficit di <strong>attenzione</strong> e <strong>funzioni esecutive</strong> (pianificazione, flessibilità, perseverazione), <strong><a class="qref" id="qr65" href="../domande/scritti/malattie-cerebrovascolari.html#q317" data-q="domande/scritti/malattie-cerebrovascolari.html#q317" title="Chiesto allo scritto: 1 quesito">apatia/abulia</a></strong> (dorsolaterale e mediale), <strong>disinibizione</strong>, euforia, puerilità, scarsa critica, comportamento d&#39;utilizzazione (orbitaria), <strong>riflessi arcaici</strong>, <strong>paratonia</strong>, incontinenza; anosmia e <strong>sindrome di Foster Kennedy</strong> (meningioma olfattivo)</td>
+<td>crisi frontali (automatismi ipercinetici bilaterali, brevi, notturne)</td>
+</tr>
+<tr>
+<td><strong>Frontale – precentrale</strong> (aree 4, 6, 8, 44-45)</td>
+<td>emiparesi <strong><a class="qref" id="qr66" href="../domande/scritti/malattie-cerebrovascolari.html#q281" data-q="domande/scritti/malattie-cerebrovascolari.html#q281 domande/scritti/malattie-cerebrovascolari.html#q310" title="Chiesto allo scritto: 2 quesiti">corticale</a></strong> non proporzionale (facio-brachiale o crurale), <strong>deviazione dello sguardo verso la lesione</strong> (area 8), aprassia, <strong>afasia di Broca</strong> (44-45 dominante), aprassia della marcia (bilaterale)</td>
+<td><strong>crisi jacksoniane</strong> motorie; crisi versive con deviazione dello sguardo <strong>dal lato opposto</strong></td>
+</tr>
+<tr>
+<td><strong>Temporale</strong> (41-42 uditive, 22 Wernicke, mesiale: ippocampo, amigdala, uncus)</td>
+<td><strong>afasia di Wernicke</strong> (dominante), <strong>amusia</strong> e agnosie uditive, <strong>quadrantanopsia superiore</strong> (ansa di Meyer), disturbi di memoria (mesiale, soprattutto bilaterale), <strong>sindrome di Klüver-Bucy</strong> (lesioni <strong>bilaterali</strong> di amigdala: <strong>iperoralità</strong>, ipersessualità, docilità, agnosia visiva, ipermetamorfosi)</td>
+<td><strong>crisi temporali</strong>: allucinazioni uditive, <strong>olfattive e gustative</strong> (crisi uncinate), visive <strong>complesse</strong>, vertigini, <strong>aura epigastrica</strong>, déjà vu, paura, <strong>automatismi</strong> oro-alimentari; crisi focali con consapevolezza compromessa</td>
+</tr>
+<tr>
+<td><strong>Parietale</strong> (3-1-2 sensitive; 5-7 associative; 39-40 lobulo inferiore)</td>
+<td>deficit delle sensibilità <strong>combinate</strong> (astereognosia, discriminazione, <strong>estinzione</strong>), deficit propriocettivo, <strong>quadrantanopsia inferiore</strong>; <strong>dominante</strong>: <strong>Gerstmann</strong>, aprassia ideativa/ideomotoria, alessia con agrafia; <strong>non dominante</strong>: <strong>neglect</strong>, <strong>anosognosia</strong>, emisomatoagnosia, aprassia costruttiva e dell&#39;abbigliamento</td>
+<td>crisi sensitive jacksoniane; illusioni corporee e spaziali (sindrome di &quot;<strong>Alice nel paese delle meraviglie</strong>&quot;: macro/micropsia, alterazioni dello schema corporeo, anche nell&#39;emicrania)</td>
+</tr>
+<tr>
+<td><strong>Occipitale</strong> (17 primaria, 18-19 associative)</td>
+<td><strong>emianopsia omonima</strong> controlaterale (con risparmio maculare), quadrantanopsie (labbro superiore → quadrante inferiore e viceversa), <strong>cecità corticale</strong> (bilaterale; Anton se negata), agnosie visive, acromatopsia, alessia pura (sinistra + splenio), Balint (parieto-occipitale bilaterale)</td>
+<td>allucinazioni visive <strong>elementari</strong> (fosfeni, lampi colorati) in crisi o aura; illusioni visive (aree associative)</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Allucinazioni e sede</p><p><strong>Occipitale</strong> → allucinazioni visive <strong>semplici</strong> (lampi, luci).
+<strong>Temporale</strong> → allucinazioni <strong>complesse</strong> (scene, persone, voci, musica), <strong>odori</strong> e <strong>sapori</strong>.</p>
+</aside>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti tra i deficit temporali è citata un&#39;&quot;ipoacusia bilaterale&quot;: una lesione <strong>temporale monolaterale non causa ipoacusia</strong> (proiezioni uditive bilaterali); un deficit uditivo centrale richiede lesioni <strong>bilaterali</strong>.</p>
+</aside>
+</article><aside class="related" id="domande-correlate" aria-labelledby="rel-15">
+<p class="related-title" id="rel-15">Mettiti alla prova</p><ul><li><a href="../domande/scritti/malattie-cerebrovascolari.html"><span>Scritti d'esame 2020-2026 (dal PDF)</span>Malattie cerebrovascolari <em>(70 domande)</em></a></li><li><a href="../domande/autoverifica/patologia-cerebrovascolare.html"><span>Autoverifica per capitolo</span>Patologia cerebrovascolare <em>(43 domande)</em></a></li></ul></aside><nav class="pager" aria-label="Capitoli">
+<a rel="prev" href="../neurologia/coma-coscienza.html"><span>← Precedente</span>Coma e alterazioni della coscienza</a>
+<a rel="next" href="../neurologia/tumori-intracranici.html"><span>Successivo →</span>Tumori intracranici</a>
+</nav><script src="../assets/explain.js" defer></script></main>
+  <nav class="toc" aria-label="In questa pagina"><p>In questa pagina</p><ul><li><a href="#circolo-cerebrale">Circolo cerebrale</a></li><li><a href="#ictus-definizioni-ed-epidemiologia">Ictus: definizioni ed epidemiologia</a></li><li><a href="#ictus-ischemico">Ictus ischemico</a></li><li><a href="#attacco-ischemico-transitorio-tia">Attacco ischemico transitorio (TIA)</a></li><li><a href="#emorragia-subaracnoidea-esa-spontanea">Emorragia subaracnoidea (ESA) spontanea</a></li><li><a href="#emorragia-intraparenchimale-intracerebrale">Emorragia intraparenchimale (intracerebrale)</a></li><li><a href="#trombosi-venosa-cerebrale">Trombosi venosa cerebrale</a></li><li><a href="#malformazioni-vascolari-cerebrali">Malformazioni vascolari cerebrali</a></li><li><a href="#aneurismi-intracranici">Aneurismi intracranici</a></li><li><a href="#sindromi-lobari-danno-focale-corticale">Sindromi lobari (danno focale corticale)</a></li></ul></nav>
+</div>
+<footer class="site-footer"><p>Materiale di studio rielaborato da appunti universitari (Neurobreak, Neuro 2Plus, Psyconion, Psichia 2Plus). Non è un consiglio clinico: verifica sempre su testi, linee guida e materiale della cattedra.</p></footer>
+</body>
+</html>

@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Funzioni cognitive: afasie, aprassie, agnosie, memoria · NeuroStudio</title>
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/search-index.js" defer></script>
+<script src="../assets/app.js" defer></script>
+<script src="../assets/cerca.js" defer></script>
+<script src="../assets/study.js" defer></script>
+<script src="../assets/schemi.js" defer></script>
+<script src="../assets/visite.js" defer></script>
+<script src="../assets/backup.js" defer></script>
+<script src="../assets/pdf.js" defer></script>
+</head>
+<body data-root="../" data-page="neurologia/funzioni-cognitive.html">
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+<header class="topbar">
+  <button class="menu-btn" aria-expanded="false" aria-controls="sidebar">Menu</button>
+  <a class="brand" href="../index.html">NeuroStudio</a>
+  <div class="search">
+    <label for="q" class="sr-only">Cerca un argomento</label>
+    <input id="q" type="search" placeholder="Cerca… (es. Wernicke, SLA, litio)" autocomplete="off" spellcheck="false" aria-controls="risultati">
+    <ul id="risultati" class="results" hidden></ul>
+  </div>
+</header>
+<div class="shell">
+  <nav id="sidebar" class="sidebar" aria-label="Argomenti"><a class="nav-sim" href="../simulazione.html">Simulazione d'esame scritto</a><a class="nav-sim" href="../ripasso.html">Ripasso di oggi<span class="st-count"></span></a><a class="nav-sim" href="../ripasso-rapido.html">Ripasso rapido: mnemoniche</a><a class="nav-sim" href="../piano.html">Piano di studio</a><p class="nav-sec">Strumenti</p><ul><li><a href="../professori-eo.html">Professori ed E.O.</a></li><li><a href="../casi-clinici.html">Casi clinici</a></li><li><a href="../confronti.html">Tabelle di confronto</a></li><li><a href="../farmaci.html">Schede farmaci</a></li><li><a href="../fornarate.html">Fornarate</a></li><li><a href="../animazioni.html">Animazioni</a></li></ul><p class="nav-sec">Neurologia</p><ul><li><a href="../neurologia/sensibilita.html">Sensibilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/motilita.html">Motilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/sistema-nervoso-autonomo.html">Sistema nervoso autonomo</a></li><li><a href="../neurologia/funzioni-cognitive.html" aria-current="page">Funzioni cognitive: afasie, aprassie, agnosie, memoria</a></li><li><a href="../neurologia/nervi-cranici-olfattivo-ottico.html">Nervi cranici I e II: olfatto e vista</a></li><li><a href="../neurologia/nervi-oculomotori-pupilla.html">Nervi oculomotori (III, IV, VI), pupilla e sguardo coniugato</a></li><li><a href="../neurologia/trigemino-faciale.html">Trigemino (V) e faciale (VII)</a></li><li><a href="../neurologia/nervo-stato-acustico.html">Nervo stato-acustico (VIII): udito, vertigine e nistagmo</a></li><li><a href="../neurologia/nervi-bulbari-sindromi-tronco.html">Nervi bulbari (IX-XII) e sindromi del tronco encefalico</a></li><li><a href="../neurologia/midollo-spinale.html">Midollo spinale e patologie correlate</a></li><li><a href="../neurologia/atassie.html">Atassie</a></li><li><a href="../neurologia/epilessie.html">Epilessie</a></li><li><a href="../neurologia/cefalee.html">Cefalee</a></li><li><a href="../neurologia/traumi-cranici.html">Traumi cranici</a></li><li><a href="../neurologia/coma-coscienza.html">Coma e alterazioni della coscienza</a></li><li><a href="../neurologia/patologia-cerebrovascolare.html">Patologia cerebrovascolare</a></li><li><a href="../neurologia/tumori-intracranici.html">Tumori intracranici</a></li><li><a href="../neurologia/liquor-ipertensione-idrocefalo.html">Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../neurologia/infezioni-snc.html">Infezioni del sistema nervoso centrale</a></li><li><a href="../neurologia/demenze.html">Demenze</a></li><li><a href="../neurologia/malattie-extrapiramidali.html">Malattie extrapiramidali</a></li><li><a href="../neurologia/malattie-motoneurone.html">Malattie del motoneurone</a></li><li><a href="../neurologia/malattie-demielinizzanti.html">Malattie demielinizzanti</a></li><li><a href="../neurologia/malformazioni-cranio-spinali.html">Malformazioni cranio-spinali</a></li><li><a href="../neurologia/neuropatie-periferiche.html">Neuropatie periferiche</a></li><li><a href="../neurologia/miopatie.html">Miopatie</a></li><li><a href="../neurologia/giunzione-neuromuscolare.html">Malattie della giunzione neuromuscolare</a></li><li><a href="../neurologia/sonno.html">Sonno e disturbi del sonno</a></li></ul><p class="nav-sec">Psichiatria</p><ul><li><a href="../psichiatria/esame-stato-mentale.html">Introduzione ed esame di stato mentale</a></li><li><a href="../psichiatria/difese-psicoterapia-tso.html">Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../psichiatria/schizofrenia-psicosi.html">Schizofrenia e altri disturbi psicotici</a></li><li><a href="../psichiatria/disturbi-depressivi.html">Disturbi depressivi</a></li><li><a href="../psichiatria/disturbo-bipolare-catatonia.html">Disturbo bipolare e catatonia</a></li><li><a href="../psichiatria/disturbi-ansia.html">Disturbi d'ansia</a></li><li><a href="../psichiatria/psicofarmaci.html">Psicofarmaci</a></li><li><a href="../psichiatria/doc-correlati.html">Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../psichiatria/trauma-stress.html">Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../psichiatria/disturbi-dissociativi.html">Disturbi dissociativi</a></li><li><a href="../psichiatria/sintomi-somatici.html">Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../psichiatria/disturbi-alimentari.html">Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../psichiatria/disforia-genere.html">Disforia di genere</a></li><li><a href="../psichiatria/impulsi-condotta.html">Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../psichiatria/disturbi-sostanze.html">Disturbi correlati a sostanze</a></li><li><a href="../psichiatria/disturbi-neurocognitivi.html">Disturbi neurocognitivi: delirium</a></li><li><a href="../psichiatria/disturbi-personalita.html">Disturbi di personalità</a></li><li><a href="../psichiatria/disturbi-neurosviluppo.html">Disturbi del neurosviluppo: disabilità intellettiva, autismo, ADHD</a></li></ul><p class="nav-sec">Domande · Scritti d'esame 2020-2026</p><ul><li><a href="../domande/scritti/semeiotica-motoria-tono-riflessi-movimenti-anomali.html">Semeiotica motoria: tono, riflessi, movimenti anomali</a></li><li><a href="../domande/scritti/sensibilita-e-dolore.html">Sensibilità e dolore</a></li><li><a href="../domande/scritti/nervi-cranici.html">Nervi cranici</a></li><li><a href="../domande/scritti/vista-e-campo-visivo.html">Vista e campo visivo</a></li><li><a href="../domande/scritti/epilessia-e-crisi.html">Epilessia e crisi</a></li><li><a href="../domande/scritti/cefalee.html">Cefalee</a></li><li><a href="../domande/scritti/malattie-cerebrovascolari.html">Malattie cerebrovascolari</a></li><li><a href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html">Tumori, ipertensione endocranica, idrocefalo</a></li><li><a href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html">Traumi cranici e vertebro-midollari</a></li><li><a href="../domande/scritti/midollo-spinale-radici-e-plessi.html">Midollo spinale, radici e plessi</a></li><li><a href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html">Nervi periferici, muscolo e placca neuromuscolare</a></li><li><a href="../domande/scritti/infezioni-e-malattie-demielinizzanti.html">Infezioni e malattie demielinizzanti</a></li><li><a href="../domande/scritti/disturbi-del-movimento-malattie-degenerative-e-demenze.html">Disturbi del movimento, malattie degenerative e demenze</a></li><li><a href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html">Coscienza, sonno, funzioni corticali e neuroanatomia</a></li><li><a href="../domande/scritti/psicopatologia-generale-e-diagnosi-dsm-5.html">Psicopatologia generale e diagnosi (DSM-5)</a></li><li><a href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html">Schizofrenia, psicosi e antipsicotici</a></li><li><a href="../domande/scritti/disturbi-dell-umore.html">Disturbi dell'umore</a></li><li><a href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html">Ansia, DOC, trauma e disturbi somatici</a></li><li><a href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html">Personalità, disturbi alimentari e neurosviluppo</a></li><li><a href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html">Sostanze, delirium e psicofarmacologia</a></li></ul><p class="nav-sec">Domande · Autoverifica per capitolo</p><ul><li><a href="../domande/autoverifica/sensibilita.html">Autoverifica · Sensibilità</a></li><li><a href="../domande/autoverifica/motilita.html">Autoverifica · Motilità</a></li><li><a href="../domande/autoverifica/sistema-nervoso-autonomo.html">Autoverifica · Sistema nervoso autonomo</a></li><li><a href="../domande/autoverifica/funzioni-cognitive.html">Autoverifica · Funzioni cognitive</a></li><li><a href="../domande/autoverifica/nervi-cranici-olfattivo-ottico.html">Autoverifica · Nervi cranici I e II</a></li><li><a href="../domande/autoverifica/nervi-oculomotori-pupilla.html">Autoverifica · Nervi oculomotori e pupilla</a></li><li><a href="../domande/autoverifica/trigemino-faciale.html">Autoverifica · Trigemino e faciale</a></li><li><a href="../domande/autoverifica/nervo-stato-acustico.html">Autoverifica · Nervo VIII</a></li><li><a href="../domande/autoverifica/nervi-bulbari-sindromi-tronco.html">Autoverifica · Nervi bulbari e sindromi del tronco</a></li><li><a href="../domande/autoverifica/midollo-spinale.html">Autoverifica · Midollo spinale</a></li><li><a href="../domande/autoverifica/atassie.html">Autoverifica · Atassie</a></li><li><a href="../domande/autoverifica/epilessie.html">Autoverifica · Epilessie</a></li><li><a href="../domande/autoverifica/cefalee.html">Autoverifica · Cefalee</a></li><li><a href="../domande/autoverifica/traumi-cranici.html">Autoverifica · Traumi cranici</a></li><li><a href="../domande/autoverifica/coma-coscienza.html">Autoverifica · Coma e coscienza</a></li><li><a href="../domande/autoverifica/patologia-cerebrovascolare.html">Autoverifica · Patologia cerebrovascolare</a></li><li><a href="../domande/autoverifica/tumori-intracranici.html">Autoverifica · Tumori intracranici</a></li><li><a href="../domande/autoverifica/liquor-ipertensione-idrocefalo.html">Autoverifica · Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../domande/autoverifica/infezioni-snc.html">Autoverifica · Infezioni del sistema nervoso</a></li><li><a href="../domande/autoverifica/demenze.html">Autoverifica · Demenze</a></li><li><a href="../domande/autoverifica/malattie-extrapiramidali.html">Autoverifica · Malattie extrapiramidali</a></li><li><a href="../domande/autoverifica/malattie-motoneurone.html">Autoverifica · Malattie del motoneurone</a></li><li><a href="../domande/autoverifica/malattie-demielinizzanti.html">Autoverifica · Malattie demielinizzanti</a></li><li><a href="../domande/autoverifica/malformazioni-cranio-spinali.html">Autoverifica · Malformazioni cranio-spinali</a></li><li><a href="../domande/autoverifica/neuropatie-periferiche.html">Autoverifica · Neuropatie periferiche</a></li><li><a href="../domande/autoverifica/miopatie.html">Autoverifica · Miopatie</a></li><li><a href="../domande/autoverifica/giunzione-neuromuscolare.html">Autoverifica · Malattie della giunzione neuromuscolare</a></li><li><a href="../domande/autoverifica/esame-stato-mentale.html">Autoverifica · Introduzione ed esame di stato mentale</a></li><li><a href="../domande/autoverifica/difese-psicoterapia-tso.html">Autoverifica · Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../domande/autoverifica/schizofrenia-psicosi.html">Autoverifica · Schizofrenia e altri disturbi psicotici</a></li><li><a href="../domande/autoverifica/disturbi-depressivi.html">Autoverifica · Disturbi depressivi</a></li><li><a href="../domande/autoverifica/disturbo-bipolare-catatonia.html">Autoverifica · Disturbo bipolare e catatonia</a></li><li><a href="../domande/autoverifica/disturbi-ansia.html">Autoverifica · Disturbi d'ansia</a></li><li><a href="../domande/autoverifica/psicofarmaci.html">Autoverifica · Psicofarmaci</a></li><li><a href="../domande/autoverifica/doc-correlati.html">Autoverifica · Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../domande/autoverifica/trauma-stress.html">Autoverifica · Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../domande/autoverifica/disturbi-dissociativi.html">Autoverifica · Disturbi dissociativi</a></li><li><a href="../domande/autoverifica/sintomi-somatici.html">Autoverifica · Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../domande/autoverifica/disturbi-alimentari.html">Autoverifica · Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../domande/autoverifica/disforia-genere.html">Autoverifica · Disforia di genere</a></li><li><a href="../domande/autoverifica/impulsi-condotta.html">Autoverifica · Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../domande/autoverifica/disturbi-sostanze.html">Autoverifica · Disturbi correlati a sostanze</a></li><li><a href="../domande/autoverifica/disturbi-neurocognitivi.html">Autoverifica · Disturbi neurocognitivi: delirium</a></li><li><a href="../domande/autoverifica/disturbi-personalita.html">Autoverifica · Disturbi di personalità</a></li></ul></nav>
+  <main id="contenuto" tabindex="-1"><p class="crumb"><a href="../index.html">Home</a> › <a href="../index.html#neurologia">Neurologia</a> <a class="crumb-jump" href="#domande-correlate">Vai alle domande ↓</a></p><article id="testo"><h1 id="funzioni-cognitive-afasie-aprassie-agnosie-memoria">Funzioni cognitive: afasie, aprassie, agnosie, memoria</h1>
+<p>Le funzioni nervose superiori (linguaggio, prassie, gnosie, attenzione spaziale, memoria) dipendono da reti corticali lateralizzate. Il loro deficit ha un forte <strong>valore localizzatorio</strong>.</p>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Lateralizzazione: chi fa cosa</p><p><strong>Emisfero sinistro (dominante)</strong> = <strong>L</strong>inguaggio, <strong>L</strong>ettura, <strong>L</strong>ogica, prassie (centro prassico), calcolo → lesione: afasia, aprassia ideomotoria/ideativa, Gerstmann.
+<strong>Emisfero destro</strong> = <strong>S</strong>pazio, <strong>S</strong>chema corporeo, volti, prosodia emotiva → lesione: <strong>neglect</strong>, anosognosia, aprassia dell&#39;abbigliamento e costruttiva, prosopagnosia.</p>
+</aside>
+<h2 id="linguaggio-e-afasie">Linguaggio e afasie</h2>
+<h3 id="basi-anatomiche">Basi anatomiche</h3>
+<ul>
+<li>L&#39;emisfero <strong><a class="qref" id="qr1" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q705" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q705 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q715 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q730 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q750" title="Chiesto allo scritto: 4 quesiti">dominante</a></strong> per il linguaggio è il <strong><a class="qref" id="qr2" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q736" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q736" title="Chiesto allo scritto: 1 quesito">sinistro</a></strong> in circa il <strong>95-99% dei destrimani</strong> e in circa <strong>2/3 dei mancini</strong>. Dominanza e preferenza manuale sono collegate e probabilmente su base genetica.</li>
+<li>L&#39;emisfero destro conserva un <strong>linguaggio automatico</strong> non intenzionale (esclamazioni, imprecazioni, preghiere, canzoni, giorni della settimana, sequenze numeriche) e la <strong>prosodia emotiva</strong>: per questo afasici gravi possono cantare o imprecare; un secondo ictus a destra fa perdere anche questo.</li>
+</ul>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Struttura</th>
+<th>Sede</th>
+<th>Funzione</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Area di Broca</strong></td>
+<td>piede (parte posteriore) del <strong>giro frontale inferiore</strong> sinistro (F3), <strong>aree 44-45</strong> (pars opercularis e triangularis)</td>
+<td>programmazione motoria ed espressione del linguaggio, grammatica</td>
+</tr>
+<tr>
+<td><strong>Area di Wernicke</strong></td>
+<td>terzo posteriore del <strong>giro temporale superiore</strong> sinistro (T1), <strong>area 22</strong> posteriore (con estensione a giro sopramarginale 40 e angolare 39)</td>
+<td>comprensione, accesso al lessico</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr3" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q707" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q707" title="Chiesto allo scritto: 1 quesito">Fascicolo arcuato</a></strong></td>
+<td>sostanza bianca profonda parieto-temporale</td>
+<td>collega Wernicke → Broca: <strong><a class="qref" id="qr4" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q707" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q707" title="Chiesto allo scritto: 1 quesito">ripetizione</a></strong></td>
+</tr>
+<tr>
+<td><strong>Giro angolare (39)</strong></td>
+<td>lobulo parietale inferiore</td>
+<td>lettura e scrittura (integrazione visivo-uditiva)</td>
+</tr>
+<tr>
+<td>Vie corticobulbari/corticospinali</td>
+<td>da Broca e area motoria</td>
+<td>esecuzione articolatoria e grafica</td>
+</tr>
+<tr>
+<td>Aree uditive primarie <strong>41-42</strong> (giri di Heschl) e visive (17)</td>
+<td></td>
+<td>ingresso uditivo e visivo</td>
+</tr>
+</tbody></table>
+</div>
+<figure class="schema"><svg role="img" aria-label="Il circuito del linguaggio nell'emisfero sinistro: l'area uditiva porta a Wernicke (comprensione), il fascicolo arcuato collega Wernicke a Broca (ripetizione), Broca comanda la corteccia motoria; il giro angolare collega la lettura al circuito." viewBox="0 0 680 380" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<defs>
+<marker id="li-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="accf"/></marker>
+<marker id="li-p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="pyrf"/></marker>
+</defs>
+<path d="M70 190 C60 110 140 50 260 42 C380 34 520 60 580 130 C615 172 612 228 575 252 C548 270 505 268 480 282 C450 300 410 318 360 316 C300 314 262 296 230 272 C190 276 150 270 112 252 C82 238 72 216 70 190 Z" class="box" stroke-width="2"/>
+<path d="M190 222 C260 205 330 200 420 172" fill="none" stroke="currentColor" stroke-width="2" opacity=".5"/>
+<path d="M330 40 C322 90 300 140 286 205" fill="none" stroke="currentColor" stroke-width="2" opacity=".5"/>
+<text x="100" y="150" class="mut">frontale</text><text x="380" y="70" class="mut">parietale</text><text x="300" y="290" class="mut">temporale</text><text x="560" y="230" class="mut" text-anchor="end">occipitale</text>
+<text x="340" y="30" class="mut" font-size="11">solco centrale</text>
+<g fill="none" stroke-width="3">
+<path d="M424 214 C470 140 300 110 214 188" class="acc" marker-end="url(#li-a)"/>
+<path d="M342 226 L414 226" class="acc" marker-end="url(#li-a)"/>
+<path d="M216 194 L272 182" class="acc" marker-end="url(#li-a)"/>
+<path d="M574 198 C540 170 520 160 494 160" class="pyr" marker-end="url(#li-p)"/>
+<path d="M476 172 L446 210" class="pyr" marker-end="url(#li-p)"/>
+</g>
+<circle cx="205" cy="198" r="14" class="accf" opacity=".85"/>
+<circle cx="282" cy="180" r="9" class="mutf" stroke="currentColor"/>
+<circle cx="332" cy="226" r="10" class="mutf" stroke="currentColor"/>
+<circle cx="430" cy="224" r="14" class="accf" opacity=".85"/>
+<circle cx="482" cy="160" r="11" class="pyrf" opacity=".85"/>
+<circle cx="584" cy="200" r="10" class="pyrf" opacity=".6"/>
+<g font-size="11.5">
+<line x1="198" y1="210" x2="150" y2="320" stroke="currentColor" opacity=".5"/><text x="20" y="336" font-weight="700">Broca (44-45)</text><text x="20" y="350">giro frontale inferiore:</text><text x="20" y="364">produzione, grammatica</text>
+<line x1="276" y1="172" x2="230" y2="100" stroke="currentColor" opacity=".5"/><text x="140" y="92">corteccia motoria (volto)</text>
+<line x1="332" y1="236" x2="330" y2="330" stroke="currentColor" opacity=".5"/><text x="250" y="346" font-weight="700">Heschl (41-42)</text><text x="250" y="360">area uditiva primaria</text>
+<line x1="436" y1="236" x2="470" y2="330" stroke="currentColor" opacity=".5"/><text x="430" y="346" font-weight="700">Wernicke (22 post.)</text><text x="430" y="360">comprensione</text>
+<line x1="488" y1="150" x2="520" y2="96" stroke="currentColor" opacity=".5"/><text x="500" y="74" font-weight="700">giro angolare (39)</text><text x="500" y="88">lettura e scrittura</text>
+<text x="604" y="200">V1 (17)</text>
+<text x="330" y="128" class="acc-t" font-weight="700">fascicolo arcuato: ripetizione</text>
+</g>
+<text x="20" y="22" font-weight="700">Emisfero sinistro, faccia laterale</text>
+</svg><figcaption>Il circuito del linguaggio nell'emisfero sinistro: l'area uditiva porta a Wernicke (comprensione), il fascicolo arcuato collega Wernicke a Broca (ripetizione), Broca comanda la corteccia motoria; il giro angolare collega la lettura al circuito.</figcaption></figure>
+
+
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Gli appunti collocano Wernicke nella &quot;2ª circonvoluzione temporale&quot; e la definiscono &quot;area uditiva primaria&quot;: l&#39;area di Wernicke è nella parte posteriore della <strong>1ª circonvoluzione temporale (temporale superiore)</strong> ed è un&#39;area <strong>associativa</strong>; l&#39;area uditiva <strong>primaria</strong> sono le <strong>aree 41-42</strong> (giri trasversi di Heschl).</p>
+</aside>
+<h3 id="definizioni-cosa-non-e-un-afasia">Definizioni: cosa NON è un&#39;afasia</h3>
+<ul>
+<li><strong><a class="qref" id="qr5" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q702" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q702 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q703 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q704 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q707 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q725 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q736" title="Chiesto allo scritto: 6 quesiti">Afasia</a></strong>: disturbo <strong>acquisito</strong> della produzione e/o comprensione del linguaggio, da lesione cerebrale (soprattutto vascolare o traumatica), in un soggetto che lo aveva normalmente acquisito, <strong>non</strong> spiegato da deficit intellettivi, psichiatrici, sensoriali o motori.</li>
+<li><strong>Disfasia / disturbo evolutivo del linguaggio</strong>: difetto di <strong>acquisizione</strong> nel bambino.</li>
+<li><strong>Disartria</strong>: disturbo dell&#39;<strong>articolazione</strong> (forza o coordinazione dei muscoli fono-articolatori, da lesione centrale o periferica); il linguaggio come &quot;codice&quot; è integro (scrittura e comprensione normali).</li>
+<li><strong>Disfonia/afonia</strong>: alterazione della voce (corde vocali, X nervo).</li>
+<li><strong>Dislalia</strong>: errori articolatori da cause periferiche non neurologiche o funzionali (malformazioni). La <strong>balbuzie</strong> (disfluenza dello sviluppo) è oggi considerata un <strong>disturbo del neurosviluppo</strong>, non una causa &quot;psicogena&quot;.</li>
+<li>Disturbi del pensiero in malattie psichiatriche, ipoacusia.</li>
+</ul>
+<aside class="callout c-esame"><p class="callout-title">All'esame: &quot;Disturbi della parola&quot; (domanda frequente)</p><p>Organizza così:</p>
+<ol>
+<li><strong>Afasia</strong> (disturbo del codice linguistico): forme <strong>deficitarie</strong> (ictus, tumori, demenze) e <strong>irritative</strong> (crisi epilettiche, es. afasia ictale frontale/temporale).</li>
+<li><strong>Disartria</strong> (disturbo dell&#39;articolazione): da <strong>1° motoneurone</strong> (pseudobulbare, spastica), <strong>2° motoneurone</strong> e nervi cranici V, VII, IX, X, XII (paralitica/flaccida: SLA, sindrome di Wallenberg), <strong>cerebellare</strong> (parola scandita), <strong>extrapiramidale</strong> (ipofonica, monotona nel Parkinson).</li>
+<li><strong>Disfonia</strong> (voce): lesione di un ricorrente → voce bitonale; di entrambi → corde in posizione <strong>paramediana</strong> con dispnea/stridore e voce relativamente conservata, oppure <strong>afonia</strong> se le corde restano in posizione intermedia.</li>
+<li><strong>Dislalia</strong>.
+L&#39;afasia non deriva solo da lesioni corticali: anche lesioni <strong>sottocorticali</strong> (talamo, capsula, striato) possono darla.</li>
+</ol>
+</aside>
+<h3 id="esame-del-linguaggio">Esame del linguaggio</h3>
+<ol>
+<li><strong>Eloquio spontaneo</strong>: fluenza, prosodia, sforzo, errori.</li>
+<li><strong>Comprensione</strong>: ordini semplici (&quot;prenda le chiavi&quot;) e via via complessi (&quot;prenda il foglio con la destra, lo pieghi a metà e lo metta sul comodino&quot;); test standardizzato: <strong>Token Test</strong> (test dei gettoni).</li>
+<li><strong>Ripetizione</strong>: parole, <strong>logotomi</strong> (non-parole: &quot;trilibelmo&quot;), frasi di lunghezza crescente.</li>
+<li><strong>Denominazione</strong>: di oggetti mostrati (via visiva) o descritti (via verbale). Se l&#39;errore riguarda solo la via visiva e sparisce con il tatto o l&#39;udito → è un&#39;<strong><a class="qref" id="qr6" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q728" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q728 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q742" title="Chiesto allo scritto: 2 quesiti">agnosia</a></strong>, non un&#39;anomia.</li>
+<li><strong>Lettura</strong> (ad alta voce e comprensione) e <strong>scrittura</strong> (spontanea, sotto dettatura, copia).</li>
+</ol>
+<p><strong>Fluente vs non fluente</strong></p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Parametro</th>
+<th><strong><a class="qref" id="qr7" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q725" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q725" title="Chiesto allo scritto: 1 quesito">Non fluente</a></strong></th>
+<th><strong>Fluente</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Parole/minuto</td>
+<td><strong>&lt; 50</strong></td>
+<td>100-200 (normale o aumentata)</td>
+</tr>
+<tr>
+<td>Lunghezza delle frasi</td>
+<td>≤ 3 parole</td>
+<td>5-6 o più</td>
+</tr>
+<tr>
+<td>Prosodia</td>
+<td>ridotta/assente</td>
+<td>conservata</td>
+</tr>
+<tr>
+<td>Sforzo articolatorio</td>
+<td>presente</td>
+<td>assente</td>
+</tr>
+<tr>
+<td>Struttura</td>
+<td><strong>agrammatismo</strong> (stile telegrafico: nomi e verbi all&#39;infinito, mancano articoli, preposizioni, congiunzioni)</td>
+<td>ricca di parole funzionali, <strong>povera di sostantivi</strong> (vuota di contenuto)</td>
+</tr>
+<tr>
+<td>Sede tipica</td>
+<td><strong>anteriore</strong> (pre-rolandica)</td>
+<td><strong>posteriore</strong> (retro-rolandica)</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Errori nell&#39;eloquio</strong>:</p>
+<ul>
+<li><strong>Parafasie fonemiche (letterali)</strong>: sostituzione di suoni (&quot;vatolo&quot; per &quot;tavolo&quot;).</li>
+<li><strong>Parafasie semantiche</strong>: parola di significato vicino (&quot;sedia&quot; per &quot;tavolo&quot;).</li>
+<li><strong>Parafasie verbali</strong>: una parola reale al posto di un&#39;altra senza relazione.</li>
+<li><strong>Neologismi</strong>: parole inesistenti → se numerosi, <strong>gergo</strong> (&quot;insalata di parole&quot;).</li>
+<li><strong>Anomia</strong>: difficoltà a trovare la parola, con <strong>circonlocuzioni</strong> (&quot;quella cosa per scrivere&quot;) o parole passe-partout (&quot;coso&quot;, &quot;affare&quot;).</li>
+<li><strong>Perseverazioni</strong>, <strong>stereotipie</strong> (ripetizione di una sillaba o parola, es. &quot;tan-tan&quot; del paziente di Broca), <strong>ecolalia</strong> (ripete le parole dell&#39;esaminatore).</li>
+</ul>
+<h3 id="classificazione-delle-afasie">Classificazione delle afasie</h3>
+<p><strong>Regola di base</strong>: Fluenza (F), Comprensione (C), Ripetizione (R).</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Afasia</th>
+<th>Fluenza</th>
+<th>Comprensione</th>
+<th>Ripetizione</th>
+<th>Denominazione</th>
+<th>Sede</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong><a class="qref" id="qr8" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q702" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q702 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q725" title="Chiesto allo scritto: 2 quesiti">Broca</a></strong></td>
+<td>✗</td>
+<td>✓ (difficoltà con frasi complesse)</td>
+<td>✗</td>
+<td>✗</td>
+<td>F3 sinistro, insula anteriore, sostanza bianca fino al putamen (ACM, <strong>branca superiore</strong>)</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr9" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q704" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q704 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q736" title="Chiesto allo scritto: 2 quesiti">Wernicke</a></strong></td>
+<td>✓</td>
+<td>✗</td>
+<td>✗</td>
+<td>✗</td>
+<td>T1 posteriore sinistro (ACM, <strong>branca inferiore</strong>)</td>
+</tr>
+<tr>
+<td><strong>Globale</strong></td>
+<td>✗</td>
+<td>✗</td>
+<td>✗</td>
+<td>✗</td>
+<td>intera area perisilviana (ACM prossimale, <strong>carotide interna</strong>)</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr10" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q707" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q707" title="Chiesto allo scritto: 1 quesito">Conduzione</a></strong></td>
+<td>✓</td>
+<td>✓</td>
+<td><strong>✗✗</strong> (deficit dominante)</td>
+<td>✗ (lieve)</td>
+<td><strong>fascicolo arcuato</strong>, giro sopramarginale, insula</td>
+</tr>
+<tr>
+<td><strong>Transcorticale motoria</strong></td>
+<td>✗</td>
+<td>✓</td>
+<td><strong>✓</strong></td>
+<td>✗</td>
+<td>frontale anteriore/superiore a Broca o <strong>area motoria supplementare</strong> (<strong>ACA</strong>, spartiacque anteriore)</td>
+</tr>
+<tr>
+<td><strong>Transcorticale sensoriale</strong></td>
+<td>✓</td>
+<td>✗</td>
+<td><strong>✓</strong> (anche ecolalia)</td>
+<td>✗</td>
+<td>temporo-parieto-occipitale (<strong>spartiacque ACM-ACP</strong>)</td>
+</tr>
+<tr>
+<td><strong>Transcorticale mista (isolamento delle aree del linguaggio)</strong></td>
+<td>✗</td>
+<td>✗</td>
+<td><strong>✓</strong> (ecolalia)</td>
+<td>✗</td>
+<td>spartiacque bilaterale (ipoperfusione: arresto cardiaco, stenosi carotidea)</td>
+</tr>
+<tr>
+<td><strong>Anomica (amnestica)</strong></td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td><strong>✗</strong></td>
+<td>giro angolare, temporale inferiore; anche lesioni diffuse</td>
+</tr>
+</tbody></table>
+</div>
+<figure class="schema"><svg role="img" aria-label="Albero decisionale delle afasie: fluenza, comprensione, ripetizione." viewBox="0 0 680 302" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<rect x="288" y="8" width="104" height="28" rx="6" class="soft"/><text x="340" y="27" font-weight="700" text-anchor="middle" font-size="11.5">Fluente?</text><line x1="340" y1="36" x2="170" y2="74" stroke="currentColor" opacity=".55" stroke-width="1.5"/><text x="249" y="57" class="red-t" text-anchor="end" font-size="10.5">no</text><line x1="340" y1="36" x2="510" y2="74" stroke="currentColor" opacity=".55" stroke-width="1.5"/><text x="431" y="57" class="acc-t" text-anchor="start" font-size="10.5">sì</text><rect x="118" y="74" width="104" height="28" rx="6" class="soft"/><text x="170" y="93" font-weight="700" text-anchor="middle" font-size="11.5">Comprende?</text><rect x="458" y="74" width="104" height="28" rx="6" class="soft"/><text x="510" y="93" font-weight="700" text-anchor="middle" font-size="11.5">Comprende?</text><line x1="170" y1="102" x2="85" y2="140" stroke="currentColor" opacity=".55" stroke-width="1.5"/><text x="121.5" y="123" class="red-t" text-anchor="end" font-size="10.5">no</text><line x1="170" y1="102" x2="255" y2="140" stroke="currentColor" opacity=".55" stroke-width="1.5"/><text x="218.5" y="123" class="acc-t" text-anchor="start" font-size="10.5">sì</text><rect x="33" y="140" width="104" height="28" rx="6" class="soft"/><text x="85" y="159" font-weight="700" text-anchor="middle" font-size="11.5">Ripete?</text><rect x="203" y="140" width="104" height="28" rx="6" class="soft"/><text x="255" y="159" font-weight="700" text-anchor="middle" font-size="11.5">Ripete?</text><line x1="510" y1="102" x2="425" y2="140" stroke="currentColor" opacity=".55" stroke-width="1.5"/><text x="461.5" y="123" class="red-t" text-anchor="end" font-size="10.5">no</text><line x1="510" y1="102" x2="595" y2="140" stroke="currentColor" opacity=".55" stroke-width="1.5"/><text x="558.5" y="123" class="acc-t" text-anchor="start" font-size="10.5">sì</text><rect x="373" y="140" width="104" height="28" rx="6" class="soft"/><text x="425" y="159" font-weight="700" text-anchor="middle" font-size="11.5">Ripete?</text><rect x="543" y="140" width="104" height="28" rx="6" class="soft"/><text x="595" y="159" font-weight="700" text-anchor="middle" font-size="11.5">Ripete?</text><line x1="85" y1="168" x2="42.5" y2="208" stroke="currentColor" opacity=".55" stroke-width="1.5"/><text x="57.75" y="190" class="red-t" text-anchor="end" font-size="10.5">no</text><rect x="2.5" y="208" width="80" height="60" rx="6" class="box"/><text x="42.5" y="224" font-weight="700" text-anchor="middle" font-size="10">Globale</text>
+<text x="42.5" y="238" text-anchor="middle" font-size="10">perisilviana</text>
+<text x="42.5" y="252" class="mut" text-anchor="middle" font-size="10">intera</text><line x1="85" y1="168" x2="127.5" y2="208" stroke="currentColor" opacity=".55" stroke-width="1.5"/><text x="112.25" y="190" class="acc-t" text-anchor="start" font-size="10.5">sì</text><rect x="87.5" y="208" width="80" height="60" rx="6" class="box"/><text x="127.5" y="224" font-weight="700" text-anchor="middle" font-size="10">Transcorticale</text>
+<text x="127.5" y="238" text-anchor="middle" font-size="10">mista</text>
+<text x="127.5" y="252" class="mut" text-anchor="middle" font-size="10">spartiacque</text><line x1="255" y1="168" x2="212.5" y2="208" stroke="currentColor" opacity=".55" stroke-width="1.5"/><text x="227.75" y="190" class="red-t" text-anchor="end" font-size="10.5">no</text><rect x="172.5" y="208" width="80" height="60" rx="6" class="box"/><text x="212.5" y="224" font-weight="700" text-anchor="middle" font-size="10">Broca</text>
+<text x="212.5" y="238" text-anchor="middle" font-size="10">F3 (ACM</text>
+<text x="212.5" y="252" class="mut" text-anchor="middle" font-size="10">superiore)</text><line x1="255" y1="168" x2="297.5" y2="208" stroke="currentColor" opacity=".55" stroke-width="1.5"/><text x="282.25" y="190" class="acc-t" text-anchor="start" font-size="10.5">sì</text><rect x="257.5" y="208" width="80" height="60" rx="6" class="box"/><text x="297.5" y="224" font-weight="700" text-anchor="middle" font-size="10">Transcorticale</text>
+<text x="297.5" y="238" text-anchor="middle" font-size="10">motoria</text>
+<text x="297.5" y="252" class="mut" text-anchor="middle" font-size="10">AMS (ACA)</text><line x1="425" y1="168" x2="382.5" y2="208" stroke="currentColor" opacity=".55" stroke-width="1.5"/><text x="397.75" y="190" class="red-t" text-anchor="end" font-size="10.5">no</text><rect x="342.5" y="208" width="80" height="60" rx="6" class="box"/><text x="382.5" y="224" font-weight="700" text-anchor="middle" font-size="10">Wernicke</text>
+<text x="382.5" y="238" text-anchor="middle" font-size="10">T1 posteriore</text>
+<text x="382.5" y="252" class="mut" text-anchor="middle" font-size="10">(ACM inf.)</text><line x1="425" y1="168" x2="467.5" y2="208" stroke="currentColor" opacity=".55" stroke-width="1.5"/><text x="452.25" y="190" class="acc-t" text-anchor="start" font-size="10.5">sì</text><rect x="427.5" y="208" width="80" height="60" rx="6" class="box"/><text x="467.5" y="224" font-weight="700" text-anchor="middle" font-size="10">Transcorticale</text>
+<text x="467.5" y="238" text-anchor="middle" font-size="10">sensoriale</text>
+<text x="467.5" y="252" class="mut" text-anchor="middle" font-size="10">ACM-ACP</text><line x1="595" y1="168" x2="552.5" y2="208" stroke="currentColor" opacity=".55" stroke-width="1.5"/><text x="567.75" y="190" class="red-t" text-anchor="end" font-size="10.5">no</text><rect x="512.5" y="208" width="80" height="60" rx="6" class="box"/><text x="552.5" y="224" font-weight="700" text-anchor="middle" font-size="10">Conduzione</text>
+<text x="552.5" y="238" text-anchor="middle" font-size="10">fascicolo</text>
+<text x="552.5" y="252" class="mut" text-anchor="middle" font-size="10">arcuato</text><line x1="595" y1="168" x2="637.5" y2="208" stroke="currentColor" opacity=".55" stroke-width="1.5"/><text x="622.25" y="190" class="acc-t" text-anchor="start" font-size="10.5">sì</text><rect x="597.5" y="208" width="80" height="60" rx="6" class="box"/><text x="637.5" y="224" font-weight="700" text-anchor="middle" font-size="10">Anomica</text>
+<text x="637.5" y="238" text-anchor="middle" font-size="10">giro</text>
+<text x="637.5" y="252" class="mut" text-anchor="middle" font-size="10">angolare</text><text x="10" y="292" font-weight="700" font-size="11.5">Le transcorticali "salvano la ripetizione": il circuito Wernicke → arcuato → Broca è intatto.</text>
+</svg><figcaption>Albero decisionale delle afasie: fluenza, comprensione, ripetizione.</figcaption></figure>
+
+
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Le transcorticali &quot;salvano la ripetizione&quot;</p><p><strong>&quot;Trans-corticale = il ponte resta in piedi&quot;</strong>: il circuito Wernicke → arcuato → Broca è <strong>intatto</strong> (la lesione è <em>intorno</em>), quindi il paziente <strong>ripete</strong> bene.
+Transcorticale <strong>motoria</strong> = Broca con ripetizione salva. Transcorticale <strong><a class="qref" id="qr11" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q736" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q736" title="Chiesto allo scritto: 1 quesito">sensoriale</a></strong> = Wernicke con ripetizione salva.</p>
+</aside>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Broca vs Wernicke</p><p><strong>Broca = &quot;Broken speech&quot;</strong>: parla a fatica, telegrafico, <strong>capisce</strong> e ne è <strong>consapevole</strong> (frustrazione, depressione).
+<strong>Wernicke = &quot;Wordy, but makes no sense&quot;</strong>: parla tanto e fluente, ma <strong>non capisce</strong> e <strong>non se ne accorge</strong> (anosognosia).
+Topografia: <strong>B</strong>roca <strong>B</strong>ranca superiore della ACM (frontale) con <strong>emiparesi</strong> brachio-faciale destra; <strong>W</strong>ernicke branca inferiore (temporale) con <strong>quadrantanopsia superiore destra</strong> e spesso senza deficit motori.</p>
+</aside>
+<h4 id="afasie-anteriori-non-fluenti">Afasie anteriori (non fluenti)</h4>
+<p><strong><a class="qref" id="qr12" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q702" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q702 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q725" title="Chiesto allo scritto: 2 quesiti">Afasia di Broca</a></strong> (~20% degli afasici)</p>
+<ul>
+<li>Deficit sia della formulazione (componente afasica) sia dell&#39;articolazione (aprassia verbale).</li>
+<li>Eloquio <strong>non fluente</strong>, faticoso, <strong>agrammatico/telegrafico</strong>, disprosodico, <strong>anomia</strong>; parafasie soprattutto <strong>fonemiche</strong>; stereotipie.</li>
+<li>Le espressioni automatiche e consolidate (il proprio nome, contare, giorni della settimana) sono relativamente conservate.</li>
+<li><strong>Ripetizione alterata</strong> (stessi errori dell&#39;eloquio) → DD con la transcorticale motoria.</li>
+<li><strong><a class="qref" id="qr13" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q707" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q707 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q725 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q736" title="Chiesto allo scritto: 3 quesiti">Comprensione</a></strong> buona per ordini semplici, ridotta per frasi sintatticamente complesse (Token Test).</li>
+<li>Lettura difficoltosa ad alta voce; <strong><a class="qref" id="qr14" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q702" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q702 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q719" title="Chiesto allo scritto: 2 quesiti">agrafia</a></strong> (scrittura spontanea e sotto dettatura alterate, copia relativamente conservata).</li>
+<li><strong><a class="qref" id="qr15" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q706" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q706 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q708" title="Chiesto allo scritto: 2 quesiti">Consapevolezza</a></strong> del deficit con <strong>reazione catastrofica</strong> (frustrazione, depressione).</li>
+<li>Associati: <strong>emiparesi destra</strong> a prevalenza <strong>brachio-faciale</strong>, <strong><a class="qref" id="qr16" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q709" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q709" title="Chiesto allo scritto: 1 quesito">aprassia bucco-facciale</a></strong> e ideomotoria.</li>
+<li>Una lesione limitata alla sola area di Broca dà un&#39;afasia <strong>lieve e transitoria</strong>; il quadro completo richiede l&#39;estensione a insula e sostanza bianca sottostante.</li>
+</ul>
+<p><strong>Afasia globale</strong> (20-25%)</p>
+<ul>
+<li>Lesione di tutta l&#39;area del linguaggio (frontale + temporale): occlusione della <strong>carotide interna</strong> o della <strong>ACM</strong> sinistra prossimale, emorragie, tumori.</li>
+<li>Produzione ridotta a frammenti o stereotipie, comprensione limitata a parole isolate, ripetizione nulla.</li>
+<li>Quasi sempre <strong>emiplegia destra</strong>, emianopsia, deficit sensitivo. Nelle prime giornate può evolvere verso forme meno gravi (es. Broca).</li>
+</ul>
+<p><strong>Afasia transcorticale motoria</strong></p>
+<ul>
+<li>Lesione frontale dorsolaterale anteriore a Broca (area 45-46) o mesiale (<strong>area motoria supplementare</strong>, territorio dell&#39;<strong>ACA</strong>).</li>
+<li>Eloquio non fluente, scarsa <strong>iniziativa verbale</strong> (adinamia), ma <strong>ripetizione e comprensione conservate</strong>.</li>
+</ul>
+<h4 id="afasie-posteriori-fluenti">Afasie posteriori (fluenti)</h4>
+<p><strong><a class="qref" id="qr17" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q704" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q704 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q736" title="Chiesto allo scritto: 2 quesiti">Afasia di Wernicke</a></strong> (~20%)</p>
+<ul>
+<li>Lesione del terzo posteriore di T1 (± T2) sinistro, da embolia/trombosi della <strong>branca inferiore dell&#39;ACM</strong>.</li>
+<li>Eloquio <strong><a class="qref" id="qr18" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q725" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q725 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q736" title="Chiesto allo scritto: 2 quesiti">fluente</a></strong> (anche &gt;100 parole/min, <em>logorrea</em>), prosodia, mimica e gestualità conservate, ma ricco di <strong>parafasie</strong> e <strong>neologismi</strong> fino al <strong>gergo</strong> / &quot;insalata di parole&quot;; anomia.</li>
+<li><strong>Comprensione gravemente compromessa</strong> (orale e scritta); <strong>ripetizione alterata</strong>; lettura e scrittura compromesse.</li>
+<li><strong>Perseverazione</strong> (esempio d&#39;esame: chiedi &quot;alzi il braccio destro&quot; e alza la gamba destra; poi &quot;alzi il braccio sinistro&quot; e alza di nuovo la gamba destra).</li>
+<li><strong><a class="qref" id="qr19" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q724" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q724" title="Chiesto allo scritto: 1 quesito">Anosognosia</a></strong> per l&#39;afasia; può sembrare agitato o &quot;confuso&quot; (rischio di diagnosi errata di delirium o psicosi).</li>
+<li>Associati: <strong>quadrantanopsia superiore destra</strong> (ansa di Meyer) o emianopsia laterale omonima destra; deficit motori spesso assenti.</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Gli appunti citano anche &quot;ipoacusia&quot; nell&#39;afasia di Wernicke: una lesione temporale <strong>monolaterale</strong> non dà ipoacusia, perché ogni coclea proietta bilateralmente. Un deficit uditivo centrale richiede lesioni <strong>bilaterali</strong> (sordità corticale, sordità verbale pura).</p>
+</aside>
+<p><strong>Afasia transcorticale sensoriale</strong> (~2%): lesione temporo-parieto-occipitale (aree 37-39, spartiacque ACM-ACP); come Wernicke ma con <strong>ripetizione conservata</strong> (spesso ecolalia). Si vede anche nella demenza di Alzheimer intermedia.</p>
+<p><strong><a class="qref" id="qr20" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q707" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q707" title="Chiesto allo scritto: 1 quesito">Afasia di conduzione</a></strong> (~4%): lesione del <strong>fascicolo arcuato</strong> / giro sopramarginale / regione silviana posteriore sinistra.</p>
+<ul>
+<li>Eloquio fluente con <strong>parafasie fonemiche</strong> e continui tentativi di autocorrezione (<em>conduite d&#39;approche</em>).</li>
+<li><strong>Ripetizione gravemente compromessa</strong>, sproporzionata rispetto al resto.</li>
+<li>Comprensione buona; lettura ad alta voce e scrittura alterate (la comprensione della lettura è conservata).</li>
+</ul>
+<p><strong>Afasia anomica (amnestica, <em>amnesia nominum</em>)</strong> (~8%)</p>
+<ul>
+<li>Eloquio fluente ma povero di informazioni, con pause, <strong>circonlocuzioni</strong> e parole passe-partout; comprensione, ripetizione, lettura e scrittura conservate.</li>
+<li>La forma meno localizzatoria: giro angolare, temporale inferiore, lesioni diffuse; è spesso la <strong>forma residua</strong> di ogni afasia in recupero e un <strong>segno precoce dell&#39;Alzheimer</strong>.</li>
+</ul>
+<h4 id="afasie-sottocorticali">Afasie sottocorticali</h4>
+<ul>
+<li><strong>Talamiche</strong>: eloquio ridotto, ipofonico, fluttuante, con parafasie semantiche e anomia; <strong>ripetizione conservata</strong>; con lesioni paramediane si associano amnesia, sonnolenza, abulia, paralisi dello sguardo verticale.</li>
+<li><strong>Striato-capsulari</strong>: eloquio non fluente e <strong>disartrico</strong>; comprensione, denominazione e ripetizione variamente compromesse.</li>
+</ul>
+<h4 id="afasia-primaria-progressiva-app">Afasia primaria progressiva (APP)</h4>
+<p>Afasia a esordio subdolo e lentamente progressivo, da malattia neurodegenerativa, <strong>isolata per almeno 2 anni</strong> (criteri di Mesulam; alcuni testi dicono 3) prima che compaiano altri deficit. Se altri domini cognitivi si alterano prima, l&#39;afasia è solo l&#39;esordio di una <strong>demenza</strong> (spesso frontotemporale).</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Variante (Gorno-Tempini 2011)</th>
+<th>Clinica chiave</th>
+<th>Atrofia</th>
+<th>Patologia più frequente</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Non fluente / agrammatica</strong></td>
+<td>agrammatismo, <strong>aprassia della parola</strong>, eloquio faticoso</td>
+<td>frontale inferiore posteriore e insula sinistre</td>
+<td><strong>tau</strong> (DFT, PSP, degenerazione corticobasale)</td>
+</tr>
+<tr>
+<td><strong>Semantica</strong></td>
+<td>perdita del <strong>significato</strong> delle parole, anomia grave, comprensione delle singole parole alterata, dislessia superficiale; eloquio fluente</td>
+<td><strong>polo temporale anteriore</strong> (sinistro)</td>
+<td><strong>TDP-43</strong></td>
+</tr>
+<tr>
+<td><strong>Logopenica</strong></td>
+<td>ricerca della parola con pause, <strong>ripetizione di frasi alterata</strong> (deficit della memoria fonologica a breve termine)</td>
+<td>temporo-parietale posteriore sinistra</td>
+<td><strong>Alzheimer</strong></td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti l&#39;APP è descritta con soglia di 3 anni e senza le tre varianti: la classificazione attuale è quella in <strong>tre varianti</strong> (non fluente, semantica, logopenica), con soglia diagnostica di <strong>2 anni</strong> di isolamento del disturbo.</p>
+</aside>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Varianti di APP</p><p><strong>&quot;Tau è Timido, Temporale è Tdp, Logopenica è Lucida-Alzheimer&quot;</strong>: non fluente → <strong>tau</strong>; semantica (polo <strong>temporale</strong>) → <strong>TDP-43</strong>; logopenica → <strong>Alzheimer</strong>.</p>
+</aside>
+<h3 id="eziologia-e-prognosi-delle-afasie">Eziologia e prognosi delle afasie</h3>
+<p><strong>Cause</strong>:</p>
+<ul>
+<li><strong>Vascolari</strong> (la più frequente): ACM sinistra (branca superiore → Broca; inferiore → Wernicke; prossimale/carotide → globale); <strong>ACA</strong> → transcorticale motoria; <strong>ACP</strong> sinistra con splenio → alessia pura.</li>
+<li><strong>Tumori</strong> dell&#39;emisfero dominante → afasia progressiva.</li>
+<li><strong>Demenze</strong>: nell&#39;Alzheimer l&#39;afasia evolve tipicamente <strong>anomica → transcorticale sensoriale/Wernicke → globale → mutismo</strong>.</li>
+<li><strong>Transitorie</strong>: traumi, ematomi subdurali, infezioni (ascessi, <strong>encefalite erpetica</strong>), TIA, <strong>crisi epilettiche</strong> (afasia ictale o post-critica), emicrania con aura.</li>
+</ul>
+<p><strong>Prognosi</strong> (fattore principale: l&#39;<strong>eziologia</strong>):</p>
+<ul>
+<li>infausta nei tumori maligni;</li>
+<li>migliore nelle forme vascolari, con recupero spesso migliore nelle <strong>emorragie</strong> che negli infarti (l&#39;ematoma comprime ma distrugge meno tessuto);</li>
+<li>altri fattori: gravità iniziale, sede ed estensione, età, riabilitazione logopedica, motivazione.</li>
+<li>Tendenza evolutiva: da non fluente a fluente; la <strong>forma anomica</strong> è la più comune forma finale di recupero.</li>
+</ul>
+<h3 id="disturbi-isolati-della-lettura-e-della-scrittura">Disturbi isolati della lettura e della scrittura</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Disturbo</th>
+<th>Clinica</th>
+<th>Sede</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Alessia con agrafia</strong></td>
+<td>non legge né scrive; linguaggio orale normale; spesso <strong><a class="qref" id="qr21" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q696" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q696" title="Chiesto allo scritto: 1 quesito">sindrome di Gerstmann</a></strong> associata</td>
+<td><strong>giro angolare</strong> sinistro</td>
+</tr>
+<tr>
+<td><strong>Alessia senza agrafia (alessia pura)</strong></td>
+<td>non legge (o legge <strong>lettera per lettera</strong>, lentamente, con difficoltà crescente con la lunghezza della parola) ma <strong>scrive</strong> normalmente, poi non riesce a rileggere ciò che ha scritto; riconosce le lettere tracciandole con il dito; <strong>emianopsia laterale omonima destra</strong>, spesso anomia per i colori</td>
+<td><strong>occipitale sinistro + splenio del corpo calloso</strong> (ACP sinistra): le informazioni visive del lobo occipitale destro non raggiungono le aree del linguaggio (disconnessione dalla <em>visual word form area</em>)</td>
+</tr>
+<tr>
+<td><strong>Agrafia pura</strong></td>
+<td>solo disturbo della scrittura (molto rara)</td>
+<td>perisilviana posteriore, frontale (area di Exner)</td>
+</tr>
+<tr>
+<td><strong>Anartria pura</strong> (afemia)</td>
+<td>non riesce a parlare, ma comprensione, lettura e scrittura integre; spesso transitoria</td>
+<td>sostanza bianca sotto F3 sinistro</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr22" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q695" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q695" title="Chiesto allo scritto: 1 quesito">Sordità verbale pura</a></strong></td>
+<td>non comprende le parole udite (né le ripete, né le scrive sotto dettatura), ma riconosce i suoni non verbali; comprensione dello scritto e scrittura spontanea integre</td>
+<td><strong>giro temporale superiore bilaterale</strong> (disconnessione tra area uditiva primaria e Wernicke)</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Alessia pura</p><p><strong>&quot;Scrive la lettera ma non la può leggere&quot;</strong>: l&#39;emisfero destro <em>vede</em> la parola, ma lo <strong>splenio</strong> interrotto non la consegna all&#39;emisfero sinistro che la <em>capisce</em>.</p>
+</aside>
+<p>Termini evolutivi: <strong>dislessia</strong> e <strong>disgrafia</strong> (difetti di acquisizione); <strong><a class="qref" id="qr23" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q712" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q712 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q714 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q750" title="Chiesto allo scritto: 3 quesiti">alessia</a></strong> e <strong>agrafia</strong> (perdita acquisita).</p>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Afasie</p><p><strong>Frequenza all&#39;orale</strong>: <strong>frequente</strong> (afasie x4, aprassie x5). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li><strong><a class="qref" id="qr24" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q726" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q726" title="Chiesto allo scritto: 1 quesito">Mariniello</a></strong>: Broca = circonvoluzione <strong><a class="qref" id="qr25" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q725" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q725" title="Chiesto allo scritto: 1 quesito">frontale inferiore</a></strong> (&quot;frontale&quot; non basta). <strong>Carotenuto</strong>: transcorticali e quella che perde la ripetizione. <strong>Solari</strong>: aprassie, stereognosia, Gerstmann. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<h2 id="aprassie">Aprassie</h2>
+<h3 id="definizioni">Definizioni</h3>
+<p><strong>Prassie</strong>: capacità di eseguire <strong>gesti appresi</strong> e finalizzati:</p>
+<ul>
+<li><strong>intransitivi</strong> (senza oggetto): <strong>simbolici</strong> (segno della croce, saluto militare, &quot;ciao&quot;), <strong>espressivi/mimici</strong> (sorridere), di imitazione;</li>
+<li><strong>transitivi</strong>: uso (reale o mimato) di oggetti.</li>
+</ul>
+<p><strong><a class="qref" id="qr26" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q700" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q700 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q702 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q709" title="Chiesto allo scritto: 3 quesiti">Aprassia</a></strong>: difficoltà a eseguire movimenti appresi su richiesta, <strong>non</strong> dovuta a paresi, ipercinesie, deficit sensitivi, atassia, deficit di comprensione (afasia) o agnosia.</p>
+<p>Segno tipico: <strong>dissociazione automatico-volontaria</strong> → il paziente esegue bene il gesto <strong>spontaneamente</strong> o nel contesto (si fa il segno della croce entrando in chiesa) ma <strong>non su comando</strong>.</p>
+<h3 id="anatomia-delle-prassie-modello-di-liepmann">Anatomia delle prassie (modello di Liepmann)</h3>
+<ol>
+<li><strong>Centro prassico</strong> (aree associative <strong>parietali inferiori sinistre, 39-40</strong>): <strong>ideazione</strong> del gesto, &quot;formula cinetica&quot; (sequenza dei movimenti), grazie a informazioni polimodali.</li>
+<li><strong>Fascicolo arcuato/fibre associative</strong>: porta il programma alla <strong>corteccia premotoria sinistra</strong> (area 6).</li>
+<li><strong>Corteccia motoria sinistra</strong> (area 4) → arti di destra.</li>
+<li><strong>Corpo calloso</strong> → corteccia premotoria e motoria <strong>destra</strong> → arti di sinistra.</li>
+</ol>
+<p><strong>Conseguenze</strong>: una lesione <strong>sinistra</strong> dà aprassia <strong>bilaterale</strong> (l&#39;emisfero sinistro guida le prassie di entrambi i lati); le lesioni destre danno al massimo disturbi lievi. Possono dare aprassia anche lesioni sottocorticali (talamo anteriore, nucleo lenticolare, putamen).</p>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Ideativa vs ideomotoria</p><p><strong>Ideativa</strong> = &quot;non ha l&#39;<strong>idea</strong>&quot;: <strong>non sa che cosa</strong> fare (sbaglia la <em>sequenza</em> e l&#39;<em>uso degli oggetti</em>: non sa preparare il caffè o accendere una sigaretta). Sede: <strong>centro prassico</strong> (parietale sinistro).
+<strong>Ideomotoria</strong> = &quot;ha l&#39;idea ma non il <strong>motore</strong>&quot;: <strong>sa cosa fare ma non come</strong> (gesto goffo, impreciso, &quot;si avvicina&quot; a quello richiesto; colpisce soprattutto i gesti <strong>intransitivi su comando</strong> e su imitazione). Sede: <strong>disconnessione</strong> tra parietale e premotoria (fascicolo arcuato, frontale premotoria, corpo calloso).</p>
+</aside>
+<h3 id="classificazione">Classificazione</h3>
+<p><strong>Per distretto</strong>: <strong>artuale</strong> (arti, la più frequente, soprattutto mano e dita), <strong><a class="qref" id="qr27" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q709" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q709" title="Chiesto allo scritto: 1 quesito">bucco-facciale</a></strong>, <strong>del tronco</strong> (assiale: sedersi, alzarsi, girarsi nel letto), <strong>della marcia</strong>.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Clinica</th>
+<th>Sede</th>
+<th>Test</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Ideativa</strong> (artuale)</td>
+<td>non organizza la sequenza di azioni, errori nell&#39;uso degli oggetti (<strong>perplessità</strong>, uso erroneo, omissioni, errori di sequenza); i movimenti semplici sono possibili; <strong>bilaterale</strong>; colpisce soprattutto i gesti <strong>transitivi</strong></td>
+<td><strong>parietale inferiore sinistro</strong> (39-40), lesioni diffuse/demenze</td>
+<td>usare oggetti reali o mimarne l&#39;uso; compiti multi-step</td>
+</tr>
+<tr>
+<td><strong>Ideomotoria</strong> (artuale)</td>
+<td>gesto goffo, errori spazio-temporali, sostituzioni e perseverazioni; dissociazione automatico-volontaria evidente; poco invalidante nella vita quotidiana</td>
+<td><strong>arcuato</strong> → bilaterale; <strong>arcuato + motoria sinistra</strong> → bilaterale ma mascherata a destra dalla paresi; <strong>corpo calloso</strong> → solo <strong>arto sinistro</strong> (<em>aprassia callosale</em>)</td>
+<td>10 gesti simbolici su comando verbale <strong>e su imitazione</strong> (per superare l&#39;eventuale afasia)</td>
+</tr>
+<tr>
+<td><strong>Bucco-facciale</strong></td>
+<td>non riesce su comando a fischiare, soffiare, mostrare la lingua, sbadigliare (ma lo fa spontaneamente)</td>
+<td>regione <strong>opercolare</strong> frontale sinistra; spesso con <strong>afasia di Broca</strong> o APP non fluente</td>
+<td>gesti oro-facciali su comando</td>
+</tr>
+<tr>
+<td><strong>Della marcia</strong></td>
+<td>cammina in modo goffo, &quot;senza piano motorio&quot;, piedi incollati</td>
+<td><strong>lobi frontali</strong> bilaterali, idrocefalo normoteso</td>
+<td>osservazione</td>
+</tr>
+<tr>
+<td><strong>Costruttiva</strong></td>
+<td>non riesce ad <strong>assemblare elementi</strong> in una configurazione spaziale (copia di disegni, cubi, bastoncini)</td>
+<td><strong>parietale posteriore destro</strong> (più spesso) o sinistro, frontale; <strong>Alzheimer</strong> precoce, atrofia corticale posteriore, demenze parkinsoniane</td>
+<td>copia di figure (cubo, pentagoni intersecati del MMSE, figura di Rey), disegno dell&#39;orologio</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr28" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q700" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q700" title="Chiesto allo scritto: 1 quesito">Dell&#39;abbigliamento</a></strong></td>
+<td>non riesce a vestirsi: sbaglia scelta, ordine e orientamento dei capi</td>
+<td><strong>parietale destro</strong> (39-40 dell&#39;emisfero non dominante); tende a migliorare</td>
+<td>osservazione mentre si veste</td>
+</tr>
+</tbody></table>
+</div>
+<ul>
+<li>Le lesioni <strong>parietali</strong> alterano soprattutto la componente <strong>spaziale</strong> delle costruzioni (errori di orientamento, relazioni tra parti; spesso con neglect se destre); le lesioni <strong>frontali</strong> alterano la <strong>pianificazione</strong> (copie semplificate).</li>
+<li>L&#39;aprassia costruttiva ha poche ripercussioni funzionali, ma è un <strong>indice precoce di decadimento cognitivo</strong>: il disegno dell&#39;orologio è un test di screening rapido.</li>
+<li><strong>Aprassia artuale progressiva</strong> grave e asimmetrica → pensare alla <strong>degenerazione corticobasale</strong> (con arto alieno, distonia, mioclono) o all&#39;atrofia corticale posteriore.</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Negli appunti l&#39;aprassia dell&#39;abbigliamento è attribuita alle &quot;aree 30 e 40&quot;: si tratta delle <strong>aree 39-40</strong> (giro angolare e sopramarginale) dell&#39;emisfero <strong><a class="qref" id="qr29" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q730" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q730" title="Chiesto allo scritto: 1 quesito">destro</a></strong>.</p>
+</aside>
+<p><strong>Errori aprassici (De Renzi e Lucchelli)</strong>: <strong>perplessità</strong> (non sa cosa fare dell&#39;oggetto), <strong>maldestrezza</strong>, <strong>omissioni</strong> (salta un passaggio), <strong>uso erroneo</strong> (azione sbagliata per quell&#39;oggetto), <strong>errori di sequenza</strong>.</p>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Errori aprassici: &quot;P.M.O.U.S.&quot;</p><p><strong>P</strong>erplessità · <strong>M</strong>aldestrezza · <strong>O</strong>missioni · <strong>U</strong>so erroneo · <strong>S</strong>equenza sbagliata.</p>
+</aside>
+<h2 id="agnosie">Agnosie</h2>
+<p><strong>Agnosia</strong>: incapacità di <strong><a class="qref" id="qr30" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q697" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q697 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q742" title="Chiesto allo scritto: 2 quesiti">riconoscere</a></strong> stimoli familiari attraverso <strong>un solo canale sensoriale</strong>, non spiegabile da deficit percettivi elementari (vista, udito), disturbi oculomotori, attenzionali, afasici o da deterioramento cognitivo grave.</p>
+<ul>
+<li>È <strong>monomodale</strong>: l&#39;oggetto viene riconosciuto attraverso un <strong>altro canale</strong> (lo tocca, lo sente suonare).</li>
+<li>Sede: aree associative, soprattutto al crocevia <strong>temporo-parieto-occipitale</strong>.</li>
+<li>Cause: vascolari, traumatiche, neoplastiche, infettive, degenerative. È una <strong>diagnosi di esclusione</strong>.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Appercettiva vs associativa (vale per tutte le agnosie)</p><p><strong>Appercettiva</strong> = &quot;<strong>non vede bene la forma</strong>&quot;: la percezione stessa è difettosa → non sa copiare né appaiare figure.
+<strong>Associativa</strong> = &quot;<strong>vede bene ma non sa cos&#39;è</strong>&quot;: percepisce e copia correttamente, ma non collega l&#39;immagine al significato.</p>
+</aside>
+<h3 id="le-due-vie-visive">Le due vie visive</h3>
+<ul>
+<li><strong>Via ventrale (occipito-temporale)</strong> → &quot;<strong>what</strong>&quot; (che cosa): riconoscimento di oggetti, volti, colori, parole.</li>
+<li><strong>Via dorsale (occipito-parietale)</strong> → &quot;<strong>where/how</strong>&quot; (dove, come): localizzazione spaziale, guida visiva del movimento.</li>
+</ul>
+<figure class="schema"><svg role="img" aria-label="Le due vie visive corticali partono da V1: la dorsale sale al parietale (dove e come), la ventrale scende al temporale inferiore (che cosa)." viewBox="0 0 680 340" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<defs>
+<marker id="vv-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="accf"/></marker>
+<marker id="vv-p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="pyrf"/></marker>
+</defs>
+<path d="M70 190 C60 110 140 50 260 42 C380 34 520 60 580 130 C615 172 612 228 575 252 C548 270 505 268 480 282 C450 300 410 318 360 316 C300 314 262 296 230 272 C190 276 150 270 112 252 C82 238 72 216 70 190 Z" class="box" stroke-width="2"/>
+<path d="M190 222 C260 205 330 200 420 172" fill="none" stroke="currentColor" stroke-width="2" opacity=".5"/>
+<text x="100" y="150" class="mut">frontale</text><text x="250" y="250" class="mut">temporale</text><text x="380" y="130" class="mut">parietale</text>
+<g fill="none" stroke-width="4">
+<path d="M574 186 C548 120 500 92 410 86" class="acc" marker-end="url(#vv-a)"/>
+<path d="M574 214 C548 272 480 292 380 292" class="pyr" marker-end="url(#vv-p)"/>
+</g>
+<circle cx="584" cy="200" r="13" class="mutf" stroke="currentColor"/>
+<text x="604" y="196" font-weight="700">V1</text><text x="604" y="211" font-size="11">(area 17)</text>
+<text x="400" y="78" text-anchor="end" class="acc-t" font-weight="700">via dorsale (occipito-parietale): "dove / come"</text>
+<text x="400" y="62" text-anchor="end" font-size="11.5">posizione nello spazio, guida visiva del movimento</text>
+<text x="370" y="296" text-anchor="end" class="pyr-t" font-weight="700">via ventrale (occipito-temporale): "che cosa"</text>
+<text x="370" y="312" text-anchor="end" font-size="11.5">riconoscimento di oggetti, volti, colori, parole</text>
+<text x="20" y="22" font-weight="700">Emisfero, faccia laterale</text>
+<text x="20" y="330" class="mut" font-size="11.5">Lesione ventrale → agnosie (prosopagnosia, acromatopsia); lesione dorsale → atassia ottica, simultanagnosia.</text>
+</svg><figcaption>Le due vie visive corticali partono da V1: la dorsale sale al parietale (dove e come), la ventrale scende al temporale inferiore (che cosa).</figcaption></figure>
+
+
+<h3 id="agnosie-visive">Agnosie visive</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Clinica</th>
+<th>Sede</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Per oggetti – appercettiva</strong></td>
+<td>non percepisce contorni e forma; non copia, non appaia, non distingue la figura dallo sfondo; a volte riconosce grazie a un <strong>dettaglio critico</strong></td>
+<td>occipito-temporale <strong>bilaterale</strong> (aree 18-19): <strong>intossicazione da CO</strong>, anossia, infarti bilaterali, traumi, mercurio</td>
+</tr>
+<tr>
+<td><strong>Per oggetti – associativa</strong></td>
+<td>descrive e copia bene l&#39;oggetto ma non sa <strong>nominarlo né dirne l&#39;uso</strong> (DD con l&#39;anomia: l&#39;afasico ne sa descrivere l&#39;uso)</td>
+<td>occipito-temporale bilaterale o <strong>sinistra</strong>; tipicamente <strong>infarto dell&#39;ACP</strong></td>
+</tr>
+<tr>
+<td><strong>Prosopagnosia</strong></td>
+<td>non riconosce <strong>volti noti</strong> (familiari, personaggi famosi; nei casi gravi il proprio volto allo specchio), ma li identifica da voce, andatura, pettinatura</td>
+<td><strong>giro fusiforme</strong> (area fusiforme dei volti) <strong>destro</strong> o bilaterale (occipito-temporale ventrale)</td>
+</tr>
+<tr>
+<td><strong>Per i colori – appercettiva</strong> (acromatopsia/discromatopsia centrale)</td>
+<td>vede in toni di grigio o discrimina male i colori</td>
+<td>occipito-temporale mediale (<strong>giro fusiforme/linguale</strong>, area V4)</td>
+</tr>
+<tr>
+<td><strong>Per i colori – associativa</strong></td>
+<td><strong>anomia per i colori</strong> (percezione e conoscenza conservate, non sa nominarli) o <strong>amnesia per i colori</strong> (non sa di che colore sono erba, sangue, neve)</td>
+<td>occipitale sinistra (spesso con alessia pura)</td>
+</tr>
+<tr>
+<td><strong>Per le parole scritte</strong> = <strong><a class="qref" id="qr31" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q712" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q712" title="Chiesto allo scritto: 1 quesito">alessia pura</a></strong></td>
+<td>vedi sopra</td>
+<td>occipitale sinistra + splenio</td>
+</tr>
+<tr>
+<td><strong>Simultanagnosia</strong></td>
+<td>coglie i dettagli ma non la <strong>scena</strong> nel suo complesso</td>
+<td>parieto-occipitale bilaterale (<strong>sindrome di Balint</strong>)</td>
+</tr>
+</tbody></table>
+</div>
+<p>Test: denominazione di oggetti reali e figure (a colori, in bianco e nero, stilizzate: Snodgrass), figure non prototipiche, <strong>incomplete</strong>, <strong>sovrapposte</strong> (Poppelreuter-Ghent). Per i volti: riconoscimento di volti noti, confronto di volti sconosciuti (Benton). Nella forma appercettiva falliscono entrambi i test; nell&#39;associativa solo quello dei volti noti.</p>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Gli appunti attribuiscono la prosopagnosia appercettiva a lesioni &quot;parieto-occipitali&quot;: entrambe le forme dipendono soprattutto dalla <strong>via ventrale occipito-temporale</strong> (giro fusiforme), con prevalenza dell&#39;emisfero <strong>destro</strong>.</p>
+</aside>
+<h3 id="agnosia-tattile-astereognosia">Agnosia tattile (astereognosia)</h3><p class="qref-h"><a class="qref" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q727" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q727" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<p>Il riconoscimento tattile ha due fasi:</p>
+<ol>
+<li>analisi delle qualità elementari (peso, forma, consistenza, materiale) → <strong>aree somestesiche 3-1-2</strong> controlaterali alla mano;</li>
+<li>confronto con le esperienze passate → <strong>aree parietali associative 5 e 7</strong>.</li>
+</ol>
+<ul>
+<li><strong>Appercettiva</strong> (<em>astereoanestesia</em>): non riconosce dimensioni e forma (<strong>amorfognosia</strong>), materiale (<strong>ilognosia</strong>), peso; <strong>unilaterale</strong> (mano controlaterale); lesione <strong>parietale anteriore</strong>.</li>
+<li><strong>Associativa</strong> (<em>asimbolia tattile</em>): descrive le qualità ma non riconosce l&#39;oggetto; <strong>bilaterale</strong>; lesione <strong>parietale posteriore sinistra</strong>.</li>
+</ul>
+<p>Prima vanno esaminate le sensibilità elementari (tatto, vibrazione, posizione); la mano controlaterale fa da controllo per escludere un disturbo del linguaggio.</p>
+<h3 id="agnosia-uditiva">Agnosia uditiva</h3>
+<p>Mancato riconoscimento dei suoni senza ipoacusia significativa, di solito da lesioni <strong>temporali bilaterali</strong>:</p>
+<ul>
+<li><strong>globale</strong> (tutti i suoni): corteccia uditiva associativa bilaterale;</li>
+<li><strong><a class="qref" id="qr32" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q695" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q695" title="Chiesto allo scritto: 1 quesito">verbale</a></strong> = <strong>sordità verbale pura</strong>;</li>
+<li><strong>per i suoni non verbali</strong> (rumori ambientali: cane che abbaia, telefono);</li>
+<li><strong>amusia</strong>: perdita della percezione musicale (altezza delle note, melodia: soprattutto temporale <strong>destro</strong>; ritmo e intervalli: più spesso sinistro o bilaterale).</li>
+</ul>
+<h2 id="disturbi-dell-esplorazione-spaziale-e-dello-schema-corporeo">Disturbi dell&#39;esplorazione spaziale e dello schema corporeo</h2>
+<h3 id="spazio-extrapersonale">Spazio extrapersonale</h3>
+<p><strong>Neglect (eminattenzione spaziale unilaterale)</strong>: il paziente <strong>ignora</strong> gli stimoli nell&#39;emispazio <strong>controlaterale</strong> alla lesione, in assenza di deficit sensoriali o motori che lo giustifichino.</p>
+<ul>
+<li>Sede: lesione <strong>temporo-parietale destra</strong> (lobulo parietale inferiore, giro temporale superiore); anche frontale (neglect motorio), talamica, dei gangli della base.</li>
+<li>Molto più frequente e grave dopo lesioni <strong>destre</strong>: l&#39;emisfero destro presidia <strong>entrambi</strong> gli emispazi, il sinistro solo il destro.</li>
+<li>Frequente dopo lesioni acute (ictus, tumori a rapida crescita) e tende a <strong>regredire</strong>, almeno in parte, nelle settimane-mesi (persiste in circa <strong>un terzo</strong> dei pazienti); anche in malattie degenerative posteriori (atrofia corticale posteriore, degenerazione corticobasale).</li>
+<li>Può essere visivo, tattile, uditivo, motorio, <strong>rappresentazionale</strong> (descrive solo metà di un&#39;immagine mentale, es. una piazza nota).</li>
+<li>Clinica grave: capo e occhi deviati verso il lato <strong>ipsilesionale</strong> (destro), risponde solo a chi parla da destra, <strong>mangia solo metà del piatto</strong>, urta gli ostacoli a sinistra, si rade/trucca solo metà viso.</li>
+<li>Test: <strong>barrage</strong> (cancellazione di linee/lettere), <strong>bisezione di linee</strong> (il punto medio è spostato verso destra), copia di disegni (copia solo la metà destra), disegno dell&#39;orologio (numeri ammassati a destra).</li>
+<li><strong>Estinzione</strong>: percepisce lo stimolo singolo controlaterale, ma lo perde quando ne viene presentato uno simultaneo ipsilaterale.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Neglect</p><p><strong>&quot;Il destro bada a tutti, il sinistro solo a sé&quot;</strong> → lesione <strong>destra</strong> = neglect a <strong>sinistra</strong> (frequente e grave); lesione sinistra = neglect a destra (raro e lieve).</p>
+</aside>
+<p><strong>Disorientamento topografico</strong>: difficoltà a orientarsi o descrivere ambienti familiari (si perde in casa o nel quartiere). Lesioni posteriori <strong>destre</strong> o parieto-occipitali/paraippocampali bilaterali.</p>
+<p><strong>Sindrome di Balint (Balint-Holmes)</strong>: lesione <strong>bilaterale</strong> della via dorsale <strong>occipito-parietale</strong> (spartiacque ACM-ACP bilaterale, atrofia corticale posteriore):</p>
+<ol>
+<li><strong>simultanagnosia</strong> (deficit di attenzione per stimoli extramaculari: vede un oggetto alla volta, non coglie la scena);</li>
+<li><strong>aprassia dello sguardo</strong> (<em>paralisi psichica dello sguardo</em>: non riesce a dirigere volontariamente gli occhi verso un bersaglio, senza paralisi oculomotoria);</li>
+<li><strong>atassia ottica</strong> (non riesce a raggiungere con la mano un oggetto guidato dalla <strong>vista</strong>, ma ci riesce con informazioni propriocettive);
+± errori nella valutazione delle distanze.</li>
+</ol>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Balint: &quot;SAO&quot;</p><p><strong>S</strong>imultanagnosia · <strong>A</strong>prassia dello sguardo (oculomotoria) · <strong>O</strong>ttica, atassia.
+&quot;Non vede la scena, non guarda dove vuole, non prende ciò che vede&quot;.</p>
+</aside>
+<h3 id="spazio-personale-e-schema-corporeo">Spazio personale e schema corporeo</h3>
+<p><strong><a class="qref" id="qr33" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q706" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q706 domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q716" title="Chiesto allo scritto: 2 quesiti">Schema corporeo</a></strong>: rappresentazione mentale del proprio corpo, delle sue parti e dei loro rapporti con lo spazio; elaborato dalle <strong>aree parietali inferiori (39-40)</strong> di entrambi gli emisferi; si completa entro i <strong>5-7 anni</strong>.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Disturbo</th>
+<th>Clinica</th>
+<th>Sede</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Autotopoagnosia</strong></td>
+<td>non sa indicare le parti del <strong><a class="qref" id="qr34" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q706" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q706" title="Chiesto allo scritto: 1 quesito">proprio</a></strong> corpo e di quello altrui (meno per le parti mediane); bilaterale</td>
+<td><strong>parietale sinistro</strong> (più evidente nei tumori; nelle lesioni vascolari l&#39;afasia può mascherarla)</td>
+</tr>
+<tr>
+<td><strong>Sindrome di Gerstmann</strong></td>
+<td><strong>agrafia</strong>, <strong>acalculia</strong>, <strong>agnosia digitale</strong> (non riconosce/nomina le dita), <strong>disorientamento destra-sinistra</strong></td>
+<td><strong>giro angolare sinistro</strong> (o sostanza bianca sottostante); anche atrofia corticale posteriore</td>
+</tr>
+<tr>
+<td><strong>Emisomatoagnosia</strong></td>
+<td>ignora l&#39;emicorpo <strong>sinistro</strong>: non lo usa, non lo veste, non lo pettina</td>
+<td><strong>parietale destro</strong> (sopramarginale, angolare)</td>
+</tr>
+<tr>
+<td><strong>Anosognosia</strong> (di Babinski)</td>
+<td><strong>nega</strong> la propria emiplegia sinistra; nei casi estremi <strong>somatoparafrenia</strong> (sostiene che l&#39;arto plegico non è il suo, è &quot;dell&#39;infermiera&quot;)</td>
+<td><strong>parietale destro</strong></td>
+</tr>
+<tr>
+<td><strong>Anosodiaforia</strong></td>
+<td>riconosce il deficit ma è <strong>indifferente</strong> o lo minimizza</td>
+<td>parietale destro (forma lieve)</td>
+</tr>
+<tr>
+<td><strong>Arto fantasma</strong></td>
+<td>il mutilato continua a sentire l&#39;arto amputato, spesso doloroso o in movimento; molto meno frequente se l&#39;amputazione avviene nella prima infanzia, ma possibile anche nelle agenesie congenite</td>
+<td>riorganizzazione corticale (S1)</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Gerstmann: &quot;AAAD&quot; oppure &quot;Gerstmann conta sulle dita&quot;</p><p><strong>A</strong>grafia · <strong>A</strong>calculia · <strong>A</strong>gnosia digitale · <strong>D</strong>isorientamento destra-sinistra.
+Frase: &quot;<strong>Non sa scrivere, né contare sulle dita, e confonde destra e sinistra</strong>&quot;.</p>
+</aside>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Anton vs Babinski</p><p>Negli appunti il quadro di anosognosia per l&#39;emiplegia viene chiamato &quot;sindrome di Anton-Babinski&quot; (denominazione presente in alcuni testi italiani). Attenzione a non confonderlo con la <strong>sindrome di Anton</strong> in senso stretto: <strong>cecità corticale</strong> (lesione <strong>occipitale bilaterale</strong>, ACP bilaterale) con <strong>negazione della cecità</strong> e confabulazione visiva. L&#39;anosognosia dell&#39;<strong>emiplegia</strong> sinistra da lesione parietale destra è descritta da <strong>Babinski</strong>.</p>
+</aside>
+<p>L&#39;evoluzione è diversa: nelle lesioni vascolari e traumatiche si ha spesso un <strong>lento riadattamento</strong> con presa di coscienza del deficit; nei tumori e nei processi degenerativi un peggioramento progressivo.</p>
+<h2 id="memoria">Memoria</h2>
+<p><strong>Memoria</strong>: processi di <strong>codifica</strong>, <strong>consolidamento</strong>, <strong>immagazzinamento</strong> e <strong>richiamo</strong> delle informazioni.</p>
+<h3 id="tipi-di-memoria">Tipi di memoria</h3>
+<p><strong>Memoria a breve termine (MBT)</strong></p>
+<ul>
+<li>Durata <strong>20-30 secondi</strong>, capacità limitata: <strong>7 ± 2 elementi</strong> (<em>span</em> di memoria, regola di Miller).</li>
+<li>Substrato: riverberazione temporanea dell&#39;attività in circuiti neuronali.</li>
+<li>Componenti verbale-fonologica, visuo-spaziale, visiva, tattile.</li>
+<li><strong>Memoria di lavoro (working memory)</strong>: mantiene e <strong>manipola</strong> le informazioni per ragionare e risolvere problemi (dipende molto dalla corteccia prefrontale).</li>
+<li>Deficit: lesione <strong>perisilviana/parietale sinistra</strong> per il materiale verbale, <strong>destra</strong> per il visuo-spaziale; nelle demenze compare tardi, <strong>eccetto la variante logopenica</strong> di APP, dove il deficit della memoria fonologica è precoce.</li>
+</ul>
+<p><strong>Memoria a lungo termine (MLT)</strong>: capacità e durata potenzialmente illimitate. Substrato: <strong>potenziamento a lungo termine (LTP)</strong> mediato dai recettori <strong>NMDA</strong> per il glutammato (settore <strong>CA1</strong> dell&#39;ippocampo) e modifiche sinaptiche permanenti.</p>
+<ul>
+<li><strong>Esplicita / dichiarativa</strong> (consapevole) → dipende dal <strong>lobo temporale mediale</strong> e dal <strong>circuito di Papez</strong>:<ul>
+<li><strong>episodica-autobiografica</strong>: eventi collocati nel tempo e nello spazio (&quot;cosa ho mangiato ieri&quot;);</li>
+<li><strong>semantica</strong>: conoscenze generali svincolate dal contesto (&quot;Roma è la capitale d&#39;Italia&quot;).</li>
+</ul>
+</li>
+<li><strong>Implicita / non dichiarativa</strong> (non consapevole):<ul>
+<li><strong>procedurale</strong> (guidare, andare in bicicletta, ballare) → <strong>gangli della base</strong>, <strong>cervelletto</strong>, aree motorie; alterata in <strong>Huntington</strong> e <strong>Parkinson</strong>, solo tardi nell&#39;Alzheimer;</li>
+<li>priming, condizionamento.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Circuito di Papez</strong>: <strong>ippocampo → fornice → corpi mammillari → fascio mammillo-talamico (di Vicq d&#39;Azyr) → nucleo anteriore del talamo → giro del cingolo → (cingolo/paraippocampo, corteccia entorinale) → ippocampo</strong>.</p>
+<figure class="schema"><svg role="img" aria-label="Circuito di Papez della memoria episodica, con le sedi di lesione che danno amnesia." viewBox="0 0 680 310" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<defs><marker id="pa-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="accf"/></marker></defs>
+<g font-weight="700" text-anchor="middle">
+<rect x="235" y="14" width="150" height="34" rx="8" class="box"/><text x="310" y="36">Giro del cingolo</text>
+<rect x="430" y="80" width="170" height="34" rx="8" class="box"/><text x="515" y="102">Nucleo anteriore talamo</text>
+<rect x="430" y="186" width="170" height="34" rx="8" class="box"/><text x="515" y="208">Corpi mammillari</text>
+<rect x="235" y="250" width="150" height="34" rx="8" class="box"/><text x="310" y="272">Ippocampo</text>
+<rect x="20" y="132" width="190" height="34" rx="8" class="box"/><text x="115" y="154">Paraippocampo / entorinale</text>
+</g>
+<g fill="none" stroke-width="2.5" class="acc">
+<path d="M388 262 Q470 250 500 224" marker-end="url(#pa-a)"/>
+<line x1="515" y1="184" x2="515" y2="118" marker-end="url(#pa-a)"/>
+<path d="M480 78 Q450 40 390 34" marker-end="url(#pa-a)"/>
+<path d="M232 34 Q130 50 112 128" marker-end="url(#pa-a)"/>
+<path d="M118 168 Q140 250 230 266" marker-end="url(#pa-a)"/>
+</g>
+<g class="mut" font-size="11.5">
+<text x="470" y="270">fornice</text>
+<text x="525" y="155">fascio di Vicq d'Azyr</text>
+<text x="420" y="44">radiazioni talamiche</text>
+<text x="140" y="70" text-anchor="end">cingolo</text>
+</g>
+<g class="red-t" font-size="11.5">
+<text x="400" y="240" text-anchor="end">Korsakoff: mammillari e talamo mediodorsale</text>
+<text x="20" y="300">Ippocampo: anossia, AGT, encefalite da HSV, ACP bilaterale</text>
+</g>
+</svg><figcaption>Circuito di Papez della memoria episodica, con le sedi di lesione che danno amnesia.</figcaption></figure>
+
+
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Circuito di Papez</p><p><strong>&quot;I Fiori Mammillari Vanno Al Cimitero, Poi In Ippocampo&quot;</strong>: <strong>I</strong>ppocampo → <strong>F</strong>ornice → <strong>M</strong>ammillari → <strong>V</strong>icq d&#39;Azyr → nucleo <strong>A</strong>nteriore del talamo → <strong>C</strong>ingolo → <strong>P</strong>araippocampo → <strong>I</strong>ppocampo.</p>
+</aside>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Nello schema degli appunti la stazione talamica è indicata come &quot;talamo frontale e mediale&quot;: nel circuito di Papez classico è il <strong>nucleo anteriore del talamo</strong>. Il nucleo <strong>dorsomediale</strong> è invece cruciale nella sindrome di Korsakoff.</p>
+</aside>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Dichiarativa vs procedurale</p><p><strong>Dichiarativa = &quot;So che&quot;</strong> (lo posso <em>dichiarare</em>: ippocampo).
+<strong>Procedurale = &quot;So come&quot;</strong> (lo so <em>fare</em>: gangli della base e cervelletto).</p>
+</aside>
+<h3 id="amnesia">Amnesia</h3>
+<p>Deficit di memoria con <strong>memoria a breve termine e intelligenza conservate</strong> (DD con le demenze, dove il deficit è globale).</p>
+<p><strong>Per magazzino</strong>:</p>
+<ul>
+<li>deficit della <strong>MBT</strong>: evidenziabile solo con test (digit span, Corsi);</li>
+<li>deficit della <strong>MLT</strong>: è quello che si intende clinicamente con &quot;amnesia&quot;; spesso anterogrado e retrogrado, episodico ± semantico. Cause: alcolismo (Wernicke-Korsakoff), lesioni temporali mediali/ippocampali bilaterali, traumi, tumori, <strong>anossia</strong> (arresto cardiaco), <strong>CO</strong>, <strong>encefalite erpetica</strong>.</li>
+</ul>
+<p><strong>Per rapporto con l&#39;evento</strong>:</p>
+<ul>
+<li><strong><a class="qref" id="qr35" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q698" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q698" title="Chiesto allo scritto: 1 quesito">Retrograda</a></strong>: non ricorda ciò che è avvenuto <strong>prima</strong>. Segue la <strong><a class="qref" id="qr36" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q748" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q748" title="Chiesto allo scritto: 1 quesito">legge di Ribot</a></strong>: i ricordi più <strong><a class="qref" id="qr37" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q748" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q748" title="Chiesto allo scritto: 1 quesito">antichi</a></strong> (più consolidati) sono meglio conservati dei recenti.</li>
+<li><strong><a class="qref" id="qr38" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q698" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q698" title="Chiesto allo scritto: 1 quesito">Anterograda</a></strong>: non riesce a <strong>fissare</strong> nuovi ricordi <strong>dopo</strong> l&#39;evento (mancato consolidamento da MBT a MLT) → disorientamento, non impara nuovi percorsi o volti.</li>
+<li>Di solito coesistono; un&#39;amnesia <strong>retrograda isolata</strong> (soprattutto per l&#39;identità personale o per eventi stressanti) con neuroimaging negativo fa pensare a una forma <strong>psicogena</strong> (amnesia dissociativa).</li>
+</ul>
+<p><strong>Per esordio e durata</strong>: <strong>acuta transitoria</strong> (amnesia globale transitoria, ictus amnesico, crisi), <strong>subacuta</strong> con recupero parziale (Wernicke-Korsakoff, encefalite erpetica), <strong>cronica progressiva</strong> (Alzheimer, tumori).</p>
+<h3 id="classificazione-eziologica-delle-sindromi-amnesiche">Classificazione eziologica delle sindromi amnesiche</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Esordio / decorso</th>
+<th>Cause</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Improvviso, recupero graduale (spesso incompleto)</strong></td>
+<td>infarti <strong>ippocampali bilaterali</strong> (ACP) o talamici paramediani; traumi diencefalici, temporali inferiori, orbitofrontali; <strong>ipossia</strong> (arresto cardiaco, IMA, CO); stato di male epilettico; delirium tremens</td>
+</tr>
+<tr>
+<td><strong>Improvviso, breve durata</strong></td>
+<td><strong>crisi epilettiche temporali</strong> e stati post-critici; amnesia dopo <strong>TEC</strong> (elettroconvulsivoterapia); <strong>amnesia globale transitoria</strong>; amnesia dissociativa (psicogena)</td>
+</tr>
+<tr>
+<td><strong>Subacuto, recupero variabile con esiti</strong></td>
+<td><strong>Wernicke-Korsakoff</strong>; <strong>encefalite da HSV</strong>; meningite tubercolare</td>
+</tr>
+<tr>
+<td><strong>Lentamente progressivo</strong></td>
+<td><strong>Alzheimer</strong> (stadi iniziali) e altre degenerazioni temporali; tumori del III ventricolo e del sistema limbico; <strong>encefalite limbica</strong> (autoimmune o paraneoplastica: amnesia, crisi, disturbi psichiatrici)</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Amnesia globale transitoria (AGT)</strong></p>
+<ul>
+<li>Esordio <strong>improvviso</strong> di grave <strong><a class="qref" id="qr39" href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q698" data-q="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html#q698" title="Chiesto allo scritto: 1 quesito">amnesia anterograda</a></strong> (± retrograda di ore-giorni) che dura <strong>ore</strong> (criteri di Hodges e Warlow: <strong>&lt; 24 h</strong>, in media 4-6 h).</li>
+<li>Il paziente pone <strong>domande ripetitive</strong> (&quot;dove sono? cosa ci faccio qui?&quot;), è <strong>orientato su se stesso</strong> (identità conservata), vigile, senza altri deficit neurologici.</li>
+<li>Al termine resta una <strong>lacuna amnesica</strong> per l&#39;episodio.</li>
+<li>Spesso scatenata da sforzo, acqua fredda, rapporti sessuali, stress emotivo, manovra di Valsalva.</li>
+<li>Causa incerta (ipotesi: congestione venosa, emicrania, ischemia transitoria ippocampale; piccole lesioni puntiformi in CA1 alla RM in diffusione dopo 24-72 h); prognosi <strong>benigna</strong>, recidive rare.</li>
+</ul>
+<aside class="callout c-clinica"><p class="callout-title">Perla clinica: AGT vs amnesia epilettica transitoria vs TIA</p><ul>
+<li><strong>AGT</strong>: episodio unico, ore, domande ripetitive, nessun altro segno.</li>
+<li><strong>Amnesia epilettica transitoria</strong>: episodi <strong>brevi</strong> (&lt; 1 ora), <strong>ricorrenti</strong>, spesso al <strong>risveglio</strong>, con automatismi; EEG utile, risponde agli antiepilettici.</li>
+<li><strong>TIA</strong>: quasi sempre con <strong>altri deficit focali</strong>; l&#39;amnesia isolata è rara.</li>
+</ul>
+</aside>
+<p><strong>Sindrome di Korsakoff</strong></p>
+<ul>
+<li><strong>Grave amnesia anterograda</strong> (incapacità di apprendere) + amnesia retrograda (con gradiente di Ribot) + <strong>confabulazione</strong> + <strong>anosognosia</strong> + disorientamento spazio-temporale; consapevolezza di sé conservata; apatia.</li>
+<li>Causa principale: <strong>carenza di tiamina (B1)</strong> nell&#39;<strong>alcolismo cronico</strong> (anche iperemesi, malnutrizione, chirurgia bariatrica), spesso come esito di un&#39;encefalopatia di <strong>Wernicke</strong> non trattata.</li>
+<li>Lesioni: <strong>corpi mammillari</strong> e <strong>nucleo dorsomediale del talamo</strong> (e circuito di Papez).</li>
+<li><strong>Meccanismo</strong>: la tiamina, come <strong>tiamina-pirofosfato</strong>, è cofattore di <strong>transchetolasi</strong>, <strong>piruvato deidrogenasi</strong> e <strong>α-chetoglutarato deidrogenasi</strong> → la carenza blocca il metabolismo ossidativo del glucosio e danneggia per prime le strutture a <strong>più alto fabbisogno energetico</strong> (corpi mammillari, talamo mediale, sostanza grigia periacqueduttale e periventricolare, le stesse iperintense in T2 alla RM in fase acuta) → il <strong>circuito di Papez</strong> è interrotto a valle dell&#39;ippocampo: le informazioni vengono codificate ma non <strong>consolidate</strong> → <strong>amnesia anterograda</strong> grave con MBT e intelligenza conservate.</li>
+<li><strong>Decorso</strong>: la fase acuta di Wernicke è <strong>reversibile</strong> con la tiamina; se non trattata esita nel quadro di Korsakoff, in gran parte <strong>irreversibile</strong>.</li>
+<li>Quadri amnesici simili possono derivare da infarti dell&#39;ACP/talamici, anossia, encefalite erpetica, tumori.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Wernicke → Korsakoff</p><p><strong>Encefalopatia di Wernicke = &quot;COA&quot;</strong>: <strong>C</strong>onfusione, <strong>O</strong>ftalmoplegia (nistagmo, paralisi del VI), <strong>A</strong>tassia. È acuta e <strong>reversibile</strong> se si somministra <strong>tiamina</strong> (prima del glucosio!).
+<strong>Korsakoff = &quot;Confabula e non impara&quot;</strong>: amnesia + confabulazione, spesso permanente.</p>
+</aside>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento</p><p>Gli appunti indicano per la sindrome di Wernicke-Korsakoff &quot;lesioni laterali del lobo temporale mediale&quot;: le lesioni tipiche sono dei <strong>corpi mammillari</strong>, del <strong>talamo dorsomediale</strong> e della <strong>sostanza grigia periacqueduttale/periventricolare</strong>.</p>
+</aside>
+<p><strong>Altre forme</strong>:</p>
+<ul>
+<li><strong>Amnesia globale</strong> (delle demenze): deficit di apprendimento e rievocazione che si estende progressivamente.</li>
+<li><strong>Amnesia lacunare</strong>: vuoto di memoria limitato a un periodo (dopo AGT, trauma cranico, crisi, sedazione).</li>
+<li><strong>Amnesia post-traumatica</strong>: dopo un trauma cranico la durata dell&#39;amnesia anterograda è un indice di <strong>gravità</strong> del trauma.</li>
+</ul>
+<h3 id="test-neuropsicologici-della-memoria">Test neuropsicologici della memoria</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Che cosa valuta</th>
+<th>Come</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Digit span (forward)</strong></td>
+<td>MBT <strong>verbale</strong></td>
+<td>ripetere sequenze di cifre di lunghezza crescente; span = sequenza più lunga ripetuta correttamente (normale 7 ± 2); <em>backward</em> (all&#39;indietro) = memoria di lavoro</td>
+</tr>
+<tr>
+<td><strong>Test di Corsi</strong></td>
+<td>MBT <strong>visuo-spaziale</strong></td>
+<td>9 cubetti su una tavoletta; l&#39;esaminatore ne tocca una sequenza, il paziente la ripete; 3 sequenze per lunghezza, si passa avanti se ne ripete almeno 2</td>
+</tr>
+<tr>
+<td><strong>Memoria di prosa (raccontino)</strong></td>
+<td>apprendimento di materiale verbale organizzato</td>
+<td>lettura di un breve racconto, rievocazione immediata e <strong>differita</strong> (10 min); 1 punto per unità di contenuto</td>
+</tr>
+<tr>
+<td><strong>Coppie di parole</strong></td>
+<td>apprendimento associativo</td>
+<td>10 coppie (5 facili, 5 difficili) presentate 3 volte; 0,5 punti per le facili, 1 per le difficili</td>
+</tr>
+<tr>
+<td><strong>Memoria episodica recente</strong></td>
+<td>MLT episodica (informale)</td>
+<td>nascondere 3 oggetti in 3 posti; dopo 10-15 min chiedere cosa e dove</td>
+</tr>
+<tr>
+<td><strong>Ricordi autobiografici</strong></td>
+<td>memoria remota (informale)</td>
+<td>domande verificate con i familiari (figli, servizio militare, ultima visita)</td>
+</tr>
+<tr>
+<td><strong>MMSE (Mini Mental State Examination)</strong></td>
+<td>screening cognitivo <strong>globale</strong></td>
+<td>orientamento, memoria (3 parole), attenzione e calcolo, linguaggio (denominazione, ripetizione, comprensione di ordini orali e scritti, scrittura), prassia costruttiva (pentagoni); punteggio <strong>0-30</strong>, cut-off indicativo <strong>24</strong> (corretto per età e scolarità); &lt; 10-14 = deterioramento moderato-grave</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-clinica"><p class="callout-title">Perla clinica</p><p>Nel paziente con demenza moderata-grave non ha senso un esame della sola memoria: serve una valutazione <strong>globale</strong> (MMSE, MoCA) e il problema diventa caratterizzare la <strong>causa</strong> della demenza (vedi capitolo <em>Demenze</em>). Il MoCA è più sensibile del MMSE per il deterioramento lieve e i deficit esecutivi.</p>
+</aside>
+</article><aside class="related" id="domande-correlate" aria-labelledby="rel-3">
+<p class="related-title" id="rel-3">Mettiti alla prova</p><ul><li><a href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html"><span>Scritti d'esame 2020-2026 (dal PDF)</span>Coscienza, sonno, funzioni corticali e neuroanatomia <em>(62 domande)</em></a></li><li><a href="../domande/autoverifica/funzioni-cognitive.html"><span>Autoverifica per capitolo</span>Funzioni cognitive <em>(35 domande)</em></a></li></ul></aside><nav class="pager" aria-label="Capitoli">
+<a rel="prev" href="../neurologia/sistema-nervoso-autonomo.html"><span>← Precedente</span>Sistema nervoso autonomo</a>
+<a rel="next" href="../neurologia/nervi-cranici-olfattivo-ottico.html"><span>Successivo →</span>Nervi cranici I e II: olfatto e vista</a>
+</nav><script src="../assets/explain.js" defer></script></main>
+  <nav class="toc" aria-label="In questa pagina"><p>In questa pagina</p><ul><li><a href="#linguaggio-e-afasie">Linguaggio e afasie</a></li><li><a href="#aprassie">Aprassie</a></li><li><a href="#agnosie">Agnosie</a></li><li><a href="#disturbi-dell-esplorazione-spaziale-e-dello-schema-corporeo">Disturbi dell'esplorazione spaziale e dello schema corporeo</a></li><li><a href="#memoria">Memoria</a></li></ul></nav>
+</div>
+<footer class="site-footer"><p>Materiale di studio rielaborato da appunti universitari (Neurobreak, Neuro 2Plus, Psyconion, Psichia 2Plus). Non è un consiglio clinico: verifica sempre su testi, linee guida e materiale della cattedra.</p></footer>
+</body>
+</html>

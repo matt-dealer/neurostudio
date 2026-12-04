@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disturbi correlati a sostanze · NeuroStudio</title>
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/search-index.js" defer></script>
+<script src="../assets/app.js" defer></script>
+<script src="../assets/cerca.js" defer></script>
+<script src="../assets/study.js" defer></script>
+<script src="../assets/schemi.js" defer></script>
+<script src="../assets/visite.js" defer></script>
+<script src="../assets/backup.js" defer></script>
+<script src="../assets/pdf.js" defer></script>
+</head>
+<body data-root="../" data-page="psichiatria/disturbi-sostanze.html">
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+<header class="topbar">
+  <button class="menu-btn" aria-expanded="false" aria-controls="sidebar">Menu</button>
+  <a class="brand" href="../index.html">NeuroStudio</a>
+  <div class="search">
+    <label for="q" class="sr-only">Cerca un argomento</label>
+    <input id="q" type="search" placeholder="Cerca… (es. Wernicke, SLA, litio)" autocomplete="off" spellcheck="false" aria-controls="risultati">
+    <ul id="risultati" class="results" hidden></ul>
+  </div>
+</header>
+<div class="shell">
+  <nav id="sidebar" class="sidebar" aria-label="Argomenti"><a class="nav-sim" href="../simulazione.html">Simulazione d'esame scritto</a><a class="nav-sim" href="../ripasso.html">Ripasso di oggi<span class="st-count"></span></a><a class="nav-sim" href="../ripasso-rapido.html">Ripasso rapido: mnemoniche</a><a class="nav-sim" href="../piano.html">Piano di studio</a><p class="nav-sec">Strumenti</p><ul><li><a href="../professori-eo.html">Professori ed E.O.</a></li><li><a href="../casi-clinici.html">Casi clinici</a></li><li><a href="../confronti.html">Tabelle di confronto</a></li><li><a href="../farmaci.html">Schede farmaci</a></li><li><a href="../fornarate.html">Fornarate</a></li><li><a href="../animazioni.html">Animazioni</a></li></ul><p class="nav-sec">Neurologia</p><ul><li><a href="../neurologia/sensibilita.html">Sensibilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/motilita.html">Motilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/sistema-nervoso-autonomo.html">Sistema nervoso autonomo</a></li><li><a href="../neurologia/funzioni-cognitive.html">Funzioni cognitive: afasie, aprassie, agnosie, memoria</a></li><li><a href="../neurologia/nervi-cranici-olfattivo-ottico.html">Nervi cranici I e II: olfatto e vista</a></li><li><a href="../neurologia/nervi-oculomotori-pupilla.html">Nervi oculomotori (III, IV, VI), pupilla e sguardo coniugato</a></li><li><a href="../neurologia/trigemino-faciale.html">Trigemino (V) e faciale (VII)</a></li><li><a href="../neurologia/nervo-stato-acustico.html">Nervo stato-acustico (VIII): udito, vertigine e nistagmo</a></li><li><a href="../neurologia/nervi-bulbari-sindromi-tronco.html">Nervi bulbari (IX-XII) e sindromi del tronco encefalico</a></li><li><a href="../neurologia/midollo-spinale.html">Midollo spinale e patologie correlate</a></li><li><a href="../neurologia/atassie.html">Atassie</a></li><li><a href="../neurologia/epilessie.html">Epilessie</a></li><li><a href="../neurologia/cefalee.html">Cefalee</a></li><li><a href="../neurologia/traumi-cranici.html">Traumi cranici</a></li><li><a href="../neurologia/coma-coscienza.html">Coma e alterazioni della coscienza</a></li><li><a href="../neurologia/patologia-cerebrovascolare.html">Patologia cerebrovascolare</a></li><li><a href="../neurologia/tumori-intracranici.html">Tumori intracranici</a></li><li><a href="../neurologia/liquor-ipertensione-idrocefalo.html">Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../neurologia/infezioni-snc.html">Infezioni del sistema nervoso centrale</a></li><li><a href="../neurologia/demenze.html">Demenze</a></li><li><a href="../neurologia/malattie-extrapiramidali.html">Malattie extrapiramidali</a></li><li><a href="../neurologia/malattie-motoneurone.html">Malattie del motoneurone</a></li><li><a href="../neurologia/malattie-demielinizzanti.html">Malattie demielinizzanti</a></li><li><a href="../neurologia/malformazioni-cranio-spinali.html">Malformazioni cranio-spinali</a></li><li><a href="../neurologia/neuropatie-periferiche.html">Neuropatie periferiche</a></li><li><a href="../neurologia/miopatie.html">Miopatie</a></li><li><a href="../neurologia/giunzione-neuromuscolare.html">Malattie della giunzione neuromuscolare</a></li><li><a href="../neurologia/sonno.html">Sonno e disturbi del sonno</a></li></ul><p class="nav-sec">Psichiatria</p><ul><li><a href="../psichiatria/esame-stato-mentale.html">Introduzione ed esame di stato mentale</a></li><li><a href="../psichiatria/difese-psicoterapia-tso.html">Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../psichiatria/schizofrenia-psicosi.html">Schizofrenia e altri disturbi psicotici</a></li><li><a href="../psichiatria/disturbi-depressivi.html">Disturbi depressivi</a></li><li><a href="../psichiatria/disturbo-bipolare-catatonia.html">Disturbo bipolare e catatonia</a></li><li><a href="../psichiatria/disturbi-ansia.html">Disturbi d'ansia</a></li><li><a href="../psichiatria/psicofarmaci.html">Psicofarmaci</a></li><li><a href="../psichiatria/doc-correlati.html">Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../psichiatria/trauma-stress.html">Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../psichiatria/disturbi-dissociativi.html">Disturbi dissociativi</a></li><li><a href="../psichiatria/sintomi-somatici.html">Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../psichiatria/disturbi-alimentari.html">Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../psichiatria/disforia-genere.html">Disforia di genere</a></li><li><a href="../psichiatria/impulsi-condotta.html">Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../psichiatria/disturbi-sostanze.html" aria-current="page">Disturbi correlati a sostanze</a></li><li><a href="../psichiatria/disturbi-neurocognitivi.html">Disturbi neurocognitivi: delirium</a></li><li><a href="../psichiatria/disturbi-personalita.html">Disturbi di personalità</a></li><li><a href="../psichiatria/disturbi-neurosviluppo.html">Disturbi del neurosviluppo: disabilità intellettiva, autismo, ADHD</a></li></ul><p class="nav-sec">Domande · Scritti d'esame 2020-2026</p><ul><li><a href="../domande/scritti/semeiotica-motoria-tono-riflessi-movimenti-anomali.html">Semeiotica motoria: tono, riflessi, movimenti anomali</a></li><li><a href="../domande/scritti/sensibilita-e-dolore.html">Sensibilità e dolore</a></li><li><a href="../domande/scritti/nervi-cranici.html">Nervi cranici</a></li><li><a href="../domande/scritti/vista-e-campo-visivo.html">Vista e campo visivo</a></li><li><a href="../domande/scritti/epilessia-e-crisi.html">Epilessia e crisi</a></li><li><a href="../domande/scritti/cefalee.html">Cefalee</a></li><li><a href="../domande/scritti/malattie-cerebrovascolari.html">Malattie cerebrovascolari</a></li><li><a href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html">Tumori, ipertensione endocranica, idrocefalo</a></li><li><a href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html">Traumi cranici e vertebro-midollari</a></li><li><a href="../domande/scritti/midollo-spinale-radici-e-plessi.html">Midollo spinale, radici e plessi</a></li><li><a href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html">Nervi periferici, muscolo e placca neuromuscolare</a></li><li><a href="../domande/scritti/infezioni-e-malattie-demielinizzanti.html">Infezioni e malattie demielinizzanti</a></li><li><a href="../domande/scritti/disturbi-del-movimento-malattie-degenerative-e-demenze.html">Disturbi del movimento, malattie degenerative e demenze</a></li><li><a href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html">Coscienza, sonno, funzioni corticali e neuroanatomia</a></li><li><a href="../domande/scritti/psicopatologia-generale-e-diagnosi-dsm-5.html">Psicopatologia generale e diagnosi (DSM-5)</a></li><li><a href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html">Schizofrenia, psicosi e antipsicotici</a></li><li><a href="../domande/scritti/disturbi-dell-umore.html">Disturbi dell'umore</a></li><li><a href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html">Ansia, DOC, trauma e disturbi somatici</a></li><li><a href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html">Personalità, disturbi alimentari e neurosviluppo</a></li><li><a href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html">Sostanze, delirium e psicofarmacologia</a></li></ul><p class="nav-sec">Domande · Autoverifica per capitolo</p><ul><li><a href="../domande/autoverifica/sensibilita.html">Autoverifica · Sensibilità</a></li><li><a href="../domande/autoverifica/motilita.html">Autoverifica · Motilità</a></li><li><a href="../domande/autoverifica/sistema-nervoso-autonomo.html">Autoverifica · Sistema nervoso autonomo</a></li><li><a href="../domande/autoverifica/funzioni-cognitive.html">Autoverifica · Funzioni cognitive</a></li><li><a href="../domande/autoverifica/nervi-cranici-olfattivo-ottico.html">Autoverifica · Nervi cranici I e II</a></li><li><a href="../domande/autoverifica/nervi-oculomotori-pupilla.html">Autoverifica · Nervi oculomotori e pupilla</a></li><li><a href="../domande/autoverifica/trigemino-faciale.html">Autoverifica · Trigemino e faciale</a></li><li><a href="../domande/autoverifica/nervo-stato-acustico.html">Autoverifica · Nervo VIII</a></li><li><a href="../domande/autoverifica/nervi-bulbari-sindromi-tronco.html">Autoverifica · Nervi bulbari e sindromi del tronco</a></li><li><a href="../domande/autoverifica/midollo-spinale.html">Autoverifica · Midollo spinale</a></li><li><a href="../domande/autoverifica/atassie.html">Autoverifica · Atassie</a></li><li><a href="../domande/autoverifica/epilessie.html">Autoverifica · Epilessie</a></li><li><a href="../domande/autoverifica/cefalee.html">Autoverifica · Cefalee</a></li><li><a href="../domande/autoverifica/traumi-cranici.html">Autoverifica · Traumi cranici</a></li><li><a href="../domande/autoverifica/coma-coscienza.html">Autoverifica · Coma e coscienza</a></li><li><a href="../domande/autoverifica/patologia-cerebrovascolare.html">Autoverifica · Patologia cerebrovascolare</a></li><li><a href="../domande/autoverifica/tumori-intracranici.html">Autoverifica · Tumori intracranici</a></li><li><a href="../domande/autoverifica/liquor-ipertensione-idrocefalo.html">Autoverifica · Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../domande/autoverifica/infezioni-snc.html">Autoverifica · Infezioni del sistema nervoso</a></li><li><a href="../domande/autoverifica/demenze.html">Autoverifica · Demenze</a></li><li><a href="../domande/autoverifica/malattie-extrapiramidali.html">Autoverifica · Malattie extrapiramidali</a></li><li><a href="../domande/autoverifica/malattie-motoneurone.html">Autoverifica · Malattie del motoneurone</a></li><li><a href="../domande/autoverifica/malattie-demielinizzanti.html">Autoverifica · Malattie demielinizzanti</a></li><li><a href="../domande/autoverifica/malformazioni-cranio-spinali.html">Autoverifica · Malformazioni cranio-spinali</a></li><li><a href="../domande/autoverifica/neuropatie-periferiche.html">Autoverifica · Neuropatie periferiche</a></li><li><a href="../domande/autoverifica/miopatie.html">Autoverifica · Miopatie</a></li><li><a href="../domande/autoverifica/giunzione-neuromuscolare.html">Autoverifica · Malattie della giunzione neuromuscolare</a></li><li><a href="../domande/autoverifica/esame-stato-mentale.html">Autoverifica · Introduzione ed esame di stato mentale</a></li><li><a href="../domande/autoverifica/difese-psicoterapia-tso.html">Autoverifica · Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../domande/autoverifica/schizofrenia-psicosi.html">Autoverifica · Schizofrenia e altri disturbi psicotici</a></li><li><a href="../domande/autoverifica/disturbi-depressivi.html">Autoverifica · Disturbi depressivi</a></li><li><a href="../domande/autoverifica/disturbo-bipolare-catatonia.html">Autoverifica · Disturbo bipolare e catatonia</a></li><li><a href="../domande/autoverifica/disturbi-ansia.html">Autoverifica · Disturbi d'ansia</a></li><li><a href="../domande/autoverifica/psicofarmaci.html">Autoverifica · Psicofarmaci</a></li><li><a href="../domande/autoverifica/doc-correlati.html">Autoverifica · Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../domande/autoverifica/trauma-stress.html">Autoverifica · Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../domande/autoverifica/disturbi-dissociativi.html">Autoverifica · Disturbi dissociativi</a></li><li><a href="../domande/autoverifica/sintomi-somatici.html">Autoverifica · Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../domande/autoverifica/disturbi-alimentari.html">Autoverifica · Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../domande/autoverifica/disforia-genere.html">Autoverifica · Disforia di genere</a></li><li><a href="../domande/autoverifica/impulsi-condotta.html">Autoverifica · Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../domande/autoverifica/disturbi-sostanze.html">Autoverifica · Disturbi correlati a sostanze</a></li><li><a href="../domande/autoverifica/disturbi-neurocognitivi.html">Autoverifica · Disturbi neurocognitivi: delirium</a></li><li><a href="../domande/autoverifica/disturbi-personalita.html">Autoverifica · Disturbi di personalità</a></li></ul></nav>
+  <main id="contenuto" tabindex="-1"><p class="crumb"><a href="../index.html">Home</a> › <a href="../index.html#psichiatria">Psichiatria</a> <a class="crumb-jump" href="#domande-correlate">Vai alle domande ↓</a></p><article id="testo"><h1 id="disturbi-correlati-a-sostanze">Disturbi correlati a sostanze</h1>
+<aside class="callout c-clinica"><p class="callout-title">Perla clinica: L&#39;uso di sostanze non è di per sé un disturbo</p><p>L&#39;<strong>uso</strong> di una sostanza <strong>non è</strong> una malattia psichiatrica. Diventa un <strong>disturbo</strong> quando compare un <strong>pattern disadattivo</strong>, cioè un uso che causa <strong>disagio</strong> o <strong>compromissione</strong> significativi (perdita di controllo, conseguenze negative, tolleranza e astinenza).</p>
+</aside>
+<h2 id="concetti-di-base">Concetti di base</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Termine</th>
+<th>Definizione</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong><a class="qref" id="qr1" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1026" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1026" title="Chiesto allo scritto: 1 quesito">Intossicazione</a></strong></td>
+<td>sindrome <strong>reversibile</strong>, specifica della sostanza, dovuta a un&#39;<strong>assunzione recente</strong>, con cambiamenti <strong>comportamentali</strong> o psicologici disadattivi (e segni fisici). Gli effetti dipendono dalla <strong>dose</strong>, dalle <strong>circostanze</strong> e dalla <strong>personalità</strong></td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr2" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1011" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1011" title="Chiesto allo scritto: 1 quesito">Tolleranza</a></strong></td>
+<td>bisogno di <strong>dosi crescenti</strong> per ottenere lo stesso effetto, oppure <strong>effetto ridotto</strong> a parità di dose (per adattamento metabolico o dei <strong>recettori</strong>: desensibilizzazione e <em>down-regulation</em>). Si distingue dalla <strong>tachifilassi</strong>, che è una tolleranza <strong>rapida</strong>, dopo poche dosi</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr3" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1031" title="Chiesto allo scritto: 2 quesiti">Astinenza</a></strong></td>
+<td>sindrome <strong>specifica</strong> della sostanza che compare quando si <strong>interrompe</strong> o si <strong>riduce</strong> un uso prolungato. È il risultato di un <strong>adattamento</strong> del cervello a un nuovo equilibrio neurotrasmettitoriale che, senza la sostanza, non si regge più. I sintomi sono spesso <strong>opposti</strong> agli effetti della sostanza e si <strong>alleviano</strong> riassumendo la sostanza stessa o una sostanza <strong><a class="qref" id="qr4" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1018" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1018" title="Chiesto allo scritto: 1 quesito">crociata</a></strong></td>
+</tr>
+<tr>
+<td><strong>Craving</strong></td>
+<td><strong>desiderio intenso</strong>, quasi irresistibile, di riassumere la sostanza, anche in assenza del malessere fisico dell&#39;astinenza. Particolarmente <strong>intenso</strong> e intrusivo per la <strong><a class="qref" id="qr5" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1026" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1026" title="Chiesto allo scritto: 1 quesito">cocaina</a></strong>, tanto da impedire la concentrazione e da interferire con la vita quotidiana. Si osserva anche in altre condizioni, come la bulimia</td>
+</tr>
+<tr>
+<td><strong>Dipendenza fisica</strong></td>
+<td>adattamento dell&#39;organismo che produce <strong>tolleranza</strong> e <strong>astinenza</strong>. <strong>Non</strong> basta per una diagnosi di disturbo: c&#39;è anche in chi assume correttamente oppioidi o benzodiazepine prescritti</td>
+</tr>
+<tr>
+<td><strong>Sindrome da sospensione</strong></td>
+<td>sintomi dopo la sospensione di un <strong>farmaco prescritto</strong> (antidepressivi, benzodiazepine), di solito meno intensi e autolimitati</td>
+</tr>
+<tr>
+<td><strong>Addiction</strong> (dipendenza patologica)</td>
+<td>uso <strong>compulsivo</strong> con <strong>perdita del controllo</strong>, <strong>craving</strong> e uso <strong><a class="qref" id="qr6" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1021" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1021" title="Chiesto allo scritto: 1 quesito">nonostante</a></strong> le conseguenze negative: il nucleo è <strong>comportamentale</strong>, legato a modificazioni dei circuiti della <strong>ricompensa</strong> (dopamina nel <strong>nucleo accumbens</strong>), della <strong>motivazione</strong> e del <strong>controllo</strong> prefrontale</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Il circuito della ricompensa</strong>: tutte le sostanze d&#39;abuso aumentano, direttamente o indirettamente, la <strong>dopamina</strong> nel <strong>nucleo accumbens</strong> (via <strong>mesolimbica</strong>, dall&#39;area tegmentale ventrale). Con l&#39;uso cronico la risposta agli stimoli naturali si riduce, gli stimoli legati alla sostanza diventano <strong>salienti</strong> e il controllo <strong>prefrontale</strong> si indebolisce.</p>
+<figure class="schema"><svg role="img" aria-label="Il circuito della ricompensa e dove agiscono le sostanze: oppioidi, cannabinoidi e nicotina nell'area tegmentale ventrale, cocaina e amfetamine nell'accumbens." viewBox="0 0 680 432" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<defs>
+<marker id="rc-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="accf"/></marker>
+<marker id="rc-i" viewBox="0 0 4 12" refX="2" refY="6" markerWidth="4" markerHeight="10" orient="auto"><rect x="0" y="0" width="4" height="12" class="redf"/></marker>
+<marker id="rc-p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="pyrf"/></marker>
+</defs>
+<rect x="20" y="170" width="200" height="120" rx="10" class="box"/>
+<text x="120" y="190" text-anchor="middle" font-weight="700">area tegmentale ventrale</text>
+<circle cx="80" cy="245" r="11" class="redf"/><text x="80" y="275" text-anchor="middle" font-size="11">GABA</text>
+<circle cx="170" cy="240" r="14" class="accf"/><text x="170" y="275" text-anchor="middle" font-size="11">neurone DA</text>
+<rect x="290" y="210" width="190" height="60" rx="10" class="soft"/>
+<text x="385" y="236" text-anchor="middle" font-weight="700">nucleo accumbens</text>
+<text x="385" y="254" text-anchor="middle" font-size="11">dopamina ↑ = ricompensa</text>
+<rect x="290" y="30" width="190" height="48" rx="10" class="box"/>
+<text x="385" y="50" text-anchor="middle" font-weight="700">corteccia prefrontale</text>
+<text x="385" y="67" text-anchor="middle" font-size="11">controllo, decisione</text>
+<rect x="540" y="150" width="130" height="40" rx="8" class="box"/><text x="605" y="167" text-anchor="middle" font-weight="700">amigdala</text><text x="605" y="182" text-anchor="middle" font-size="10.5">stimoli associati</text>
+<rect x="540" y="290" width="130" height="40" rx="8" class="box"/><text x="605" y="307" text-anchor="middle" font-weight="700">ippocampo</text><text x="605" y="322" text-anchor="middle" font-size="10.5">contesto, luoghi</text>
+<g fill="none" stroke-width="3">
+<line x1="92" y1="243" x2="152" y2="241" class="red" marker-end="url(#rc-i)"/>
+<path d="M184 240 L284 240" class="acc" stroke-width="5" marker-end="url(#rc-a)"/>
+<path d="M170 226 Q200 90 284 60" class="acc" marker-end="url(#rc-a)"/>
+<line x1="385" y1="78" x2="385" y2="204" stroke="currentColor" opacity=".6" marker-end="url(#rc-a)"/>
+<line x1="540" y1="176" x2="486" y2="224" stroke="currentColor" opacity=".6"/>
+<line x1="540" y1="306" x2="486" y2="258" stroke="currentColor" opacity=".6"/>
+</g>
+<g font-size="11">
+<text x="236" y="262" text-anchor="middle" class="acc-t">via mesolimbica</text>
+<text x="392" y="140">controllo top-down</text>
+<text x="392" y="154">(si indebolisce)</text>
+</g>
+<g font-size="11.5">
+<text x="20" y="346" class="pyr-t" font-weight="700">Nell'area tegmentale:</text>
+<text x="20" y="362">oppioidi e cannabinoidi spengono il GABA → disinibiscono la DA;</text>
+<text x="20" y="377">nicotina: eccita il neurone DA; alcol: GABA-A e oppioidi endogeni.</text>
+<text x="290" y="296" class="pyr-t" font-weight="700">Nell'accumbens:</text>
+<text x="290" y="312">cocaina blocca il trasportatore DAT;</text>
+<text x="290" y="327">amfetamine fanno rilasciare dopamina.</text>
+</g>
+<text x="20" y="22" font-weight="700">Tutte le sostanze d'abuso aumentano la dopamina nell'accumbens.</text>
+<text x="20" y="406" font-size="11.5">Uso cronico: cala la risposta agli stimoli naturali, gli stimoli legati alla sostanza diventano</text>
+<text x="20" y="422" font-size="11.5">salienti (craving) e il controllo prefrontale si indebolisce.</text>
+</svg><figcaption>Il circuito della ricompensa e dove agiscono le sostanze: oppioidi, cannabinoidi e nicotina nell'area tegmentale ventrale, cocaina e amfetamine nell'accumbens.</figcaption></figure>
+
+
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Dal DSM-IV al DSM-5: niente più &quot;abuso&quot; e &quot;dipendenza&quot;</p><p>Gli appunti usano la distinzione del <strong>DSM-IV</strong> fra <strong>abuso</strong> (uso disadattivo con conseguenze negative, senza tolleranza né astinenza) e <strong><a class="qref" id="qr7" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1018" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1018 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1021" title="Chiesto allo scritto: 2 quesiti">dipendenza</a></strong> (con tolleranza e astinenza). Il <strong>DSM-5</strong> ha <strong>unificato</strong> le due categorie nel <strong>disturbo da uso di sostanze</strong>, con un unico elenco di <strong>11 criteri</strong> e tre livelli di <strong>gravità</strong>.</p>
+<p>Inoltre la &quot;dipendenza psicologica&quot; <strong>non</strong> è priva di modificazioni cerebrali, come sostengono gli appunti: anche nelle dipendenze <strong>comportamentali</strong> (gioco d&#39;azzardo) si osservano alterazioni dei circuiti della <strong>ricompensa</strong>, simili a quelle delle sostanze.</p>
+</aside>
+<h3 id="criteri-dsm-5-del-disturbo-da-uso-di-sostanze">Criteri DSM-5 del disturbo da uso di sostanze</h3>
+<p><strong>Almeno 2 degli 11</strong> criteri seguenti in un periodo di <strong>12 mesi</strong>:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Gruppo</th>
+<th>Criteri</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Ridotto controllo</strong></td>
+<td>1. assume la sostanza in <strong>quantità maggiori</strong> o <strong>più a lungo</strong> del previsto<br>2. <strong>desiderio persistente</strong> o <strong>tentativi falliti</strong> di ridurre o controllare l&#39;uso<br>3. <strong>molto tempo</strong> speso per procurarsi la sostanza, usarla o riprendersi dagli effetti<br>4. <strong><a class="qref" id="qr8" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1021" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1021" title="Chiesto allo scritto: 1 quesito">craving</a></strong></td>
+</tr>
+<tr>
+<td><strong>Compromissione sociale</strong></td>
+<td>5. uso ricorrente che porta a <strong>non adempiere</strong> ai doveri (lavoro, scuola, casa)<br>6. uso continuato nonostante <strong>problemi sociali o interpersonali</strong> causati o peggiorati dalla sostanza<br>7. <strong>abbandono</strong> o riduzione di attività sociali, lavorative o ricreative importanti</td>
+</tr>
+<tr>
+<td><strong>Uso rischioso</strong></td>
+<td>8. uso ricorrente in situazioni <strong>fisicamente pericolose</strong> (guida)<br>9. uso continuato nonostante la consapevolezza di un <strong>problema fisico o psicologico</strong> causato o peggiorato dalla sostanza</td>
+</tr>
+<tr>
+<td><strong>Criteri farmacologici</strong></td>
+<td>10. <strong>tolleranza</strong><br>11. <strong>astinenza</strong></td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Gravità</strong>: <strong>lieve</strong> 2-3 criteri, <strong>moderata</strong> 4-5, <strong>grave</strong> 6 o più.</p>
+<p>I criteri 10 e 11 <strong>non</strong> si contano se la sostanza è assunta <strong>sotto controllo medico</strong> (oppioidi, benzodiazepine, stimolanti prescritti).</p>
+<p><strong>Specificatori</strong>: in <strong>remissione precoce</strong> (3-12 mesi senza criteri, eccetto il craving) o <strong>protratta</strong> (12 mesi o più); in <strong>ambiente controllato</strong>; in <strong>terapia di mantenimento</strong> (per esempio metadone).</p>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Gli 11 criteri in 4 gruppi: &quot;<strong>C-S-R-F</strong>&quot; (&quot;<strong>C</strong>ontrollo, <strong>S</strong>ociale, <strong>R</strong>ischio, <strong>F</strong>armacologia&quot;)</p><ul>
+<li><strong>C</strong>ontrollo perso (4 criteri: più del previsto, tentativi falliti, tanto tempo, craving).</li>
+<li><strong>S</strong>ociale (3 criteri: doveri, problemi relazionali, abbandono di attività).</li>
+<li><strong>R</strong>ischio (2 criteri: situazioni pericolose, danni noti).</li>
+<li><strong>F</strong>armacologia (2 criteri: tolleranza, astinenza).</li>
+</ul>
+<p>&quot;<strong>2-3 lieve, 4-5 moderato, 6+ grave</strong>&quot;.</p>
+</aside>
+<p><strong>Comorbidità e doppia diagnosi</strong>: è la coesistenza di un disturbo da uso di sostanze e di un altro disturbo psichiatrico. I disturbi più spesso associati sono i <strong>disturbi di personalità</strong> (antisociale, borderline), il <strong>DAG</strong>, il <strong>PTSD</strong>, la <strong>schizofrenia</strong>, la <strong>bulimia</strong>, il <strong>disturbo bipolare</strong>, la <strong>depressione</strong> e l&#39;<strong>ADHD</strong>.</p>
+<h2 id="alcol">Alcol</h2>
+<h3 id="epidemiologia">Epidemiologia</h3>
+<ul>
+<li>È la sostanza d&#39;abuso <strong>più disponibile</strong> e <strong>socialmente accettata</strong>: circa il 90% delle persone nei paesi occidentali consuma alcol.</li>
+<li>Problemi alcol-correlati compaiono in una quota importante dei bevitori. Il disturbo da uso di alcol ha una prevalenza a 12 mesi di circa il <strong>12-18%</strong> negli uomini (USA, criteri DSM-5; circa la metà nelle donne), molto più alta nel corso della vita (circa 1 uomo su 3); i dati variano molto da Paese a Paese.</li>
+<li>L&#39;<strong>alcolismo</strong> comporta compromissioni in <strong>molte aree</strong> del funzionamento.</li>
+</ul>
+<p><strong>Unità alcolica (UA)</strong>: in Italia circa <strong>12 g</strong> di etanolo, cioè un bicchiere di vino da 125 ml, una lattina di birra da 330 ml o un bicchierino di superalcolico da 40 ml. È considerato a <strong>basso rischio</strong> non superare <strong>2 UA/die</strong> per l&#39;uomo e <strong>1 UA/die</strong> per la donna e l&#39;anziano; <strong>nessun</strong> consumo è del tutto sicuro, e in <strong><a class="qref" id="qr9" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q996" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q996" title="Chiesto allo scritto: 1 quesito">gravidanza</a></strong> e sotto i 18 anni il consumo raccomandato è <strong>zero</strong>.</p>
+<h3 id="classificazioni-dell-alcolismo">Classificazioni dell&#39;alcolismo</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Classificazione</th>
+<th>Tipo 1</th>
+<th>Tipo 2</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Cloninger</strong></td>
+<td><strong>tipo I</strong>: esordio <strong>tardivo</strong> (dopo i 25 anni), entrambi i sessi, forte influenza <strong>ambientale</strong>, <strong>perdita di controllo</strong> con sensi di colpa, tratti <strong>ansiosi</strong></td>
+<td><strong>tipo II</strong>: esordio <strong>precoce</strong> (prima dei 25 anni), <strong>maschi</strong>, alta <strong>ereditabilità</strong> padre-figlio, <strong>ricerca di sensazioni</strong>, comportamenti <strong>antisociali</strong> e violenti, incapacità di astenersi</td>
+</tr>
+<tr>
+<td><strong>Babor</strong></td>
+<td><strong>tipo A</strong>: esordio tardivo, meno fattori di rischio infantili, forma <strong>più lieve</strong></td>
+<td><strong>tipo B</strong>: esordio precoce, familiarità, gravità e comorbidità <strong>maggiori</strong></td>
+</tr>
+<tr>
+<td><strong>Primario / secondario</strong></td>
+<td><strong>primario</strong>: senza disturbo psichiatrico precedente</td>
+<td><strong>secondario</strong>: preceduto da un disturbo psichiatrico (<strong>ansia</strong>, <strong>depressione</strong>: l&#39;alcol come <strong>automedicazione</strong> ansiolitica), più frequente nelle <strong>donne</strong>, consumo <strong>solitario</strong>, spesso in casa</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Modelli di consumo</strong>:</p>
+<ul>
+<li><strong>bevitore regolare eccessivo</strong> (&quot;mediterraneo&quot;): consumo <strong>quotidiano</strong>, a volte di quantità elevate, raramente ubriaco, ma con alto rischio di <strong>dipendenza fisica</strong> e di danni d&#39;organo;</li>
+<li><strong>bevitore irregolare</strong> (&quot;anglosassone&quot;, <em>binge drinking</em>): consumo concentrato nel <strong>fine settimana</strong>, inizio precoce, <strong>impulsività</strong>, frequenti <strong>ubriacature</strong>, intossicazioni e incidenti.</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Le tipologie di Cloninger</p><p>Gli appunti associano l&#39;alcolismo <strong>primario</strong> al &quot;tipo A o tipo II di Cloninger&quot; e quello <strong>secondario</strong> al &quot;tipo B o tipo I&quot;: le classificazioni sono <strong>mescolate</strong> in modo scorretto. Le due tipologie vanno tenute <strong>separate</strong>, come nella tabella. Nella forma più ripresa:</p>
+<ul>
+<li><strong>Cloninger I</strong> (esordio tardivo, ambientale, ansioso) corrisponde grosso modo a <strong>Babor A</strong>;</li>
+<li><strong>Cloninger II</strong> (esordio precoce, maschile, antisociale, ereditario) a <strong>Babor B</strong>.</li>
+</ul>
+</aside>
+<h3 id="disturbi-indotti-dall-alcol">Disturbi indotti dall&#39;alcol</h3>
+<p>Gli appunti ricordano che l&#39;alcol può produrre <strong>tutti</strong> i quadri di questo capitolo:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Gruppo</th>
+<th>Quadri</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Effetti sul cervello</strong></td>
+<td>intossicazione, <strong>astinenza</strong>, <strong><a class="qref" id="qr10" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q997" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q997 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1000 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1005 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1008 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1017 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1023 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1027 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1034" title="Chiesto allo scritto: 9 quesiti">delirium</a></strong> da intossicazione e da astinenza, <strong>allucinosi</strong></td>
+</tr>
+<tr>
+<td><strong>Comportamento</strong></td>
+<td><strong>disturbo da uso</strong> di alcol</td>
+</tr>
+<tr>
+<td><strong>Effetti persistenti</strong></td>
+<td><strong>disturbo amnestico</strong> (Korsakoff), <strong><a class="qref" id="qr11" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1007" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1007" title="Chiesto allo scritto: 1 quesito">demenza</a></strong> alcolica, <strong>encefalopatia di Wernicke</strong></td>
+</tr>
+<tr>
+<td><strong>Altri</strong></td>
+<td>disturbo <strong>psicotico</strong>, disturbi dell&#39;<strong>umore</strong> (depressione), d&#39;<strong>ansia</strong>, del <strong>sonno</strong>, <strong>disfunzioni sessuali</strong></td>
+</tr>
+</tbody></table>
+</div>
+<h3 id="intossicazione">Intossicazione</h3>
+<p><strong>Effetto bifasico</strong>:</p>
+<ol>
+<li><strong>prima fase</strong> (eccitatoria): <strong>disinibizione</strong>, <strong><a class="qref" id="qr12" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1026" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1026" title="Chiesto allo scritto: 1 quesito">euforia</a></strong>, loquacità, poi <strong>irritabilità</strong>, labilità emotiva, <strong>disartria</strong>, <strong>atassia</strong>, riflessi rallentati, giudizio compromesso;</li>
+<li><strong>seconda fase</strong> (sedativa): <strong>sonnolenza</strong>, riflessi ancora più ridotti, <strong>cadute</strong>, <strong><a class="qref" id="qr13" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1026" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1026" title="Chiesto allo scritto: 1 quesito">ipotermia</a></strong> (vasodilatazione), <strong>ipoglicemia</strong> (per inibizione della <strong>gluconeogenesi</strong>), diuresi (inibizione dell&#39;ADH);</li>
+<li>con dosi più alte: <strong>depressione respiratoria</strong>, <strong>coma</strong>, morte (anche per <strong>inalazione</strong> del vomito).</li>
+</ol>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Alcolemia (indicativa, in chi non è tollerante)</th>
+<th>Effetti</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0,2-0,5 g/l</td>
+<td>euforia, disinibizione, riflessi lievemente ridotti (in Italia il <strong>limite alla guida</strong> è <strong>0,5 g/l</strong>, <strong>0</strong> per neopatentati e professionisti)</td>
+</tr>
+<tr>
+<td>0,5-1 g/l</td>
+<td>incoordinazione, giudizio compromesso</td>
+</tr>
+<tr>
+<td>1-2 g/l</td>
+<td><strong>atassia</strong>, disartria, labilità emotiva</td>
+</tr>
+<tr>
+<td>2-3 g/l</td>
+<td>stupore, vomito</td>
+</tr>
+<tr>
+<td>oltre 3-4 g/l</td>
+<td><strong>coma</strong>, depressione respiratoria, morte</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Criteri DSM-5 dell&#39;intossicazione</strong>: ingestione <strong>recente</strong>; cambiamenti comportamentali o psicologici <strong>disadattivi</strong>; <strong>almeno 1</strong> fra:</p>
+<ol>
+<li><strong>eloquio impastato</strong>;</li>
+<li><strong>incoordinazione</strong>;</li>
+<li><strong>andatura instabile</strong>;</li>
+<li><strong>nistagmo</strong>;</li>
+<li>compromissione dell&#39;<strong>attenzione</strong> o della <strong>memoria</strong>;</li>
+<li><strong>stupore</strong> o <strong>coma</strong>.</li>
+</ol>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Intossicazione alcolica: &quot;<strong>I-N-C-A-S</strong>&quot; (&quot;Che <strong>INCAS</strong>inato!&quot;)</p><p><strong>I</strong>mpastato (eloquio), <strong>N</strong>istagmo, <strong>C</strong>oordinazione persa, <strong>A</strong>ndatura instabile, <strong>S</strong>tupore o coma (più attenzione e memoria compromesse).</p>
+</aside>
+<h3 id="astinenza-da-alcol">Astinenza da alcol</h3>
+<p><strong>Eziopatogenesi</strong>: l&#39;alcol <strong>potenzia il GABA-A</strong> (inibizione) e <strong>blocca i recettori NMDA</strong> del glutammato (eccitazione). Con l&#39;uso cronico il cervello compensa: <strong>meno recettori GABA-A</strong> e <strong>più recettori NMDA</strong>. Se l&#39;alcol viene a mancare, resta solo il compenso → <strong>iperattività glutammatergica</strong> senza freno inibitorio → tremore, insonnia, ansia, <strong><a class="qref" id="qr14" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1013" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1013" title="Chiesto allo scritto: 1 quesito">crisi epilettiche</a></strong>; in parallelo si libera il <strong>locus coeruleus</strong> (noradrenalina) → <strong>iperattività autonomica</strong> (tachicardia, ipertensione, sudorazione, midriasi). È il motivo per cui funzionano le <strong><a class="qref" id="qr15" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1013 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1018 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1019" title="Chiesto allo scritto: 4 quesiti">benzodiazepine</a></strong>, che sostituiscono l&#39;alcol sul recettore GABA-A e vengono poi ridotte per gradi, e per cui ogni episodio di astinenza abbassa la soglia dei successivi (fenomeno del <em><strong>kindling</strong></em>).</p>
+<p><strong>Criteri DSM-5</strong>: interruzione o riduzione di un uso <strong>pesante e prolungato</strong>; <strong>almeno 2</strong> fra (entro ore o pochi giorni):</p>
+<ol>
+<li><strong>iperattività autonomica</strong> (sudorazione, tachicardia oltre 100);</li>
+<li><strong>tremore</strong> delle mani;</li>
+<li><strong>insonnia</strong>;</li>
+<li><strong><a class="qref" id="qr16" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1031" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1031" title="Chiesto allo scritto: 1 quesito">nausea</a></strong> o <strong><a class="qref" id="qr17" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1031" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1031" title="Chiesto allo scritto: 1 quesito">vomito</a></strong>;</li>
+<li><strong>allucinazioni</strong> o <strong>illusioni</strong> transitorie (visive, tattili o uditive);</li>
+<li><strong><a class="qref" id="qr18" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q997" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q997 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1007 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1015" title="Chiesto allo scritto: 3 quesiti">agitazione</a></strong> psicomotoria;</li>
+<li><strong>ansia</strong>;</li>
+<li><strong>crisi tonico-cloniche generalizzate</strong>.</li>
+</ol>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tempo dall&#39;ultima bevuta</th>
+<th>Quadro</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>6-24 ore</strong></td>
+<td>astinenza <strong>minore</strong>: tremore, ansia, insonnia, sudorazione, tachicardia, nausea</td>
+</tr>
+<tr>
+<td><strong>12-48 ore</strong></td>
+<td><strong>allucinosi alcolica</strong> (con coscienza <strong>lucida</strong>) e <strong>crisi epilettiche</strong> da astinenza (spesso singole o in breve serie)</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr19" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q997" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q997" title="Chiesto allo scritto: 1 quesito">48-96 ore</a></strong></td>
+<td><strong><a class="qref" id="qr20" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q997" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q997 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1034" title="Chiesto allo scritto: 3 quesiti">delirium tremens</a></strong></td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Valutazione</strong>: scala <strong>CIWA-Ar</strong> (gravità dell&#39;astinenza), che guida la terapia &quot;a richiesta&quot; (<em>symptom-triggered</em>).</p>
+<p><strong>Delirium tremens</strong>: è la forma più grave, e compare in una minoranza dei casi (circa il 3-5% di chi va in astinenza).</p>
+<ul>
+<li>Lo distingue dall&#39;<strong>allucinosi alcolica</strong> lo <strong>stato di coscienza</strong>: nel delirium tremens è <strong>obnubilato</strong>, con disorientamento e attenzione fluttuante; nell&#39;allucinosi il paziente è <strong>lucido</strong> e orientato, e spesso riconosce le allucinazioni come irreali.</li>
+<li>Clinica: <strong>confusione</strong> fluttuante, <strong>allucinazioni</strong> soprattutto <strong>visive</strong> (tipiche le <strong>zoopsie</strong>, animali piccoli) e tattili, <strong>agitazione</strong> intensa, <strong>tremore</strong> grossolano, febbre e <strong>iperattività autonomica</strong> marcata (tachicardia, ipertensione, sudorazione profusa).</li>
+<li>Dura in genere <strong>2-5 giorni</strong>; i rischi sono <strong>disidratazione</strong>, squilibri elettrolitici (ipopotassiemia, <strong>ipomagnesiemia</strong>), aritmie e collasso cardiocircolatorio. Senza trattamento la mortalità è alta, con la terapia scende a pochi punti percentuali.</li>
+<li>Fattori di rischio: episodi precedenti di delirium o di crisi da astinenza, consumo molto elevato, età avanzata, infezioni o altre malattie acute in corso.</li>
+</ul>
+<h3 id="complicanze-neurologiche">Complicanze neurologiche</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Quadro</th>
+<th>Caratteristiche</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Ematoma subdurale</strong></td>
+<td>molto frequente nell&#39;alcolista cronico per le <strong>cadute</strong> (atrofia cerebrale con vene a ponte tese, coagulopatia)</td>
+</tr>
+<tr>
+<td><strong>Encefalopatia di Wernicke</strong> (carenza di <strong>tiamina, B1</strong>)</td>
+<td>quadro <strong>acuto</strong>: <strong>triade</strong> (presente completa solo in una minoranza dei casi, circa il 10-20%: basta il sospetto per trattare) di <strong>confusione</strong>/alterazione della coscienza, <strong>oftalmoplegia</strong> e <strong>nistagmo</strong>, <strong>atassia</strong> della marcia; ipotermia, ipotensione. Lesioni dei <strong>corpi mammillari</strong>, del <strong>talamo</strong> dorsomediale e della sostanza grigia periacqueduttale. È un&#39;<strong>emergenza</strong>: <strong>tiamina EV ad alte dosi</strong> (per esempio 200-500 mg 3 volte al giorno), <strong>prima del glucosio</strong></td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr21" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1033" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1033" title="Chiesto allo scritto: 1 quesito">Sindrome di Korsakoff</a></strong> (Wernicke-Korsakoff)</td>
+<td>quadro <strong>cronico</strong>, spesso <strong>irreversibile</strong>, dopo una carenza protratta di tiamina: grave <strong>amnesia anterograda</strong> (non fissa nuovi ricordi) e <strong>retrograda</strong>, con memoria immediata e memoria remota relativamente conservate; <strong>confabulazioni</strong> (il paziente &quot;riempie&quot; i vuoti di memoria con ricordi inventati, in buona fede); disorientamento, apatia. Lesioni <strong>talamiche</strong>, <strong>ippocampali</strong> e <strong>atrofia dei corpi mammillari</strong></td>
+</tr>
+<tr>
+<td><strong>Tremore</strong></td>
+<td>distale, fine, delle mani e della lingua</td>
+</tr>
+<tr>
+<td><strong>Polineuropatia</strong></td>
+<td>sensitivo-motoria, distale, assonale (vedi il capitolo sulle neuropatie periferiche), molto frequente negli alcolisti cronici (fino a circa la metà, con stime molto variabili)</td>
+</tr>
+<tr>
+<td><strong>Degenerazione cerebellare</strong></td>
+<td>atrofia del <strong>verme anteriore</strong>: <strong>atassia della marcia</strong> e della postura, con arti superiori relativamente risparmiati</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Perché l&#39;alcolista sviluppa la Wernicke</strong>: la <strong>tiamina</strong> (B1) è il cofattore di enzimi chiave del metabolismo del glucosio (<strong>transchetolasi</strong>, piruvato deidrogenasi, α-chetoglutarato deidrogenasi). Nell&#39;alcolista si sommano scarso apporto alimentare, <strong>ridotto assorbimento</strong> intestinale e minore conversione nella forma attiva. Senza tiamina le cellule non producono abbastanza ATP → soffrono per prime le aree a <strong>metabolismo più alto e periventricolari</strong> (corpi mammillari, talamo dorsomediale, sostanza grigia periacqueduttale, pavimento del IV ventricolo) → accumulo di lattato, <strong>edema citotossico</strong> e danno neuronale. Da qui i segni: nuclei oculomotori e vestibolari → <strong>oftalmoplegia</strong> e <strong>nistagmo</strong>; verme e connessioni vestibolari → <strong>atassia</strong>; talamo e corpi mammillari (circuito di Papez) → <strong>confusione</strong> e, se il danno si fissa, l&#39;amnesia del <strong><a class="qref" id="qr22" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1033" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1033" title="Chiesto allo scritto: 1 quesito">Korsakoff</a></strong>.</p>
+<blockquote><p>Per questo il <strong>glucosio va dato dopo la tiamina</strong>: una carica di glucosio consuma le ultime riserve di B1 e può scatenare o peggiorare la Wernicke.
+| <strong>Demenza alcolica</strong> | la più frequente fra le demenze <strong>tossiche</strong>; anche la Wernicke-Korsakoff può evolvere in demenza |
+| <strong>Mielinolisi pontina centrale</strong> | per correzione <strong>troppo rapida</strong> dell&#39;iponatriemia (frequente negli alcolisti) |
+| <strong>Malattia di Marchiafava-Bignami</strong> | demielinizzazione e necrosi del <strong>corpo calloso</strong> |
+| <strong>Crisi epilettiche</strong>, <strong>encefalopatia epatica</strong>, <strong>miopatia</strong> | |</p>
+</blockquote>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Wernicke: &quot;<strong>C-O-A</strong>&quot; (&quot;<strong>C</strong>onfuso, <strong>O</strong>cchi, <strong>A</strong>tassia&quot;); Korsakoff: &quot;<strong>K = Konfabula</strong>&quot;</p><ul>
+<li>Wernicke = <strong>acuta</strong> e reversibile se trattata: <strong>confusione</strong>, <strong>oftalmoplegia</strong> e nistagmo, <strong>atassia</strong>. <strong>Tiamina prima del glucosio</strong>.</li>
+<li>Korsakoff = <strong>cronica</strong>: <strong><a class="qref" id="qr23" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q999" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q999" title="Chiesto allo scritto: 1 quesito">amnesia</a></strong> e <strong><a class="qref" id="qr24" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q999" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q999" title="Chiesto allo scritto: 1 quesito">confabulazione</a></strong>.</li>
+</ul>
+</aside>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: La triade di Wernicke</p><p>Gli appunti elencano per la Wernicke &quot;nistagmo, oftalmoplegia, alterazione dello stato di coscienza, letargia, timore del buio&quot;, ma <strong>dimenticano l&#39;atassia</strong>, che fa parte della <strong>triade classica</strong> (confusione, oftalmoplegia e nistagmo, <strong>atassia</strong>).</p>
+</aside>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Alcol</p><p><strong>Frequenza all&#39;orale</strong>: <strong><a class="qref" id="qr25" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1021" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1021" title="Chiesto allo scritto: 1 quesito">occasionale</a></strong> (delirium tremens, Wernicke-Korsakoff, disulfiram: 1-2 ciascuno). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li>Wernicke-Korsakoff: i <strong>corpi mammillari</strong> del circuito di Papez spiegano il deficit di memoria. Delirium tremens con benzodiazepine; tiamina e disulfiram. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<h3 id="complicanze-psichiatriche">Complicanze psichiatriche</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Quadro</th>
+<th>Caratteristiche</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Allucinosi alcolica</strong></td>
+<td><strong>allucinazioni</strong> soprattutto <strong>uditive</strong> (voci <strong>insultanti</strong>, accusatorie, a contenuto sessuale, molto angoscianti), ma anche visive, con <strong>coscienza lucida</strong> e orientamento conservato (è questo che la distingue dal <strong>delirium tremens</strong>). Compare durante l&#39;uso o l&#39;<strong>astinenza</strong> (12-48 ore); a volte evolve verso un&#39;ideazione delirante. <strong>Terapia</strong>: astinenza e <strong>antipsicotici</strong></td>
+</tr>
+<tr>
+<td><strong>Delirio di gelosia</strong> (sindrome di <strong>Otello</strong>)</td>
+<td>delirio paranoide sull&#39;<strong>infedeltà</strong> del partner, <strong>frequente</strong> negli alcolisti (si pensa che non dipenda direttamente dalla tossicità); <strong>rischio di violenza</strong></td>
+</tr>
+<tr>
+<td><strong>Depressione indotta dall&#39;alcol</strong></td>
+<td>frequente e può essere intensa; <strong>migliora</strong> di solito dopo <strong>2-4 settimane</strong> di astinenza. Se persiste, si considera una depressione indipendente e si usano gli antidepressivi. Il <strong>rischio suicidario</strong> è alto</td>
+</tr>
+<tr>
+<td><strong>Altri</strong></td>
+<td><strong>ansia</strong>, fobia sociale, peggioramento di <strong>psicosi</strong> primarie e disturbi dell&#39;umore, insonnia, disfunzioni sessuali</td>
+</tr>
+</tbody></table>
+</div>
+<h3 id="delirium-tremens">Delirium tremens</h3>
+<ul>
+<li>Compare di solito <strong>48-96 ore</strong> dopo la <strong><a class="qref" id="qr26" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1013" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1013" title="Chiesto allo scritto: 1 quesito">sospensione brusca</a></strong> (con un &quot;pre-delirium&quot; dalle 24 ore), più spesso in pazienti con <strong>malattie sistemiche</strong> (infezioni, traumi, pancreatite, epatopatie) e con <strong>precedenti</strong> episodi.</li>
+<li><strong>Clinica</strong>:<ul>
+<li><strong>alterazione della coscienza</strong> e <strong>disorientamento</strong> (è un <strong>delirium</strong>);</li>
+<li><strong>iperattività autonomica</strong> grave: <strong><a class="qref" id="qr27" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1026" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1026" title="Chiesto allo scritto: 1 quesito">tachicardia</a></strong>, ipertensione, <strong>sudorazione</strong>, <strong>febbre</strong>;</li>
+<li><strong>insonnia</strong> e inversione del ritmo sonno-veglia;</li>
+<li><strong>agitazione</strong> psicomotoria con condotte afinalistiche (delirium &quot;<strong>occupazionale</strong>&quot;: il paziente mima il proprio lavoro);</li>
+<li><strong>tremore</strong> grossolano;</li>
+<li><strong>allucinazioni</strong> in più ambiti, tipicamente <strong>visive</strong>: <strong>microzoopsie</strong> (piccoli animali, insetti sulla pelle o sulle pareti), allucinazioni tattili;</li>
+<li><strong>ideazione persecutoria</strong>;</li>
+<li>crisi <strong>tonico-cloniche</strong>;</li>
+<li>gravi <strong>squilibri elettrolitici</strong> (vomito, sudorazione: ipokaliemia, ipomagnesiemia), spesso la causa di morte per <strong>aritmie</strong>.</li>
+</ul>
+</li>
+<li><strong>Durata</strong>: nell&#39;80% dei casi circa <strong>72 ore</strong>, ma sono possibili recidive e episodi che si protraggono per giorni o settimane.</li>
+<li><strong>Mortalità</strong> circa l&#39;<strong>1-5%</strong> con il trattamento (molto più alta senza).</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Tempi del delirium tremens</p><p>Gli appunti indicano un esordio &quot;<strong>da 24 a 72 ore</strong>&quot;. Il delirium tremens compare di solito <strong>48-96 ore</strong> dopo l&#39;ultima assunzione. Fra le 24 e le 48 ore dominano l&#39;<strong>astinenza minore</strong>, l&#39;<strong>allucinosi</strong> e le <strong>crisi epilettiche</strong>.</p>
+</aside>
+<h3 id="complicanze-sistemiche">Complicanze sistemiche</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Apparato</th>
+<th>Complicanze</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Gastrointestinale</strong></td>
+<td>esofagite da reflusso, <strong>Mallory-Weiss</strong>, <strong>varici esofagee</strong> (ipertensione portale), <strong>gastrite acuta erosiva</strong> (causa frequente di emorragia digestiva), gastrite cronica atrofica, <strong>pancreatite</strong> acuta e <strong>cronica</strong> (l&#39;alcol è la <strong>prima causa</strong> di pancreatite cronica), <strong>steatosi</strong> epatica, <strong>epatite alcolica</strong> acuta, <strong>cirrosi</strong>, <strong>encefalopatia porto-sistemica</strong> (causa frequente di stato confusionale), <strong>malassorbimento</strong></td>
+</tr>
+<tr>
+<td><strong>Cardiovascolare</strong></td>
+<td><strong>cardiomiopatia dilatativa</strong> alcolica, <strong>ipertensione</strong>, <strong>aritmie</strong> (&quot;<em>holiday heart syndrome</em>&quot;: <strong>fibrillazione atriale</strong> dopo una bevuta abbondante, e tachiaritmie anche in astinenza)</td>
+</tr>
+<tr>
+<td><strong>Ematologico</strong></td>
+<td><strong>macrocitosi</strong> e anemia <strong>megaloblastica</strong> (carenza di folati, tossicità diretta), neutropenia, <strong>piastrinopenia</strong> (ipersplenismo, tossicità midollare)</td>
+</tr>
+<tr>
+<td><strong>Muscoloscheletrico</strong></td>
+<td><strong>miopatia</strong> acuta (rabdomiolisi) e cronica, <strong>osteoporosi</strong>, fratture, gotta</td>
+</tr>
+<tr>
+<td><strong>Respiratorio</strong></td>
+<td><strong>polmonite ab ingestis</strong> nell&#39;intossicazione, polmoniti (Klebsiella), tubercolosi</td>
+</tr>
+<tr>
+<td><strong>Endocrino</strong></td>
+<td><strong>pseudo-Cushing</strong> (ipercortisolemia), <strong>ipogonadismo</strong> con <strong>atrofia testicolare</strong> e ginecomastia, amenorrea, ipotiroidismo, ipoglicemia</td>
+</tr>
+<tr>
+<td><strong>Oncologico</strong></td>
+<td>aumento del rischio di tumori del <strong>cavo orale</strong>, della faringe e della laringe, dell&#39;<strong>esofago</strong>, dello <strong>stomaco</strong>, del <strong>colon-retto</strong>, del <strong>fegato</strong> e della <strong>mammella</strong> (l&#39;alcol è un cancerogeno di <strong>gruppo 1</strong> IARC)</td>
+</tr>
+<tr>
+<td><strong>Gravidanza</strong></td>
+<td><strong>sindrome feto-alcolica</strong>: ritardo di <strong>crescita</strong>, <strong>dismorfismi</strong> facciali (<strong>filtro</strong> naso-labiale <strong>liscio</strong>, <strong>labbro superiore sottile</strong>, rime palpebrali brevi), <strong>microcefalia</strong>, <strong>disabilità intellettiva</strong>, disturbi del comportamento. È la <strong>prima causa evitabile</strong> di disabilità intellettiva</td>
+</tr>
+</tbody></table>
+</div>
+<h3 id="diagnosi">Diagnosi</h3>
+<p>La diagnosi è <strong>clinica</strong>. Il criterio che distingue il bevitore moderato da quello problematico è la <strong>quota di calorie</strong> della dieta che proviene dall&#39;alcol, e soprattutto le <strong><a class="qref" id="qr28" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1021" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1021" title="Chiesto allo scritto: 1 quesito">conseguenze</a></strong> del bere.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Esame</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>MCV</strong> aumentato</td>
+<td><strong>poco sensibile</strong> ma abbastanza <strong>specifico</strong>; l&#39;alcol è la causa più frequente di macrocitosi; si normalizza in <strong>2-4 mesi</strong> di astinenza</td>
+</tr>
+<tr>
+<td><strong>GGT</strong> aumentata</td>
+<td><strong>molto sensibile</strong> ma <strong>poco specifica</strong>; si normalizza in 2-6 settimane</td>
+</tr>
+<tr>
+<td><strong>AST/ALT oltre 2</strong></td>
+<td>tipico del danno epatico <strong>alcolico</strong></td>
+</tr>
+<tr>
+<td><strong>Ipertrigliceridemia</strong>, iperuricemia</td>
+<td>correlate alla steatosi</td>
+</tr>
+<tr>
+<td><strong>CDT</strong> (transferrina carboidrato-carente)</td>
+<td>il marcatore <strong>più specifico</strong> del consumo cronico (oltre 50-60 g/die per almeno 2 settimane); utile per il <strong>monitoraggio</strong> dell&#39;astinenza e delle ricadute</td>
+</tr>
+<tr>
+<td><strong>Etilglucuronide</strong> (urine, capelli)</td>
+<td>marcatore diretto di consumo recente (giorni) o prolungato (mesi)</td>
+</tr>
+<tr>
+<td><strong>Alcolemia</strong> / etilometro</td>
+<td>consumo <strong>attuale</strong></td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Questionari di screening</strong>: <strong>AUDIT</strong> (dell&#39;OMS, il più raccomandato) e <strong>AUDIT-C</strong>, <strong>CAGE</strong>, MAST (Michigan), Munich.</p>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Il questionario CAGE</p><ul>
+<li><strong>C</strong>ut down: &quot;Ha mai sentito di dover <strong>ridurre</strong> il bere?&quot;</li>
+<li><strong>A</strong>nnoyed: &quot;Si è mai <strong>irritato</strong> per le critiche al suo bere?&quot;</li>
+<li><strong>G</strong>uilty: &quot;Si è mai sentito <strong>in colpa</strong> per il bere?&quot;</li>
+<li><strong>E</strong>ye-opener: &quot;Ha mai bevuto <strong>appena sveglio</strong> per calmare i nervi o smaltire una sbornia?&quot;</li>
+</ul>
+<p><strong>2 o più</strong> risposte positive sono suggestive di un disturbo da uso di alcol.</p>
+</aside>
+<h3 id="terapia-dell-intossicazione">Terapia dell&#39;intossicazione</h3>
+<ol>
+<li><strong>Stabilizzare</strong> il paziente: <strong>vie aeree</strong> e respirazione (posizione laterale di sicurezza, rischio di inalazione), circolo.</li>
+<li>Trattare l&#39;<strong>ipoglicemia</strong>, preceduta dalla <strong>tiamina</strong>.</li>
+<li><strong>Reidratare</strong> e correggere gli elettroliti.</li>
+<li>Sintomi: <strong>antiemetici</strong> per il vomito; <strong>aloperidolo</strong> per l&#39;agitazione psicotica grave (con cautela).</li>
+<li><strong>Tiamina</strong> per prevenire la Wernicke-Korsakoff.</li>
+<li>Escludere <strong>traumi cranici</strong> (ematoma subdurale), ipoglicemia, intossicazioni miste.</li>
+</ol>
+<aside class="callout c-attenzione"><p class="callout-title">Attenzione: Benzodiazepine nell&#39;intossicazione alcolica acuta</p><p>Le benzodiazepine sono <strong>controindicate</strong> nell&#39;<strong>intossicazione</strong> acuta, per l&#39;effetto <strong>sinergico</strong> sulla depressione respiratoria. Sono invece la <strong>terapia di scelta</strong> nell&#39;<strong>astinenza</strong>.</p>
+</aside>
+<h3 id="terapia-dell-astinenza">Terapia dell&#39;astinenza</h3>
+<p>Le forme <strong>lievi</strong> si possono trattare in <strong>ambulatorio</strong> o a domicilio.</p>
+<p><strong>Ricovero</strong> in caso di:</p>
+<ul>
+<li>astinenza <strong>grave</strong> o <strong>delirium tremens</strong>;</li>
+<li><strong>precedenti</strong> di delirium o crisi epilettiche da astinenza;</li>
+<li><strong>malattie</strong> mediche o psichiatriche concomitanti;</li>
+<li>mancanza di <strong>supporto</strong> sociale e familiare.</li>
+</ul>
+<p><strong><a class="qref" id="qr29" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1023" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1023" title="Chiesto allo scritto: 1 quesito">Gestione</a></strong>:</p>
+<ul>
+<li><strong>monitoraggio</strong> costante dei parametri vitali (scala <strong>CIWA-Ar</strong>);</li>
+<li>ambiente <strong><a class="qref" id="qr30" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1023" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1023" title="Chiesto allo scritto: 1 quesito">tranquillo</a></strong>, poche <strong>stimolazioni</strong> sensoriali, luce soffusa ma non buio;</li>
+<li><strong><a class="qref" id="qr31" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1023" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1023" title="Chiesto allo scritto: 1 quesito">correggere</a></strong> gli squilibri idroelettrolitici (K⁺, <strong>Mg²⁺</strong>, fosfato);</li>
+<li><strong>tiamina</strong> (e complessi vitaminici, folati), eventualmente nutrizione;</li>
+<li><strong>benzodiazepine</strong> (la <strong>prima scelta</strong>, sfruttando la <strong>tolleranza crociata</strong> con l&#39;alcol):<ul>
+<li>a <strong><a class="qref" id="qr32" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1002" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1002 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1015" title="Chiesto allo scritto: 2 quesiti">lunga emivita</a></strong>: <strong><a class="qref" id="qr33" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1020" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1020" title="Chiesto allo scritto: 1 quesito">diazepam</a></strong>, <strong>clordiazepossido</strong>, con un effetto più &quot;morbido&quot; e meno ricadute;</li>
+<li>nell&#39;<strong>epatopatia</strong> grave e nell&#39;anziano: <strong><a class="qref" id="qr34" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1020" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1020" title="Chiesto allo scritto: 1 quesito">lorazepam</a></strong> e <strong>oxazepam</strong>;</li>
+<li>a schema <strong>fisso decrescente</strong> o, meglio, <strong>al bisogno</strong> secondo i sintomi;</li>
+</ul>
+</li>
+<li>nelle forme refrattarie: fenobarbital, propofol o dexmedetomidina in terapia intensiva;</li>
+<li>per l&#39;agitazione estrema o le allucinazioni: <strong>aloperidolo</strong> (solo <strong>in aggiunta</strong> alle benzodiazepine, perché da solo <strong><a class="qref" id="qr35" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1032" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1032" title="Chiesto allo scritto: 1 quesito">abbassa la soglia convulsiva</a></strong> e non tratta l&#39;astinenza).</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: La sostanza &quot;crociata&quot; funziona anche nell&#39;alcol</p><p>Gli appunti affermano che riassumere la sostanza o un suo analogo allevia l&#39;astinenza &quot;per tutte le sostanze <strong>tranne</strong> che per l&#39;alcol nel delirium tremens&quot;. In realtà le <strong>benzodiazepine</strong>, che hanno <strong>tolleranza crociata</strong> con l&#39;alcol (agiscono entrambe sul recettore <strong><a class="qref" id="qr36" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1018" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1018 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1034" title="Chiesto allo scritto: 2 quesiti">GABA-A</a></strong>), sono proprio la terapia di scelta dell&#39;astinenza alcolica e del <strong>delirium tremens</strong>. Gli <strong>antipsicotici</strong> non sono una terapia dell&#39;astinenza.</p>
+</aside>
+<h3 id="prevenzione-delle-ricadute">Prevenzione delle ricadute</h3>
+<p><strong>Supporto psicosociale</strong> (il cardine):</p>
+<ul>
+<li>interventi <strong>motivazionali</strong>, <strong>CBT</strong>, prevenzione delle ricadute;</li>
+<li>gruppi di <strong>auto-aiuto</strong> (Alcolisti Anonimi, Club Alcologici Territoriali);</li>
+<li><strong>follow-up</strong> medico e psichiatrico, coinvolgimento della famiglia.</li>
+</ul>
+<p>Dopo una disassuefazione riuscita circa il <strong>50%</strong> mantiene l&#39;astinenza per oltre un anno.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Farmaco</th>
+<th>Meccanismo</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Disulfiram</strong></td>
+<td><strong>inibisce l&#39;aldeide deidrogenasi</strong>: l&#39;<strong>acetaldeide</strong> si accumula se il paziente beve, con <strong>flushing</strong>, cefalea, <strong>nausea e vomito</strong>, tachicardia, ipotensione (reazione &quot;<strong>antabuse</strong>&quot;)</td>
+<td><strong>deterrente</strong>: funziona se l&#39;assunzione è <strong>supervisionata</strong> e il paziente è motivato. Controindicato nelle <strong>cardiopatie</strong>, nelle <strong>psicosi</strong>, nelle epatopatie gravi; mai somministrarlo senza che il paziente lo sappia. Effetti collaterali: epatotossicità, neuropatia</td>
+</tr>
+<tr>
+<td><strong>Naltrexone</strong></td>
+<td><strong>antagonista</strong> dei recettori <strong><a class="qref" id="qr37" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009" title="Chiesto allo scritto: 1 quesito">oppioidi μ</a></strong>: riduce il <strong>piacere</strong> e il <strong>craving</strong></td>
+<td><strong>controindicato</strong> in chi usa <strong>oppioidi</strong> (scatena l&#39;astinenza) e nell&#39;insufficienza epatica grave</td>
+</tr>
+<tr>
+<td><strong>Nalmefene</strong></td>
+<td>modulatore oppioide</td>
+<td>assunto <strong>al bisogno</strong>, per <strong>ridurre</strong> il consumo (non solo per l&#39;astinenza totale)</td>
+</tr>
+<tr>
+<td><strong>Acamprosato</strong></td>
+<td><strong>modulatore glutammatergico</strong> (antagonista NMDA, ripristina l&#39;equilibrio glutammato-GABA)</td>
+<td>riduce il craving da <strong>astinenza protratta</strong>: quando l&#39;alcolista è esposto agli stimoli associati al bere (vedere qualcuno che beve, l&#39;odore delle bevande, i luoghi) si attiva il sistema eccitatorio del glutammato, che l&#39;acamprosato blocca. <strong>Eliminazione renale</strong>: utile negli <strong>epatopatici</strong></td>
+</tr>
+<tr>
+<td><strong>Sodio oxibato</strong> (GHB)</td>
+<td>agonista GABA-B</td>
+<td><strong>usato in Italia</strong> e in Austria per l&#39;astinenza e il mantenimento; ha potenziale d&#39;<strong>abuso</strong></td>
+</tr>
+<tr>
+<td><strong>Baclofen</strong>, topiramato, gabapentin</td>
+<td></td>
+<td>off-label o con indicazioni limitate</td>
+</tr>
+</tbody></table>
+</div>
+<h2 id="le-altre-sostanze-schema-riassuntivo">Le altre sostanze (schema riassuntivo)</h2>
+<p>Gli appunti trattano soprattutto l&#39;alcol. Ecco lo schema essenziale delle altre sostanze.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Sostanza</th>
+<th>Meccanismo</th>
+<th>Intossicazione</th>
+<th>Astinenza</th>
+<th>Terapia</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Oppioidi</strong> (eroina, morfina, metadone, fentanyl, ossicodone)</td>
+<td>agonisti dei recettori <strong>μ</strong></td>
+<td>euforia, sedazione, <strong>miosi puntiforme</strong>, <strong>depressione respiratoria</strong>, bradicardia, stipsi, coma. Triade da overdose: <strong>coma + miosi + bradipnea</strong></td>
+<td><strong>non pericolosa per la vita</strong> ma molto sgradevole: <strong><a class="qref" id="qr38" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009" title="Chiesto allo scritto: 1 quesito">midriasi</a></strong>, <strong>rinorrea</strong>, lacrimazione, <strong>sbadigli</strong>, piloerezione (&quot;<strong>pelle d&#39;oca</strong>&quot;, <em>cold turkey</em>), crampi e <strong><a class="qref" id="qr39" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009" title="Chiesto allo scritto: 1 quesito">diarrea</a></strong>, dolori muscolari, ansia, insonnia, craving (6-12 ore dopo l&#39;eroina, picco a 2-3 giorni)</td>
+<td>overdose: <strong>naloxone</strong> (EV, IM, <strong>intranasale</strong>; emivita <strong>breve</strong>: ripetere e osservare). Mantenimento: <strong>metadone</strong> (agonista pieno; attenzione al <strong>QT</strong>), <strong>buprenorfina</strong> (agonista parziale, anche con naloxone o depot). Astinenza: clonidina e lofexidina. Prevenzione: naltrexone. Riduzione del danno</td>
+</tr>
+<tr>
+<td><strong>Cocaina</strong></td>
+<td><strong>blocca la ricaptazione</strong> di dopamina, noradrenalina e serotonina</td>
+<td>euforia, grandiosità, iperattività, <strong>midriasi</strong>, tachicardia, <strong>ipertensione</strong>, ipertermia, <strong>paranoia</strong>, allucinazioni tattili (<strong>formicazione</strong>: &quot;insetti sotto la pelle&quot;), crisi epilettiche, <strong>infarto</strong> (vasospasmo coronarico, anche nei giovani), <strong>ictus</strong>, aritmie, dissezione aortica</td>
+<td>&quot;<strong>crash</strong>&quot;: disforia, <strong>depressione</strong> con rischio suicidario, ipersonnia, iperfagia, <strong>craving intenso</strong></td>
+<td>intossicazione: <strong>benzodiazepine</strong> (agitazione, ipertensione, tachicardia), raffreddamento; <strong>evitare i β-bloccanti puri</strong> (vasospasmo per stimolazione α non contrastata). Nessun farmaco approvato per la dipendenza: interventi psicosociali, <em>contingency management</em></td>
+</tr>
+<tr>
+<td><strong>Amfetamine e metanfetamine</strong>, MDMA (ecstasy)</td>
+<td><strong>rilascio</strong> di monoamine (MDMA soprattutto serotonina)</td>
+<td>simile alla cocaina ma più <strong><a class="qref" id="qr40" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1002" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1002" title="Chiesto allo scritto: 1 quesito">lunga</a></strong>; <strong>psicosi paranoide</strong>. MDMA: empatia, <strong>ipertermia</strong>, <strong>iponatriemia</strong> (beve molto, SIADH), <strong>sindrome serotoninergica</strong>, bruxismo</td>
+<td>disforia, ipersonnia, iperfagia</td>
+<td>supporto, raffreddamento, benzodiazepine</td>
+</tr>
+<tr>
+<td><strong>Cannabis</strong> (THC)</td>
+<td>agonista dei recettori cannabinoidi <strong>CB1</strong></td>
+<td>euforia, rilassamento, <strong>alterazione del senso del tempo</strong>, <strong>iniezione congiuntivale</strong> (occhi rossi), <strong>aumento dell&#39;appetito</strong>, bocca secca, tachicardia, ansia e panico, <strong>paranoia</strong>; deficit di memoria e attenzione</td>
+<td>irritabilità, <strong>insonnia</strong> con sogni vividi, calo dell&#39;appetito, irrequietezza, umore depresso</td>
+<td>supporto. L&#39;uso precoce e intenso (alta potenza di THC) <strong>aumenta il rischio di psicosi</strong> e di schizofrenia. <strong>Sindrome da iperemesi da cannabinoidi</strong> (vomito ciclico che migliora con le docce calde)</td>
+</tr>
+<tr>
+<td><strong>Allucinogeni</strong> (LSD, psilocibina, mescalina)</td>
+<td>agonisti <strong>5-HT2A</strong></td>
+<td><strong>allucinazioni visive</strong>, <strong>sinestesie</strong>, distorsioni percettive, depersonalizzazione, midriasi, &quot;<strong>bad trip</strong>&quot; con panico</td>
+<td><strong>nessuna</strong> astinenza significativa</td>
+<td>ambiente tranquillo, rassicurazione (&quot;<em>talk down</em>&quot;), benzodiazepine. <strong>HPPD</strong> (disturbo percettivo persistente da allucinogeni: <strong>flashback</strong>)</td>
+</tr>
+<tr>
+<td><strong>PCP</strong> (fenciclidina), <strong>ketamina</strong></td>
+<td>antagonisti <strong>NMDA</strong></td>
+<td><strong>dissociazione</strong>, <strong>nistagmo</strong> (verticale con la PCP), <strong>aggressività</strong> e violenza (PCP), psicosi, ipertensione, analgesia; la ketamina cronica dà <strong>cistite</strong></td>
+<td></td>
+<td>benzodiazepine, supporto</td>
+</tr>
+<tr>
+<td><strong>Benzodiazepine</strong> e sedativo-ipnotici</td>
+<td>modulatori del <strong>GABA-A</strong></td>
+<td>sedazione, disartria, atassia, <strong>nistagmo</strong>, amnesia; pericolose con alcol e oppioidi</td>
+<td><strong>pericolosa</strong>: ansia, insonnia, tremore, <strong>crisi epilettiche</strong>, <strong>delirium</strong> (come l&#39;alcol)</td>
+<td><strong>flumazenil</strong> con cautela; astinenza: <strong>riduzione graduale</strong> con una benzodiazepina a lunga emivita (vedi il capitolo sui farmaci)</td>
+</tr>
+<tr>
+<td><strong>Nicotina</strong></td>
+<td>agonista dei recettori <strong>nicotinici</strong> (α4β2)</td>
+<td>lieve stimolazione</td>
+<td>irritabilità, ansia, <strong>aumento dell&#39;appetito</strong> e del peso, difficoltà di concentrazione, <strong>craving</strong></td>
+<td><strong>terapia sostitutiva</strong> con nicotina (cerotti, gomme), <strong>vareniclina</strong> (agonista parziale α4β2: la più efficace), <strong>bupropione</strong>, <strong>citisina</strong>; counselling. Il fumo <strong>induce il CYP1A2</strong> (smettere di fumare <strong>aumenta</strong> i livelli di clozapina e olanzapina)</td>
+</tr>
+<tr>
+<td><strong>Caffeina</strong></td>
+<td>antagonista dei recettori dell&#39;<strong>adenosina</strong></td>
+<td>ansia, insonnia, tachicardia, diuresi, tremori (oltre circa 250 mg)</td>
+<td><strong>cefalea</strong>, stanchezza, sonnolenza, difficoltà di concentrazione</td>
+<td>riduzione graduale</td>
+</tr>
+<tr>
+<td><strong>Inalanti</strong> (colle, solventi, toluene)</td>
+<td></td>
+<td>euforia, atassia, <strong>nistagmo</strong>, disartria; aritmie (morte improvvisa &quot;da sniffing&quot;)</td>
+<td></td>
+<td>danni neurologici (leucoencefalopatia), renali, epatici</td>
+</tr>
+</tbody></table>
+</div>
+<figure class="schema"><svg role="img" aria-label="Intossicazione e astinenza delle principali sostanze: pupille, antidoti e pericolosità." viewBox="0 0 680 226" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<rect x="121" y="4" width="138" height="30" rx="5" class="soft"/>
+<text x="190" y="23" font-weight="700" text-anchor="middle">Oppioidi</text>
+<rect x="261" y="4" width="138" height="30" rx="5" class="soft"/>
+<text x="330" y="23" font-weight="700" text-anchor="middle">Stimolanti</text>
+<rect x="401" y="4" width="138" height="30" rx="5" class="soft"/>
+<text x="470" y="23" font-weight="700" text-anchor="middle">Alcol e BDZ</text>
+<rect x="541" y="4" width="138" height="30" rx="5" class="soft"/>
+<text x="610" y="23" font-weight="700" text-anchor="middle">Cannabis</text>
+<rect x="1" y="37" width="118" height="24.5" rx="5" class="box"/>
+<text x="8" y="54" font-weight="700">Pupille</text>
+<rect x="121" y="37" width="138" height="24.5" rx="5" class="box"/>
+<text x="128" y="54" class="red-t" font-size="11.5">miosi puntiforme</text>
+<rect x="261" y="37" width="138" height="24.5" rx="5" class="box"/>
+<text x="268" y="54" font-size="11.5">midriasi</text>
+<rect x="401" y="37" width="138" height="24.5" rx="5" class="box"/>
+<text x="408" y="54" font-size="11.5">nistagmo</text>
+<rect x="541" y="37" width="138" height="24.5" rx="5" class="box"/>
+<text x="548" y="54" font-size="11.5">occhi rossi</text>
+<rect x="1" y="64.5" width="118" height="39" rx="5" class="box"/>
+<text x="8" y="81.5" font-weight="700">Intossicazione</text>
+<rect x="121" y="64.5" width="138" height="39" rx="5" class="box"/>
+<text x="128" y="81.5" font-size="11.5">coma + miosi</text>
+<text x="128" y="96" font-size="11.5">+ bradipnea</text>
+<rect x="261" y="64.5" width="138" height="39" rx="5" class="box"/>
+<text x="268" y="81.5" font-size="11.5">tachicardia, ipertensione,</text>
+<text x="268" y="96" font-size="11.5">paranoia, infarto</text>
+<rect x="401" y="64.5" width="138" height="39" rx="5" class="box"/>
+<text x="408" y="81.5" font-size="11.5">sedazione, atassia,</text>
+<text x="408" y="96" font-size="11.5">disartria</text>
+<rect x="541" y="64.5" width="138" height="39" rx="5" class="box"/>
+<text x="548" y="81.5" font-size="11.5">euforia, fame,</text>
+<text x="548" y="96" font-size="11.5">ansia, paranoia</text>
+<rect x="1" y="106.5" width="118" height="39" rx="5" class="box"/>
+<text x="8" y="123.5" font-weight="700">Antidoto</text>
+<text x="8" y="138" font-weight="700">o terapia</text>
+<rect x="121" y="106.5" width="138" height="39" rx="5" class="box"/>
+<text x="128" y="123.5" class="acc-t" font-size="11.5">naloxone</text>
+<text x="128" y="138" font-size="11.5">(emivita breve: ripetere)</text>
+<rect x="261" y="106.5" width="138" height="39" rx="5" class="box"/>
+<text x="268" y="123.5" font-size="11.5">benzodiazepine;</text>
+<text x="268" y="138" font-size="11.5">no β-bloccanti puri</text>
+<rect x="401" y="106.5" width="138" height="39" rx="5" class="box"/>
+<text x="408" y="123.5" font-size="11.5">flumazenil con</text>
+<text x="408" y="138" font-size="11.5">cautela (BDZ)</text>
+<rect x="541" y="106.5" width="138" height="39" rx="5" class="box"/>
+<text x="548" y="123.5" font-size="11.5">supporto</text>
+<rect x="1" y="148.5" width="118" height="39" rx="5" class="box"/>
+<text x="8" y="165.5" font-weight="700">Astinenza</text>
+<rect x="121" y="148.5" width="138" height="39" rx="5" class="box"/>
+<text x="128" y="165.5" font-size="11.5">midriasi, rinorrea,</text>
+<text x="128" y="180" font-size="11.5">sbadigli, diarrea</text>
+<rect x="261" y="148.5" width="138" height="39" rx="5" class="box"/>
+<text x="268" y="165.5" font-size="11.5">"crash": depressione,</text>
+<text x="268" y="180" font-size="11.5">ipersonnia, craving</text>
+<rect x="401" y="148.5" width="138" height="39" rx="5" class="box"/>
+<text x="408" y="165.5" class="red-t" font-size="11.5">crisi epilettiche,</text>
+<text x="408" y="180" class="red-t" font-size="11.5">delirium</text>
+<rect x="541" y="148.5" width="138" height="39" rx="5" class="box"/>
+<text x="548" y="165.5" font-size="11.5">irritabilità,</text>
+<text x="548" y="180" font-size="11.5">insonnia</text>
+<rect x="1" y="190.5" width="118" height="24.5" rx="5" class="box"/>
+<text x="8" y="207.5" font-weight="700">Pericolosa?</text>
+<rect x="121" y="190.5" width="138" height="24.5" rx="5" class="box"/>
+<text x="128" y="207.5" font-size="11.5">raramente mortale</text>
+<rect x="261" y="190.5" width="138" height="24.5" rx="5" class="box"/>
+<text x="268" y="207.5" font-size="11.5">rischio suicidario</text>
+<rect x="401" y="190.5" width="138" height="24.5" rx="5" class="box"/>
+<text x="408" y="207.5" class="red-t" font-size="11.5">sì, può uccidere</text>
+<rect x="541" y="190.5" width="138" height="24.5" rx="5" class="box"/>
+<text x="548" y="207.5" font-size="11.5">no</text>
+</svg><figcaption>Intossicazione e astinenza delle principali sostanze: pupille, antidoti e pericolosità.</figcaption></figure>
+
+
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Le pupille dicono la sostanza</p><ul>
+<li><strong>Miosi puntiforme</strong>: <strong>oppioidi</strong> (in intossicazione). Eccezione: la <strong>meperidina</strong> dà midriasi.</li>
+<li><strong>Midriasi</strong>: <strong>stimolanti</strong> (cocaina, amfetamine), <strong>allucinogeni</strong>, <strong>anticolinergici</strong>, <strong><a class="qref" id="qr41" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009" title="Chiesto allo scritto: 1 quesito">astinenza da oppioidi</a></strong>.</li>
+<li><strong>Nistagmo</strong>: alcol, benzodiazepine, <strong>PCP</strong>, ketamina, inalanti.</li>
+</ul>
+</aside>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Astinenza: chi ammazza e chi no</p><p><strong>Pericolose per la vita</strong>: <strong><a class="qref" id="qr42" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009" title="Chiesto allo scritto: 1 quesito">alcol</a></strong> e <strong>benzodiazepine</strong> e barbiturici (crisi epilettiche, delirium).
+<strong>Molto sgradevole ma raramente mortale</strong>: <strong>oppioidi</strong> (&quot;ti senti morire ma non muori&quot;).
+<strong>Psicologica</strong>, con <strong>depressione</strong> e rischio suicidario: <strong>stimolanti</strong> (cocaina, amfetamine).</p>
+</aside>
+</article><aside class="related" id="domande-correlate" aria-labelledby="rel-42">
+<p class="related-title" id="rel-42">Mettiti alla prova</p><ul><li><a href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html"><span>Scritti d'esame 2020-2026 (dal PDF)</span>Sostanze, delirium e psicofarmacologia <em>(41 domande)</em></a></li><li><a href="../domande/autoverifica/disturbi-sostanze.html"><span>Autoverifica per capitolo</span>Disturbi correlati a sostanze <em>(33 domande)</em></a></li></ul></aside><nav class="pager" aria-label="Capitoli">
+<a rel="prev" href="../psichiatria/impulsi-condotta.html"><span>← Precedente</span>Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a>
+<a rel="next" href="../psichiatria/disturbi-neurocognitivi.html"><span>Successivo →</span>Disturbi neurocognitivi: delirium</a>
+</nav><script src="../assets/explain.js" defer></script></main>
+  <nav class="toc" aria-label="In questa pagina"><p>In questa pagina</p><ul><li><a href="#concetti-di-base">Concetti di base</a></li><li><a href="#alcol">Alcol</a></li><li><a href="#le-altre-sostanze-schema-riassuntivo">Le altre sostanze (schema riassuntivo)</a></li></ul></nav>
+</div>
+<footer class="site-footer"><p>Materiale di studio rielaborato da appunti universitari (Neurobreak, Neuro 2Plus, Psyconion, Psichia 2Plus). Non è un consiglio clinico: verifica sempre su testi, linee guida e materiale della cattedra.</p></footer>
+</body>
+</html>

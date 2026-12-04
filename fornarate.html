@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fornarate · NeuroStudio</title>
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/search-index.js" defer></script>
+<script src="assets/app.js" defer></script>
+<script src="assets/cerca.js" defer></script>
+<script src="assets/study.js" defer></script>
+<script src="assets/schemi.js" defer></script>
+<script src="assets/visite.js" defer></script>
+<script src="assets/backup.js" defer></script>
+<script src="assets/pdf.js" defer></script>
+</head>
+<body data-root="" data-page="fornarate.html">
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+<header class="topbar">
+  <button class="menu-btn" aria-expanded="false" aria-controls="sidebar">Menu</button>
+  <a class="brand" href="index.html">NeuroStudio</a>
+  <div class="search">
+    <label for="q" class="sr-only">Cerca un argomento</label>
+    <input id="q" type="search" placeholder="Cerca… (es. Wernicke, SLA, litio)" autocomplete="off" spellcheck="false" aria-controls="risultati">
+    <ul id="risultati" class="results" hidden></ul>
+  </div>
+</header>
+<div class="shell">
+  <nav id="sidebar" class="sidebar" aria-label="Argomenti"><a class="nav-sim" href="simulazione.html">Simulazione d'esame scritto</a><a class="nav-sim" href="ripasso.html">Ripasso di oggi<span class="st-count"></span></a><a class="nav-sim" href="ripasso-rapido.html">Ripasso rapido: mnemoniche</a><a class="nav-sim" href="piano.html">Piano di studio</a><p class="nav-sec">Strumenti</p><ul><li><a href="professori-eo.html">Professori ed E.O.</a></li><li><a href="casi-clinici.html">Casi clinici</a></li><li><a href="confronti.html">Tabelle di confronto</a></li><li><a href="farmaci.html">Schede farmaci</a></li><li><a href="fornarate.html" aria-current="page">Fornarate</a></li><li><a href="animazioni.html">Animazioni</a></li></ul><p class="nav-sec">Neurologia</p><ul><li><a href="neurologia/sensibilita.html">Sensibilità: fisiopatologia e semeiotica</a></li><li><a href="neurologia/motilita.html">Motilità: fisiopatologia e semeiotica</a></li><li><a href="neurologia/sistema-nervoso-autonomo.html">Sistema nervoso autonomo</a></li><li><a href="neurologia/funzioni-cognitive.html">Funzioni cognitive: afasie, aprassie, agnosie, memoria</a></li><li><a href="neurologia/nervi-cranici-olfattivo-ottico.html">Nervi cranici I e II: olfatto e vista</a></li><li><a href="neurologia/nervi-oculomotori-pupilla.html">Nervi oculomotori (III, IV, VI), pupilla e sguardo coniugato</a></li><li><a href="neurologia/trigemino-faciale.html">Trigemino (V) e faciale (VII)</a></li><li><a href="neurologia/nervo-stato-acustico.html">Nervo stato-acustico (VIII): udito, vertigine e nistagmo</a></li><li><a href="neurologia/nervi-bulbari-sindromi-tronco.html">Nervi bulbari (IX-XII) e sindromi del tronco encefalico</a></li><li><a href="neurologia/midollo-spinale.html">Midollo spinale e patologie correlate</a></li><li><a href="neurologia/atassie.html">Atassie</a></li><li><a href="neurologia/epilessie.html">Epilessie</a></li><li><a href="neurologia/cefalee.html">Cefalee</a></li><li><a href="neurologia/traumi-cranici.html">Traumi cranici</a></li><li><a href="neurologia/coma-coscienza.html">Coma e alterazioni della coscienza</a></li><li><a href="neurologia/patologia-cerebrovascolare.html">Patologia cerebrovascolare</a></li><li><a href="neurologia/tumori-intracranici.html">Tumori intracranici</a></li><li><a href="neurologia/liquor-ipertensione-idrocefalo.html">Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="neurologia/infezioni-snc.html">Infezioni del sistema nervoso centrale</a></li><li><a href="neurologia/demenze.html">Demenze</a></li><li><a href="neurologia/malattie-extrapiramidali.html">Malattie extrapiramidali</a></li><li><a href="neurologia/malattie-motoneurone.html">Malattie del motoneurone</a></li><li><a href="neurologia/malattie-demielinizzanti.html">Malattie demielinizzanti</a></li><li><a href="neurologia/malformazioni-cranio-spinali.html">Malformazioni cranio-spinali</a></li><li><a href="neurologia/neuropatie-periferiche.html">Neuropatie periferiche</a></li><li><a href="neurologia/miopatie.html">Miopatie</a></li><li><a href="neurologia/giunzione-neuromuscolare.html">Malattie della giunzione neuromuscolare</a></li><li><a href="neurologia/sonno.html">Sonno e disturbi del sonno</a></li></ul><p class="nav-sec">Psichiatria</p><ul><li><a href="psichiatria/esame-stato-mentale.html">Introduzione ed esame di stato mentale</a></li><li><a href="psichiatria/difese-psicoterapia-tso.html">Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="psichiatria/schizofrenia-psicosi.html">Schizofrenia e altri disturbi psicotici</a></li><li><a href="psichiatria/disturbi-depressivi.html">Disturbi depressivi</a></li><li><a href="psichiatria/disturbo-bipolare-catatonia.html">Disturbo bipolare e catatonia</a></li><li><a href="psichiatria/disturbi-ansia.html">Disturbi d'ansia</a></li><li><a href="psichiatria/psicofarmaci.html">Psicofarmaci</a></li><li><a href="psichiatria/doc-correlati.html">Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="psichiatria/trauma-stress.html">Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="psichiatria/disturbi-dissociativi.html">Disturbi dissociativi</a></li><li><a href="psichiatria/sintomi-somatici.html">Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="psichiatria/disturbi-alimentari.html">Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="psichiatria/disforia-genere.html">Disforia di genere</a></li><li><a href="psichiatria/impulsi-condotta.html">Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="psichiatria/disturbi-sostanze.html">Disturbi correlati a sostanze</a></li><li><a href="psichiatria/disturbi-neurocognitivi.html">Disturbi neurocognitivi: delirium</a></li><li><a href="psichiatria/disturbi-personalita.html">Disturbi di personalità</a></li><li><a href="psichiatria/disturbi-neurosviluppo.html">Disturbi del neurosviluppo: disabilità intellettiva, autismo, ADHD</a></li></ul><p class="nav-sec">Domande · Scritti d'esame 2020-2026</p><ul><li><a href="domande/scritti/semeiotica-motoria-tono-riflessi-movimenti-anomali.html">Semeiotica motoria: tono, riflessi, movimenti anomali</a></li><li><a href="domande/scritti/sensibilita-e-dolore.html">Sensibilità e dolore</a></li><li><a href="domande/scritti/nervi-cranici.html">Nervi cranici</a></li><li><a href="domande/scritti/vista-e-campo-visivo.html">Vista e campo visivo</a></li><li><a href="domande/scritti/epilessia-e-crisi.html">Epilessia e crisi</a></li><li><a href="domande/scritti/cefalee.html">Cefalee</a></li><li><a href="domande/scritti/malattie-cerebrovascolari.html">Malattie cerebrovascolari</a></li><li><a href="domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html">Tumori, ipertensione endocranica, idrocefalo</a></li><li><a href="domande/scritti/traumi-cranici-e-vertebro-midollari.html">Traumi cranici e vertebro-midollari</a></li><li><a href="domande/scritti/midollo-spinale-radici-e-plessi.html">Midollo spinale, radici e plessi</a></li><li><a href="domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html">Nervi periferici, muscolo e placca neuromuscolare</a></li><li><a href="domande/scritti/infezioni-e-malattie-demielinizzanti.html">Infezioni e malattie demielinizzanti</a></li><li><a href="domande/scritti/disturbi-del-movimento-malattie-degenerative-e-demenze.html">Disturbi del movimento, malattie degenerative e demenze</a></li><li><a href="domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html">Coscienza, sonno, funzioni corticali e neuroanatomia</a></li><li><a href="domande/scritti/psicopatologia-generale-e-diagnosi-dsm-5.html">Psicopatologia generale e diagnosi (DSM-5)</a></li><li><a href="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html">Schizofrenia, psicosi e antipsicotici</a></li><li><a href="domande/scritti/disturbi-dell-umore.html">Disturbi dell'umore</a></li><li><a href="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html">Ansia, DOC, trauma e disturbi somatici</a></li><li><a href="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html">Personalità, disturbi alimentari e neurosviluppo</a></li><li><a href="domande/scritti/sostanze-delirium-e-psicofarmacologia.html">Sostanze, delirium e psicofarmacologia</a></li></ul><p class="nav-sec">Domande · Autoverifica per capitolo</p><ul><li><a href="domande/autoverifica/sensibilita.html">Autoverifica · Sensibilità</a></li><li><a href="domande/autoverifica/motilita.html">Autoverifica · Motilità</a></li><li><a href="domande/autoverifica/sistema-nervoso-autonomo.html">Autoverifica · Sistema nervoso autonomo</a></li><li><a href="domande/autoverifica/funzioni-cognitive.html">Autoverifica · Funzioni cognitive</a></li><li><a href="domande/autoverifica/nervi-cranici-olfattivo-ottico.html">Autoverifica · Nervi cranici I e II</a></li><li><a href="domande/autoverifica/nervi-oculomotori-pupilla.html">Autoverifica · Nervi oculomotori e pupilla</a></li><li><a href="domande/autoverifica/trigemino-faciale.html">Autoverifica · Trigemino e faciale</a></li><li><a href="domande/autoverifica/nervo-stato-acustico.html">Autoverifica · Nervo VIII</a></li><li><a href="domande/autoverifica/nervi-bulbari-sindromi-tronco.html">Autoverifica · Nervi bulbari e sindromi del tronco</a></li><li><a href="domande/autoverifica/midollo-spinale.html">Autoverifica · Midollo spinale</a></li><li><a href="domande/autoverifica/atassie.html">Autoverifica · Atassie</a></li><li><a href="domande/autoverifica/epilessie.html">Autoverifica · Epilessie</a></li><li><a href="domande/autoverifica/cefalee.html">Autoverifica · Cefalee</a></li><li><a href="domande/autoverifica/traumi-cranici.html">Autoverifica · Traumi cranici</a></li><li><a href="domande/autoverifica/coma-coscienza.html">Autoverifica · Coma e coscienza</a></li><li><a href="domande/autoverifica/patologia-cerebrovascolare.html">Autoverifica · Patologia cerebrovascolare</a></li><li><a href="domande/autoverifica/tumori-intracranici.html">Autoverifica · Tumori intracranici</a></li><li><a href="domande/autoverifica/liquor-ipertensione-idrocefalo.html">Autoverifica · Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="domande/autoverifica/infezioni-snc.html">Autoverifica · Infezioni del sistema nervoso</a></li><li><a href="domande/autoverifica/demenze.html">Autoverifica · Demenze</a></li><li><a href="domande/autoverifica/malattie-extrapiramidali.html">Autoverifica · Malattie extrapiramidali</a></li><li><a href="domande/autoverifica/malattie-motoneurone.html">Autoverifica · Malattie del motoneurone</a></li><li><a href="domande/autoverifica/malattie-demielinizzanti.html">Autoverifica · Malattie demielinizzanti</a></li><li><a href="domande/autoverifica/malformazioni-cranio-spinali.html">Autoverifica · Malformazioni cranio-spinali</a></li><li><a href="domande/autoverifica/neuropatie-periferiche.html">Autoverifica · Neuropatie periferiche</a></li><li><a href="domande/autoverifica/miopatie.html">Autoverifica · Miopatie</a></li><li><a href="domande/autoverifica/giunzione-neuromuscolare.html">Autoverifica · Malattie della giunzione neuromuscolare</a></li><li><a href="domande/autoverifica/esame-stato-mentale.html">Autoverifica · Introduzione ed esame di stato mentale</a></li><li><a href="domande/autoverifica/difese-psicoterapia-tso.html">Autoverifica · Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="domande/autoverifica/schizofrenia-psicosi.html">Autoverifica · Schizofrenia e altri disturbi psicotici</a></li><li><a href="domande/autoverifica/disturbi-depressivi.html">Autoverifica · Disturbi depressivi</a></li><li><a href="domande/autoverifica/disturbo-bipolare-catatonia.html">Autoverifica · Disturbo bipolare e catatonia</a></li><li><a href="domande/autoverifica/disturbi-ansia.html">Autoverifica · Disturbi d'ansia</a></li><li><a href="domande/autoverifica/psicofarmaci.html">Autoverifica · Psicofarmaci</a></li><li><a href="domande/autoverifica/doc-correlati.html">Autoverifica · Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="domande/autoverifica/trauma-stress.html">Autoverifica · Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="domande/autoverifica/disturbi-dissociativi.html">Autoverifica · Disturbi dissociativi</a></li><li><a href="domande/autoverifica/sintomi-somatici.html">Autoverifica · Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="domande/autoverifica/disturbi-alimentari.html">Autoverifica · Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="domande/autoverifica/disforia-genere.html">Autoverifica · Disforia di genere</a></li><li><a href="domande/autoverifica/impulsi-condotta.html">Autoverifica · Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="domande/autoverifica/disturbi-sostanze.html">Autoverifica · Disturbi correlati a sostanze</a></li><li><a href="domande/autoverifica/disturbi-neurocognitivi.html">Autoverifica · Disturbi neurocognitivi: delirium</a></li><li><a href="domande/autoverifica/disturbi-personalita.html">Autoverifica · Disturbi di personalità</a></li></ul></nav>
+  <main id="contenuto" tabindex="-1"><p class="crumb"><a href="index.html">Home</a> › Fornarate</p><article id="testo" class="eo-page"><h1 id="fornarate-appunti-con-correzioni-numerate">FORNARATE – appunti con correzioni numerate</h1>
+<p>Testo originale invariato (anche dove sbagliato), riordinato per argomento. Ogni punto sbagliato o superato è segnato con <strong>✱ + numero</strong>: il numero rimanda alla tabella «Correzioni» in fondo, dove trovi la versione corretta, la gravità (Alta, Media, Bassa) e la base (fonte web oppure conoscenza generale da verificare sul manuale). Aggiornato il Nov 21, 2026</p>
+<h2 id="1-esami-di-laboratorio-e-valori-normali">1. Esami di laboratorio e valori normali</h2>
+<h3 id="emocromo-valori-normali-random">Emocromo (valori normali «random»)</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Parametro</th>
+<th>Uomo</th>
+<th>Donna</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Emoglobina (Hb)</td>
+<td>14-17 g/dL</td>
+<td>12-15 g/dL</td>
+</tr>
+<tr>
+<td>Eritrociti (RBC)</td>
+<td>5-6 mln/mm³</td>
+<td>4-5 mln/mm³</td>
+</tr>
+<tr>
+<td>Ematocrito (Hct)</td>
+<td>40-45%</td>
+<td>35-40%</td>
+</tr>
+<tr>
+<td>Volume corpuscolare medio (MCV)</td>
+<td>80-100 fL/μm <a class="corr-ref" id="rif-1-1" href="#corr-1" title="Vai alla correzione 1">✱1</a></td>
+<td>80-100 fL/μm <a class="corr-ref" id="rif-1-2" href="#corr-1" title="Vai alla correzione 1">✱1</a></td>
+</tr>
+<tr>
+<td>Reticolociti</td>
+<td>1%</td>
+<td>1%</td>
+</tr>
+<tr>
+<td>Piastrine</td>
+<td>150.000-400.000/mm³</td>
+<td>150.000-400.000/mm³</td>
+</tr>
+</tbody></table>
+</div>
+<h3 id="formula-leucocitaria">Formula leucocitaria</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Parametro</th>
+<th>Valore</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Leucociti</td>
+<td>4.000-10.000/μL</td>
+<td>Leucocitosi &gt; 10000; leucopenia &lt; 4000</td>
+</tr>
+<tr>
+<td>Neutrofili</td>
+<td>50-70%</td>
+<td>Neutropenia lieve 1000-1500; moderata 500-1000; grave &lt; 500</td>
+</tr>
+<tr>
+<td>Granulociti eosinofili</td>
+<td>1-4%</td>
+<td></td>
+</tr>
+<tr>
+<td>Granulociti basofili</td>
+<td>0-1%</td>
+<td></td>
+</tr>
+<tr>
+<td>Monociti</td>
+<td>2-7%</td>
+<td>Monocitopenia &lt; 500</td>
+</tr>
+<tr>
+<td>Linfociti</td>
+<td>20-45</td>
+<td>Linfocitopenia &lt; 1000</td>
+</tr>
+</tbody></table>
+</div>
+<h3 id="elettroliti-e-funzione-renale">Elettroliti e funzione renale</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Parametro</th>
+<th>Valore</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Sodio</td>
+<td>135-45 mEq/L <a class="corr-ref" id="rif-1-3" href="#corr-1" title="Vai alla correzione 1">✱1</a></td>
+</tr>
+<tr>
+<td>Potassio</td>
+<td>3,6-5,3 mEq/L</td>
+</tr>
+<tr>
+<td>Cloro</td>
+<td>96-106 mEq/L</td>
+</tr>
+<tr>
+<td>Calcio</td>
+<td>8,9-10,1 mg/dL</td>
+</tr>
+<tr>
+<td>Fosforo</td>
+<td>1-2 mg/dL <a class="corr-ref" id="rif-2-1" href="#corr-2" title="Vai alla correzione 2">✱2</a></td>
+</tr>
+<tr>
+<td>Creatininemia</td>
+<td>0,8-1,3 mg/dL</td>
+</tr>
+<tr>
+<td>Azotemia</td>
+<td>22-46 mg/dL</td>
+</tr>
+<tr>
+<td>VFG (eGFR)</td>
+<td>Normale ≥ 90 mL/min; &lt; 60 mL/min indicativo di reni non funzionanti correttamente; &lt; 15 mL/min indica che sarà necessario intraprendere un trattamento dell&#39;insufficienza renale, come la dialisi o il trapianto renale <a class="corr-ref" id="rif-6-1" href="#corr-6" title="Vai alla correzione 6">✱6</a></td>
+</tr>
+</tbody></table>
+</div>
+<h3 id="ormoni">Ormoni</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Ormone</th>
+<th>Valore</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Prolattina</td>
+<td>Uomini 2-18 ng/mL; donne 2-29 ng/mL; donne in gravidanza 10-209 ng/mL (terzo trimestre)</td>
+</tr>
+<tr>
+<td>IGF-1 (GH è indosabile)</td>
+<td>Adulti: uomini 0,01-0,97 ng/mL; donne 0,01-3,61 ng/mL <a class="corr-ref" id="rif-3-1" href="#corr-3" title="Vai alla correzione 3">✱3</a></td>
+</tr>
+<tr>
+<td>ACTH</td>
+<td>Uomini 7-50 pg/mL; donne 5-27 pg/mL</td>
+</tr>
+<tr>
+<td>Cortisolo adulto</td>
+<td>Ore 8:00: 100-200 μg/L; ore 20:00: 100 μg/L <a class="corr-ref" id="rif-5-1" href="#corr-5" title="Vai alla correzione 5">✱5</a></td>
+</tr>
+<tr>
+<td>ADH</td>
+<td>0,5-7,6 pg/mL</td>
+</tr>
+<tr>
+<td>Tiroxina (T4) totale (TT4)</td>
+<td>60-150 nmol/L</td>
+</tr>
+<tr>
+<td>Tiroxina (T4) libera (fT4)</td>
+<td>10-25 pmol/L</td>
+</tr>
+<tr>
+<td>Triiodotironina (T3) totale (TT3)</td>
+<td>1,1-2,6 nmol/L</td>
+</tr>
+<tr>
+<td>Triiodotironina (T3) libera (fT3)</td>
+<td>3,0-8,0 pmol/L</td>
+</tr>
+<tr>
+<td>Ormone tireo-stimolante (tireotropina) TSH</td>
+<td>0,15-3,5 mU/L <a class="corr-ref" id="rif-4-1" href="#corr-4" title="Vai alla correzione 4">✱4</a></td>
+</tr>
+</tbody></table>
+</div>
+<h2 id="2-psicopatologia-e-diagnosi">2. Psicopatologia e diagnosi</h2>
+<h3 id="episodio-depressivo-maggiore">Episodio depressivo maggiore</h3>
+<p>Elemento fondamentale per la diagnosi di Disturbo Depressivo Maggiore. Devono essere per forza soddisfatti i due criteri essenziali <a class="corr-ref" id="rif-7-1" href="#corr-7" title="Vai alla correzione 7">✱7</a>:</p>
+<ul>
+<li>umore depresso o abbattuto per la maggior parte del tempo;</li>
+<li>marcata riduzione dell&#39;interesse verso le attività solitamente oggetto di interesse per il soggetto (anedonia: incapacità di provare piacere).</li>
+</ul>
+<p>A questi si devono aggiungere almeno 3 ulteriori criteri (2 per la diagnosi di Episodio Depressivo Maggiore) <a class="corr-ref" id="rif-8-1" href="#corr-8" title="Vai alla correzione 8">✱8</a> tra un set complessivo di 9, come da DSM-5, per la maggior parte dei giorni per almeno 14 giorni consecutivi. Come da DSM-5, due (non solo uno) criteri fondamentali sono necessari <a class="corr-ref" id="rif-7-2" href="#corr-7" title="Vai alla correzione 7">✱7</a>; gli altri 3 o più sono variegati.</p>
+<h3 id="disturbo-bipolare-tipo-ii">Disturbo bipolare tipo II</h3>
+<ul>
+<li>Basta anche un solo episodio di ipomania nella vita, con o senza depressione <a class="corr-ref" id="rif-9-1" href="#corr-9" title="Vai alla correzione 9">✱9</a>.</li>
+<li>Se subentra un episodio maniacale, la diagnosi diventa Disturbo Bipolare tipo I.</li>
+<li>La depressione è clinicamente la manifestazione preponderante come fase del disturbo bipolare, ma solo quantitativamente; qualitativamente conta la fase eccitativa.</li>
+<li>Il DSM-5 pone enfasi sulla preponderanza della durata della depressione <a class="corr-ref" id="rif-10-1" href="#corr-10" title="Vai alla correzione 10">✱10</a>: il paziente rischia una diagnosi erronea di Disturbo Depressivo Maggiore quando il medico non ricostruisce adeguatamente l&#39;anamnesi o il paziente richiama selettivamente le sole fasi depressive precedenti («recall bias»).</li>
+<li>Rischio: prescrizioni erronee con monoterapie antidepressive, capaci di indurre switch dalla depressione bipolare alla mania, accelerazione dei cicli dell&#39;umore o suicidio.</li>
+<li>Basta il solo episodio ipomaniacale per la diagnosi BD-II <a class="corr-ref" id="rif-9-2" href="#corr-9" title="Vai alla correzione 9">✱9</a>, come il solo episodio maniacale per BD-I.</li>
+<li><strong>Ciclo affettivo:</strong> lasso di tempo che intercorre tra il primo giorno di un episodio di qualsivoglia polarità (es. depressione) e il giorno prima che ricorra un nuovo episodio della medesima polarità (es. nuovo episodio depressivo maggiore) <a class="corr-ref" id="rif-11-1" href="#corr-11" title="Vai alla correzione 11">✱11</a>. Qualsiasi cosa in mezzo (ipo/mania, euritmia o «intervallo libero») non cambia la definizione di ciclo finché non si ripresenta un episodio della medesima polarità dell&#39;episodio indice.</li>
+</ul>
+<h3 id="confabulazione">Confabulazione</h3>
+<p>Manifestazione di alcune forme psichiatriche caratterizzata da lacune della memoria per fatti recenti che il paziente colma con racconti fantastici e incoerenti <a class="corr-ref" id="rif-12-1" href="#corr-12" title="Vai alla correzione 12">✱12</a>. Vanno definiti <strong>falsi ricordi</strong>. Collegare con la sindrome di Wernicke-Korsakoff (da Neuro).</p>
+<h3 id="idea-prevalente">Idea prevalente</h3>
+<p>Idea fissa intorno alla quale il soggetto organizza un sistema delirante, di rivendicazione, di gelosia ecc. <a class="corr-ref" id="rif-13-1" href="#corr-13" title="Vai alla correzione 13">✱13</a> Le più frequenti hanno un contenuto legato a rappresentazioni di pericolo o di malattia.</p>
+<h3 id="catatonia-e-catalessia">Catatonia e catalessia</h3>
+<ul>
+<li><strong>Catatonia:</strong> sindrome psicotica caratterizzata dal persistere in un atteggiamento corporeo assunto spontaneamente (vd. DSM V) <a class="corr-ref" id="rif-14-1" href="#corr-14" title="Vai alla correzione 14">✱14</a>.</li>
+<li><strong>Catalessia:</strong> assunzione di posture bizzarre indotte dall&#39;esaminatore <a class="corr-ref" id="rif-15-1" href="#corr-15" title="Vai alla correzione 15">✱15</a>.</li>
+</ul>
+<h3 id="alterazioni-della-sensopercezione">Alterazioni della sensopercezione</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Termine</th>
+<th>Natura</th>
+<th>Definizione</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Illusioni</td>
+<td>Fisiologiche</td>
+<td>Elementi di percezione esterna che si fondono con elementi interni (es. per strada riconosco una persona che attendo con ansia ma in realtà è un estraneo)</td>
+</tr>
+<tr>
+<td>Paredolie</td>
+<td>Fisiologiche</td>
+<td>Strutturazione di materiale indistinto (es. macchie che sembrano volti, nuvole che sembrano oggetti o animali, test di Roarscharch) <a class="corr-ref" id="rif-17-1" href="#corr-17" title="Vai alla correzione 17">✱17</a></td>
+</tr>
+<tr>
+<td>Allucinosi</td>
+<td>Patologiche</td>
+<td>Allucinazioni generalmente visive che il paziente riconosce come abnormi e pertanto critica <a class="corr-ref" id="rif-16-1" href="#corr-16" title="Vai alla correzione 16">✱16</a></td>
+</tr>
+<tr>
+<td>Pseudoallucinazioni</td>
+<td>Patologiche</td>
+<td>Allucinazioni in cui manca la proiezione spaziale (voci interne, immagini dentro gli occhi); collocata dentro di sé</td>
+</tr>
+<tr>
+<td>Allucinazioni</td>
+<td>Patologiche</td>
+<td>Percezione senza oggetto</td>
+</tr>
+</tbody></table>
+</div>
+<h3 id="delirium-e-delirium-tremens">Delirium e delirium tremens</h3>
+<ul>
+<li><strong>Delirium:</strong> disturbo quantitativo della coscienza da causa secondaria; in realtà è anche dell&#39;attenzione, ma con Fornaro è meglio sorvolare sulla questione <a class="corr-ref" id="rif-18-1" href="#corr-18" title="Vai alla correzione 18">✱18</a>.</li>
+<li><strong>Delirium tremens</strong> (astinenza da alcol): si cura con basse dosi di BDZ <a class="corr-ref" id="rif-19-1" href="#corr-19" title="Vai alla correzione 19">✱19</a> (che non vanno mai usate invece nel delirium <a class="corr-ref" id="rif-20-1" href="#corr-20" title="Vai alla correzione 20">✱20</a>).</li>
+</ul>
+<h2 id="3-sindromi-da-farmaci-e-tiamina">3. Sindromi da farmaci e tiamina</h2>
+<h3 id="sindrome-neurolettica-maligna">Sindrome neurolettica maligna</h3>
+<ul>
+<li><strong>Definizione:</strong> alterazione dello stato mentale, anomalie motorie (rigidità muscolare o, meno spesso, distonie o corea), ipertermia e iperattività autonomica, in seguito all&#39;assunzione di alcuni farmaci neurolettici. Molti antipsicotici e antiemetici possono esserne responsabili.</li>
+<li><strong>Meccanismo:</strong> il fattore comune a tutti i farmaci causali è una riduzione della trasmissione dopaminergica; la reazione non è allergica ma idiosincrasica. Eziologia e meccanismo non sono noti.</li>
+<li><strong>Fattori di rischio:</strong> alte dosi di farmaco, rapidi incrementi nel dosaggio, somministrazione parenterale, passaggio da un farmaco potenzialmente causale a un altro.</li>
+<li><strong>Altro:</strong> può verificarsi anche in pazienti che sospendono levodopa o agonisti della dopamina.</li>
+<li><strong>Trattamento:</strong> immediata sospensione del farmaco causale, raffreddamento rapido, controllo dell&#39;agitazione psicomotoria e altre misure aggressive di supporto: BDZ per l&#39;agitazione, dantrolene per l&#39;ipertermia, bromocriptina per ristabilire un certo grado di attività dopaminergica.</li>
+<li><strong>Prognosi:</strong> mortalità nei casi trattati comunque del 10-20%. La terapia farmacologica non è salvavita; in casi estremi si fa l&#39;elettroshock <a class="corr-ref" id="rif-21-1" href="#corr-21" title="Vai alla correzione 21">✱21</a>.</li>
+</ul>
+<h3 id="sindrome-serotoninergica">Sindrome serotoninergica</h3>
+<ul>
+<li><strong>Definizione:</strong> condizione potenzialmente pericolosa per la vita derivante da un&#39;aumentata attività serotoninergica, solitamente farmaco-correlata, a livello del sistema nervoso centrale. Sintomi: alterazioni dello stato mentale, ipertermia, iperattività autonomica e neuromuscolare.</li>
+<li><strong>Cause:</strong> uso terapeutico di farmaci, auto-avvelenamento o, più comunemente, interazioni farmacologiche involontarie quando si assumono 2 farmaci serotoninergici contemporaneamente.</li>
+<li><strong>Complicanze:</strong> grave acidosi metabolica, rabdomiolisi, convulsioni, danno renale acuto, coagulazione intravascolare disseminata (probabilmente da ipertermia grave ed eccessiva attività muscolare).</li>
+<li><strong>Sintomi:</strong> alterazioni dello stato mentale (ansia, agitazione psicomotoria e irrequietezza, facilità allo spavento, delirium); iperattività autonomica (tachicardia, ipertensione, ipertermia, diaforesi, brividi, vomito, diarrea); iperattività neuromuscolare (tremore, ipertonia o rigidità muscolare, mioclono, iperreflessia, clono incluso il clono oculare).</li>
+<li><strong>Diagnosi:</strong> clinica. Criteri di Hunter = farmaco serotoninergico + almeno un segno clinico <a class="corr-ref" id="rif-22-1" href="#corr-22" title="Vai alla correzione 22">✱22</a>. È probabile in pazienti che hanno assunto un farmaco serotoninergico e hanno ipertonia muscolare; clono spontaneo; tremori più iperreflessia; oppure clono oculare o inducibile in associazione ad agitazione, sudorazione o temperatura &gt; 38 °C.</li>
+<li><strong>Trattamento:</strong> di supporto. Arrestare tutti i farmaci serotoninergici e somministrare una benzodiazepina; trattare le complicanze in maniera aggressiva; considerare la ciproeptadina (antagonista serotoninergico).</li>
+</ul>
+<h3 id="cheese-reaction-tiramina-imao">Cheese reaction (tiramina + IMAO)</h3>
+<ul>
+<li>Sindrome causata dall&#39;eccessivo accumulo di monoammine dovuto all&#39;effetto della tiramina potenziato dall&#39;uso di farmaci antidepressivi contenenti inibitori delle monoamminossidasi (I-MAO).</li>
+<li><strong>Clinica:</strong> pericolosa ipertensione acuta, preannunciata da cefalea pulsante, associata all&#39;ingestione di alimenti ricchi di tiramina in cura con IMAO. Necessario un rigoroso controllo dietetico.</li>
+<li>Poiché la tiramina viene principalmente catabolizzata dalle MAO-B <a class="corr-ref" id="rif-23-1" href="#corr-23" title="Vai alla correzione 23">✱23</a>, l&#39;utilizzo di inibitori selettivi delle MAO-A come la moclobemide può evitare crisi ipertensive <a class="corr-ref" id="rif-24-1" href="#corr-24" title="Vai alla correzione 24">✱24</a>.</li>
+</ul>
+<h3 id="tiamina-vitamina-b1">Tiamina (vitamina B1)</h3>
+<p>Chiesta in correlazione con la confabulazione e la sindrome di Wernicke-Korsakoff e, rarissimamente, con la cheese reaction <a class="corr-ref" id="rif-25-1" href="#corr-25" title="Vai alla correzione 25">✱25</a>.</p>
+<ul>
+<li>Assunta con la dieta vegetale (legumi) e animale; assorbita a livello duodenale.</li>
+<li>Nei tessuti viene fosforilata a tiamina pirofosfato (TPP), la forma attiva, dalla tiamina-pirofosfato sintetasi <a class="corr-ref" id="rif-26-1" href="#corr-26" title="Vai alla correzione 26">✱26</a>.</li>
+<li>La TPP è il coenzima delle decarbossilasi dei chetoacidi e delle transchetolasi: decarbossilazione ossidativa del piruvato e dell&#39;α-chetoglutarato nel ciclo di Krebs (energia metabolica) e reazione transchetolasica nel ciclo dei pentosi fosfato (produzione di NADPH e di ribosio 5-fosfato).</li>
+<li>È necessaria per la sintesi dell&#39;emoglobina nel sangue e per la produzione di acido γ-amminobutirrico (GABA) a partire dall&#39;acido glutammico <a class="corr-ref" id="rif-27-1" href="#corr-27" title="Vai alla correzione 27">✱27</a>.</li>
+</ul>
+<h2 id="4-farmaci">4. Farmaci</h2>
+<h3 id="effetti-collaterali-cardiaci-degli-antipsicotici">Effetti collaterali cardiaci degli antipsicotici</h3>
+<ul>
+<li><strong>Tipici:</strong> allungamento del QT; esami: ECG, potassiemia e familiarità per QT lungo.</li>
+<li><strong>Atipici:</strong> effetti sui recettori α1 (ipotensione ortostatica e tachicardia) <a class="corr-ref" id="rif-28-1" href="#corr-28" title="Vai alla correzione 28">✱28</a>.</li>
+<li><strong>Clozapina:</strong> in acuto può dare miocardite, a lungo andare cardiomiopatia dilatativa.</li>
+</ul>
+<h3 id="duloxetina">Duloxetina</h3>
+<ul>
+<li><strong>Classe:</strong> antidepressivo, inibitore della ricaptazione di serotonina e noradrenalina (SNRI); analogo della fluoxetina (SSRI).</li>
+<li><strong>Indicazioni:</strong> depressione maggiore, disturbo d&#39;ansia generalizzato, dolore neuropatico diabetico.</li>
+</ul>
+<h3 id="aloperidolo">Aloperidolo</h3>
+<ul>
+<li><strong>Classe:</strong> antipsicotico, butirrofenone (capostipite). Antidopaminergico selettivo dei recettori D2 (può causare effetti collaterali simili al Parkinson); antagonista alfa-adrenergico.</li>
+<li><strong>Indicazioni:</strong> agitazione psicomotoria (correlata a demenza, schizofrenia, stati maniacali, disturbi di personalità, alcolismo); antidelirante e antiallucinatorio. L&#39;aloperidolo decanoato ha azione più prolungata ed è usato nelle psicosi croniche.</li>
+<li><strong>Via di somministrazione:</strong> non per via endovenosa, perché aumenta il rischio di prolungamento del QT (tempo di depolarizzazione e ripolarizzazione del miocardio ventricolare).</li>
+<li><strong>Cautele:</strong> patologie cardiovascolari o anamnesi familiare di QT lungo (ECG prima e durante la terapia; controlli periodici degli elettroliti); demenza (aumenta il rischio di eventi cerebrovascolari e coaguli) e storia di trombi; fase maniacale delle psicosi cicliche (rapido cambiamento dell&#39;umore verso la depressione); patologie epatiche.</li>
+<li><strong>Altro:</strong> non interrompere bruscamente (sintomi da sospensione o ricaduta psicotica); non in monoterapia nei pazienti con depressione dominante; può causare sindrome neurolettica maligna (sospendere subito); sedazione e riduzione dell&#39;attenzione (sconsigliati guida e macchinari); interagisce con tutti i farmaci che aumentano l&#39;intervallo QT e non va mai associato ad essi <a class="corr-ref" id="rif-29-1" href="#corr-29" title="Vai alla correzione 29">✱29</a>.</li>
+</ul>
+<h3 id="olanzapina">Olanzapina</h3>
+<p>Antipsicotico atipico (minori effetti collaterali extrapiramidali per minor affinità con i recettori D2 <a class="corr-ref" id="rif-31-1" href="#corr-31" title="Vai alla correzione 31">✱31</a>), usato anche come antiemetico al posto dell&#39;ondansetron nei pazienti oncologici <a class="corr-ref" id="rif-30-1" href="#corr-30" title="Vai alla correzione 30">✱30</a>.</p>
+<h3 id="clozapina">Clozapina</h3>
+<ul>
+<li><strong>Classe:</strong> antipsicotico atipico (minori effetti extrapiramidali per minor affinità con i recettori D2 <a class="corr-ref" id="rif-31-2" href="#corr-31" title="Vai alla correzione 31">✱31</a>).</li>
+<li><strong>Indicazioni:</strong> schizofrenia (sintomi positivi) resistente al trattamento di almeno 6-12 settimane con altri due antipsicotici a dosaggio pieno e con accertata aderenza; psicosi in pazienti con malattia di Parkinson che assumono farmaci dopaminergici (es. L-Dopa); negli USA anche riduzione del rischio suicidario.</li>
+<li><strong>Effetti collaterali:</strong> abbassamento della soglia convulsivante, aumento ponderale, granulocitopenia (si toglie il farmaco quando scende sotto 3000 <a class="corr-ref" id="rif-32-1" href="#corr-32" title="Vai alla correzione 32">✱32</a>), miocardite, cardiopatia dilatativa, acatisia <a class="corr-ref" id="rif-33-1" href="#corr-33" title="Vai alla correzione 33">✱33</a>, scialorrea, sedazione, blocco intestinale.</li>
+<li><strong>Controlli:</strong> fondamentale l&#39;emocromocitometrico (1 a settimana per le prime 18 settimane, poi 1 al mese); ECG ed EEG ogni 6 mesi; ecocardiogramma ogni anno <a class="corr-ref" id="rif-33-2" href="#corr-33" title="Vai alla correzione 33">✱33</a>.</li>
+</ul>
+<h3 id="carbamazepina">Carbamazepina</h3>
+<ul>
+<li><strong>Meccanismo:</strong> antiepilettico che prolunga il tempo di inattivazione dei canali ionici di Ca e K, con aumento della soglia di eccitabilità neuronale e incremento dell&#39;azione inibitoria del GABA <a class="corr-ref" id="rif-34-1" href="#corr-34" title="Vai alla correzione 34">✱34</a>. Induttore del CYP3A4.</li>
+<li><strong>Indicazioni:</strong> epilessie generalizzate tonico-cloniche (adulti e pediatrica), nevralgia del trigemino; in psichiatria episodio maniacale e profilassi del disturbo bipolare (efficace nei rapid cyclers).</li>
+<li><strong>Effetti collaterali:</strong> aumento ponderale relativo, leucopenia benigna, raramente anemia anaplastica, infrequentemente sindrome da inappropriata secrezione di ADH, riduzione della captazione dello iodio da parte della tiroide, effetti teratogeni (spina bifida) <a class="corr-ref" id="rif-35-1" href="#corr-35" title="Vai alla correzione 35">✱35</a>.</li>
+<li><strong>Posologia:</strong> 200-400 mg/die fino a 1200-1600 mg/die.</li>
+</ul>
+<h3 id="lamotrigina">Lamotrigina</h3>
+<ul>
+<li><strong>Meccanismo:</strong> inibitore del rilascio di glutammato. Metabolizzata da CYP3A4 <a class="corr-ref" id="rif-36-1" href="#corr-36" title="Vai alla correzione 36">✱36</a>.</li>
+<li><strong>Indicazioni:</strong> epilessie parziali con o senza generalizzazione; in psichiatria disturbo bipolare di tipo 2 con andamento stagionale, ricorrenza dell&#39;episodio depressivo, modulazione del dolore <a class="corr-ref" id="rif-37-1" href="#corr-37" title="Vai alla correzione 37">✱37</a>.</li>
+<li><strong>Effetti collaterali:</strong> rischio di Stevens-Johnson (vasta esfoliazione della cute, febbre, dolori generalizzati ed eruzione cutanea rossa piatta, vesciche e ulcere sulle mucose), agranulocitosi (rara), palatoschisi, reazioni autoimmuni (epidermolisi bollosa).</li>
+</ul>
+<h2 id="5-litio">5. Litio</h2>
+<h3 id="meccanismo-della-poliuria">Meccanismo della poliuria</h3>
+<p>Il litio, impedendo la formazione di AMPc tramite la sua azione sull&#39;adenilato ciclasi, interagisce con il meccanismo dell&#39;ADH, riducendo la formazione di acquaporine a livello del dotto collettore e, di conseguenza, il riassorbimento di acqua. Ne derivano poliuria, polidipsia e diabete insipido nefrogenico da sindrome da inappropriata secrezione di ADH <a class="corr-ref" id="rif-38-1" href="#corr-38" title="Vai alla correzione 38">✱38</a>.</p>
+<h3 id="nefropatia-tubulo-interstiziale">Nefropatia tubulo-interstiziale</h3>
+<ul>
+<li>Dal punto di vista istologico il litio può dare nefropatia tubulo-interstiziale con formazione di microcisti e talvolta glomerulosclerosi focale segmentaria.</li>
+<li>È un evento raro, solitamente legato a esposizione protratta al farmaco.</li>
+<li>Si pensa che le lesioni strutturali-funzionali responsabili della fibrosi interstiziale siano seguite da atrofia del tubulo prossimale e riduzione del riassorbimento di sodio, nonché da alterazioni del bilanciamento glomerulo-tubulare che comportano ridotta filtrazione glomerulare.</li>
+</ul>
+<h3 id="interazione-con-i-diuretici-tiazidici">Interazione con i diuretici tiazidici</h3>
+<ul>
+<li>I tiazidici bloccano il simporto sodio/cloro riducendo il riassorbimento di sodio a livello del tubulo distale convoluto («lui lo chiama così») <a class="corr-ref" id="rif-39-1" href="#corr-39" title="Vai alla correzione 39">✱39</a>.</li>
+<li>Sodio, cloro e potassio sono scambiati tutti a livello del tubulo distale convoluto; il litio compete con il sodio (si sostituisce al Na nella pompa Na/K, con effetto digossino-simile <a class="corr-ref" id="rif-40-1" href="#corr-40" title="Vai alla correzione 40">✱40</a>).</li>
+<li>Aumentando il meccanismo compensatorio di riassorbimento del sodio, aumenterà la concentrazione di litio nel comparto extracellulare.</li>
+</ul>
+<h3 id="effetti-collaterali-cardiotossici">Effetti collaterali cardiotossici</h3>
+<p>Aritmie e, in gravidanza, malformazione di Ebstein <a class="corr-ref" id="rif-41-1" href="#corr-41" title="Vai alla correzione 41">✱41</a> (dislocazione rotazionale, verso la punta del ventricolo destro, dei lembi settale e inferiore della valvola tricuspide, normalmente situati a livello della giunzione atrio-ventricolare).</p>
+<h3 id="effetto-digossino-simile-40">Effetto digossino-simile <a class="corr-ref" id="rif-40-2" href="#corr-40" title="Vai alla correzione 40">✱40</a></h3>
+<ul>
+<li>La digossina è un glicoside digitalico usato per aumentare la forza di contrazione delle fibre miocardiche atriali e ventricolari (effetto inotropo positivo).</li>
+<li>L&#39;effetto, come per tutti i digitalici, consegue al legame con la Na-K-ATPasi (pompa sodio-potassio che mantiene il livello ottimale di sodio intracellulare); la digossina verosimilmente si lega alla subunità α.</li>
+<li>L&#39;accumulo di sodio nella cellula riduce il gradiente chimico tra sodio intracellulare ed extracellulare, utilizzato dagli scambiatori Ca-Na (NCX) per estrudere calcio immettendo sodio. In ultima analisi la digossina impedisce lo smaltimento del calcio intracellulare, con aumento della sua concentrazione e maggiore attivazione dell&#39;apparato contrattile.</li>
+<li>Il litio, come la digossina, si sostituisce al sodio e determina lo stesso effetto perché si sostituisce sia a sodio sia a potassio (in questo caso principalmente al potassio), competendo nella pompa sodio-potassio. Questo aumenta il rischio di torsioni di punta <a class="corr-ref" id="rif-40-3" href="#corr-40" title="Vai alla correzione 40">✱40</a>.</li>
+</ul>
+<h2 id="6-tso">6. TSO</h2>
+<h3 id="criteri-cardine">Criteri cardine</h3>
+<p>Tre criteri, che devono essere presenti tutti e 3 contemporaneamente:</p>
+<ol>
+<li>urgenza/emergenza;</li>
+<li>non curabilità in ambiente extraospedaliero;</li>
+<li>non consapevolezza della malattia o rifiuto delle cure <a class="corr-ref" id="rif-42-1" href="#corr-42" title="Vai alla correzione 42">✱42</a>.</li>
+</ol>
+<h3 id="iter">Iter</h3>
+<ol>
+<li><strong>Proposta:</strong> il primo medico (qualsiasi medico abilitato) fa la proposta.</li>
+<li><strong>Convalida:</strong> il secondo medico (deve essere un dipendente del SSN per essere rintracciabile) fa la convalida.</li>
+<li><strong>Invio:</strong> i due documenti vengono inviati per fax <a class="corr-ref" id="rif-43-1" href="#corr-43" title="Vai alla correzione 43">✱43</a> al sindaco del comune in cui è stato osservato il paziente (non quello di residenza) e successivamente/contemporaneamente (non è stato chiaro) al giudice tutelare.</li>
+<li><strong>Sindaco:</strong> ha 48 ore per emettere il TSO, qualora non ravveda irregolarità. Il paziente viene accompagnato in ospedale dai vigili urbani insieme ai sanitari (e, quando necessario, anche poliziotti o carabinieri).</li>
+<li><strong>Giudice tutelare:</strong> ha a sua volta 48 ore per revisionare la documentazione e, qualora ravvisasse deformità nella forma o nella sostanza, potrebbe annullarlo <a class="corr-ref" id="rif-44-1" href="#corr-44" title="Vai alla correzione 44">✱44</a> <a class="corr-ref" id="rif-45-1" href="#corr-45" title="Vai alla correzione 45">✱45</a>.</li>
+</ol>
+<h3 id="durata">Durata</h3>
+<ul>
+<li>Il TSO dura 7 giorni e può essere rinnovato 2 volte, per un totale di 21 giorni (considerato il tempo necessario al trattamento della patologia acuta) per Fornaro <a class="corr-ref" id="rif-46-1" href="#corr-46" title="Vai alla correzione 46">✱46</a>.</li>
+<li>In realtà non c&#39;è un limite «legale» di volte in cui può essere rinnovato, ma vale il «buon senso» <a class="corr-ref" id="rif-46-2" href="#corr-46" title="Vai alla correzione 46">✱46</a>.</li>
+</ul>
+<h3 id="attenzione">Attenzione</h3>
+<p>Non fare un TSO quando necessario può essere considerato omissione di atto d&#39;ufficio.</p>
+<h2 id="correzioni">Correzioni</h2>
+<p>Ogni riga corrisponde a un punto ✱ del testo. «Fonte» = ricerca web (estratti letti); «Conoscenza generale» = da verificare sul manuale (DSM-5-TR, scheda tecnica, testo di legge).</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>N°</th>
+<th>Versione corretta o attuale</th>
+<th>Gravità</th>
+<th>Base</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><span class="corr-n" id="corr-1">1</span> <a class="corr-back" href="#rif-1-1">↩ 1</a> <a class="corr-back" href="#rif-1-2">↩ 2</a> <a class="corr-back" href="#rif-1-3">↩ 3</a></td>
+<td>Refusi: sodio 135-145 mEq/L; MCV in fL (= μm³), non fL/μm</td>
+<td>Bassa</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-2">2</span> <a class="corr-back" href="#rif-2-1">↩ testo</a></td>
+<td>Fosforo adulti 2,5-4,5 mg/dL (0,81-1,45 mmol/L); 1-2 corrisponde a ipofosfatemia</td>
+<td>Alta</td>
+<td>Fonte: <a href="https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/overview-of-disorders-of-phosphate-concentration?autoredirectid=37389">MSD Manual</a>, <a href="https://www.mayocliniclabs.com/test-catalog/Overview/8408">Mayo Clinic Labs</a></td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-3">3</span> <a class="corr-back" href="#rif-3-1">↩ testo</a></td>
+<td>IGF-1 nell&#39;adulto è nell&#39;ordine di 100-300 ng/mL (varia con età e sesso); i numeri del file somigliano a valori di GH</td>
+<td>Alta</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-4">4</span> <a class="corr-back" href="#rif-4-1">↩ testo</a></td>
+<td>TSH di solito 0,4-4,0 mU/L (alcuni laboratori fino a 4,5); 0,15 è troppo basso</td>
+<td>Media</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-5">5</span> <a class="corr-back" href="#rif-5-1">↩ testo</a></td>
+<td>Cortisolo serale nettamente inferiore a quello delle 8:00; 100 µg/L (10 µg/dL) è alto per la sera</td>
+<td>Bassa</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-6">6</span> <a class="corr-back" href="#rif-6-1">↩ testo</a></td>
+<td>eGFR &lt; 60 per ≥ 3 mesi = malattia renale cronica G3 o oltre; &lt; 15 = stadio G5, ma l&#39;avvio della dialisi dipende da sintomi e complicanze, non da una soglia unica</td>
+<td>Media</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-7">7</span> <a class="corr-back" href="#rif-7-1">↩ 1</a> <a class="corr-back" href="#rif-7-2">↩ 2</a></td>
+<td>DSM-5: almeno 5 dei 9 sintomi per 2 settimane, con almeno uno tra umore depresso e perdita di interesse o piacere; basta uno dei due, non entrambi. Servono anche disagio significativo ed esclusione di sostanze o altra condizione medica</td>
+<td>Alta</td>
+<td>Fonte: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6659987/table/T1">criteri DSM-5 (PMC)</a>, <a href="https://www.mdcalc.com/dsm-5-criteria-major-depressive-disorder">MDCalc</a>, <a href="https://pressbooks.pub/psychopathology/?p=76">DSM-5-TR</a></td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-8">8</span> <a class="corr-back" href="#rif-8-1">↩ testo</a></td>
+<td>Frase contraddittoria: con un solo sintomo cardine ne servono altri 4, con entrambi altri 3; il totale resta 5 su 9</td>
+<td>Alta</td>
+<td>Fonte (stessi criteri)</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-9">9</span> <a class="corr-back" href="#rif-9-1">↩ 1</a> <a class="corr-back" href="#rif-9-2">↩ 2</a></td>
+<td>BD-II richiede almeno un episodio ipomaniacale e almeno un episodio depressivo maggiore (attuale o passato), senza episodi maniacali; un&#39;ipomania senza depressione non basta</td>
+<td>Alta</td>
+<td>Fonte: <a href="https://www.ncbi.nlm.nih.gov/books/NBK519704/table/ch3.t23/">SAMHSA/NCBI DSM-5</a>; <a href="https://psychiatryonline.org/doi/10.1176/appi.focus.20230015">Focus 2023</a></td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-10">10</span> <a class="corr-back" href="#rif-10-1">↩ testo</a></td>
+<td>Non è un criterio DSM-5: la diagnosi dipende da presenza e tipo di episodi, non dalla durata relativa; è un&#39;opinione dell&#39;autore</td>
+<td>Media</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-11">11</span> <a class="corr-back" href="#rif-11-1">↩ testo</a></td>
+<td>Definizione non presente nel DSM-5 (che parla di cicli rapidi: almeno 4 episodi in 12 mesi); da studiare come definizione dell&#39;autore</td>
+<td>Media</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-12">12</span> <a class="corr-back" href="#rif-12-1">↩ testo</a></td>
+<td>Falsi ricordi senza intento di ingannare, di solito plausibili e coerenti (es. Korsakoff); non solo fatti recenti né solo forme psichiatriche</td>
+<td>Media</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-13">13</span> <a class="corr-back" href="#rif-13-1">↩ testo</a></td>
+<td>L&#39;idea prevalente è un&#39;idea carica di affetto, comprensibile, che domina il pensiero ma non è delirante: la differenza dal delirio è proprio questa</td>
+<td>Media</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-14">14</span> <a class="corr-back" href="#rif-14-1">↩ testo</a></td>
+<td>DSM-5-TR: sindrome psicomotoria (non «psicotica») con almeno 3 sintomi su 12 (stupor, catalessia, flessibilità cerea, mutismo, negativismo, posizionamento, manierismo, stereotipia, agitazione, smorfie, ecolalia, ecoprassia); la postura spontanea è solo uno dei 12</td>
+<td>Media</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-15">15</span> <a class="corr-back" href="#rif-15-1">↩ testo</a></td>
+<td>Catalessia: postura indotta passivamente e mantenuta contro gravità; «bizzarra» non è richiesto; diversa dalla flessibilità cerea</td>
+<td>Bassa</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-16">16</span> <a class="corr-back" href="#rif-16-1">↩ testo</a></td>
+<td>L&#39;allucinosi si distingue per la critica (consapevolezza), non per la modalità visiva (quella alcolica è tipicamente uditiva)</td>
+<td>Bassa</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-17">17</span> <a class="corr-back" href="#rif-17-1">↩ testo</a></td>
+<td>Refusi: pareidolie, Rorschach</td>
+<td>Bassa</td>
+<td>—</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-18">18</span> <a class="corr-back" href="#rif-18-1">↩ testo</a></td>
+<td>DSM-5-TR: disturbo di attenzione e consapevolezza a esordio acuto e decorso fluttuante, con alterazione cognitiva aggiuntiva, dovuto a condizione medica, sostanza, tossina o cause multiple; l&#39;attenzione è il nucleo del criterio</td>
+<td>Media</td>
+<td>Fonte: <a href="https://www.thecarlatreport.com/ext/resources/2023/03/31/CHPR_AprilMayJun2023_DSM-5_Diagnostic_Criteria.pdf">Carlat (DSM-5-TR)</a>, <a href="https://www.clpsychiatry.org/wp-content/uploads/ACLP-How-To-Guide-Delirium-2025-1.pdf">ACLP 2025</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10763520">revisione criteri</a></td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-19">19</span> <a class="corr-back" href="#rif-19-1">↩ testo</a></td>
+<td>ASAM 2020: benzodiazepine di prima scelta, preferibilmente parenterali, titolate fino a sedazione lieve; nelle forme gravi dosi elevate e frequenti; antipsicotici solo come adiuvanti; mortalità 5-10%</td>
+<td>Alta</td>
+<td>Fonte: <a href="https://cdn.mdedge.com/files/s3fs-public/JHMVol16No12_Ganatra08011215e.PDF">ASAM 2020 (sintesi)</a>, <a href="https://www.ccjm.org/content/83/1/67">CCJM</a></td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-20">20</span> <a class="corr-back" href="#rif-20-1">↩ testo</a></td>
+<td>Le BDZ sconsigliate valgono per il delirium in generale (es. anziani), non per astinenza da alcol o sedativi, dove sono il trattamento; il delirium tremens è una forma di delirium</td>
+<td>Alta</td>
+<td>Fonte: <a href="https://www.aafp.org/pubs/afp/issues/2023/0900/delirium-older-persons.html">AAFP 2023</a>, <a href="https://mdedge.com/jhospmed/article/249617/hospital-medicine/clinical-guideline-highlights-hospitalist-2020-american">ASAM</a></td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-21">21</span> <a class="corr-back" href="#rif-21-1">↩ testo</a></td>
+<td>Cardine: sospensione del farmaco e supporto intensivo; dantrolene e bromocriptina hanno evidenza limitata; l&#39;ECT è indicata nei casi refrattari o con quadro catatonico/maligno, non solo «in casi estremi» (le stime di mortalità del 10-20% sono storiche: da verificare)</td>
+<td>Media</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-22">22</span> <a class="corr-back" href="#rif-22-1">↩ testo</a></td>
+<td>Servono combinazioni precise: clono spontaneo; clono inducibile o oculare con agitazione o sudorazione; tremore con iperreflessia; ipertonia con T &gt; 38 °C e clono oculare o inducibile. L&#39;ipertonia da sola non basta</td>
+<td>Alta</td>
+<td>Fonte: <a href="https://www.aafp.org/pubs/afp/issues/2010/0501/p1139.html">AAFP 2010</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/12925718/">Dunkley 2003 (QJM)</a></td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-23">23</span> <a class="corr-back" href="#rif-23-1">↩ testo</a></td>
+<td>La tiramina è degradata da MAO-A e MAO-B (nell&#39;intestino prevale la MAO-A)</td>
+<td>Alta</td>
+<td>Fonte: <a href="https://psychiatrist.com/?p=4461">Psychiatrist.com</a>; <a href="https://www.statpearls.com/point-of-care/24736">StatPearls</a></td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-24">24</span> <a class="corr-back" href="#rif-24-1">↩ testo</a></td>
+<td>Il rischio è basso perché moclobemide è reversibile (la tiramina lo sposta dall&#39;enzima), non per la selettività MAO-A; non è nullo. Se la tiramina fosse metabolizzata dalle MAO-B, inibire le MAO-A non proteggerebbe: ragionamento incoerente</td>
+<td>Alta</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-25">25</span> <a class="corr-back" href="#rif-25-1">↩ testo</a></td>
+<td>Probabile scambio tiramina/tiamina: nessun legame fisiopatologico tra vitamina B1 e cheese reaction</td>
+<td>Bassa</td>
+<td>Fonte: <a href="https://psychiatrist.com/?p=4461">Psychiatrist.com</a>; <a href="https://EN.wikipedia.com/wiki/MAOI">Wikipedia MAOI</a></td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-26">26</span> <a class="corr-back" href="#rif-26-1">↩ testo</a></td>
+<td>L&#39;enzima è la tiamina pirofosfochinasi (tiamina difosfochinasi)</td>
+<td>Bassa</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-27">27</span> <a class="corr-back" href="#rif-27-1">↩ testo</a></td>
+<td>Eme e GABA (decarbossilasi del glutammato) dipendono dalla vitamina B6, non dalla B1</td>
+<td>Media</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-28">28</span> <a class="corr-back" href="#rif-28-1">↩ testo</a></td>
+<td>Semplificazione: anche alcuni atipici allungano il QT (es. ziprasidone, sertindolo) e alcuni tipici hanno forte effetto α1 (es. clorpromazina)</td>
+<td>Media</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-29">29</span> <a class="corr-back" href="#rif-29-1">↩ testo</a></td>
+<td>Troppo assoluto: si evita o si associa con ECG ed elettroliti; manca l&#39;avvertenza sulla mortalità negli anziani con psicosi da demenza; la via e.v. non è registrata ma si usa off-label con monitoraggio ECG</td>
+<td>Media</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-30">30</span> <a class="corr-back" href="#rif-30-1">↩ testo</a></td>
+<td>Nella chemioterapia ad alto rischio emetogeno l&#39;olanzapina si aggiunge a antagonista 5-HT3, antagonista NK1 e desametasone; non sostituisce l&#39;ondansetron</td>
+<td>Alta</td>
+<td>Fonte: <a href="https://ascopost.com/issues/august-25-2017/new-asco-recommendations-for-controlling-nausea-and-vomiting-related-to-cancer-treatment/">ASCO 2017</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10739516">MASCC/ESMO 2023</a></td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-31">31</span> <a class="corr-back" href="#rif-31-1">↩ 1</a> <a class="corr-back" href="#rif-31-2">↩ 2</a></td>
+<td>Semplificazione: contano anche il blocco 5-HT2A e la rapida dissociazione dal recettore D2</td>
+<td>Bassa</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-32">32</span> <a class="corr-back" href="#rif-32-1">↩ testo</a></td>
+<td>Soglia ambigua senza unità: storicamente leucociti &lt; 3000/mm³ o neutrofili &lt; 1500/mm³; oggi si usa soprattutto l&#39;ANC, con soglie diverse per paese e neutropenia benigna etnica; verifica la scheda tecnica</td>
+<td>Media</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-33">33</span> <a class="corr-back" href="#rif-33-1">↩ 1</a> <a class="corr-back" href="#rif-33-2">↩ 2</a></td>
+<td>L&#39;acatisia non è tipica della clozapina; EEG ed ecocardiogramma periodici non sono obblighi di scheda tecnica; la miocardite compare soprattutto nelle prime settimane (troponina e PCR)</td>
+<td>Media</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-34">34</span> <a class="corr-back" href="#rif-34-1">↩ testo</a></td>
+<td>Blocca i canali del sodio voltaggio-dipendenti (stato inattivato); interagisce in parte con quelli del calcio, non del potassio; l&#39;azione sul GABA è ipotetica</td>
+<td>Media</td>
+<td>Fonte: <a href="https://www.ncbi.nlm.nih.gov/books/NBK482455/">StatPearls</a>, <a href="https://statpearls.com/sp/sr/68/18838/">StatPearls</a></td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-35">35</span> <a class="corr-back" href="#rif-35-1">↩ testo</a></td>
+<td>«Anaplastica» è refuso (aplastica); mancano boxed warning (anemia aplastica, agranulocitosi) e test HLA-B*15:02 nei pazienti asiatici (rischio SJS/TEN)</td>
+<td>Alta</td>
+<td>Fonte: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5847474">CPIC</a>, <a href="https://dev2.statpearls.com/point-of-care/18838">StatPearls</a></td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-36">36</span> <a class="corr-back" href="#rif-36-1">↩ testo</a></td>
+<td>Glucuronidata (soprattutto UGT1A4), non da CYP3A4; il valproato ne raddoppia circa l&#39;esposizione inibendo la glucuronidazione</td>
+<td>Alta</td>
+<td>Fonte: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10258870">PMC10258870</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6089815">PMC6089815</a>, <a href="https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp-rj.2018.131201">AJP</a></td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-37">37</span> <a class="corr-back" href="#rif-37-1">↩ testo</a></td>
+<td>Indicazioni registrate: prevenzione degli episodi depressivi nel bipolare I (UE) e mantenimento del bipolare I (USA); l&#39;uso nel BD-II è off-label, «stagionale» non è un&#39;indicazione. Rischio di rash aumentato da dose iniziale alta, titolazione rapida e valproato</td>
+<td>Alta</td>
+<td>Fonte: <a href="https://www.medicines.org.uk/emc/medicine/4228">EMC</a>, <a href="https://www.ncbi.nlm.nih.gov/books/NBK470442/">StatPearls</a></td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-38">38</span> <a class="corr-back" href="#rif-38-1">↩ testo</a></td>
+<td>Il diabete insipido nefrogenico è resistenza renale all&#39;ADH (poliuria, ipernatriemia); la SIADH è l&#39;opposto (troppo ADH, iponatriemia)</td>
+<td>Alta</td>
+<td>Fonte: <a href="https://mdedge.com/content/lithium-induced-diabetes-insipidus-pathophysiology-and-treatment">Current Psychiatry 2023</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/3610677">Endocr Rev</a></td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-39">39</span> <a class="corr-back" href="#rif-39-1">↩ testo</a></td>
+<td>La compensazione è prossimale: la deplezione di sodio da tiazidici aumenta il riassorbimento prossimale di sodio, acqua e litio, quindi la litiemia sale; paradossalmente i tiazidici riducono la poliuria da litio</td>
+<td>Media</td>
+<td>Fonte (meccanismo prossimale): <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4926986">PMC4926986</a>; aumento litiemia: conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-40">40</span> <a class="corr-back" href="#rif-40-1">↩ 1</a> <a class="corr-back" href="#rif-40-2">↩ 2</a> <a class="corr-back" href="#rif-40-3">↩ 3</a></td>
+<td>Non è un meccanismo accertato: il litio non è un glicoside e non inibisce la pompa come la digossina; i reperti cardiaci noti sono disfunzione del nodo del seno, onde T alterate, QT lungo raro. Il file si contraddice (sostituisce Na, poi K)</td>
+<td>Media</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-41">41</span> <a class="corr-back" href="#rif-41-1">↩ testo</a></td>
+<td>Esposizione nel primo trimestre associata a malformazioni cardiache, ma Ebstein è molto raro e il rischio assoluto basso; da verificare</td>
+<td>Bassa</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-42">42</span> <a class="corr-back" href="#rif-42-1">↩ testo</a></td>
+<td>Art. 34 L. 833/1978: alterazioni psichiche che richiedono interventi urgenti; interventi non accettati; assenza di condizioni per misure extraospedaliere tempestive. «Non consapevolezza» non è un requisito di legge</td>
+<td>Media</td>
+<td>Conoscenza generale (testo di legge da verificare)</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-43">43</span> <a class="corr-back" href="#rif-43-1">↩ testo</a></td>
+<td>Oggi la trasmissione è normalmente telematica/PEC; il fax non è un requisito di legge</td>
+<td>Bassa</td>
+<td>Conoscenza generale</td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-44">44</span> <a class="corr-back" href="#rif-44-1">↩ testo</a></td>
+<td>Sentenza 76/2025 (dep. 30/05/2025): il provvedimento del sindaco va comunicato al paziente, che va sentito dal giudice tutelare prima della convalida; il decreto gli va notificato; vale anche per la proroga</td>
+<td>Alta</td>
+<td>Fonte: <a href="https://www.cortecostituzionale.it/scheda-pronuncia/2025/76">Corte cost. 76/2025</a>, <a href="https://www.quotidianosanita.it/?p=143344">Quotidiano Sanità</a></td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-45">45</span> <a class="corr-back" href="#rif-45-1">↩ testo</a></td>
+<td>Sentenza 157/2026 (dep. 02/10/2026): per convalida e proroga è obbligatoria l&#39;assistenza di un difensore di fiducia o d&#39;ufficio; alla comunicazione dell&#39;ordinanza il paziente va avvisato della facoltà di nominarne uno</td>
+<td>Alta</td>
+<td>Fonte: <a href="https://www.cortecostituzionale.it/uploads/release/6abf961e65d7a.pdf">comunicato Corte cost.</a>, <a href="https://ildiritto.it/?p=18585">Il Diritto</a></td>
+</tr>
+<tr>
+<td><span class="corr-n" id="corr-46">46</span> <a class="corr-back" href="#rif-46-1">↩ 1</a> <a class="corr-back" href="#rif-46-2">↩ 2</a></td>
+<td>Le due frasi si contraddicono: la legge fissa 7 giorni e consente proroghe motivate senza numero massimo; «21 giorni» è una convenzione didattica</td>
+<td>Media</td>
+<td>Conoscenza generale</td>
+</tr>
+</tbody></table>
+</div>
+<p>Ho letto estratti dei risultati di ricerca, non le pagine intere. Le righe «Conoscenza generale» non sono state confrontate con fonti in questa sessione.</p>
+</article></main>
+  <nav class="toc" aria-label="In questa pagina"><p>In questa pagina</p><ul><li><a href="#1-esami-di-laboratorio-e-valori-normali">1. Esami di laboratorio e valori normali</a></li><li><a href="#2-psicopatologia-e-diagnosi">2. Psicopatologia e diagnosi</a></li><li><a href="#3-sindromi-da-farmaci-e-tiamina">3. Sindromi da farmaci e tiamina</a></li><li><a href="#4-farmaci">4. Farmaci</a></li><li><a href="#5-litio">5. Litio</a></li><li><a href="#6-tso">6. TSO</a></li><li><a href="#correzioni">Correzioni</a></li></ul></nav>
+</div>
+<footer class="site-footer"><p>Materiale di studio rielaborato da appunti universitari (Neurobreak, Neuro 2Plus, Psyconion, Psichia 2Plus). Non è un consiglio clinico: verifica sempre su testi, linee guida e materiale della cattedra.</p></footer>
+</body>
+</html>

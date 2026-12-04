@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disturbi depressivi · NeuroStudio</title>
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/search-index.js" defer></script>
+<script src="../assets/app.js" defer></script>
+<script src="../assets/cerca.js" defer></script>
+<script src="../assets/study.js" defer></script>
+<script src="../assets/schemi.js" defer></script>
+<script src="../assets/visite.js" defer></script>
+<script src="../assets/backup.js" defer></script>
+<script src="../assets/pdf.js" defer></script>
+</head>
+<body data-root="../" data-page="psichiatria/disturbi-depressivi.html">
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+<header class="topbar">
+  <button class="menu-btn" aria-expanded="false" aria-controls="sidebar">Menu</button>
+  <a class="brand" href="../index.html">NeuroStudio</a>
+  <div class="search">
+    <label for="q" class="sr-only">Cerca un argomento</label>
+    <input id="q" type="search" placeholder="Cerca… (es. Wernicke, SLA, litio)" autocomplete="off" spellcheck="false" aria-controls="risultati">
+    <ul id="risultati" class="results" hidden></ul>
+  </div>
+</header>
+<div class="shell">
+  <nav id="sidebar" class="sidebar" aria-label="Argomenti"><a class="nav-sim" href="../simulazione.html">Simulazione d'esame scritto</a><a class="nav-sim" href="../ripasso.html">Ripasso di oggi<span class="st-count"></span></a><a class="nav-sim" href="../ripasso-rapido.html">Ripasso rapido: mnemoniche</a><a class="nav-sim" href="../piano.html">Piano di studio</a><p class="nav-sec">Strumenti</p><ul><li><a href="../professori-eo.html">Professori ed E.O.</a></li><li><a href="../casi-clinici.html">Casi clinici</a></li><li><a href="../confronti.html">Tabelle di confronto</a></li><li><a href="../farmaci.html">Schede farmaci</a></li><li><a href="../fornarate.html">Fornarate</a></li><li><a href="../animazioni.html">Animazioni</a></li></ul><p class="nav-sec">Neurologia</p><ul><li><a href="../neurologia/sensibilita.html">Sensibilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/motilita.html">Motilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/sistema-nervoso-autonomo.html">Sistema nervoso autonomo</a></li><li><a href="../neurologia/funzioni-cognitive.html">Funzioni cognitive: afasie, aprassie, agnosie, memoria</a></li><li><a href="../neurologia/nervi-cranici-olfattivo-ottico.html">Nervi cranici I e II: olfatto e vista</a></li><li><a href="../neurologia/nervi-oculomotori-pupilla.html">Nervi oculomotori (III, IV, VI), pupilla e sguardo coniugato</a></li><li><a href="../neurologia/trigemino-faciale.html">Trigemino (V) e faciale (VII)</a></li><li><a href="../neurologia/nervo-stato-acustico.html">Nervo stato-acustico (VIII): udito, vertigine e nistagmo</a></li><li><a href="../neurologia/nervi-bulbari-sindromi-tronco.html">Nervi bulbari (IX-XII) e sindromi del tronco encefalico</a></li><li><a href="../neurologia/midollo-spinale.html">Midollo spinale e patologie correlate</a></li><li><a href="../neurologia/atassie.html">Atassie</a></li><li><a href="../neurologia/epilessie.html">Epilessie</a></li><li><a href="../neurologia/cefalee.html">Cefalee</a></li><li><a href="../neurologia/traumi-cranici.html">Traumi cranici</a></li><li><a href="../neurologia/coma-coscienza.html">Coma e alterazioni della coscienza</a></li><li><a href="../neurologia/patologia-cerebrovascolare.html">Patologia cerebrovascolare</a></li><li><a href="../neurologia/tumori-intracranici.html">Tumori intracranici</a></li><li><a href="../neurologia/liquor-ipertensione-idrocefalo.html">Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../neurologia/infezioni-snc.html">Infezioni del sistema nervoso centrale</a></li><li><a href="../neurologia/demenze.html">Demenze</a></li><li><a href="../neurologia/malattie-extrapiramidali.html">Malattie extrapiramidali</a></li><li><a href="../neurologia/malattie-motoneurone.html">Malattie del motoneurone</a></li><li><a href="../neurologia/malattie-demielinizzanti.html">Malattie demielinizzanti</a></li><li><a href="../neurologia/malformazioni-cranio-spinali.html">Malformazioni cranio-spinali</a></li><li><a href="../neurologia/neuropatie-periferiche.html">Neuropatie periferiche</a></li><li><a href="../neurologia/miopatie.html">Miopatie</a></li><li><a href="../neurologia/giunzione-neuromuscolare.html">Malattie della giunzione neuromuscolare</a></li><li><a href="../neurologia/sonno.html">Sonno e disturbi del sonno</a></li></ul><p class="nav-sec">Psichiatria</p><ul><li><a href="../psichiatria/esame-stato-mentale.html">Introduzione ed esame di stato mentale</a></li><li><a href="../psichiatria/difese-psicoterapia-tso.html">Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../psichiatria/schizofrenia-psicosi.html">Schizofrenia e altri disturbi psicotici</a></li><li><a href="../psichiatria/disturbi-depressivi.html" aria-current="page">Disturbi depressivi</a></li><li><a href="../psichiatria/disturbo-bipolare-catatonia.html">Disturbo bipolare e catatonia</a></li><li><a href="../psichiatria/disturbi-ansia.html">Disturbi d'ansia</a></li><li><a href="../psichiatria/psicofarmaci.html">Psicofarmaci</a></li><li><a href="../psichiatria/doc-correlati.html">Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../psichiatria/trauma-stress.html">Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../psichiatria/disturbi-dissociativi.html">Disturbi dissociativi</a></li><li><a href="../psichiatria/sintomi-somatici.html">Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../psichiatria/disturbi-alimentari.html">Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../psichiatria/disforia-genere.html">Disforia di genere</a></li><li><a href="../psichiatria/impulsi-condotta.html">Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../psichiatria/disturbi-sostanze.html">Disturbi correlati a sostanze</a></li><li><a href="../psichiatria/disturbi-neurocognitivi.html">Disturbi neurocognitivi: delirium</a></li><li><a href="../psichiatria/disturbi-personalita.html">Disturbi di personalità</a></li><li><a href="../psichiatria/disturbi-neurosviluppo.html">Disturbi del neurosviluppo: disabilità intellettiva, autismo, ADHD</a></li></ul><p class="nav-sec">Domande · Scritti d'esame 2020-2026</p><ul><li><a href="../domande/scritti/semeiotica-motoria-tono-riflessi-movimenti-anomali.html">Semeiotica motoria: tono, riflessi, movimenti anomali</a></li><li><a href="../domande/scritti/sensibilita-e-dolore.html">Sensibilità e dolore</a></li><li><a href="../domande/scritti/nervi-cranici.html">Nervi cranici</a></li><li><a href="../domande/scritti/vista-e-campo-visivo.html">Vista e campo visivo</a></li><li><a href="../domande/scritti/epilessia-e-crisi.html">Epilessia e crisi</a></li><li><a href="../domande/scritti/cefalee.html">Cefalee</a></li><li><a href="../domande/scritti/malattie-cerebrovascolari.html">Malattie cerebrovascolari</a></li><li><a href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html">Tumori, ipertensione endocranica, idrocefalo</a></li><li><a href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html">Traumi cranici e vertebro-midollari</a></li><li><a href="../domande/scritti/midollo-spinale-radici-e-plessi.html">Midollo spinale, radici e plessi</a></li><li><a href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html">Nervi periferici, muscolo e placca neuromuscolare</a></li><li><a href="../domande/scritti/infezioni-e-malattie-demielinizzanti.html">Infezioni e malattie demielinizzanti</a></li><li><a href="../domande/scritti/disturbi-del-movimento-malattie-degenerative-e-demenze.html">Disturbi del movimento, malattie degenerative e demenze</a></li><li><a href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html">Coscienza, sonno, funzioni corticali e neuroanatomia</a></li><li><a href="../domande/scritti/psicopatologia-generale-e-diagnosi-dsm-5.html">Psicopatologia generale e diagnosi (DSM-5)</a></li><li><a href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html">Schizofrenia, psicosi e antipsicotici</a></li><li><a href="../domande/scritti/disturbi-dell-umore.html">Disturbi dell'umore</a></li><li><a href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html">Ansia, DOC, trauma e disturbi somatici</a></li><li><a href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html">Personalità, disturbi alimentari e neurosviluppo</a></li><li><a href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html">Sostanze, delirium e psicofarmacologia</a></li></ul><p class="nav-sec">Domande · Autoverifica per capitolo</p><ul><li><a href="../domande/autoverifica/sensibilita.html">Autoverifica · Sensibilità</a></li><li><a href="../domande/autoverifica/motilita.html">Autoverifica · Motilità</a></li><li><a href="../domande/autoverifica/sistema-nervoso-autonomo.html">Autoverifica · Sistema nervoso autonomo</a></li><li><a href="../domande/autoverifica/funzioni-cognitive.html">Autoverifica · Funzioni cognitive</a></li><li><a href="../domande/autoverifica/nervi-cranici-olfattivo-ottico.html">Autoverifica · Nervi cranici I e II</a></li><li><a href="../domande/autoverifica/nervi-oculomotori-pupilla.html">Autoverifica · Nervi oculomotori e pupilla</a></li><li><a href="../domande/autoverifica/trigemino-faciale.html">Autoverifica · Trigemino e faciale</a></li><li><a href="../domande/autoverifica/nervo-stato-acustico.html">Autoverifica · Nervo VIII</a></li><li><a href="../domande/autoverifica/nervi-bulbari-sindromi-tronco.html">Autoverifica · Nervi bulbari e sindromi del tronco</a></li><li><a href="../domande/autoverifica/midollo-spinale.html">Autoverifica · Midollo spinale</a></li><li><a href="../domande/autoverifica/atassie.html">Autoverifica · Atassie</a></li><li><a href="../domande/autoverifica/epilessie.html">Autoverifica · Epilessie</a></li><li><a href="../domande/autoverifica/cefalee.html">Autoverifica · Cefalee</a></li><li><a href="../domande/autoverifica/traumi-cranici.html">Autoverifica · Traumi cranici</a></li><li><a href="../domande/autoverifica/coma-coscienza.html">Autoverifica · Coma e coscienza</a></li><li><a href="../domande/autoverifica/patologia-cerebrovascolare.html">Autoverifica · Patologia cerebrovascolare</a></li><li><a href="../domande/autoverifica/tumori-intracranici.html">Autoverifica · Tumori intracranici</a></li><li><a href="../domande/autoverifica/liquor-ipertensione-idrocefalo.html">Autoverifica · Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../domande/autoverifica/infezioni-snc.html">Autoverifica · Infezioni del sistema nervoso</a></li><li><a href="../domande/autoverifica/demenze.html">Autoverifica · Demenze</a></li><li><a href="../domande/autoverifica/malattie-extrapiramidali.html">Autoverifica · Malattie extrapiramidali</a></li><li><a href="../domande/autoverifica/malattie-motoneurone.html">Autoverifica · Malattie del motoneurone</a></li><li><a href="../domande/autoverifica/malattie-demielinizzanti.html">Autoverifica · Malattie demielinizzanti</a></li><li><a href="../domande/autoverifica/malformazioni-cranio-spinali.html">Autoverifica · Malformazioni cranio-spinali</a></li><li><a href="../domande/autoverifica/neuropatie-periferiche.html">Autoverifica · Neuropatie periferiche</a></li><li><a href="../domande/autoverifica/miopatie.html">Autoverifica · Miopatie</a></li><li><a href="../domande/autoverifica/giunzione-neuromuscolare.html">Autoverifica · Malattie della giunzione neuromuscolare</a></li><li><a href="../domande/autoverifica/esame-stato-mentale.html">Autoverifica · Introduzione ed esame di stato mentale</a></li><li><a href="../domande/autoverifica/difese-psicoterapia-tso.html">Autoverifica · Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../domande/autoverifica/schizofrenia-psicosi.html">Autoverifica · Schizofrenia e altri disturbi psicotici</a></li><li><a href="../domande/autoverifica/disturbi-depressivi.html">Autoverifica · Disturbi depressivi</a></li><li><a href="../domande/autoverifica/disturbo-bipolare-catatonia.html">Autoverifica · Disturbo bipolare e catatonia</a></li><li><a href="../domande/autoverifica/disturbi-ansia.html">Autoverifica · Disturbi d'ansia</a></li><li><a href="../domande/autoverifica/psicofarmaci.html">Autoverifica · Psicofarmaci</a></li><li><a href="../domande/autoverifica/doc-correlati.html">Autoverifica · Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../domande/autoverifica/trauma-stress.html">Autoverifica · Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../domande/autoverifica/disturbi-dissociativi.html">Autoverifica · Disturbi dissociativi</a></li><li><a href="../domande/autoverifica/sintomi-somatici.html">Autoverifica · Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../domande/autoverifica/disturbi-alimentari.html">Autoverifica · Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../domande/autoverifica/disforia-genere.html">Autoverifica · Disforia di genere</a></li><li><a href="../domande/autoverifica/impulsi-condotta.html">Autoverifica · Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../domande/autoverifica/disturbi-sostanze.html">Autoverifica · Disturbi correlati a sostanze</a></li><li><a href="../domande/autoverifica/disturbi-neurocognitivi.html">Autoverifica · Disturbi neurocognitivi: delirium</a></li><li><a href="../domande/autoverifica/disturbi-personalita.html">Autoverifica · Disturbi di personalità</a></li></ul></nav>
+  <main id="contenuto" tabindex="-1"><p class="crumb"><a href="../index.html">Home</a> › <a href="../index.html#psichiatria">Psichiatria</a> <a class="crumb-jump" href="#domande-correlate">Vai alle domande ↓</a></p><article id="testo"><h1 id="disturbi-depressivi">Disturbi depressivi</h1>
+<h2 id="depressione-maggiore-epidemiologia">Depressione maggiore: epidemiologia</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Dato</th>
+<th>Valore</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Prevalenza nel corso della vita</td>
+<td>circa <strong>12-20%</strong> (è il disturbo dell&#39;umore più frequente)</td>
+</tr>
+<tr>
+<td>Prevalenza a 12 mesi</td>
+<td>circa 6-7%</td>
+</tr>
+<tr>
+<td>Sesso</td>
+<td><strong>F:M circa 2:1</strong> (dalla pubertà)</td>
+</tr>
+<tr>
+<td>Età di esordio</td>
+<td>di solito <strong>25-45 anni</strong> (età media intorno ai 30), ma può comparire a qualsiasi età</td>
+</tr>
+<tr>
+<td>Impatto</td>
+<td><strong>prima causa di disabilità</strong> al mondo secondo l&#39;OMS</td>
+</tr>
+</tbody></table>
+</div>
+<h2 id="eziopatogenesi">Eziopatogenesi</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Teoria</th>
+<th>Contenuto</th>
+<th>Evidenze e limiti</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Monoaminergica</strong> (la classica)</td>
+<td><strong>deficit</strong> di <strong><a class="qref" id="qr1" href="../domande/scritti/disturbi-dell-umore.html#q886" data-q="domande/scritti/disturbi-dell-umore.html#q886 domande/scritti/disturbi-dell-umore.html#q917" title="Chiesto allo scritto: 2 quesiti">serotonina</a></strong>, <strong><a class="qref" id="qr2" href="../domande/scritti/disturbi-dell-umore.html#q917" data-q="domande/scritti/disturbi-dell-umore.html#q917" title="Chiesto allo scritto: 1 quesito">noradrenalina</a></strong> e <strong>dopamina</strong></td>
+<td>la <strong><a class="qref" id="qr3" href="../domande/scritti/disturbi-dell-umore.html#q907" data-q="domande/scritti/disturbi-dell-umore.html#q907" title="Chiesto allo scritto: 1 quesito">reserpina</a></strong> (antipertensivo che <strong>svuota le vescicole</strong> delle monoamine) induceva depressione; si trovano metaboliti alterati in sangue, urine e liquor; <strong>TCA</strong>, <strong>IMAO</strong> e <strong>SSRI</strong> funzionano. <strong>Limite</strong>: gli antidepressivi alzano le monoamine <strong>in poche ore</strong>, ma l&#39;effetto clinico arriva dopo <strong>2-6 settimane</strong>. Quindi contano i <strong>cambiamenti adattativi</strong> (desensibilizzazione recettoriale, espressione genica, neuroplasticità)</td>
+</tr>
+<tr>
+<td><strong>Neurotrofica / neuroplasticità</strong></td>
+<td>lo <strong>stress cronico</strong> e il cortisolo riducono il <strong>BDNF</strong>, con perdita di <strong>spine dendritiche</strong> e sinapsi e <strong>atrofia</strong> dell&#39;<strong>ippocampo</strong> e della <strong>corteccia prefrontale</strong> (nelle metanalisi l&#39;ippocampo è ridotto in media di pochi punti percentuali, di più nelle forme ricorrenti)</td>
+<td>gli antidepressivi, l&#39;esercizio fisico e la <strong>ketamina</strong> aumentano il BDNF e la sinaptogenesi</td>
+</tr>
+<tr>
+<td><strong>Glutammatergica</strong></td>
+<td>alterazione della trasmissione glutammatergica</td>
+<td>la <strong>ketamina</strong> e l&#39;<strong>esketamina</strong> (antagonisti <strong>NMDA</strong>) hanno un effetto antidepressivo <strong>rapido</strong>, in <strong>ore</strong></td>
+</tr>
+<tr>
+<td><strong>Neuroendocrina</strong> (asse <strong>HPA</strong>)</td>
+<td><strong>iperattività dell&#39;asse ipotalamo-ipofisi-surrene</strong>, con <strong>ipercortisolemia</strong> e ridotto feedback (recettori dei glucocorticoidi meno funzionanti)</td>
+<td><strong>test di soppressione con desametasone</strong> spesso <strong>non sopprime</strong> nella depressione melancolica. Ippocampo e amigdala normalmente frenano l&#39;asse HPA: la loro atrofia da stress toglie il freno e si crea un <strong>circolo vizioso</strong>. Chi ha subito <strong>abusi nell&#39;infanzia</strong> ha da adulto un&#39;<strong>iperreattività</strong> allo stress. Anche gli ormoni <strong>tiroidei</strong> e <strong>sessuali</strong> sono coinvolti</td>
+</tr>
+<tr>
+<td><strong>Infiammatoria</strong></td>
+<td>le <strong>citochine</strong> (<strong>IL-6</strong>, <strong>TNF-α</strong>, IL-1) alterano il metabolismo del triptofano (via della <strong>chinurenina</strong>) e attivano la <strong>microglia</strong></td>
+<td>i pazienti trattati con <strong><a class="qref" id="qr4" href="../domande/scritti/disturbi-dell-umore.html#q907" data-q="domande/scritti/disturbi-dell-umore.html#q907" title="Chiesto allo scritto: 1 quesito">interferone α</a></strong> (per esempio per l&#39;epatite C) sviluppano spesso depressione; le citochine sono <strong>aumentate</strong> in una parte dei depressi; la <strong>PET</strong> con traccianti per la <strong>TSPO</strong> mostra microglia attivata</td>
+</tr>
+<tr>
+<td><strong>Genetica</strong></td>
+<td>ereditabilità circa <strong>35-40%</strong>; poligenica</td>
+<td>rischio 2-3 volte maggiore nei parenti di 1° grado</td>
+</tr>
+<tr>
+<td><strong>Psicosociale</strong></td>
+<td><strong>eventi di vita</strong> stressanti (perdite, separazioni), <strong>traumi infantili</strong>, isolamento, povertà; schemi cognitivi negativi (<strong>Beck</strong>), <strong>impotenza appresa</strong> (Seligman)</td>
+<td></td>
+</tr>
+</tbody></table>
+</div>
+<figure class="schema"><svg role="img" aria-label="I tre sistemi monoaminergici: serotonina dai nuclei del rafe, noradrenalina dal locus coeruleus, dopamina dall'area tegmentale ventrale." viewBox="0 0 680 470" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<defs>
+<marker id="mo-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="accf"/></marker>
+<marker id="mo-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="redf"/></marker>
+<marker id="mo-p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="pyrf"/></marker>
+</defs>
+<path d="M60 200 C50 110 150 40 290 36 C430 32 560 80 590 170 C605 220 580 250 540 252 L470 250 C450 250 430 245 410 248 C360 255 330 268 300 270 C240 272 160 265 110 250 C80 240 62 222 60 200 Z" class="box" stroke-width="2"/>
+<path d="M370 225 C380 260 385 300 395 380 L440 380 C432 300 430 260 440 228 Z" class="box" stroke-width="2"/>
+<ellipse cx="525" cy="300" rx="70" ry="42" class="box" stroke-width="2"/>
+<g fill="none" stroke-width="2.5">
+<path d="M400 280 Q260 200 130 110" class="acc" marker-end="url(#mo-a)"/>
+<path d="M402 276 Q340 160 300 62" class="acc" marker-end="url(#mo-a)"/>
+<path d="M398 286 Q340 250 296 236" class="acc" marker-end="url(#mo-a)"/>
+<path d="M406 340 L412 388" class="acc" marker-end="url(#mo-a)"/>
+<path d="M430 296 Q470 150 470 70" class="red" marker-end="url(#mo-r)"/>
+<path d="M432 294 Q520 210 566 160" class="red" marker-end="url(#mo-r)"/>
+<path d="M428 306 Q370 220 370 200" class="red" marker-end="url(#mo-r)"/>
+<path d="M398 256 Q320 240 248 214" class="pyr" marker-end="url(#mo-p)"/>
+<path d="M398 252 Q300 160 140 140" class="pyr" marker-end="url(#mo-p)"/>
+</g>
+<rect x="398" y="270" width="14" height="74" rx="6" class="accf"/>
+<circle cx="430" cy="300" r="8" class="redf"/>
+<circle cx="402" cy="256" r="7" class="pyrf"/>
+<g font-size="11.5">
+<text x="404" y="410" text-anchor="middle" class="acc-t" font-weight="700">nuclei del rafe (5-HT)</text>
+<text x="452" y="318" class="red-t" font-weight="700">locus coeruleus (NA)</text>
+<text x="300" y="300" text-anchor="end" class="pyr-t" font-weight="700">VTA (dopamina)</text>
+<line x1="304" y1="296" x2="396" y2="260" stroke="currentColor" opacity=".4"/>
+<text x="525" y="345" text-anchor="middle" class="mut">cervelletto</text>
+<text x="240" y="232" text-anchor="middle" font-size="11">accumbens</text>
+<text x="300" y="250" text-anchor="middle" font-size="11">ipotalamo</text>
+</g>
+<g font-size="11.5">
+<line x1="20" y1="424" x2="50" y2="424" stroke-width="3" class="acc"/><text x="58" y="428"><tspan font-weight="700">Serotonina</tspan>: umore, ansia, impulsività, sonno, appetito</text>
+<line x1="20" y1="444" x2="50" y2="444" stroke-width="3" class="red"/><text x="58" y="448"><tspan font-weight="700">Noradrenalina</tspan>: vigilanza, energia, attenzione</text>
+<line x1="20" y1="464" x2="50" y2="464" stroke-width="3" class="pyr"/><text x="58" y="468"><tspan font-weight="700">Dopamina</tspan>: piacere, motivazione, spinta ad agire</text>
+</g>
+<text x="20" y="22" font-size="11.5" class="mut">Gli antidepressivi alzano le monoamine in ore, ma l'effetto clinico arriva in 2-6 settimane (adattamenti).</text>
+</svg><figcaption>I tre sistemi monoaminergici: serotonina dai nuclei del rafe, noradrenalina dal locus coeruleus, dopamina dall'area tegmentale ventrale.</figcaption></figure>
+
+
+<figure class="schema"><svg role="img" aria-label="Asse ipotalamo-ipofisi-surrene: l'amigdala lo attiva, l'ippocampo lo frena e il cortisolo chiude il circuito con il feedback negativo. Nella depressione il feedback funziona meno." viewBox="0 0 680 390" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<defs>
+<marker id="hp-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="accf"/></marker>
+<marker id="hp-i" viewBox="0 0 4 12" refX="2" refY="6" markerWidth="4" markerHeight="10" orient="auto"><rect x="0" y="0" width="4" height="12" class="redf"/></marker>
+</defs>
+<g text-anchor="middle">
+<rect x="20" y="30" width="160" height="40" rx="7" class="box"/><text x="100" y="55" font-weight="700">amigdala</text>
+<rect x="20" y="130" width="160" height="40" rx="7" class="box"/><text x="100" y="155" font-weight="700">ippocampo</text>
+<rect x="240" y="30" width="170" height="40" rx="7" class="box"/><text x="325" y="48" font-weight="700">ipotalamo</text><text x="325" y="63" font-size="11">nucleo paraventricolare</text>
+<rect x="240" y="130" width="170" height="40" rx="7" class="box"/><text x="325" y="155" font-weight="700">ipofisi anteriore</text>
+<rect x="240" y="230" width="170" height="40" rx="7" class="box"/><text x="325" y="255" font-weight="700">corticale del surrene</text>
+<rect x="240" y="320" width="170" height="40" rx="7" class="soft"/><text x="325" y="345" font-weight="700">cortisolo</text>
+</g>
+<g fill="none" stroke-width="3">
+<line x1="180" y1="50" x2="234" y2="50" class="acc" marker-end="url(#hp-a)"/>
+<path d="M180 150 Q210 150 236 66" class="red" marker-end="url(#hp-i)"/>
+<line x1="325" y1="70" x2="325" y2="124" class="acc" marker-end="url(#hp-a)"/>
+<line x1="325" y1="170" x2="325" y2="224" class="acc" marker-end="url(#hp-a)"/>
+<line x1="325" y1="270" x2="325" y2="314" class="acc" marker-end="url(#hp-a)"/>
+<path d="M410 340 L440 340 L440 50 L414 50" class="red" stroke-dasharray="6 4" marker-end="url(#hp-i)"/>
+<path d="M440 150 L414 150" class="red" stroke-dasharray="6 4" marker-end="url(#hp-i)"/>
+<path d="M240 340 L100 340 L100 176" class="red" stroke-dasharray="6 4" marker-end="url(#hp-i)"/>
+</g>
+<g font-size="11.5">
+<text x="207" y="40" text-anchor="middle" class="acc-t">+</text>
+<text x="200" y="118" class="red-t">freno</text>
+<text x="333" y="102" class="acc-t">CRH</text>
+<text x="333" y="202" class="acc-t">ACTH</text>
+<text x="108" y="300" class="red-t">feedback negativo</text>
+<text x="446" y="200" class="red-t">feedback</text>
+</g>
+<text x="478" y="44" font-weight="700">Nella depressione</text>
+<g font-size="11.5">
+<text x="478" y="66">• cortisolo alto</text>
+<text x="478" y="86">• feedback ridotto (recettori</text><text x="490" y="100">dei glucocorticoidi meno attivi)</text>
+<text x="478" y="120">• il desametasone spesso</text><text x="490" y="134">non sopprime (melancolia)</text>
+<text x="478" y="154">• il cortisolo atrofizza</text><text x="490" y="168">l'ippocampo → meno freno:</text><text x="490" y="182">circolo vizioso</text>
+</g>
+<text x="478" y="226" font-weight="700">Nel PTSD</text>
+<text x="478" y="246" font-size="11.5">• cortisolo spesso basso,</text><text x="490" y="260" font-size="11.5">feedback potenziato</text>
+</svg><figcaption>Asse ipotalamo-ipofisi-surrene: l'amigdala lo attiva, l'ippocampo lo frena e il cortisolo chiude il circuito con il feedback negativo. Nella depressione il feedback funziona meno.</figcaption></figure>
+
+
+<h3 id="alterazioni-cerebrali">Alterazioni cerebrali</h3>
+<ul>
+<li><strong>Strutturali</strong>: <strong>riduzione di sostanza grigia</strong> e della densità gliale nella <strong>corteccia prefrontale</strong>, nell&#39;<strong>ippocampo</strong> (il dato più specifico) e nei gangli della base.</li>
+<li><strong>Funzionali</strong>:</li>
+</ul>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Circuito</th>
+<th>Nella depressione</th>
+<th>Conseguenza</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Salienza affettiva</strong> (amigdala, insula, cingolo anteriore)</td>
+<td><strong>iperattivo</strong></td>
+<td>ipersensibilità alle informazioni <strong>negative</strong></td>
+</tr>
+<tr>
+<td><strong>Cognitivo fronto-parietale</strong> (prefrontale dorsolaterale)</td>
+<td><strong>ipoattivo</strong></td>
+<td>deficit di <strong>attenzione</strong> e di <strong>controllo</strong> delle emozioni, valutazione distorta degli eventi negativi</td>
+</tr>
+<tr>
+<td><strong>Default mode network</strong></td>
+<td><strong>iperattivo</strong></td>
+<td><strong>ruminazione</strong>, attenzione centrata su di sé</td>
+</tr>
+<tr>
+<td><strong>Ricompensa</strong> (striato ventrale)</td>
+<td>ipoattivo</td>
+<td><strong>anedonia</strong></td>
+</tr>
+</tbody></table>
+</div>
+<h2 id="clinica">Clinica</h2>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: I 9 sintomi del DSM-5: &quot;<strong>SIG E CAPS</strong>&quot;</p><p>Prescrizione storica (&quot;<strong>SIG</strong>nature: <strong>E</strong>nergy <strong>CAPS</strong>ules&quot;), da integrare con <strong><a class="qref" id="qr5" href="../domande/scritti/disturbi-dell-umore.html#q878" data-q="domande/scritti/disturbi-dell-umore.html#q878 domande/scritti/disturbi-dell-umore.html#q879" title="Chiesto allo scritto: 2 quesiti">umore depresso</a></strong>:</p>
+<ul>
+<li><strong>S</strong>leep: insonnia o ipersonnia;</li>
+<li><strong>I</strong>nterest: <strong><a class="qref" id="qr6" href="../domande/scritti/disturbi-dell-umore.html#q868" data-q="domande/scritti/disturbi-dell-umore.html#q868 domande/scritti/disturbi-dell-umore.html#q878" title="Chiesto allo scritto: 2 quesiti">anedonia</a></strong>;</li>
+<li><strong>G</strong>uilt: colpa e <strong><a class="qref" id="qr7" href="../domande/scritti/disturbi-dell-umore.html#q908" data-q="domande/scritti/disturbi-dell-umore.html#q908" title="Chiesto allo scritto: 1 quesito">autosvalutazione</a></strong>;</li>
+<li><strong>E</strong>nergy: <strong><a class="qref" id="qr8" href="../domande/scritti/disturbi-dell-umore.html#q879" data-q="domande/scritti/disturbi-dell-umore.html#q879" title="Chiesto allo scritto: 1 quesito">astenia</a></strong>;</li>
+<li><strong>C</strong>oncentration: deficit di concentrazione e indecisione;</li>
+<li><strong>A</strong>ppetite: appetito e peso;</li>
+<li><strong>P</strong>sychomotor: <strong><a class="qref" id="qr9" href="../domande/scritti/disturbi-dell-umore.html#q868" data-q="domande/scritti/disturbi-dell-umore.html#q868" title="Chiesto allo scritto: 1 quesito">rallentamento</a></strong> o <strong>agitazione</strong>;</li>
+<li><strong>S</strong>uicide: pensieri di morte e suicidio.</li>
+</ul>
+<p>In italiano: &quot;<strong>U-A-P-S-P-F-C-C-M</strong>&quot; = <strong>U</strong>more, <strong>A</strong>nedonia, <strong>P</strong>eso, <strong>S</strong>onno, <strong>P</strong>sicomotricità, <strong>F</strong>atica, <strong>C</strong>olpa, <strong>C</strong>oncentrazione, <strong>M</strong>orte.</p>
+</aside>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Dominio</th>
+<th>Sintomi</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Umore</strong></td>
+<td><strong>umore depresso</strong> (tristezza persistente, <strong><a class="qref" id="qr10" href="../domande/scritti/disturbi-dell-umore.html#q909" data-q="domande/scritti/disturbi-dell-umore.html#q909" title="Chiesto allo scritto: 1 quesito">disperazione</a></strong>, vuoto, pianto facile); nei bambini e negli adolescenti può essere soprattutto <strong><a class="qref" id="qr11" href="../domande/scritti/disturbi-dell-umore.html#q905" data-q="domande/scritti/disturbi-dell-umore.html#q905" title="Chiesto allo scritto: 1 quesito">irritabile</a></strong></td>
+</tr>
+<tr>
+<td><strong>Interesse e piacere</strong></td>
+<td><strong>anedonia</strong> (non prova piacere né interesse), <strong><a class="qref" id="qr12" href="../domande/scritti/disturbi-dell-umore.html#q883" data-q="domande/scritti/disturbi-dell-umore.html#q883" title="Chiesto allo scritto: 1 quesito">apatia</a></strong> (manca la motivazione), <strong>abulia</strong> (manca la volontà), <strong>ritiro sociale</strong></td>
+</tr>
+<tr>
+<td><strong>Somatico / neurovegetativo</strong></td>
+<td><strong><a class="qref" id="qr13" href="../domande/scritti/disturbi-dell-umore.html#q879" data-q="domande/scritti/disturbi-dell-umore.html#q879 domande/scritti/disturbi-dell-umore.html#q902 domande/scritti/disturbi-dell-umore.html#q909" title="Chiesto allo scritto: 3 quesiti">appetito</a></strong> e <strong>peso</strong>: di solito ridotti (aumentati nella forma <strong><a class="qref" id="qr14" href="../domande/scritti/disturbi-dell-umore.html#q875" data-q="domande/scritti/disturbi-dell-umore.html#q875 domande/scritti/disturbi-dell-umore.html#q895 domande/scritti/disturbi-dell-umore.html#q925" title="Chiesto allo scritto: 3 quesiti">atipica</a></strong>)<br><strong>sonno</strong>: l&#39;<strong><a class="qref" id="qr15" href="../domande/scritti/disturbi-dell-umore.html#q902" data-q="domande/scritti/disturbi-dell-umore.html#q902 domande/scritti/disturbi-dell-umore.html#q909 domande/scritti/disturbi-dell-umore.html#q916" title="Chiesto allo scritto: 3 quesiti">insonnia</a></strong> è il sintomo più frequente; nelle forme <strong>gravi (melancoliche)</strong> c&#39;è il <strong><a class="qref" id="qr16" href="../domande/scritti/disturbi-dell-umore.html#q902" data-q="domande/scritti/disturbi-dell-umore.html#q902" title="Chiesto allo scritto: 1 quesito">risveglio precoce</a></strong> (2 o più ore prima del solito) con <strong>peggioramento mattutino</strong> dell&#39;umore e miglioramento verso sera, in sintonia con il ritmo circadiano del <strong>cortisolo</strong>. L&#39;<strong><a class="qref" id="qr17" href="../domande/scritti/disturbi-dell-umore.html#q868" data-q="domande/scritti/disturbi-dell-umore.html#q868 domande/scritti/disturbi-dell-umore.html#q875 domande/scritti/disturbi-dell-umore.html#q902 domande/scritti/disturbi-dell-umore.html#q909" title="Chiesto allo scritto: 4 quesiti">ipersonnia</a></strong> è più rara e fa parte delle forme <strong><a class="qref" id="qr18" href="../domande/scritti/disturbi-dell-umore.html#q875" data-q="domande/scritti/disturbi-dell-umore.html#q875 domande/scritti/disturbi-dell-umore.html#q888 domande/scritti/disturbi-dell-umore.html#q896 domande/scritti/disturbi-dell-umore.html#q902" title="Chiesto allo scritto: 4 quesiti">atipiche</a></strong><br><strong>astenia</strong> e perdita di energia<br><strong>riduzione della libido</strong><br><strong>sintomi somatici</strong> vaghi (dolori, cefalea, disturbi gastrointestinali): spesso il motivo per cui il paziente va dal medico di base</td>
+</tr>
+<tr>
+<td><strong>Cognitivo</strong></td>
+<td><strong>triade di Beck</strong>: visione negativa di <strong>sé</strong> (&quot;sono un fallito, nessuno mi ama&quot;), del <strong>mondo</strong> (&quot;la vita è ingiusta&quot;) e del <strong>futuro</strong> (&quot;non cambierà mai niente&quot;); idee di <strong>inutilità</strong> e <strong><a class="qref" id="qr19" href="../domande/scritti/disturbi-dell-umore.html#q879" data-q="domande/scritti/disturbi-dell-umore.html#q879 domande/scritti/disturbi-dell-umore.html#q908 domande/scritti/disturbi-dell-umore.html#q915" title="Chiesto allo scritto: 3 quesiti">colpa</a></strong> eccessive, a volte <strong>deliranti</strong> (deliri di <strong>rovina</strong>, <strong>colpa</strong>, <strong>povertà</strong>, <strong>ipocondriaci</strong>); deficit di <strong><a class="qref" id="qr20" href="../domande/scritti/disturbi-dell-umore.html#q909" data-q="domande/scritti/disturbi-dell-umore.html#q909" title="Chiesto allo scritto: 1 quesito">concentrazione</a></strong>, <strong><a class="qref" id="qr21" href="../domande/scritti/disturbi-dell-umore.html#q858" data-q="domande/scritti/disturbi-dell-umore.html#q858 domande/scritti/disturbi-dell-umore.html#q883" title="Chiesto allo scritto: 2 quesiti">attenzione</a></strong>, <strong><a class="qref" id="qr22" href="../domande/scritti/disturbi-dell-umore.html#q858" data-q="domande/scritti/disturbi-dell-umore.html#q858" title="Chiesto allo scritto: 1 quesito">memoria</a></strong>; <strong>indecisione</strong>; <strong>ruminazione</strong></td>
+</tr>
+<tr>
+<td><strong>Psicomotorio</strong></td>
+<td><strong>rallentamento</strong> (fino allo stupor) oppure <strong>agitazione</strong> (non sta fermo, si torce le mani); deve essere <strong>osservabile dagli altri</strong></td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr23" href="../domande/scritti/disturbi-dell-umore.html#q889" data-q="domande/scritti/disturbi-dell-umore.html#q889 domande/scritti/disturbi-dell-umore.html#q909" title="Chiesto allo scritto: 2 quesiti">Suicidio</a></strong></td>
+<td><strong>pensieri di morte</strong>, <strong><a class="qref" id="qr24" href="../domande/scritti/disturbi-dell-umore.html#q918" data-q="domande/scritti/disturbi-dell-umore.html#q918" title="Chiesto allo scritto: 1 quesito">ideazione</a></strong> suicidaria, piani, <strong>tentativi</strong></td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Grado massimo del delirio depressivo</strong>: la <strong>sindrome di Cotard</strong> (delirio <strong>nichilistico</strong>: &quot;sono morto&quot;, &quot;non ho più gli organi&quot;, &quot;il mio corpo è marcio&quot;). I deliri depressivi sono di regola <strong>congrui all&#39;umore</strong>.</p>
+<h3 id="all-esame-di-stato-mentale">All&#39;esame di stato mentale</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Dominio</th>
+<th>Reperti</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Aspetto e psicomotricità</td>
+<td><strong>trascuratezza</strong>, postura curva, <strong>scarso contatto oculare</strong>, <strong>ipomimia</strong>, rallentamento oppure agitazione</td>
+</tr>
+<tr>
+<td>Eloquio</td>
+<td><strong>rallentato</strong>, tono <strong>basso</strong> e <strong>monotono</strong>, poca spontaneità, <strong>lunghe pause</strong> di latenza prima di rispondere</td>
+</tr>
+<tr>
+<td>Umore e affetto</td>
+<td>umore <strong>depresso</strong> o <strong>irritabile</strong>; affetto <strong>coartato</strong> o intenso (pianto)</td>
+</tr>
+<tr>
+<td>Pensiero</td>
+<td><strong>rallentato</strong>, povero; contenuti di <strong>rovina</strong>, <strong>colpa</strong>, <strong>indegnità</strong>, <strong>autosvalutazione</strong>, morte e suicidio, preoccupazioni <strong>ipocondriache</strong></td>
+</tr>
+<tr>
+<td>Cognitività</td>
+<td>concentrazione e memoria ridotte (nell&#39;anziano fino alla <strong><a class="qref" id="qr25" href="../domande/scritti/disturbi-dell-umore.html#q883" data-q="domande/scritti/disturbi-dell-umore.html#q883" title="Chiesto allo scritto: 1 quesito">pseudodemenza</a></strong>)</td>
+</tr>
+<tr>
+<td>Insight</td>
+<td>spesso conservato, ma con <strong>visione pessimistica</strong> della possibilità di guarire</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-clinica"><p class="callout-title">Perla clinica: Episodio indice e primo episodio</p><ul>
+<li><strong>Episodio indice</strong>: il primo episodio <strong>osservato dal medico</strong>.</li>
+<li><strong>Primo episodio</strong>: la <strong>prima volta in assoluto</strong> che il paziente ha avuto sintomi.</li>
+</ul>
+<p>Non sempre coincidono: un&#39;anamnesi accurata spesso scopre episodi precedenti, <strong>compresi episodi ipomaniacali</strong>, che cambiano la diagnosi.</p>
+</aside>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Depressione</p><p><strong>Frequenza all&#39;orale</strong>: <strong>molto frequente</strong> (17 racconti). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li><strong>Fornaro</strong>: criteri DSM-5. <strong>De Bartolomeis</strong>: nel bipolare l&#39;umore è più <strong>irascibile</strong>. Assistenti: oggi il delirio è più di <strong>inadeguatezza</strong> che di colpa; Cotard. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Triade di Beck</p><p><strong>Nel sito</strong>: è nel quadro clinico della depressione.</p>
+<p><strong>Alle E.O.</strong>: Fornaro dice di <strong>non</strong> citarla.</p>
+<p><strong>Cosa fare</strong>: con Fornaro limitati ai criteri DSM-5.</p>
+</aside>
+<h2 id="criteri-dsm-5-dell-episodio-depressivo-maggiore">Criteri DSM-5 dell&#39;episodio depressivo maggiore</h2>
+<p><strong>A.</strong> <strong>Almeno 5</strong> dei 9 sintomi seguenti, presenti <strong>per almeno 2 settimane</strong>, <strong>quasi ogni giorno</strong>, che rappresentano un <strong>cambiamento</strong> rispetto al funzionamento precedente. <strong><a class="qref" id="qr26" href="../domande/scritti/disturbi-dell-umore.html#q878" data-q="domande/scritti/disturbi-dell-umore.html#q878" title="Chiesto allo scritto: 1 quesito">Almeno uno</a></strong> deve essere il <strong>(1) umore depresso</strong> o la <strong>(2) perdita di interesse o piacere</strong>.</p>
+<ol>
+<li><strong>Umore depresso</strong> per la maggior parte del giorno (riferito o osservato; nei ragazzi può essere irritabile).</li>
+<li><strong>Marcata diminuzione di interesse o piacere</strong> per tutte o quasi tutte le attività.</li>
+<li><strong>Significativa perdita</strong> (senza dieta) <strong>o aumento di peso</strong> (oltre il 5% in un mese), oppure appetito ridotto o aumentato.</li>
+<li><strong>Insonnia o ipersonnia</strong>.</li>
+<li><strong>Agitazione o rallentamento psicomotorio</strong> (osservabile dagli altri).</li>
+<li><strong>Faticabilità</strong> o mancanza di energia.</li>
+<li><strong>Sentimenti di autosvalutazione o di colpa</strong> eccessivi o inappropriati (anche deliranti).</li>
+<li><strong>Ridotta capacità di pensare o concentrarsi</strong>, o indecisione.</li>
+<li><strong>Pensieri ricorrenti di morte</strong>, ideazione suicidaria (con o senza piano), tentativo di suicidio.</li>
+</ol>
+<p><strong>B.</strong> I sintomi causano <strong>disagio clinicamente significativo</strong> o <strong>compromissione</strong> del funzionamento sociale, lavorativo o in altre aree importanti.</p>
+<p><strong>C.</strong> Non sono attribuibili a <strong>sostanze</strong> o a un&#39;altra <strong>condizione medica</strong>.</p>
+<p><strong>D.</strong> Non sono meglio spiegati da un disturbo dello <strong>spettro della schizofrenia</strong>.</p>
+<p><strong>E.</strong> <strong>Non c&#39;è mai stato un episodio maniacale o ipomaniacale</strong>. Se c&#39;è stato, la diagnosi è di <strong><a class="qref" id="qr27" href="../domande/scritti/disturbi-dell-umore.html#q861" data-q="domande/scritti/disturbi-dell-umore.html#q861 domande/scritti/disturbi-dell-umore.html#q864 domande/scritti/disturbi-dell-umore.html#q871 domande/scritti/disturbi-dell-umore.html#q900 domande/scritti/disturbi-dell-umore.html#q901 domande/scritti/disturbi-dell-umore.html#q910 domande/scritti/disturbi-dell-umore.html#q922 domande/scritti/disturbi-dell-umore.html#q924" title="Chiesto allo scritto: 8 quesiti">disturbo bipolare</a></strong>.</p>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: La compromissione non deve riguardare &quot;2 aree&quot;</p><p>Gli appunti chiedono la compromissione di <strong>2 aree</strong> fra sociale, scolastica e lavorativa. Il DSM-5 richiede invece un <strong>disagio clinicamente significativo</strong> <strong>oppure</strong> una compromissione del funzionamento in <strong>ambito sociale, lavorativo o in altre aree importanti</strong>: ne basta <strong>una</strong> (o anche solo il disagio).</p>
+</aside>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Lutto e depressione</p><p>Il <strong>DSM-5</strong> ha <strong>eliminato</strong> il criterio di esclusione del <strong><a class="qref" id="qr28" href="../domande/scritti/disturbi-dell-umore.html#q908" data-q="domande/scritti/disturbi-dell-umore.html#q908" title="Chiesto allo scritto: 1 quesito">lutto</a></strong>: una depressione maggiore si può diagnosticare anche dopo una perdita, se i criteri sono soddisfatti. Il <strong>DSM-5-TR</strong> (2022) ha poi introdotto il <strong>disturbo da lutto prolungato</strong>: desiderio intenso della persona persa e sofferenza invalidante <strong>per almeno 12 mesi</strong> dopo la perdita (6 nei bambini).</p>
+</aside>
+<h3 id="lutto-normale-vs-depressione">Lutto normale vs depressione</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong>Lutto</strong></th>
+<th><strong><a class="qref" id="qr29" href="../domande/scritti/disturbi-dell-umore.html#q872" data-q="domande/scritti/disturbi-dell-umore.html#q872 domande/scritti/disturbi-dell-umore.html#q875 domande/scritti/disturbi-dell-umore.html#q879 domande/scritti/disturbi-dell-umore.html#q906 domande/scritti/disturbi-dell-umore.html#q908" title="Chiesto allo scritto: 5 quesiti">Depressione maggiore</a></strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Emozione dominante</td>
+<td><strong>vuoto e perdita</strong>, a <strong>ondate</strong> (&quot;pangs of grief&quot;) legate ai <strong>ricordi</strong> del defunto</td>
+<td><strong>umore depresso persistente</strong>, incapacità di provare piacere</td>
+</tr>
+<tr>
+<td>Umorismo e momenti positivi</td>
+<td><strong>possibili</strong></td>
+<td>rari</td>
+</tr>
+<tr>
+<td>Autostima</td>
+<td><strong>conservata</strong></td>
+<td><strong>autosvalutazione</strong>, inutilità</td>
+</tr>
+<tr>
+<td>Colpa</td>
+<td>legata al defunto (&quot;avrei dovuto...&quot;)</td>
+<td><strong>generalizzata</strong></td>
+</tr>
+<tr>
+<td>Pensieri di morte</td>
+<td><strong>raggiungere il defunto</strong></td>
+<td><strong>sentirsi indegni</strong> di vivere, non sopportare il dolore</td>
+</tr>
+</tbody></table>
+</div>
+<h3 id="specificatori">Specificatori</h3><p class="qref-h"><a class="qref" href="../domande/scritti/disturbi-dell-umore.html#q882" data-q="domande/scritti/disturbi-dell-umore.html#q882" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<p>Servono anche a <strong>scegliere la terapia</strong>.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Specificatore</th>
+<th>Caratteristiche</th>
+<th>Implicazioni</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong><a class="qref" id="qr30" href="../domande/scritti/disturbi-dell-umore.html#q921" data-q="domande/scritti/disturbi-dell-umore.html#q921" title="Chiesto allo scritto: 1 quesito">Con ansia</a></strong> (<em>anxious distress</em>)</td>
+<td>almeno 2 fra: sentirsi <strong>tesi</strong>, <strong>irrequieti</strong>, difficoltà di <strong>concentrazione</strong> per la preoccupazione, paura che <strong>accada qualcosa di terribile</strong>, sensazione di poter <strong>perdere il controllo</strong></td>
+<td><strong>più rischio suicidario</strong>, risposta peggiore</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr31" href="../domande/scritti/disturbi-dell-umore.html#q873" data-q="domande/scritti/disturbi-dell-umore.html#q873" title="Chiesto allo scritto: 1 quesito">Con caratteristiche miste</a></strong></td>
+<td>almeno <strong>3 sintomi maniacali o ipomaniacali</strong> (umore elevato, grandiosità, loquacità, fuga delle idee, aumento dell&#39;energia e delle attività rischiose, <strong><a class="qref" id="qr32" href="../domande/scritti/disturbi-dell-umore.html#q905" data-q="domande/scritti/disturbi-dell-umore.html#q905" title="Chiesto allo scritto: 1 quesito">ridotto bisogno di sonno</a></strong>) durante l&#39;episodio depressivo, <strong>osservabili</strong> dagli altri, <strong>senza</strong> soddisfare i criteri di mania o ipomania</td>
+<td>segnale di <strong>spettro bipolare</strong>: <strong>cautela con gli antidepressivi</strong></td>
+</tr>
+<tr>
+<td><strong>Con caratteristiche melanconiche</strong></td>
+<td><strong>A</strong>: perdita di piacere in <strong>tutte</strong> o quasi le attività, <strong>oppure</strong> mancanza di <strong><a class="qref" id="qr33" href="../domande/scritti/disturbi-dell-umore.html#q875" data-q="domande/scritti/disturbi-dell-umore.html#q875" title="Chiesto allo scritto: 1 quesito">reattività</a></strong> a stimoli piacevoli. <strong>B</strong>: <strong>almeno 3</strong> fra: <strong>qualità peculiare</strong> dell&#39;umore depresso (diverso dalla tristezza normale), <strong>peggioramento mattutino</strong>, <strong>risveglio precoce</strong> (almeno 2 ore prima), <strong>marcato</strong> rallentamento o agitazione, <strong>anoressia</strong> o calo di peso, <strong>colpa</strong> eccessiva</td>
+<td>forme <strong>gravi</strong>, più &quot;biologiche&quot;; <strong>TEC</strong> e <strong>TCA</strong> molto efficaci</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr34" href="../domande/scritti/disturbi-dell-umore.html#q875" data-q="domande/scritti/disturbi-dell-umore.html#q875 domande/scritti/disturbi-dell-umore.html#q888 domande/scritti/disturbi-dell-umore.html#q902" title="Chiesto allo scritto: 3 quesiti">Con caratteristiche atipiche</a></strong></td>
+<td><strong>A: reattività dell&#39;umore</strong> (l&#39;umore <strong>migliora</strong> con gli eventi positivi). <strong>B: almeno 2</strong> fra: <strong>aumento dell&#39;appetito o del peso</strong>, <strong>ipersonnia</strong>, <strong><a class="qref" id="qr35" href="../domande/scritti/disturbi-dell-umore.html#q875" data-q="domande/scritti/disturbi-dell-umore.html#q875 domande/scritti/disturbi-dell-umore.html#q902" title="Chiesto allo scritto: 2 quesiti">paralisi plumbea</a></strong> (braccia e gambe pesanti &quot;come piombo&quot;), <strong>ipersensibilità al rifiuto</strong> interpersonale di lunga durata. <strong>C</strong>: non soddisfa i criteri melancolici o catatonici</td>
+<td>esordio più <strong>precoce</strong>, più spesso donne e forme <strong><a class="qref" id="qr36" href="../domande/scritti/disturbi-dell-umore.html#q891" data-q="domande/scritti/disturbi-dell-umore.html#q891" title="Chiesto allo scritto: 1 quesito">bipolari</a></strong> (soprattutto di tipo II). Storicamente rispondono bene agli <strong>IMAO</strong></td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr37" href="../domande/scritti/disturbi-dell-umore.html#q868" data-q="domande/scritti/disturbi-dell-umore.html#q868 domande/scritti/disturbi-dell-umore.html#q915" title="Chiesto allo scritto: 2 quesiti">Con caratteristiche psicotiche</a></strong> (congrue o incongrue all&#39;umore)</td>
+<td><strong>deliri</strong> e/o <strong>allucinazioni</strong>, di solito <strong>congrui all&#39;umore</strong> (colpa, rovina, nichilismo, malattia, punizione meritata)</td>
+<td>serve <strong>antidepressivo + antipsicotico</strong> oppure la <strong>TEC</strong>; alto rischio suicidario</td>
+</tr>
+<tr>
+<td><strong>Con catatonia</strong></td>
+<td>almeno 3 sintomi catatonici (stupor, mutismo, negativismo, catalessia, ecolalia, ecoprassia, smorfie)</td>
+<td><strong>lorazepam</strong>, <strong>TEC</strong></td>
+</tr>
+<tr>
+<td><strong>Con esordio nel peripartum</strong></td>
+<td>esordio <strong>in gravidanza</strong> o <strong>entro 4 settimane dal parto</strong>, spesso con <strong>ansia grave</strong> e attacchi di panico, con o senza sintomi psicotici. Va distinta dal <strong>delirium</strong> del post-partum (coscienza fluttuante) e dal <strong>baby blues</strong></td>
+<td>rischio per la madre e il bambino (legame, accudimento)</td>
+</tr>
+<tr>
+<td><strong>Con andamento stagionale</strong></td>
+<td>episodi che iniziano e finiscono in <strong>stagioni precise</strong> (di solito <strong>autunno-inverno</strong>, con remissione in primavera) per almeno 2 anni, senza episodi fuori stagione. Spesso con sintomi <strong>atipici</strong></td>
+<td><strong>fototerapia</strong></td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Melancolica vs atipica: &quot;<strong>la melancolica va giù di mattina e non mangia; l&#39;atipica mangia, dorme e si offende</strong>&quot;</p><div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong>Melancolica</strong></th>
+<th><strong>Atipica</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Reattività dell&#39;umore</td>
+<td><strong>assente</strong></td>
+<td><strong>presente</strong></td>
+</tr>
+<tr>
+<td>Appetito / peso</td>
+<td>↓</td>
+<td><strong>↑</strong></td>
+</tr>
+<tr>
+<td>Sonno</td>
+<td><strong>risveglio precoce</strong></td>
+<td><strong>ipersonnia</strong></td>
+</tr>
+<tr>
+<td>Andamento giornaliero</td>
+<td><strong>peggio al mattino</strong></td>
+<td>peggio la sera</td>
+</tr>
+<tr>
+<td>Altro</td>
+<td>colpa, rallentamento o agitazione</td>
+<td><strong>paralisi plumbea</strong>, <strong><a class="qref" id="qr38" href="../domande/scritti/disturbi-dell-umore.html#q902" data-q="domande/scritti/disturbi-dell-umore.html#q902" title="Chiesto allo scritto: 1 quesito">sensibilità al rifiuto</a></strong></td>
+</tr>
+</tbody></table>
+</div>
+</aside>
+<aside class="callout c-clinica"><p class="callout-title">Perla clinica: Baby blues vs depressione post-partum vs psicosi post-partum</p><div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong>Baby blues</strong></th>
+<th><strong>Depressione del peripartum</strong></th>
+<th><strong>Psicosi post-partum</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Frequenza</td>
+<td><strong>50-80%</strong> delle puerpere</td>
+<td>circa <strong>10-15%</strong></td>
+<td>circa <strong>1-2 su 1000</strong></td>
+</tr>
+<tr>
+<td>Esordio</td>
+<td><strong>2°-5° giorno</strong> (picco al 3°-4°)</td>
+<td>in gravidanza o nelle prime settimane o mesi</td>
+<td><strong>primi giorni o settimane</strong> (di solito entro 2)</td>
+</tr>
+<tr>
+<td>Durata</td>
+<td>si <strong>risolve da solo entro circa 2 settimane</strong></td>
+<td>settimane o mesi</td>
+<td></td>
+</tr>
+<tr>
+<td>Sintomi</td>
+<td>labilità emotiva, <strong>pianto</strong>, tristezza, irritabilità, ansia</td>
+<td>episodio depressivo maggiore completo, spesso con <strong>ansia</strong>, pensieri intrusivi di fare del male al bambino, senso di inadeguatezza</td>
+<td><strong>deliri</strong> (spesso riguardanti il bambino), <strong>allucinazioni</strong>, confusione, <strong>oscillazioni dell&#39;umore</strong>: spesso <strong>esordio bipolare</strong></td>
+</tr>
+<tr>
+<td>Causa</td>
+<td><strong>crollo ormonale</strong> dopo il parto</td>
+<td>ormoni, vulnerabilità, stress, scarso supporto</td>
+<td></td>
+</tr>
+<tr>
+<td>Terapia</td>
+<td><strong>rassicurazione</strong> e supporto</td>
+<td>psicoterapia, <strong>SSRI</strong> (la <strong>sertralina</strong> è compatibile con l&#39;allattamento); negli USA brexanolone e <strong>zuranolone</strong></td>
+<td><strong>emergenza</strong>: <strong>ricovero</strong>, antipsicotici, litio, TEC. Rischio di <strong>suicidio</strong> e <strong>infanticidio</strong></td>
+</tr>
+</tbody></table>
+</div>
+</aside>
+<h3 id="disturbo-depressivo-maggiore-ricorrente">Disturbo depressivo maggiore ricorrente</h3>
+<p>Si parla di forma ricorrente se ci sono almeno <strong>2 episodi</strong>, separati da un intervallo di <strong>almeno 2 mesi consecutivi</strong> senza che siano soddisfatti i criteri di episodio depressivo maggiore.</p>
+<h2 id="storia-naturale-e-decorso">Storia naturale e decorso</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Fase</th>
+<th>Durata</th>
+<th>Caratteristiche</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Prodromica</strong></td>
+<td>giorni o settimane</td>
+<td>ansia, insonnia, irritabilità, calo di interessi</td>
+</tr>
+<tr>
+<td><strong>Di stato</strong></td>
+<td>settimane o mesi (episodio non trattato: in media <strong>6-12 mesi</strong>; trattato, circa 3 mesi)</td>
+<td>sintomi al massimo</td>
+</tr>
+<tr>
+<td><strong>Risoluzione</strong></td>
+<td>settimane</td>
+<td><strong>recupero lento e graduale</strong></td>
+</tr>
+</tbody></table>
+</div>
+<ul>
+<li>Dopo la remissione possono <strong>persistere sintomi residui</strong> (insonnia, astenia, disfunzioni sessuali, irritabilità). Sono un <strong>forte predittore di ricaduta</strong>: l&#39;obiettivo della terapia è la <strong>remissione completa</strong>, non la semplice risposta.</li>
+<li><strong>Ricorrenza</strong>: circa il <strong>50%</strong> dei pazienti avrà un <strong>secondo episodio</strong>; dopo <strong>2 episodi</strong> il rischio sale a circa il <strong>70%</strong>, dopo <strong>3</strong> a circa il <strong>90%</strong>.</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Episodio singolo, suicidio e viraggio bipolare</p><ul>
+<li>Gli appunti dicono che <strong>solo il 20%</strong> dei pazienti ha un episodio singolo. Gli studi indicano che circa la <strong>metà</strong> dei pazienti con un primo episodio <strong>non ha recidive</strong>, e il rischio di ricorrenza <strong>aumenta</strong> con il numero di episodi (50%, poi 70%, poi 90%).</li>
+<li>Il dato &quot;<strong>fino al 15%</strong> commette suicidio&quot; deriva da vecchie casistiche di pazienti <strong>ospedalizzati gravi</strong>. Nella popolazione con depressione il rischio di suicidio nel corso della vita è circa del <strong>2-6%</strong> (più alto nei ricoverati e in chi ha tentato in passato). Resta comunque la condizione più associata al suicidio.</li>
+<li>Il passaggio a <strong>disturbo bipolare</strong> riguarda circa il <strong>10-20%</strong> dei pazienti nel lungo termine (fino al 30-40% nelle depressioni a <strong>esordio giovanile</strong> con fattori di rischio). La cifra del 30-40% vale per i sottogruppi a rischio, non per tutti.</li>
+</ul>
+</aside>
+<p><strong>Segnali di rischio di bipolarità</strong> in un depresso:</p>
+<ul>
+<li><strong>esordio precoce</strong> (adolescenza);</li>
+<li><strong>familiarità</strong> per disturbo bipolare o suicidio;</li>
+<li><strong><a class="qref" id="qr39" href="../domande/scritti/disturbi-dell-umore.html#q873" data-q="domande/scritti/disturbi-dell-umore.html#q873 domande/scritti/disturbi-dell-umore.html#q889" title="Chiesto allo scritto: 2 quesiti">caratteristiche miste</a></strong>;</li>
+<li><strong>sintomi atipici</strong> (ipersonnia, iperfagia) o <strong><a class="qref" id="qr40" href="../domande/scritti/disturbi-dell-umore.html#q910" data-q="domande/scritti/disturbi-dell-umore.html#q910" title="Chiesto allo scritto: 1 quesito">psicotici</a></strong>;</li>
+<li><strong>depressione post-partum</strong>;</li>
+<li>episodi <strong>brevi e numerosi</strong>;</li>
+<li><strong><a class="qref" id="qr41" href="../domande/scritti/disturbi-dell-umore.html#q903" data-q="domande/scritti/disturbi-dell-umore.html#q903" title="Chiesto allo scritto: 1 quesito">viraggio</a></strong> (ipomania) con gli antidepressivi o <strong>risposta perduta</strong> (<em>tachifilassi</em>);</li>
+<li>temperamento <strong>ipertimico</strong>.</li>
+</ul>
+<p><strong>Particolarità per età</strong>:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Età</th>
+<th>Presentazione</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Infanzia</strong></td>
+<td><strong>irritabilità</strong>, <strong>ansia</strong> e <strong>fobie</strong>, <strong>sintomi somatici</strong> (mal di pancia), calo del rendimento scolastico</td>
+</tr>
+<tr>
+<td><strong>Adolescenza</strong></td>
+<td><strong>irritabilità</strong>, <strong><a class="qref" id="qr42" href="../domande/scritti/disturbi-dell-umore.html#q901" data-q="domande/scritti/disturbi-dell-umore.html#q901" title="Chiesto allo scritto: 1 quesito">abuso di sostanze</a></strong>, comportamenti <strong>antisociali</strong>, irrequietezza, problemi scolastici, autolesionismo</td>
+</tr>
+<tr>
+<td><strong>Anziano</strong></td>
+<td><strong><a class="qref" id="qr43" href="../domande/scritti/disturbi-dell-umore.html#q883" data-q="domande/scritti/disturbi-dell-umore.html#q883" title="Chiesto allo scritto: 1 quesito">deficit cognitivi</a></strong> (<strong><a class="qref" id="qr44" href="../domande/scritti/disturbi-dell-umore.html#q883" data-q="domande/scritti/disturbi-dell-umore.html#q883" title="Chiesto allo scritto: 1 quesito">pseudodemenza depressiva</a></strong>), apatia, <strong>sintomi somatici</strong> e <strong>ipocondria</strong>, agitazione, deliri. Bisogna sempre escludere una <strong>depressione secondaria</strong> (farmaci, malattie organiche, demenza iniziale, depressione <strong>vascolare</strong>)</td>
+</tr>
+</tbody></table>
+</div>
+<h2 id="diagnosi-differenziale">Diagnosi differenziale</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Disturbo</th>
+<th>Elementi distintivi</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong><a class="qref" id="qr45" href="../domande/scritti/disturbi-dell-umore.html#q909" data-q="domande/scritti/disturbi-dell-umore.html#q909" title="Chiesto allo scritto: 1 quesito">Disturbo depressivo persistente</a></strong> (distimia)</td>
+<td>sintomi <strong>meno intensi</strong> ma <strong>cronici</strong>: umore depresso per la maggior parte del giorno, per <strong>più giorni che no</strong>, per <strong><a class="qref" id="qr46" href="../domande/scritti/disturbi-dell-umore.html#q855" data-q="domande/scritti/disturbi-dell-umore.html#q855" title="Chiesto allo scritto: 1 quesito">almeno 2 anni</a></strong> (<strong>1 anno</strong> in bambini e adolescenti), più almeno 2 fra appetito, sonno, energia, autostima, concentrazione e disperazione. <strong>Mai più di 2 mesi</strong> senza sintomi. Se si sovrappone un episodio depressivo maggiore si parla di &quot;<strong><a class="qref" id="qr47" href="../domande/scritti/disturbi-dell-umore.html#q906" data-q="domande/scritti/disturbi-dell-umore.html#q906" title="Chiesto allo scritto: 1 quesito">depressione doppia</a></strong>&quot;</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr48" href="../domande/scritti/disturbi-dell-umore.html#q889" data-q="domande/scritti/disturbi-dell-umore.html#q889 domande/scritti/disturbi-dell-umore.html#q893" title="Chiesto allo scritto: 2 quesiti">Depressione bipolare</a></strong></td>
+<td>storia di <strong>mania o ipomania</strong> (spesso <strong>non riferita</strong>: il paziente non la vive come malattia), quindi è fondamentale <strong>intervistare i familiari</strong>; <strong>anamnesi familiare</strong> (bipolarità, <strong>suicidi</strong>, uso di <strong><a class="qref" id="qr49" href="../domande/scritti/disturbi-dell-umore.html#q862" data-q="domande/scritti/disturbi-dell-umore.html#q862" title="Chiesto allo scritto: 1 quesito">litio</a></strong>); segnali di rischio (vedi sopra). Cambia la terapia: <strong>niente antidepressivi in monoterapia</strong></td>
+</tr>
+<tr>
+<td><strong>Depressione indotta da sostanze o farmaci</strong></td>
+<td><strong>alcol</strong>, benzodiazepine, oppioidi, <strong>astinenza da stimolanti</strong>; <strong>corticosteroidi</strong>, <strong>interferone</strong>, <strong><a class="qref" id="qr50" href="../domande/scritti/disturbi-dell-umore.html#q907" data-q="domande/scritti/disturbi-dell-umore.html#q907" title="Chiesto allo scritto: 1 quesito">isotretinoina</a></strong>, β-bloccanti (dato controverso), reserpina, contraccettivi ormonali, <strong>vareniclina</strong>, levetiracetam</td>
+</tr>
+<tr>
+<td><strong>Depressione da altra condizione medica</strong></td>
+<td><strong>ipotiroidismo</strong>, <strong>Cushing</strong>, Addison, iperparatiroidismo; <strong>Parkinson</strong>, <strong>ictus</strong> (soprattutto frontale sinistro), <strong>SM</strong>, demenze, epilessia; <strong>tumori</strong> (soprattutto del <strong>pancreas</strong>), HIV, LES, carenza di <strong>B12</strong> e folati, anemia, sindrome delle apnee notturne</td>
+</tr>
+<tr>
+<td><strong>Schizofrenia</strong></td>
+<td>nella depressione psicotica i deliri sono <strong>congrui all&#39;umore</strong> (colpa, rovina, catastrofe: &quot;c&#39;è la guerra&quot;, &quot;è la fine del mondo&quot;) e si risolvono con l&#39;episodio; nella schizofrenia sono <strong>incongrui</strong> e persistono, con <strong>sintomi negativi</strong> stabili</td>
+</tr>
+<tr>
+<td><strong>Demenza di Alzheimer</strong></td>
+<td>vedi la tabella sotto</td>
+</tr>
+<tr>
+<td><strong>Disturbo da adattamento</strong></td>
+<td>reazione a uno <strong>stressor</strong> identificabile, <strong>sotto la soglia</strong> di un episodio maggiore</td>
+</tr>
+<tr>
+<td><strong>Disturbo disforico premestruale</strong></td>
+<td>sintomi (labilità, irritabilità, disforia, ansia) <strong>nella settimana prima delle mestruazioni</strong>, che migliorano nei giorni successivi all&#39;inizio del ciclo</td>
+</tr>
+<tr>
+<td><strong>Disturbo da disregolazione dell&#39;umore dirompente</strong> (DMDD)</td>
+<td>bambini <strong>6-18 anni</strong> (esordio prima dei 10) con <strong>gravi accessi di collera</strong> ricorrenti e umore <strong>irritabile</strong> persistente fra un accesso e l&#39;altro. È stato introdotto per evitare la <strong>sovradiagnosi</strong> di bipolarità infantile</td>
+</tr>
+</tbody></table>
+</div>
+<h3 id="depressione-unipolare-bipolare-e-sintomi-depressivi-nella-schizofrenia">Depressione unipolare, bipolare e sintomi depressivi nella schizofrenia</h3>
+<p>I criteri dell&#39;episodio depressivo sono gli stessi; alcuni elementi rendono <strong>più probabile</strong> la polarità bipolare (sono indizi, non criteri). Il discriminante principale resta la <strong>storia longitudinale</strong>.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Dominio</th>
+<th>Depressione maggiore (unipolare)</th>
+<th>Depressione bipolare</th>
+<th>Sintomi depressivi o negativi nella schizofrenia</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Nucleo affettivo</td>
+<td>umore depresso pervasivo, poco reattivo, tristezza vitale, colpa</td>
+<td>umore <strong>disforico o irritabile</strong>, labilità, reattività all&#39;ambiente, rallentamento</td>
+<td><strong>appiattimento affettivo</strong>, apatia, distacco, più che sofferenza percepita</td>
+</tr>
+<tr>
+<td>Neurovegetativo</td>
+<td>insonnia (anche tardiva), inappetenza, calo di peso (tratti melancolici)</td>
+<td>spesso <strong>atipico</strong>: ipersonnia, iperfagia e craving di carboidrati, aumento di peso, paralisi plumbea</td>
+<td>ritmi sonno-veglia destrutturati, trascuratezza</td>
+</tr>
+<tr>
+<td>Sintomi psicotici</td>
+<td>meno frequenti, <strong>congrui</strong> (colpa, rovina, ipocondria, Cotard)</td>
+<td>più frequenti (soprattutto nel bipolare I), congrui o incongrui</td>
+<td>tipicamente <strong>incongrui</strong>: deliri bizzarri, voci commentanti, disorganizzazione</td>
+</tr>
+<tr>
+<td>Decorso</td>
+<td>esordio più tardivo, episodi più insidiosi e lunghi; di solito <em>restitutio ad integrum</em></td>
+<td>esordio <strong><a class="qref" id="qr51" href="../domande/scritti/disturbi-dell-umore.html#q902" data-q="domande/scritti/disturbi-dell-umore.html#q902" title="Chiesto allo scritto: 1 quesito">precoce</a></strong> (spesso sotto i 25 anni), episodi più bruschi e brevi, <strong>molti episodi</strong> in pochi anni (più di 3-4), andamento stagionale</td>
+<td><strong>compromissione funzionale persistente</strong> in molti casi, con grande eterogeneità</td>
+</tr>
+<tr>
+<td>Familiarità</td>
+<td>depressione, ansia</td>
+<td><strong>bipolarità</strong> (uno dei predittori più forti), psicosi puerperale, suicidio</td>
+<td>schizofrenia, spettro psicotico</td>
+</tr>
+</tbody></table>
+</div>
+<ul>
+<li><strong>Temperamento</strong> (Akiskal): depressivo o distimico, tratti ossessivi nell&#39;unipolare; <strong>ipertimico</strong> (energico, socievole, dorme poco) o <strong>ciclotimico</strong> nel bipolare. La depressione del <strong>bipolare II</strong> somiglia spesso all&#39;unipolare, con più sintomi atipici, ansia e ipersensibilità al rifiuto.</li>
+<li><strong>Risposta ai farmaci</strong> che fa pensare al bipolare: resistenza a 2 o più antidepressivi adeguati, viraggio o attivazione (agitazione, insonnia, irritabilità), risposta rapida seguita da perdita di efficacia. Con <strong>2 o più</strong> segnali di bipolarità serve prudenza con gli antidepressivi, soprattutto in monoterapia.</li>
+<li><strong>Anedonia</strong>: nel depresso mancano sia il piacere sia la motivazione a cercarlo, con <strong>viva sofferenza</strong> (&quot;vorrei provare affetto ma non ci riesco&quot;); nella schizofrenia è soprattutto <strong>anticipatoria</strong> (non si prevede che un&#39;attività sarà piacevole), il piacere del momento può essere conservato e manca l&#39;innesco volitivo (<strong>avolizione</strong>).</li>
+<li><strong>Ritiro sociale</strong>: nel depresso nasce da indegnità, stanchezza, paura di essere un peso; nella schizofrenia da un deficit primario della spinta a relazionarsi o da idee persecutorie.</li>
+<li><strong>Disturbo schizoaffettivo</strong>: episodio dell&#39;umore maggiore contemporaneo ai sintomi del criterio A della schizofrenia, deliri o allucinazioni per <strong>almeno 2 settimane senza</strong> episodio dell&#39;umore, sintomi dell&#39;umore presenti per la <strong>maggior parte</strong> della durata totale; tipo bipolare o depressivo.</li>
+<li><strong>Terapia</strong>: unipolare: antidepressivi ± psicoterapia; nella forma <strong><a class="qref" id="qr52" href="../domande/scritti/disturbi-dell-umore.html#q895" data-q="domande/scritti/disturbi-dell-umore.html#q895 domande/scritti/disturbi-dell-umore.html#q915" title="Chiesto allo scritto: 2 quesiti">psicotica</a></strong> antidepressivo + antipsicotico oppure <strong>TEC</strong>, a lungo. Bipolare: <strong>niente antidepressivi in monoterapia</strong>; litio, lamotrigina (soprattutto in profilassi delle ricadute depressive), quetiapina, lurasidone, cariprazina, olanzapina-fluoxetina (disponibilità diversa nei vari Paesi). Schizofrenia: prima escludere cause secondarie (acinesia o disforia da neurolettici, sintomi positivi, sostanze, depressione post-psicotica), ottimizzare l&#39;antipsicotico (meno blocco D2, agonisti parziali come aripiprazolo e cariprazina), poi eventualmente un SSRI controllando che la psicosi non peggiori.</li>
+</ul>
+<h3 id="pseudodemenza-depressiva-vs-demenza">Pseudodemenza depressiva vs demenza</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong>Pseudodemenza depressiva</strong></th>
+<th><strong>Demenza (Alzheimer)</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Esordio</td>
+<td><strong>rapido</strong>, databile</td>
+<td><strong>insidioso</strong></td>
+</tr>
+<tr>
+<td>Storia psichiatrica</td>
+<td>spesso <strong>precedenti</strong> episodi depressivi</td>
+<td>di solito no</td>
+</tr>
+<tr>
+<td>Lamentela cognitiva</td>
+<td>il paziente <strong>lamenta molto</strong> i suoi deficit (&quot;non ricordo più niente&quot;)</td>
+<td>il paziente <strong>minimizza</strong>, è <strong>anosognosico</strong> (lo portano i familiari)</td>
+</tr>
+<tr>
+<td>Al test</td>
+<td>risponde &quot;<strong>non lo so</strong>&quot;, si impegna poco</td>
+<td><strong>tenta</strong>, dà risposte sbagliate o <strong>confabula</strong></td>
+</tr>
+<tr>
+<td>Umore</td>
+<td>depresso <strong>prima</strong> dei deficit</td>
+<td>apatia, labilità; l&#39;umore depresso viene <strong>dopo</strong></td>
+</tr>
+<tr>
+<td>Piacere</td>
+<td><strong>anedonia</strong></td>
+<td>continua a fare cose che gli danno piacere, finché può</td>
+</tr>
+<tr>
+<td>Sintomi neurovegetativi</td>
+<td><strong>insonnia</strong>, <strong>calo di peso</strong>, <strong>colpa</strong>, pensieri di <strong>morte</strong></td>
+<td>spesso assenti</td>
+</tr>
+<tr>
+<td>Aspetto</td>
+<td>più <strong>trascurato</strong></td>
+<td>relativamente curato all&#39;inizio</td>
+</tr>
+<tr>
+<td>Afasia, aprassia, agnosia</td>
+<td><strong>assenti</strong></td>
+<td><strong><a class="qref" id="qr53" href="../domande/scritti/disturbi-dell-umore.html#q868" data-q="domande/scritti/disturbi-dell-umore.html#q868" title="Chiesto allo scritto: 1 quesito">compaiono</a></strong> con il progredire</td>
+</tr>
+<tr>
+<td>Andamento nel giorno</td>
+<td><strong>peggio al mattino</strong></td>
+<td><strong>peggio la sera</strong> (<em>sundowning</em>)</td>
+</tr>
+<tr>
+<td>Risposta agli antidepressivi</td>
+<td>i deficit <strong>migliorano</strong></td>
+<td><strong>nessun</strong> miglioramento cognitivo</td>
+</tr>
+<tr>
+<td>Esami</td>
+<td><strong>MMSE</strong>, RM e <strong>PET-FDG</strong> normali o aspecifiche</td>
+<td>ipometabolismo temporo-parietale, atrofia ippocampale, biomarcatori positivi</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-attenzione"><p class="callout-title">Attenzione: La depressione nell&#39;anziano può precedere la demenza</p><p>Una depressione <strong>a esordio tardivo</strong> (dopo i 60-65 anni) aumenta il rischio di sviluppare una <strong>demenza</strong> e ne può essere il <strong>prodromo</strong>. Dopo la remissione della depressione bisogna continuare a <strong>monitorare</strong> la cognitività.</p>
+</aside>
+<h2 id="terapia">Terapia</h2>
+<h3 id="principi-generali">Principi generali</h3>
+<ul>
+<li><strong>Obiettivo</strong>: la <strong>remissione completa</strong>, non la sola <strong>risposta</strong> (riduzione dei sintomi di almeno il 50%).</li>
+<li><strong>Fasi</strong>: <strong>acuta</strong> (6-12 settimane), <strong>continuazione</strong> (6-12 mesi), <strong>mantenimento</strong> (anni, nelle forme ricorrenti).</li>
+<li><strong>Valutare sempre</strong>:<ul>
+<li>il <strong><a class="qref" id="qr54" href="../domande/scritti/disturbi-dell-umore.html#q865" data-q="domande/scritti/disturbi-dell-umore.html#q865 domande/scritti/disturbi-dell-umore.html#q889" title="Chiesto allo scritto: 2 quesiti">rischio suicidario</a></strong> (all&#39;inizio e durante la terapia);</li>
+<li>la presenza di <strong>sintomi bipolari</strong> (personali e familiari) prima di dare un antidepressivo;</li>
+<li>le <strong><a class="qref" id="qr55" href="../domande/scritti/disturbi-dell-umore.html#q901" data-q="domande/scritti/disturbi-dell-umore.html#q901" title="Chiesto allo scritto: 1 quesito">comorbidità</a></strong> mediche e le <strong>interazioni</strong>.</li>
+</ul>
+</li>
+<li>Nelle forme <strong>lievi</strong>: psicoterapia, attivazione comportamentale, esercizio fisico. Nelle forme <strong>moderate-gravi</strong>: <strong><a class="qref" id="qr56" href="../domande/scritti/disturbi-dell-umore.html#q892" data-q="domande/scritti/disturbi-dell-umore.html#q892" title="Chiesto allo scritto: 1 quesito">antidepressivo</a></strong>, meglio se <strong>con la psicoterapia</strong> (la combinazione è superiore a ciascuna da sola).</li>
+</ul>
+<h3 id="scelta-dell-antidepressivo-vedi-anche-il-capitolo-sui-farmaci">Scelta dell&#39;antidepressivo (vedi anche il capitolo sui farmaci)</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Linea</th>
+<th>Farmaci</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Prima scelta</strong></td>
+<td><strong>SSRI</strong> (sertralina, escitalopram, citalopram, fluoxetina, paroxetina, fluvoxamina), <strong>SNRI</strong> (venlafaxina, duloxetina), <strong>mirtazapina</strong>, <strong><a class="qref" id="qr57" href="../domande/scritti/disturbi-dell-umore.html#q881" data-q="domande/scritti/disturbi-dell-umore.html#q881" title="Chiesto allo scritto: 1 quesito">bupropione</a></strong>, <strong>vortioxetina</strong>, agomelatina</td>
+<td>in base al <strong>profilo</strong> di efficacia e tollerabilità e alle <strong>preferenze</strong> del paziente</td>
+</tr>
+<tr>
+<td>Scelte <strong>&quot;su misura&quot;</strong></td>
+<td><strong>insonnia, agitazione, scarso appetito</strong>: <strong>mirtazapina</strong> (sedativa, aumenta l&#39;appetito), trazodone<br><strong>anedonia, apatia, astenia</strong>, <strong>ipersonnia</strong>, timore di disfunzioni sessuali o di aumento di peso: <strong>bupropione</strong> (noradrenergico e dopaminergico)<br><strong>ansia</strong>, irritabilità, <strong>ruminazioni</strong>, sintomi ossessivi: <strong>SSRI</strong><br><strong>dolore</strong> cronico o neuropatico: <strong>SNRI</strong> (duloxetina), TCA<br><strong>deficit cognitivi</strong>: <strong>vortioxetina</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Seconda o terza scelta</strong></td>
+<td><strong>TCA</strong> (imipramina, clomipramina, amitriptilina, nortriptilina) e <strong>IMAO</strong> (tranilcipromina)</td>
+<td>efficaci (anche nelle forme <strong>melancoliche</strong> gravi), ma più <strong>effetti collaterali</strong> e <strong>pericolosi in sovradosaggio</strong> (i TCA sono <strong>letali</strong>: aritmie)</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Associare TCA e SSRI: attenzione al CYP2D6</p><p>Gli appunti segnalano che gli SSRI possono aumentare i livelli dei TCA. Il meccanismo è l&#39;<strong>inibizione del CYP2D6</strong>, soprattutto da parte di <strong><a class="qref" id="qr58" href="../domande/scritti/disturbi-dell-umore.html#q922" data-q="domande/scritti/disturbi-dell-umore.html#q922" title="Chiesto allo scritto: 1 quesito">fluoxetina</a></strong> e <strong><a class="qref" id="qr59" href="../domande/scritti/disturbi-dell-umore.html#q880" data-q="domande/scritti/disturbi-dell-umore.html#q880 domande/scritti/disturbi-dell-umore.html#q914" title="Chiesto allo scritto: 2 quesiti">paroxetina</a></strong> (meno con sertralina, escitalopram e citalopram). L&#39;associazione aumenta il rischio di <strong>tossicità cardiaca</strong> dei TCA e di <strong><a class="qref" id="qr60" href="../domande/scritti/disturbi-dell-umore.html#q911" data-q="domande/scritti/disturbi-dell-umore.html#q911" title="Chiesto allo scritto: 1 quesito">sindrome serotoninergica</a></strong>: se è necessaria servono <strong>dosi ridotte</strong> di TCA, il <strong>dosaggio plasmatico</strong> e l&#39;<strong>ECG</strong>.</p>
+</aside>
+<h3 id="tempi-e-protocollo">Tempi e protocollo</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Fase</th>
+<th>Cosa fare</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Inizio</strong></td>
+<td><strong>dosi basse</strong>, poi aumento graduale (soprattutto negli anziani e nei pazienti ansiosi: &quot;<em>start low, go slow</em>&quot;). Avvisare il paziente degli <strong>effetti collaterali iniziali</strong> (nausea, ansia) e del <strong>ritardo</strong> dell&#39;effetto. Un primo miglioramento si vede spesso in <strong>2-4 settimane</strong></td>
+</tr>
+<tr>
+<td><strong>Valutare la risposta</strong></td>
+<td>se <strong>dopo 4 settimane</strong> a dose adeguata <strong>non c&#39;è alcun miglioramento</strong>, è improbabile che arrivi: si <strong>aumenta la dose</strong>. La risposta piena si valuta a <strong>6-8 settimane</strong></td>
+</tr>
+<tr>
+<td><strong>Se non c&#39;è risposta</strong></td>
+<td><strong>ottimizzare la dose</strong> fino al massimo tollerato, <strong>cambiare farmaco</strong> (della stessa classe o di un&#39;altra), <strong>associare</strong> due antidepressivi (per esempio SSRI o SNRI + mirtazapina), <strong>potenziare</strong> con <strong>litio</strong>, <strong><a class="qref" id="qr61" href="../domande/scritti/disturbi-dell-umore.html#q910" data-q="domande/scritti/disturbi-dell-umore.html#q910" title="Chiesto allo scritto: 1 quesito">antipsicotici atipici</a></strong> (aripiprazolo, quetiapina, brexpiprazolo), T3</td>
+</tr>
+<tr>
+<td><strong>Continuazione</strong></td>
+<td><strong>6-12 mesi dopo la remissione</strong>, alla <strong>stessa dose</strong> che ha portato alla guarigione: serve a <strong>consolidare</strong> il risultato. Una sospensione precoce espone a <strong>ricaduta</strong> dello stesso episodio</td>
+</tr>
+<tr>
+<td><strong>Mantenimento</strong> (prevenzione delle <strong>recidive</strong>)</td>
+<td><strong>almeno 2 anni</strong> e a volte <strong>per tutta la vita</strong>, nei pazienti con <strong>3 o più episodi</strong> oppure <strong>2 episodi</strong> con fattori di rischio: <strong>sintomi residui</strong>, <strong>familiarità</strong> per disturbi dell&#39;umore, <strong>episodi gravi</strong>, <strong><a class="qref" id="qr62" href="../domande/scritti/disturbi-dell-umore.html#q910" data-q="domande/scritti/disturbi-dell-umore.html#q910" title="Chiesto allo scritto: 1 quesito">sintomi psicotici</a></strong>, <strong>rischio suicidario</strong>, esordio precoce, comorbidità</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr63" href="../domande/scritti/disturbi-dell-umore.html#q920" data-q="domande/scritti/disturbi-dell-umore.html#q920" title="Chiesto allo scritto: 1 quesito">Sospensione</a></strong></td>
+<td><strong>graduale</strong>, in <strong>almeno 4 settimane</strong> (spesso 2-3 mesi o più), a paziente stabilizzato da tempo. Il paziente va <strong>monitorato</strong> anche dopo, per le ricadute</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Nel mantenimento la dose non si riduce</p><p>Gli appunti indicano &quot;<strong>dosi ridotte rispetto alla fase acuta</strong>&quot; nel mantenimento. Le linee guida raccomandano invece di mantenere la <strong>dose piena</strong> che ha portato alla remissione (&quot;<em>la dose che ti fa guarire è quella che ti mantiene guarito</em>&quot;): le <strong>riduzioni</strong> di dose aumentano il <strong>rischio di recidiva</strong>.</p>
+</aside>
+<aside class="callout c-attenzione"><p class="callout-title">Attenzione: Sindrome da sospensione degli antidepressivi</p><p>Una <strong><a class="qref" id="qr64" href="../domande/scritti/disturbi-dell-umore.html#q920" data-q="domande/scritti/disturbi-dell-umore.html#q920" title="Chiesto allo scritto: 1 quesito">sospensione brusca</a></strong> (soprattutto di <strong>paroxetina</strong> e <strong><a class="qref" id="qr65" href="../domande/scritti/disturbi-dell-umore.html#q920" data-q="domande/scritti/disturbi-dell-umore.html#q920" title="Chiesto allo scritto: 1 quesito">venlafaxina</a></strong>, che hanno emivita breve; meno di fluoxetina, che ha emivita lunga) causa <strong>sintomi da sospensione</strong> entro pochi giorni:</p>
+<p><strong>FINISH</strong>: <strong>F</strong>lu-like (sintomi simil-influenzali), <strong>I</strong>nsonnia (e sogni vividi), <strong>N</strong>ausea, <strong>I</strong>mbalance (vertigini, instabilità), <strong>S</strong>ensory disturbances (<strong>&quot;scosse elettriche&quot;</strong>, <em>brain zaps</em>), <strong>H</strong>yperarousal (ansia, irritabilità).</p>
+<p>Si distinguono da una ricaduta per la <strong>rapidità</strong> di comparsa, i <strong>sintomi somatici</strong> e la <strong>risoluzione</strong> se si reintroduce il farmaco.</p>
+</aside>
+<aside class="callout c-attenzione"><p class="callout-title">Attenzione: Antidepressivi e suicidio nei giovani</p><p>Sotto i <strong>25 anni</strong> gli antidepressivi possono <strong>aumentare</strong> l&#39;ideazione e i comportamenti suicidari nelle <strong>prime settimane</strong> (avvertenza &quot;<em>black box</em>&quot;). Il motivo è che l&#39;energia e l&#39;iniziativa migliorano <strong>prima</strong> dell&#39;umore. Questo <strong>non</strong> vieta il trattamento, ma impone uno <strong>stretto monitoraggio</strong> nelle prime settimane e la <strong>prescrizione di piccole quantità</strong>.</p>
+</aside>
+<h3 id="depressione-resistente-al-trattamento">Depressione resistente al trattamento</h3>
+<ul>
+<li><strong>Definizione</strong>: mancata risposta ad <strong>almeno 2 antidepressivi</strong> di classi diverse, a <strong>dose</strong> e <strong><a class="qref" id="qr66" href="../domande/scritti/disturbi-dell-umore.html#q904" data-q="domande/scritti/disturbi-dell-umore.html#q904 domande/scritti/disturbi-dell-umore.html#q912 domande/scritti/disturbi-dell-umore.html#q913" title="Chiesto allo scritto: 3 quesiti">durata</a></strong> adeguate.</li>
+<li>Prima di definirla bisogna escludere: <strong>scarsa aderenza</strong>, diagnosi errata (<strong>bipolarità</strong>, causa organica), <strong>sostanze</strong>, comorbidità.</li>
+<li><strong>Opzioni</strong>:<ul>
+<li><strong>potenziamento</strong> con <strong>litio</strong> (riduce anche il rischio suicidario) o <strong>antipsicotici atipici</strong> (aripiprazolo, quetiapina, brexpiprazolo);</li>
+<li><strong>associazioni</strong> di antidepressivi;</li>
+<li><strong>esketamina spray nasale</strong> (antagonista NMDA, approvata per la depressione resistente in associazione a un SSRI o SNRI, somministrata in <strong>ambiente sanitario</strong> per il rischio di <strong>dissociazione</strong> e sedazione e per il potenziale d&#39;abuso);</li>
+<li><strong>TEC</strong> e <strong>stimolazione magnetica transcranica ripetitiva</strong> (rTMS).</li>
+</ul>
+</li>
+</ul>
+<h3 id="depressione-psicotica">Depressione psicotica</h3>
+<p><strong>Clinica</strong>: episodio depressivo <strong>grave</strong>, con marcato <strong>rallentamento</strong> psicomotorio (o agitazione), colpa intensa e <strong>deliri congrui all&#39;umore</strong> (colpa, rovina, povertà, ipocondria, nichilismo fino alla <strong>sindrome di Cotard</strong>); le <strong>allucinazioni</strong> sono meno frequenti dei deliri. <strong>Elementi distintivi</strong> rispetto alla schizofrenia: deliri <strong>congrui</strong> e <strong>confinati all&#39;episodio</strong> (si risolvono con esso), <strong>nessun</strong> sintomo negativo né disorganizzazione persistente, <em>restitutio</em> fra gli episodi; in più <strong>alto rischio suicidario</strong>, più ricoveri e maggiore probabilità di <strong>viraggio bipolare</strong>.</p>
+<p><strong>Meccanismo (ipotesi)</strong>: <strong>iperattività dell&#39;asse HPA</strong> → <strong>ipercortisolemia</strong> persistente (la <strong>non soppressione al desametasone</strong> è più frequente che nella depressione non psicotica: circa <strong>64% contro 41%</strong>) → i glucocorticoidi <strong>potenziano la trasmissione dopaminergica</strong> (<strong>HVA</strong> aumentato in plasma e liquor) → sull&#39;umore depresso si innestano i <strong>deliri</strong>. Di qui la conseguenza terapeutica: <strong>antidepressivo + antipsicotico</strong> in associazione, oppure <strong>TEC</strong>, che è particolarmente efficace. Un antidepressivo <strong>da solo</strong> è <strong>insufficiente</strong>, perché non agisce sul versante <strong>dopaminergico</strong> del quadro.</p>
+<h3 id="terapie-non-farmacologiche">Terapie non farmacologiche</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Terapia</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong><a class="qref" id="qr67" href="../domande/scritti/disturbi-dell-umore.html#q859" data-q="domande/scritti/disturbi-dell-umore.html#q859" title="Chiesto allo scritto: 1 quesito">Psicoterapia</a></strong> (efficace, soprattutto <strong><a class="qref" id="qr68" href="../domande/scritti/disturbi-dell-umore.html#q910" data-q="domande/scritti/disturbi-dell-umore.html#q910" title="Chiesto allo scritto: 1 quesito">in associazione</a></strong> ai farmaci)</td>
+<td><strong>CBT</strong>: corregge le distorsioni cognitive e i pensieri negativi automatici; <strong>attivazione comportamentale</strong><br><strong>IPT</strong> (interpersonale): si concentra sui problemi <strong>interpersonali attuali</strong> (lutto, conflitti, transizioni di ruolo, isolamento)<br><strong>psicodinamica</strong>: conflitti e motivazioni inconsce<br><strong>di sostegno</strong>: supporto emotivo<br><strong>di gruppo</strong> e <strong>familiare</strong>: quando la depressione è mantenuta da dinamiche familiari<br><strong>MBCT</strong> (mindfulness): previene le ricadute</td>
+</tr>
+<tr>
+<td><strong>TEC</strong> (terapia elettroconvulsivante)</td>
+<td>il <strong>trattamento più efficace</strong> in assoluto (risposta del 70-80%) e rapido. Indicazioni: depressione <strong>grave</strong> con <strong>alto rischio suicidario</strong>, <strong>psicotica</strong>, <strong><a class="qref" id="qr69" href="../domande/scritti/disturbi-dell-umore.html#q895" data-q="domande/scritti/disturbi-dell-umore.html#q895" title="Chiesto allo scritto: 1 quesito">catatonica</a></strong>, <strong>resistente</strong>, rifiuto di cibo e acqua, anziani, <strong>gravidanza</strong>. Effetti collaterali: <strong>amnesia</strong> transitoria (anterograda e retrograda), cefalea, rischi anestesiologici</td>
+</tr>
+<tr>
+<td><strong>rTMS</strong> (stimolazione magnetica transcranica ripetitiva sulla prefrontale dorsolaterale sinistra)</td>
+<td>depressione resistente; non richiede anestesia; ben tollerata (rischio raro di crisi epilettiche)</td>
+</tr>
+<tr>
+<td><strong>Stimolazione del nervo vago</strong></td>
+<td>depressione cronica resistente</td>
+</tr>
+<tr>
+<td><strong>Fototerapia</strong> (luce intensa a 10.000 lux, 30 minuti al mattino)</td>
+<td><strong>depressione stagionale</strong>; utile anche come potenziamento</td>
+</tr>
+<tr>
+<td><strong>Deprivazione di sonno</strong> (parziale o totale)</td>
+<td>effetto antidepressivo <strong>rapido ma transitorio</strong>; usata come &quot;accelerazione&quot; della risposta, anche nella depressione bipolare</td>
+</tr>
+<tr>
+<td><strong>Esercizio fisico</strong> aerobico</td>
+<td>effetto antidepressivo dimostrato nelle forme lievi e moderate e come supporto</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Come funziona la TEC (meccanismi proposti: nessuno da solo è dimostrato)</strong>: la <strong>crisi epilettica generalizzata</strong> indotta in anestesia mette in moto</p>
+<ul>
+<li>un effetto <strong>anticonvulsivante</strong> proprio: nel corso del ciclo la <strong>soglia convulsiva sale</strong> e aumenta il tono <strong>GABAergico</strong> inibitorio (ipotesi storica, <strong>non replicata</strong> in modo coerente: la spettroscopia non mostra variazioni del GABA legate alla risposta);</li>
+<li>effetti <strong>neuroplastici</strong>: aumento del <strong>BDNF</strong> e <strong>neurogenesi ippocampale</strong>, cioè il contrario di quanto fa lo stress cronico (ben dimostrato negli animali, solo parzialmente nell&#39;uomo, dove l&#39;aumento del BDNF nel sangue è di piccola entità);</li>
+<li><strong>normalizzazione dell&#39;asse HPA</strong>, con <strong>calo del cortisolo</strong>.</li>
+</ul>
+<p>Questo rende conto della <strong>rapidità</strong> (giorni, non settimane) e del fatto che serve un <strong>ciclo</strong> di sedute e non una sola.</p>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Quando pensare alla TEC: &quot;<strong>S-P-C-R-A-G</strong>&quot; (&quot;<strong>S</strong>e <strong>P</strong>ensi <strong>C</strong>he <strong>R</strong>esista, <strong>A</strong>gisci <strong>G</strong>ià&quot;)</p><p><strong>S</strong>uicidio imminente, <strong>P</strong>sicotica, <strong>C</strong>atatonica, <strong>R</strong>esistente, <strong>A</strong>nziano o <strong>A</strong>limentazione rifiutata, <strong>G</strong>ravidanza.</p>
+</aside>
+</article><aside class="related" id="domande-correlate" aria-labelledby="rel-31">
+<p class="related-title" id="rel-31">Mettiti alla prova</p><ul><li><a href="../domande/scritti/disturbi-dell-umore.html"><span>Scritti d'esame 2020-2026 (dal PDF)</span>Disturbi dell'umore <em>(71 domande)</em></a></li><li><a href="../domande/autoverifica/disturbi-depressivi.html"><span>Autoverifica per capitolo</span>Disturbi depressivi <em>(36 domande)</em></a></li></ul></aside><nav class="pager" aria-label="Capitoli">
+<a rel="prev" href="../psichiatria/schizofrenia-psicosi.html"><span>← Precedente</span>Schizofrenia e altri disturbi psicotici</a>
+<a rel="next" href="../psichiatria/disturbo-bipolare-catatonia.html"><span>Successivo →</span>Disturbo bipolare e catatonia</a>
+</nav><script src="../assets/explain.js" defer></script></main>
+  <nav class="toc" aria-label="In questa pagina"><p>In questa pagina</p><ul><li><a href="#depressione-maggiore-epidemiologia">Depressione maggiore: epidemiologia</a></li><li><a href="#eziopatogenesi">Eziopatogenesi</a></li><li><a href="#clinica">Clinica</a></li><li><a href="#criteri-dsm-5-dell-episodio-depressivo-maggiore">Criteri DSM-5 dell'episodio depressivo maggiore</a></li><li><a href="#storia-naturale-e-decorso">Storia naturale e decorso</a></li><li><a href="#diagnosi-differenziale">Diagnosi differenziale</a></li><li><a href="#terapia">Terapia</a></li></ul></nav>
+</div>
+<footer class="site-footer"><p>Materiale di studio rielaborato da appunti universitari (Neurobreak, Neuro 2Plus, Psyconion, Psichia 2Plus). Non è un consiglio clinico: verifica sempre su testi, linee guida e materiale della cattedra.</p></footer>
+</body>
+</html>

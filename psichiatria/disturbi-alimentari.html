@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disturbi della nutrizione e dell'alimentazione · NeuroStudio</title>
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/search-index.js" defer></script>
+<script src="../assets/app.js" defer></script>
+<script src="../assets/cerca.js" defer></script>
+<script src="../assets/study.js" defer></script>
+<script src="../assets/schemi.js" defer></script>
+<script src="../assets/visite.js" defer></script>
+<script src="../assets/backup.js" defer></script>
+<script src="../assets/pdf.js" defer></script>
+</head>
+<body data-root="../" data-page="psichiatria/disturbi-alimentari.html">
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+<header class="topbar">
+  <button class="menu-btn" aria-expanded="false" aria-controls="sidebar">Menu</button>
+  <a class="brand" href="../index.html">NeuroStudio</a>
+  <div class="search">
+    <label for="q" class="sr-only">Cerca un argomento</label>
+    <input id="q" type="search" placeholder="Cerca… (es. Wernicke, SLA, litio)" autocomplete="off" spellcheck="false" aria-controls="risultati">
+    <ul id="risultati" class="results" hidden></ul>
+  </div>
+</header>
+<div class="shell">
+  <nav id="sidebar" class="sidebar" aria-label="Argomenti"><a class="nav-sim" href="../simulazione.html">Simulazione d'esame scritto</a><a class="nav-sim" href="../ripasso.html">Ripasso di oggi<span class="st-count"></span></a><a class="nav-sim" href="../ripasso-rapido.html">Ripasso rapido: mnemoniche</a><a class="nav-sim" href="../piano.html">Piano di studio</a><p class="nav-sec">Strumenti</p><ul><li><a href="../professori-eo.html">Professori ed E.O.</a></li><li><a href="../casi-clinici.html">Casi clinici</a></li><li><a href="../confronti.html">Tabelle di confronto</a></li><li><a href="../farmaci.html">Schede farmaci</a></li><li><a href="../fornarate.html">Fornarate</a></li><li><a href="../animazioni.html">Animazioni</a></li></ul><p class="nav-sec">Neurologia</p><ul><li><a href="../neurologia/sensibilita.html">Sensibilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/motilita.html">Motilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/sistema-nervoso-autonomo.html">Sistema nervoso autonomo</a></li><li><a href="../neurologia/funzioni-cognitive.html">Funzioni cognitive: afasie, aprassie, agnosie, memoria</a></li><li><a href="../neurologia/nervi-cranici-olfattivo-ottico.html">Nervi cranici I e II: olfatto e vista</a></li><li><a href="../neurologia/nervi-oculomotori-pupilla.html">Nervi oculomotori (III, IV, VI), pupilla e sguardo coniugato</a></li><li><a href="../neurologia/trigemino-faciale.html">Trigemino (V) e faciale (VII)</a></li><li><a href="../neurologia/nervo-stato-acustico.html">Nervo stato-acustico (VIII): udito, vertigine e nistagmo</a></li><li><a href="../neurologia/nervi-bulbari-sindromi-tronco.html">Nervi bulbari (IX-XII) e sindromi del tronco encefalico</a></li><li><a href="../neurologia/midollo-spinale.html">Midollo spinale e patologie correlate</a></li><li><a href="../neurologia/atassie.html">Atassie</a></li><li><a href="../neurologia/epilessie.html">Epilessie</a></li><li><a href="../neurologia/cefalee.html">Cefalee</a></li><li><a href="../neurologia/traumi-cranici.html">Traumi cranici</a></li><li><a href="../neurologia/coma-coscienza.html">Coma e alterazioni della coscienza</a></li><li><a href="../neurologia/patologia-cerebrovascolare.html">Patologia cerebrovascolare</a></li><li><a href="../neurologia/tumori-intracranici.html">Tumori intracranici</a></li><li><a href="../neurologia/liquor-ipertensione-idrocefalo.html">Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../neurologia/infezioni-snc.html">Infezioni del sistema nervoso centrale</a></li><li><a href="../neurologia/demenze.html">Demenze</a></li><li><a href="../neurologia/malattie-extrapiramidali.html">Malattie extrapiramidali</a></li><li><a href="../neurologia/malattie-motoneurone.html">Malattie del motoneurone</a></li><li><a href="../neurologia/malattie-demielinizzanti.html">Malattie demielinizzanti</a></li><li><a href="../neurologia/malformazioni-cranio-spinali.html">Malformazioni cranio-spinali</a></li><li><a href="../neurologia/neuropatie-periferiche.html">Neuropatie periferiche</a></li><li><a href="../neurologia/miopatie.html">Miopatie</a></li><li><a href="../neurologia/giunzione-neuromuscolare.html">Malattie della giunzione neuromuscolare</a></li><li><a href="../neurologia/sonno.html">Sonno e disturbi del sonno</a></li></ul><p class="nav-sec">Psichiatria</p><ul><li><a href="../psichiatria/esame-stato-mentale.html">Introduzione ed esame di stato mentale</a></li><li><a href="../psichiatria/difese-psicoterapia-tso.html">Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../psichiatria/schizofrenia-psicosi.html">Schizofrenia e altri disturbi psicotici</a></li><li><a href="../psichiatria/disturbi-depressivi.html">Disturbi depressivi</a></li><li><a href="../psichiatria/disturbo-bipolare-catatonia.html">Disturbo bipolare e catatonia</a></li><li><a href="../psichiatria/disturbi-ansia.html">Disturbi d'ansia</a></li><li><a href="../psichiatria/psicofarmaci.html">Psicofarmaci</a></li><li><a href="../psichiatria/doc-correlati.html">Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../psichiatria/trauma-stress.html">Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../psichiatria/disturbi-dissociativi.html">Disturbi dissociativi</a></li><li><a href="../psichiatria/sintomi-somatici.html">Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../psichiatria/disturbi-alimentari.html" aria-current="page">Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../psichiatria/disforia-genere.html">Disforia di genere</a></li><li><a href="../psichiatria/impulsi-condotta.html">Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../psichiatria/disturbi-sostanze.html">Disturbi correlati a sostanze</a></li><li><a href="../psichiatria/disturbi-neurocognitivi.html">Disturbi neurocognitivi: delirium</a></li><li><a href="../psichiatria/disturbi-personalita.html">Disturbi di personalità</a></li><li><a href="../psichiatria/disturbi-neurosviluppo.html">Disturbi del neurosviluppo: disabilità intellettiva, autismo, ADHD</a></li></ul><p class="nav-sec">Domande · Scritti d'esame 2020-2026</p><ul><li><a href="../domande/scritti/semeiotica-motoria-tono-riflessi-movimenti-anomali.html">Semeiotica motoria: tono, riflessi, movimenti anomali</a></li><li><a href="../domande/scritti/sensibilita-e-dolore.html">Sensibilità e dolore</a></li><li><a href="../domande/scritti/nervi-cranici.html">Nervi cranici</a></li><li><a href="../domande/scritti/vista-e-campo-visivo.html">Vista e campo visivo</a></li><li><a href="../domande/scritti/epilessia-e-crisi.html">Epilessia e crisi</a></li><li><a href="../domande/scritti/cefalee.html">Cefalee</a></li><li><a href="../domande/scritti/malattie-cerebrovascolari.html">Malattie cerebrovascolari</a></li><li><a href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html">Tumori, ipertensione endocranica, idrocefalo</a></li><li><a href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html">Traumi cranici e vertebro-midollari</a></li><li><a href="../domande/scritti/midollo-spinale-radici-e-plessi.html">Midollo spinale, radici e plessi</a></li><li><a href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html">Nervi periferici, muscolo e placca neuromuscolare</a></li><li><a href="../domande/scritti/infezioni-e-malattie-demielinizzanti.html">Infezioni e malattie demielinizzanti</a></li><li><a href="../domande/scritti/disturbi-del-movimento-malattie-degenerative-e-demenze.html">Disturbi del movimento, malattie degenerative e demenze</a></li><li><a href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html">Coscienza, sonno, funzioni corticali e neuroanatomia</a></li><li><a href="../domande/scritti/psicopatologia-generale-e-diagnosi-dsm-5.html">Psicopatologia generale e diagnosi (DSM-5)</a></li><li><a href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html">Schizofrenia, psicosi e antipsicotici</a></li><li><a href="../domande/scritti/disturbi-dell-umore.html">Disturbi dell'umore</a></li><li><a href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html">Ansia, DOC, trauma e disturbi somatici</a></li><li><a href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html">Personalità, disturbi alimentari e neurosviluppo</a></li><li><a href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html">Sostanze, delirium e psicofarmacologia</a></li></ul><p class="nav-sec">Domande · Autoverifica per capitolo</p><ul><li><a href="../domande/autoverifica/sensibilita.html">Autoverifica · Sensibilità</a></li><li><a href="../domande/autoverifica/motilita.html">Autoverifica · Motilità</a></li><li><a href="../domande/autoverifica/sistema-nervoso-autonomo.html">Autoverifica · Sistema nervoso autonomo</a></li><li><a href="../domande/autoverifica/funzioni-cognitive.html">Autoverifica · Funzioni cognitive</a></li><li><a href="../domande/autoverifica/nervi-cranici-olfattivo-ottico.html">Autoverifica · Nervi cranici I e II</a></li><li><a href="../domande/autoverifica/nervi-oculomotori-pupilla.html">Autoverifica · Nervi oculomotori e pupilla</a></li><li><a href="../domande/autoverifica/trigemino-faciale.html">Autoverifica · Trigemino e faciale</a></li><li><a href="../domande/autoverifica/nervo-stato-acustico.html">Autoverifica · Nervo VIII</a></li><li><a href="../domande/autoverifica/nervi-bulbari-sindromi-tronco.html">Autoverifica · Nervi bulbari e sindromi del tronco</a></li><li><a href="../domande/autoverifica/midollo-spinale.html">Autoverifica · Midollo spinale</a></li><li><a href="../domande/autoverifica/atassie.html">Autoverifica · Atassie</a></li><li><a href="../domande/autoverifica/epilessie.html">Autoverifica · Epilessie</a></li><li><a href="../domande/autoverifica/cefalee.html">Autoverifica · Cefalee</a></li><li><a href="../domande/autoverifica/traumi-cranici.html">Autoverifica · Traumi cranici</a></li><li><a href="../domande/autoverifica/coma-coscienza.html">Autoverifica · Coma e coscienza</a></li><li><a href="../domande/autoverifica/patologia-cerebrovascolare.html">Autoverifica · Patologia cerebrovascolare</a></li><li><a href="../domande/autoverifica/tumori-intracranici.html">Autoverifica · Tumori intracranici</a></li><li><a href="../domande/autoverifica/liquor-ipertensione-idrocefalo.html">Autoverifica · Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../domande/autoverifica/infezioni-snc.html">Autoverifica · Infezioni del sistema nervoso</a></li><li><a href="../domande/autoverifica/demenze.html">Autoverifica · Demenze</a></li><li><a href="../domande/autoverifica/malattie-extrapiramidali.html">Autoverifica · Malattie extrapiramidali</a></li><li><a href="../domande/autoverifica/malattie-motoneurone.html">Autoverifica · Malattie del motoneurone</a></li><li><a href="../domande/autoverifica/malattie-demielinizzanti.html">Autoverifica · Malattie demielinizzanti</a></li><li><a href="../domande/autoverifica/malformazioni-cranio-spinali.html">Autoverifica · Malformazioni cranio-spinali</a></li><li><a href="../domande/autoverifica/neuropatie-periferiche.html">Autoverifica · Neuropatie periferiche</a></li><li><a href="../domande/autoverifica/miopatie.html">Autoverifica · Miopatie</a></li><li><a href="../domande/autoverifica/giunzione-neuromuscolare.html">Autoverifica · Malattie della giunzione neuromuscolare</a></li><li><a href="../domande/autoverifica/esame-stato-mentale.html">Autoverifica · Introduzione ed esame di stato mentale</a></li><li><a href="../domande/autoverifica/difese-psicoterapia-tso.html">Autoverifica · Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../domande/autoverifica/schizofrenia-psicosi.html">Autoverifica · Schizofrenia e altri disturbi psicotici</a></li><li><a href="../domande/autoverifica/disturbi-depressivi.html">Autoverifica · Disturbi depressivi</a></li><li><a href="../domande/autoverifica/disturbo-bipolare-catatonia.html">Autoverifica · Disturbo bipolare e catatonia</a></li><li><a href="../domande/autoverifica/disturbi-ansia.html">Autoverifica · Disturbi d'ansia</a></li><li><a href="../domande/autoverifica/psicofarmaci.html">Autoverifica · Psicofarmaci</a></li><li><a href="../domande/autoverifica/doc-correlati.html">Autoverifica · Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../domande/autoverifica/trauma-stress.html">Autoverifica · Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../domande/autoverifica/disturbi-dissociativi.html">Autoverifica · Disturbi dissociativi</a></li><li><a href="../domande/autoverifica/sintomi-somatici.html">Autoverifica · Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../domande/autoverifica/disturbi-alimentari.html">Autoverifica · Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../domande/autoverifica/disforia-genere.html">Autoverifica · Disforia di genere</a></li><li><a href="../domande/autoverifica/impulsi-condotta.html">Autoverifica · Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../domande/autoverifica/disturbi-sostanze.html">Autoverifica · Disturbi correlati a sostanze</a></li><li><a href="../domande/autoverifica/disturbi-neurocognitivi.html">Autoverifica · Disturbi neurocognitivi: delirium</a></li><li><a href="../domande/autoverifica/disturbi-personalita.html">Autoverifica · Disturbi di personalità</a></li></ul></nav>
+  <main id="contenuto" tabindex="-1"><p class="crumb"><a href="../index.html">Home</a> › <a href="../index.html#psichiatria">Psichiatria</a> <a class="crumb-jump" href="#domande-correlate">Vai alle domande ↓</a></p><article id="testo"><h1 id="disturbi-della-nutrizione-e-dell-alimentazione">Disturbi della nutrizione e dell&#39;alimentazione</h1>
+<p>I disturbi del comportamento alimentare (<strong>DCA</strong>) sono caratterizzati dalla <strong>marcata difficoltà</strong> a gestire il rapporto con il <strong>cibo</strong> e l&#39;alimentazione, e quasi sempre con il <strong>peso</strong> e l&#39;<strong>immagine corporea</strong>. Per il neonato il nutrimento è anche <strong>affetto</strong>, <strong><a class="qref" id="qr1" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q978" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q978 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q991" title="Chiesto allo scritto: 2 quesiti">attenzione</a></strong>, <strong>presenza</strong> e <strong>calore</strong>: le prime esperienze di relazione intorno al cibo possono influire su un futuro DCA.</p>
+<p><strong>Classificazione DSM-5</strong>:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Disturbo</th>
+<th>Nucleo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong><a class="qref" id="qr2" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q970" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q970 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q973 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q981 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q985 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q990" title="Chiesto allo scritto: 5 quesiti">Anoressia nervosa</a></strong> (AN)</td>
+<td><strong><a class="qref" id="qr3" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q970" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q970" title="Chiesto allo scritto: 1 quesito">restrizione</a></strong> con <strong>peso significativamente basso</strong> e paura di ingrassare</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr4" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q971" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q971 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q990" title="Chiesto allo scritto: 2 quesiti">Bulimia nervosa</a></strong> (BN)</td>
+<td><strong>abbuffate</strong> + <strong>condotte compensatorie</strong>, peso di solito <strong>normale</strong></td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr5" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q971" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q971" title="Chiesto allo scritto: 1 quesito">Disturbo da binge eating</a></strong> (BED)</td>
+<td><strong>abbuffate senza</strong> condotte compensatorie, spesso con <strong>obesità</strong></td>
+</tr>
+<tr>
+<td><strong>Disturbo evitante/restrittivo dell&#39;assunzione di cibo</strong> (ARFID)</td>
+<td>restrizione <strong>senza</strong> preoccupazioni per il peso o la forma</td>
+</tr>
+<tr>
+<td><strong>Pica</strong></td>
+<td>ingestione di sostanze <strong>non alimentari</strong></td>
+</tr>
+<tr>
+<td><strong>Disturbo da ruminazione</strong></td>
+<td><strong>rigurgito</strong> ripetuto del cibo</td>
+</tr>
+<tr>
+<td>Altri disturbi specificati e non specificati (OSFED)</td>
+<td>per esempio anoressia atipica (peso normale), bulimia o BED sottosoglia, disturbo da condotte di eliminazione, sindrome da alimentazione notturna</td>
+</tr>
+</tbody></table>
+</div>
+<h3 id="epidemiologia">Epidemiologia</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Dato</th>
+<th>Valore</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Esordio</td>
+<td>di solito fra i <strong>15 e i 19 anni</strong>, con picchi intorno ai <strong>14</strong> e ai <strong>18</strong> anni (sempre più spesso anche prima)</td>
+</tr>
+<tr>
+<td>Sesso</td>
+<td><strong>F &gt;&gt; M</strong>: circa <strong>10:1</strong> per l&#39;AN e la BN (stime più vecchie arrivavano a 1:30 per la BN); circa <strong>2:1</strong> per il BED</td>
+</tr>
+<tr>
+<td>Prevalenza nel corso della vita (donne)</td>
+<td><strong>AN</strong> circa <strong>0,5-1%</strong> (fino al 2-4% con criteri ampi), <strong>BN</strong> circa <strong>1-2%</strong>, <strong>BED</strong> circa <strong>2-3%</strong> (il DCA <strong>più frequente</strong>)</td>
+</tr>
+<tr>
+<td>Incidenza</td>
+<td>AN circa 8/100.000/anno, BN circa 13/100.000/anno; sottostimata, perché arrivano al medico soprattutto i casi più gravi</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-attenzione"><p class="callout-title">Attenzione: La mortalità dell&#39;anoressia</p><p>L&#39;<strong>anoressia nervosa</strong> ha la <strong>mortalità più alta</strong> fra tutti i disturbi psichiatrici: circa <strong>5-6 volte</strong> quella dei coetanei (circa il <strong>5% per decennio</strong> di malattia), per <strong>complicanze mediche</strong> (aritmie, infezioni, sindrome da rialimentazione) e <strong>suicidio</strong>.</p>
+</aside>
+<figure class="schema"><svg role="img" aria-label="Anoressia nervosa, bulimia nervosa e binge eating a confronto." viewBox="0 0 680 325" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<rect x="121" y="4" width="184.66666666666666" height="30" rx="5" class="soft"/>
+<text x="213.33333333333331" y="23" font-weight="700" text-anchor="middle">Anoressia nervosa</text>
+<rect x="307.66666666666663" y="4" width="184.66666666666666" height="30" rx="5" class="soft"/>
+<text x="399.99999999999994" y="23" font-weight="700" text-anchor="middle">Bulimia nervosa</text>
+<rect x="494.3333333333333" y="4" width="184.66666666666666" height="30" rx="5" class="soft"/>
+<text x="586.6666666666666" y="23" font-weight="700" text-anchor="middle">Binge eating (BED)</text>
+<rect x="1" y="37" width="118" height="39" rx="5" class="box"/>
+<text x="8" y="54" font-weight="700">Nucleo</text>
+<rect x="121" y="37" width="184.66666666666666" height="39" rx="5" class="box"/>
+<text x="128" y="54" font-size="11.5">restrizione + paura</text>
+<text x="128" y="68.5" font-size="11.5">di ingrassare</text>
+<rect x="307.66666666666663" y="37" width="184.66666666666666" height="39" rx="5" class="box"/>
+<text x="314.66666666666663" y="54" font-size="11.5">abbuffate + condotte</text>
+<text x="314.66666666666663" y="68.5" font-size="11.5">compensatorie</text>
+<rect x="494.3333333333333" y="37" width="184.66666666666666" height="39" rx="5" class="box"/>
+<text x="501.3333333333333" y="54" font-size="11.5">abbuffate senza</text>
+<text x="501.3333333333333" y="68.5" font-size="11.5">compensazione</text>
+<rect x="1" y="79" width="118" height="24.5" rx="5" class="box"/>
+<text x="8" y="96" font-weight="700">Peso</text>
+<rect x="121" y="79" width="184.66666666666666" height="24.5" rx="5" class="box"/>
+<text x="128" y="96" class="red-t" font-size="11.5">significativamente basso</text>
+<rect x="307.66666666666663" y="79" width="184.66666666666666" height="24.5" rx="5" class="box"/>
+<text x="314.66666666666663" y="96" font-size="11.5">di solito normale</text>
+<rect x="494.3333333333333" y="79" width="184.66666666666666" height="24.5" rx="5" class="box"/>
+<text x="501.3333333333333" y="96" font-size="11.5">spesso obesità</text>
+<rect x="1" y="106.5" width="118" height="39" rx="5" class="box"/>
+<text x="8" y="123.5" font-weight="700">Perdita di</text>
+<text x="8" y="138" font-weight="700">controllo</text>
+<rect x="121" y="106.5" width="184.66666666666666" height="39" rx="5" class="box"/>
+<text x="128" y="123.5" font-size="11.5">no (sottotipo con</text>
+<text x="128" y="138" font-size="11.5">abbuffate/eliminazione)</text>
+<rect x="307.66666666666663" y="106.5" width="184.66666666666666" height="39" rx="5" class="box"/>
+<text x="314.66666666666663" y="123.5" font-size="11.5">sì</text>
+<rect x="494.3333333333333" y="106.5" width="184.66666666666666" height="39" rx="5" class="box"/>
+<text x="501.3333333333333" y="123.5" font-size="11.5">sì</text>
+<rect x="1" y="148.5" width="118" height="39" rx="5" class="box"/>
+<text x="8" y="165.5" font-weight="700">Frequenza</text>
+<rect x="121" y="148.5" width="184.66666666666666" height="39" rx="5" class="box"/>
+<text x="128" y="165.5" font-size="11.5">sottotipi riferiti</text>
+<text x="128" y="180" font-size="11.5">agli ultimi 3 mesi</text>
+<rect x="307.66666666666663" y="148.5" width="184.66666666666666" height="39" rx="5" class="box"/>
+<text x="314.66666666666663" y="165.5" font-size="11.5">≥ 1 volta a settimana</text>
+<text x="314.66666666666663" y="180" font-size="11.5">per 3 mesi</text>
+<rect x="494.3333333333333" y="148.5" width="184.66666666666666" height="39" rx="5" class="box"/>
+<text x="501.3333333333333" y="165.5" font-size="11.5">≥ 1 volta a settimana</text>
+<text x="501.3333333333333" y="180" font-size="11.5">per 3 mesi</text>
+<rect x="1" y="190.5" width="118" height="39" rx="5" class="box"/>
+<text x="8" y="207.5" font-weight="700">Immagine</text>
+<text x="8" y="222" font-weight="700">corporea</text>
+<rect x="121" y="190.5" width="184.66666666666666" height="39" rx="5" class="box"/>
+<text x="128" y="207.5" font-size="11.5">alterata; nega la gravità</text>
+<text x="128" y="222" font-size="11.5">del sottopeso</text>
+<rect x="307.66666666666663" y="190.5" width="184.66666666666666" height="39" rx="5" class="box"/>
+<text x="314.66666666666663" y="207.5" font-size="11.5">autostima dipende</text>
+<text x="314.66666666666663" y="222" font-size="11.5">da forma e peso</text>
+<rect x="494.3333333333333" y="190.5" width="184.66666666666666" height="39" rx="5" class="box"/>
+<text x="501.3333333333333" y="207.5" font-size="11.5">disagio, colpa e vergogna</text>
+<text x="501.3333333333333" y="222" font-size="11.5">dopo l'abbuffata</text>
+<rect x="1" y="232.5" width="118" height="39" rx="5" class="box"/>
+<text x="8" y="249.5" font-weight="700">Gravità</text>
+<rect x="121" y="232.5" width="184.66666666666666" height="39" rx="5" class="box"/>
+<text x="128" y="249.5" font-size="11.5">BMI</text>
+<rect x="307.66666666666663" y="232.5" width="184.66666666666666" height="39" rx="5" class="box"/>
+<text x="314.66666666666663" y="249.5" font-size="11.5">episodi compensatori</text>
+<text x="314.66666666666663" y="264" font-size="11.5">a settimana</text>
+<rect x="494.3333333333333" y="232.5" width="184.66666666666666" height="39" rx="5" class="box"/>
+<text x="501.3333333333333" y="249.5" font-size="11.5">abbuffate a settimana</text>
+<rect x="1" y="274.5" width="118" height="39" rx="5" class="box"/>
+<text x="8" y="291.5" font-weight="700">Rischi</text>
+<rect x="121" y="274.5" width="184.66666666666666" height="39" rx="5" class="box"/>
+<text x="128" y="291.5" class="red-t" font-size="11.5">bradicardia, osteoporosi,</text>
+<text x="128" y="306" class="red-t" font-size="11.5">sindrome da rialimentazione</text>
+<rect x="307.66666666666663" y="274.5" width="184.66666666666666" height="39" rx="5" class="box"/>
+<text x="314.66666666666663" y="291.5" font-size="11.5">ipokaliemia (vomito),</text>
+<text x="314.66666666666663" y="306" font-size="11.5">erosioni dentali, Russell</text>
+<rect x="494.3333333333333" y="274.5" width="184.66666666666666" height="39" rx="5" class="box"/>
+<text x="501.3333333333333" y="291.5" font-size="11.5">complicanze dell'obesità</text>
+</svg><figcaption>Anoressia nervosa, bulimia nervosa e binge eating a confronto.</figcaption></figure>
+
+
+<h2 id="anoressia-nervosa">Anoressia nervosa</h2>
+<h3 id="epidemiologia-2">Epidemiologia</h3>
+<ul>
+<li>Circa lo <strong>0,5-1%</strong> delle ragazze adolescenti, <strong>10-20 volte</strong> più frequente nelle femmine.</li>
+<li>Un tempo considerata un disturbo delle classi <strong>elevate</strong>, oggi è <strong>diffusa</strong> in tutte le classi sociali.</li>
+<li>Più frequente in chi svolge <strong>professioni</strong> in cui essere magri è premiato (<strong>modelle</strong>, <strong>ballerine</strong>, ginnaste, atlete di sport con categorie di peso).</li>
+<li><strong>Esordio</strong> fra i <strong>10 e i 30 anni</strong> (picco <strong>13-17</strong>); un esordio molto più tardivo è raro e fa pensare a una causa <strong>secondaria</strong>.</li>
+</ul>
+<h3 id="eziopatogenesi-multifattoriale">Eziopatogenesi (multifattoriale)</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Fattore</th>
+<th>Dettagli</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Genetico</strong></td>
+<td>ereditabilità circa <strong>50-60%</strong>; associazioni anche con tratti <strong>metabolici</strong></td>
+</tr>
+<tr>
+<td><strong>Biologico</strong></td>
+<td>ipotesi sul sistema <strong>oppioide endogeno</strong> (piacere legato al digiuno), alterazioni dell&#39;<strong>asse HPA</strong>, della <strong>leptina</strong>, della <strong>serotonina</strong> e della <strong>dopamina</strong> (ricompensa). Molte alterazioni sono <strong>conseguenze</strong> del digiuno e lo <strong>mantengono</strong></td>
+</tr>
+<tr>
+<td><strong>Sociale</strong></td>
+<td>esaltazione di modelli legati alla <strong>magrezza</strong> e all&#39;<strong>esercizio</strong> fisico, nella &quot;società dell&#39;apparire&quot;; social network</td>
+</tr>
+<tr>
+<td><strong>Familiare</strong> (senza attribuire tutte le colpe alla famiglia)</td>
+<td>famiglie spesso <strong>disfunzionali</strong>: madre giudicante e padre periferico, oppure rapporto stretto con il padre e madre &quot;terza incomoda&quot;; la paziente coinvolta in <strong>giochi</strong> relazionali fra i genitori; <strong>ostilità</strong> fra i genitori anche non espressa, scarsa empatia; <strong>ipercriticismo</strong> sul peso e sull&#39;aspetto, incoraggiamento alla <strong>dieta</strong>, <strong>rigidità</strong> e moralismo</td>
+</tr>
+<tr>
+<td><strong>Personalità</strong></td>
+<td><strong><a class="qref" id="qr6" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q968" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q968" title="Chiesto allo scritto: 1 quesito">perfezionismo</a></strong>, <strong>rigidità</strong>, tratti <strong>ossessivi</strong>, bassa autostima, bisogno di <strong><a class="qref" id="qr7" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q971" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q971" title="Chiesto allo scritto: 1 quesito">controllo</a></strong></td>
+</tr>
+<tr>
+<td><strong>Psicodinamico</strong></td>
+<td><strong>difesa</strong> dall&#39;angoscia legata allo sviluppo della <strong>sessualità</strong> (per Freud, una lotta contro fantasie sessuali <strong>orali</strong> di una fase orale non risolta: infatti la paziente anoressica <strong>rinuncia alla sessualità</strong>, a differenza della bulimica); difesa dalle esigenze di <strong>separazione-individuazione</strong> dell&#39;adolescenza; mantenimento di un assetto <strong>onnipotente</strong> infantile; disturbo delle <strong>relazioni oggettuali</strong> con la madre: mangiare è <strong>dipendere</strong> da lei, rifiutare il cibo è proclamare la propria <strong>autonomia</strong></td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Fattori scatenanti</strong>:</p>
+<ul>
+<li><strong>separazioni</strong> e <strong>lutti</strong> (morte di un familiare, separazione dei genitori, allontanamento da casa, con rottura del legame simbiotico);</li>
+<li><strong>nuove richieste</strong> dell&#39;ambiente cui non si riesce a far fronte (competizione scolastica, prime esperienze sessuali);</li>
+<li><strong>perdita di autostima</strong>, diretta (fallimenti) o indiretta (dipendenza dall&#39;approvazione dei genitori);</li>
+<li><strong>traumi</strong>, malattie fisiche, <strong>abusi sessuali</strong>;</li>
+<li><strong>stress cronico</strong>;</li>
+<li>una <strong>dieta</strong> iniziata per un lieve sovrappeso, rinforzata dai complimenti.</li>
+</ul>
+<h3 id="differenze-fra-donne-e-uomini">Differenze fra donne e uomini</h3>
+<ul>
+<li><strong>Donne</strong>: il nucleo <strong>non</strong> è la mancanza di appetito ma il <strong>rifiuto di mantenere il peso</strong> entro limiti adeguati, attraverso la <strong>restrizione</strong> e/o le <strong><a class="qref" id="qr8" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q974" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q974" title="Chiesto allo scritto: 1 quesito">condotte di eliminazione</a></strong> (vomito, lassativi, diuretici).</li>
+<li><strong>Uomini</strong>: prevalgono comportamenti <strong>equivalenti</strong>, culturalmente più accettati:<ul>
+<li><strong>iperattività fisica incessante</strong> (in reparto a volte va <strong>contenuta</strong> per evitare che il paziente consumi le poche calorie assunte);</li>
+<li>ricerca di un <strong>fisico muscoloso</strong> con diete <strong>iperproteiche</strong>, <strong>integratori</strong> e restrizione (<strong>vigoressia</strong>, o dismorfia muscolare);</li>
+<li>con il tempo mangiano sempre meno e si allenano sempre di più, anche senza forze.</li>
+</ul>
+</li>
+</ul>
+<p>È un esempio di <strong>circolarità psico-somatica</strong>: le alterazioni psichiche producono modificazioni somatiche (il digiuno), che a loro volta <strong>aggravano</strong> e <strong>mantengono</strong> il disturbo psichico.</p>
+<p><strong>Anoressia secondaria</strong> (diagnosi differenziale): <strong>depressione</strong>, <strong>DOC</strong> (per esempio la paura della contaminazione del cibo), <strong><a class="qref" id="qr9" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q968" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q968" title="Chiesto allo scritto: 1 quesito">paranoia</a></strong> (paura di avvelenamento), <strong>sostanze</strong> (cocaina, metanfetamina), <strong>tumori</strong>, <strong>AIDS</strong>, <strong>ipertiroidismo</strong>.</p>
+<h3 id="clinica">Clinica</h3><p class="qref-h"><a class="qref" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q975" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q975" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<p><strong>Caratteristiche psichiche</strong>:</p>
+<ul>
+<li><strong><a class="qref" id="qr10" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q970" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q970" title="Chiesto allo scritto: 1 quesito">paura intensa</a></strong> di mangiare e di <strong>aumentare di peso</strong>;</li>
+<li>strategie per <strong>non mangiare</strong> senza farsi scoprire: <strong>nascondere</strong> il cibo (in borsa, nelle tasche, nei tovaglioli, in altri piatti), <strong>sminuzzarlo</strong> e rimestarlo nel piatto senza mangiarlo, tempi lunghissimi ai pasti;</li>
+<li>la restrizione <strong>non</strong> è sempre controllata: ci possono essere <strong>abbuffate</strong> (spesso notturne e <strong>soggettive</strong>: piccole quantità vissute come enormi) seguite da <strong><a class="qref" id="qr11" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q982" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q982" title="Chiesto allo scritto: 1 quesito">vomito</a></strong>; <strong>abuso</strong> di <strong><a class="qref" id="qr12" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q982" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q982" title="Chiesto allo scritto: 1 quesito">lassativi</a></strong>, <strong><a class="qref" id="qr13" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q982" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q982" title="Chiesto allo scritto: 1 quesito">diuretici</a></strong>, gomme da masticare, a volte di <strong>anoressizzanti</strong> o <strong>cocaina</strong>;</li>
+<li>la <strong>perdita dell&#39;appetito è rara</strong> fino alle fasi terminali: anzi c&#39;è un <strong>interesse estremo</strong> per il cibo (collezionano ricette, cucinano piatti elaborati per gli altri e godono nel vederli mangiare, senza toccare nulla);</li>
+<li><strong>nasconde il calo di peso</strong>: si veste <strong>a strati</strong>, non vuole togliersi le scarpe (pesanti) per la pesata, beve molta acqua prima. Non è una contraddizione: la paziente sa che cosa è vero, ma il suo <strong>peso &quot;ideale&quot;</strong> non coincide con quello degli altri, e l&#39;importante per lei è il <strong>controllo</strong>, anche a costo di morire;</li>
+<li><strong>disturbo dell&#39;immagine corporea</strong>: si vede <strong>grassa</strong> anche quando è <strong>emaciata</strong>, e pensa che gli altri <strong>esagerino</strong> la sua malattia (<strong>negazione</strong>). Il controllo sul peso dà un <strong>piacere</strong> simile a quello delle <strong>sostanze d&#39;abuso</strong>;</li>
+<li><strong>umore</strong>: frequenti <strong>depressione</strong>, <strong>ansia</strong>, tratti <strong>ossessivi</strong>, <strong>irritabilità</strong>, ritiro sociale; possibile <strong><a class="qref" id="qr14" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q981" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q981" title="Chiesto allo scritto: 1 quesito">comorbidità</a></strong> con il disturbo bipolare.</li>
+</ul>
+<p><strong>Complicanze mediche</strong> (da digiuno):</p>
+<p><strong>Il meccanismo comune</strong>: il <strong>deficit energetico</strong> attiva un <strong>risparmio metabolico</strong>, e da quello nascono i singoli segni.</p>
+<ul>
+<li>↓ conversione periferica di T4 in <strong>T3</strong> (con ↑ <strong>rT3</strong>) e ↑ <strong>tono vagale</strong> → <strong><a class="qref" id="qr15" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q973" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q973 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q982" title="Chiesto allo scritto: 2 quesiti">bradicardia</a></strong>, <strong>ipotermia</strong>, intolleranza al freddo, <strong>ipotensione</strong>; il catabolismo riduce la <strong>massa cardiaca</strong> → gittata bassa, prolasso mitralico, <strong>versamento pericardico</strong> (che regredisce con il recupero del peso e della T3).</li>
+<li><strong>Esaurimento del glicogeno</strong> epatico senza grasso di riserva da mobilizzare → <strong>ipoglicemia</strong>, fino a convulsioni e coma.</li>
+<li>↓ massa grassa → ↓ <strong>leptina</strong> → ↓ segnale <strong>kisspeptina-GnRH</strong> → ↓ LH e FSH → ↓ estrogeni: è un&#39;<strong>amenorrea ipotalamica</strong> (ipofisi e ovaio rispondono ancora: il GnRH pulsatile fa ricomparire il ciclo), reversibile con il peso. La leptina è un fattore importante ma <strong>non l&#39;unico</strong> (contano anche cortisolo e grelina).</li>
+<li><strong><a class="qref" id="qr16" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q973" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q973" title="Chiesto allo scritto: 1 quesito">Ipoestrogenismo</a></strong> + <strong>ipercortisolemia</strong> + <strong>resistenza al GH</strong> (GH alto con <strong>IGF-1 basso</strong>) → ↓ formazione osteoblastica e ↑ riassorbimento → <strong>osteopenia</strong> e <strong><a class="qref" id="qr17" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q973" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q973" title="Chiesto allo scritto: 1 quesito">osteoporosi</a></strong> precoci.</li>
+</ul>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Apparato</th>
+<th>Complicanze</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Generali</strong></td>
+<td><strong>cachessia</strong> (scapole e vertebre visibili), <strong>ipotermia</strong>, intolleranza al freddo</td>
+</tr>
+<tr>
+<td><strong>Cute e annessi</strong></td>
+<td><strong>lanugo</strong> (peluria fine diffusa), cute <strong>secca</strong> e <strong>giallastra</strong> (<strong>ipercarotenemia</strong>), alterazioni delle unghie, perdita di capelli, <strong>acrocianosi</strong>, edemi</td>
+</tr>
+<tr>
+<td><strong>Cardiovascolari</strong></td>
+<td><strong>bradicardia</strong> (anche sotto i 40 bpm), <strong>ipotensione</strong>, perdita di <strong>massa cardiaca</strong>, prolasso mitralico, <strong>QT lungo</strong>, <strong><a class="qref" id="qr18" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q973" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q973 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q982" title="Chiesto allo scritto: 2 quesiti">aritmie</a></strong> (con squilibri elettrolitici), versamento pericardico</td>
+</tr>
+<tr>
+<td><strong>Metaboliche</strong></td>
+<td><strong><a class="qref" id="qr19" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q982" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q982" title="Chiesto allo scritto: 1 quesito">ipokaliemia</a></strong>, iponatriemia, <strong>ipoglicemia</strong>, <strong>ipofosfatemia</strong>, ipercolesterolemia, aumento delle transaminasi; <strong>alcalosi metabolica ipokaliemica ipocloremica</strong> (con il vomito)</td>
+</tr>
+<tr>
+<td><strong>Gastrointestinali</strong></td>
+<td><strong>ritardato svuotamento gastrico</strong> (sazietà precoce, gonfiore), <strong>stipsi</strong>, dolore addominale</td>
+</tr>
+<tr>
+<td><strong>Endocrine</strong></td>
+<td><strong><a class="qref" id="qr20" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q970" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q970 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q973" title="Chiesto allo scritto: 2 quesiti">amenorrea</a></strong> ipotalamica (↓ GnRH, LH, FSH ed estrogeni), <strong>calo della libido</strong> (anche negli uomini, con ↓ testosterone), <strong>cortisolo aumentato</strong>, <strong>T3 bassa</strong> con TSH normale (sindrome del <strong>malato eutiroideo</strong>), ritardo <strong>puberale</strong> e della <strong>crescita</strong></td>
+</tr>
+<tr>
+<td><strong>Scheletriche</strong></td>
+<td><strong>osteopenia</strong> e <strong>osteoporosi</strong> (spesso <strong>irreversibili</strong> se l&#39;esordio è in adolescenza), fratture</td>
+</tr>
+<tr>
+<td><strong>Ematologiche</strong></td>
+<td><strong>leucopenia</strong>, anemia, trombocitopenia (midollo gelatinoso)</td>
+</tr>
+<tr>
+<td><strong>Neurologiche</strong></td>
+<td><strong>atrofia</strong> cerebrale (pseudo-atrofia reversibile), deficit cognitivi, convulsioni (ipoglicemia, iponatriemia)</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Complicanze da condotte di eliminazione</strong> (comuni con la bulimia):</p>
+<ul>
+<li><strong>elettrolitiche</strong> (ipokaliemia: il rischio più grave, per le <strong>aritmie</strong>);</li>
+<li><strong>gastrointestinali</strong>: <strong>ipertrofia delle ghiandole salivari</strong> (parotidi) con <strong>iperamilasemia</strong>, esofagite, <strong>Mallory-Weiss</strong>, disfunzioni intestinali da lassativi;</li>
+<li><strong>dentarie</strong>: <strong>erosione dello smalto</strong> (soprattutto sulla faccia <strong>interna</strong> degli incisivi superiori);</li>
+<li><strong>neurologiche</strong>: crisi convulsive.</li>
+</ul>
+<p><strong>La catena del vomito</strong>: perdita di <strong>HCl</strong> → <strong>alcalosi metabolica ipocloremica</strong> e <strong>contrazione di volume</strong> → attivazione del sistema <strong>renina-angiotensina-aldosterone</strong> → il rene trattiene Na⁺ ed elimina <strong>K⁺</strong> e H⁺ → <strong>ipokaliemia</strong> (che a sua volta mantiene l&#39;alcalosi). È la <strong>pseudo-sindrome di Bartter</strong>. L&#39;aldosterone resta alto <strong>anche dopo</strong> la sospensione del vomito: per questo, quando la paziente smette, compaiono <strong>edemi</strong> rapidi e un apparente aumento di peso, che vanno <strong>spiegati in anticipo</strong>, altrimenti vengono letti come &quot;sono ingrassata&quot; e si ricomincia. Si corregge con <strong>reidratazione</strong> (fisiologica, che spegne il sistema RAA) e <strong>potassio</strong>. L&#39;abuso di <strong>lassativi</strong> dà invece perdita di liquidi e di K⁺ con le feci, con tendenza all&#39;<strong>acidosi</strong> metabolica anziché all&#39;alcalosi.</p>
+<ul>
+<li><strong><a class="qref" id="qr21" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q985" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q985" title="Chiesto allo scritto: 1 quesito">cardiache</a></strong>: l&#39;ipokaliemia (e l&#39;ipomagnesiemia) <strong>allunga il QT</strong> e predispone ad <strong>aritmie ventricolari</strong> anche fatali.</li>
+<li><strong>Sindrome dell&#39;arteria mesenterica superiore</strong>: con il forte dimagrimento si perde il cuscinetto adiposo tra aorta e mesenterica superiore, che comprime la <strong>terza porzione del duodeno</strong>: sazietà precoce, dolore post-prandiale, <strong>vomito</strong>. È una conseguenza della <strong>perdita di peso</strong>, non del vomito autoindotto.</li>
+</ul>
+<aside class="callout c-attenzione"><p class="callout-title">Attenzione: Sindrome da rialimentazione (<em>refeeding syndrome</em>)</p><p>Nei primi giorni di rialimentazione, l&#39;<strong>insulina</strong> sposta <strong>fosfato</strong>, <strong>potassio</strong> e <strong>magnesio</strong> dentro le cellule. Ne seguono:</p>
+<ul>
+<li><strong>ipofosfatemia</strong> grave (il segno più tipico);</li>
+<li>ipokaliemia e ipomagnesiemia;</li>
+<li><strong>ritenzione di sodio e acqua</strong> con <strong>scompenso cardiaco</strong>;</li>
+<li><strong>aritmie</strong>, insufficienza respiratoria, delirium, crisi epilettiche, <strong>morte</strong>.</li>
+</ul>
+<p><strong>Prevenzione</strong>: rialimentare <strong>gradualmente</strong> (ma senza essere troppo cauti: le linee guida attuali permettono di partire da circa 1400-2000 kcal/die con un attento monitoraggio), dosare e <strong>integrare</strong> fosfato, potassio e magnesio, dare <strong>tiamina</strong> prima dell&#39;alimentazione, <strong>monitorare</strong> quotidianamente elettroliti, ECG ed edemi nella prima settimana.</p>
+<p>Gli appunti non citano questa complicanza, che è la principale causa di morte <strong>evitabile</strong> all&#39;inizio del trattamento.</p>
+</aside>
+<p><strong>Perché la rialimentazione è pericolosa</strong>: nel digiuno prolungato l&#39;organismo passa a bruciare grassi, l&#39;insulina crolla e le riserve di <strong>fosforo</strong>, potassio e magnesio si svuotano, anche se la fosfatemia resta a lungo normale. Quando arrivano di nuovo i carboidrati, l&#39;insulina risale di colpo → le cellule riprendono a captare <strong>glucosio</strong> e insieme a esso <strong>fosfato</strong>, potassio e magnesio → la fosfatemia nel sangue precipita proprio mentre la domanda di <strong>ATP</strong> è massima. Da qui ogni segno: senza ATP e con poco <strong>2,3-DPG</strong> nei globuli rossi il cuore (già assottigliato dalla malnutrizione) non regge il carico → <strong>scompenso</strong> e <strong>aritmie</strong>; il diaframma si affatica → insufficienza respiratoria; il sistema nervoso soffre → confusione e <strong>crisi epilettiche</strong>; in parallelo l&#39;insulina trattiene <strong>sodio e acqua</strong> → edemi. La <strong>tiamina</strong> va data prima perché il carico di glucosio consuma le ultime riserve e può scatenare una <strong>Wernicke</strong>. Il rischio è massimo nelle <strong>prime 72 ore</strong> e nella prima settimana, soprattutto con BMI molto basso, digiuno di oltre 5-10 giorni, calo di peso rapido o elettroliti già alterati.</p>
+<p><strong>Esami</strong>: non servono alla diagnosi, ma valutano il <strong>grado di compromissione</strong>: <strong>elettroliti</strong> (K⁺, Na⁺, fosfato, Mg²⁺), glicemia, funzione <strong>epatica</strong> e <strong>renale</strong>, emocromo, <strong>ECG</strong> (bradicardia, QTc), <strong>parametri vitali</strong> (pressione, frequenza, temperatura, anche in <strong>ortostatismo</strong>), peso e <strong>BMI</strong>, <strong>MOC</strong> (densità ossea) se l&#39;amenorrea dura da oltre 6-12 mesi.</p>
+<h3 id="decorso">Decorso</h3>
+<ul>
+<li>Circa il <strong>50%</strong> raggiunge una <strong>remissione stabile</strong>, circa il <strong>30%</strong> migliora con <strong>sintomi residui</strong>, circa il <strong>20%</strong> ha un decorso <strong>cronico</strong>. Nella pratica le percentuali variano molto fra gli studi.</li>
+<li>Il passaggio verso <strong><a class="qref" id="qr22" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q971" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q971 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q974 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q990" title="Chiesto allo scritto: 3 quesiti">bulimia</a></strong> o <strong>BED</strong> è frequente.</li>
+<li><strong>Fattori che cronicizzano</strong> il disturbo:<ul>
+<li><strong>persistenza</strong> dei fattori scatenanti (prese in giro, ipercriticismo familiare);</li>
+<li><strong>rinforzi positivi</strong> iniziali al dimagrimento (complimenti, soprattutto se c&#39;era un lieve sovrappeso);</li>
+<li><strong>vantaggi secondari</strong> (controllo sulla vita familiare, evitamento delle responsabilità);</li>
+<li><strong>stabilizzazione</strong> delle dinamiche familiari (l&#39;attenzione si sposta sulla figlia malata e i conflitti di coppia non si affrontano);</li>
+<li><strong>effetti del digiuno</strong> (disturbi cognitivi e del sonno, depressione, isolamento);</li>
+<li><strong>alterazioni gastrointestinali</strong> (lo svuotamento gastrico rallentato aumenta il senso di pienezza e di gonfiore).</li>
+</ul>
+</li>
+</ul>
+<h3 id="criteri-dsm-5">Criteri DSM-5</h3>
+<ul>
+<li><strong>A.</strong> <strong>Restrizione</strong> dell&#39;apporto energetico rispetto al fabbisogno, che porta a un <strong>peso corporeo significativamente basso</strong> per età, sesso, traiettoria di sviluppo e salute fisica (inferiore al minimo normale o, nei bambini e negli adolescenti, inferiore a quello minimo atteso).</li>
+<li><strong>B.</strong> <strong>Intensa paura</strong> di aumentare di peso o di diventare grassi, <strong>oppure</strong> un <strong>comportamento persistente</strong> che interferisce con l&#39;aumento di peso, anche se il peso è significativamente basso.</li>
+<li><strong>C.</strong> <strong>Alterazione</strong> del modo in cui il soggetto vive il <strong>peso</strong> o la <strong>forma</strong> del proprio corpo, <strong>eccessiva influenza</strong> del peso o della forma sui livelli di autostima, oppure <strong>persistente mancanza di riconoscimento</strong> della <strong>gravità</strong> dell&#39;attuale condizione di sottopeso.</li>
+</ul>
+<p><strong>Sottotipi</strong> (negli ultimi 3 mesi):</p>
+<ul>
+<li><strong>restrittivo</strong>: dieta, digiuno, esercizio fisico eccessivo;</li>
+<li><strong>con abbuffate/condotte di eliminazione</strong>: abbuffate ricorrenti e/o vomito autoindotto, lassativi, diuretici, clisteri.</li>
+</ul>
+<p><strong>Gravità negli adulti</strong> (BMI):</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Gravità</th>
+<th>BMI (kg/m²)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Lieve</td>
+<td><strong>≥17</strong></td>
+</tr>
+<tr>
+<td>Moderata</td>
+<td><strong>16-16,99</strong></td>
+</tr>
+<tr>
+<td>Grave</td>
+<td><strong>15-15,99</strong></td>
+</tr>
+<tr>
+<td>Estrema</td>
+<td><strong>&lt;15</strong></td>
+</tr>
+</tbody></table>
+</div>
+<p>Nei bambini e negli adolescenti si usano i <strong>percentili</strong> di BMI per età.</p>
+<aside class="callout c-esame"><p class="callout-title">All'esame: Cosa è cambiato dal DSM-IV al DSM-5</p><div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Criterio</th>
+<th>DSM-IV</th>
+<th>DSM-5</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>A</strong> (peso)</td>
+<td>peso <strong>inferiore all&#39;85%</strong> del peso atteso</td>
+<td><strong>peso significativamente basso</strong> per età, sesso e sviluppo, senza una soglia fissa: si guardano le <strong>curve dei percentili</strong>. Per esempio una ragazza di 18 anni alta 168 cm dovrebbe pesare almeno circa 54 kg (BMI circa 19): se scende sotto, bisogna preoccuparsi <strong>senza aspettare</strong> che arrivi a 30 kg</td>
+</tr>
+<tr>
+<td><strong>B</strong> (paura di ingrassare)</td>
+<td>paura intensa</td>
+<td>paura intensa <strong>oppure comportamenti</strong> che impediscono l&#39;aumento di peso (i metodi sono spesso fantasiosi e difficili da scoprire, anche per il personale esperto). Serve per le pazienti che <strong>negano</strong> la paura</td>
+</tr>
+<tr>
+<td><strong>C</strong> (immagine corporea)</td>
+<td></td>
+<td>immutato nella sostanza: allo specchio si vedono <strong>grasse</strong> anche quando sono <strong>emaciate</strong></td>
+</tr>
+<tr>
+<td><strong>D</strong> (<strong>amenorrea</strong>)</td>
+<td><strong>richiesta</strong></td>
+<td><strong>eliminata</strong>, per 3 motivi: la malattia può esordire <strong>prima del menarca</strong>; l&#39;amenorrea compare in molte <strong>altre condizioni</strong>; e così si includono anche i <strong>maschi</strong> e le donne che assumono <strong>contraccettivi</strong></td>
+</tr>
+</tbody></table>
+</div>
+</aside>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: I criteri dell&#39;anoressia: &quot;<strong>P-P-I</strong>&quot; (&quot;<strong>P</strong>oco <strong>P</strong>eso, <strong>P</strong>aura, <strong>I</strong>mmagine&quot;)</p><p><strong>P</strong>eso significativamente basso (da restrizione), <strong>P</strong>aura di ingrassare (o comportamenti che lo impediscono), <strong>I</strong>mmagine corporea alterata (o negazione della gravità). Sottotipo <strong>restrittivo</strong> o <strong>con abbuffate/eliminazione</strong>. Gravità da BMI: &quot;<strong>17-16-15</strong>&quot;.</p>
+</aside>
+<h3 id="diagnosi-differenziale">Diagnosi differenziale</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Condizione</th>
+<th>Distinzione</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Malattie organiche</strong></td>
+<td><strong>tumori</strong> cerebrali (soprattutto <strong>ipotalamici</strong>: lesione dei centri della fame e della sazietà) o sistemici, <strong>ipertiroidismo</strong>, <strong>diabete di tipo 1</strong>, <strong>celiachia</strong> e malattie infiammatorie intestinali, Addison, <strong>AIDS</strong>, tubercolosi. Nell&#39;organico <strong>manca</strong> la paura di ingrassare e l&#39;alterazione dell&#39;immagine corporea</td>
+</tr>
+<tr>
+<td><strong>Bulimia nervosa</strong></td>
+<td>peso di solito <strong>normale</strong>; nella BN la paziente è più consapevole del disturbo. Nell&#39;AN ci sono una <strong>variazione di peso</strong> maggiore, <strong>anosognosia</strong>, rischio <strong>suicidario</strong> e <strong><a class="qref" id="qr23" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q985" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q985" title="Chiesto allo scritto: 1 quesito">mortalità</a></strong> più alti</td>
+</tr>
+<tr>
+<td><strong>Depressione maggiore</strong></td>
+<td>l&#39;inappetenza è <strong>reale</strong>; la paziente <strong>non</strong> ha paura di ingrassare e non concentra l&#39;attenzione sul cibo; la depressione <strong>persiste</strong> dopo il recupero del peso</td>
+</tr>
+<tr>
+<td><strong>DOC</strong></td>
+<td>nell&#39;AN il pensiero sul peso è un&#39;<strong>idea prevalente</strong> (egosintonica), non un&#39;ossessione egodistonica. Spesso coesistono</td>
+</tr>
+<tr>
+<td><strong>Fobie</strong> del cibo (paura di soffocare o di vomitare)</td>
+<td>paura del cibo <strong>senza</strong> alterazione dell&#39;immagine corporea e senza desiderio di magrezza</td>
+</tr>
+<tr>
+<td><strong>Disturbo da dismorfismo corporeo</strong></td>
+<td>la preoccupazione riguarda un <strong>difetto specifico</strong>, senza il legame fra <strong>cibo</strong> e modificazione del <strong><a class="qref" id="qr24" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q990" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q990" title="Chiesto allo scritto: 1 quesito">corpo</a></strong></td>
+</tr>
+<tr>
+<td><strong>ARFID</strong></td>
+<td>restrizione <strong>senza</strong> preoccupazioni per il peso o la forma</td>
+</tr>
+<tr>
+<td>Schizofrenia, disturbi di personalità, somatizzazione, conversione</td>
+<td>possono ridurre l&#39;alimentazione, ma <strong>senza</strong> l&#39;alterazione dell&#39;immagine corporea</td>
+</tr>
+</tbody></table>
+</div>
+<h3 id="terapia">Terapia</h3>
+<p><strong>Approccio multidisciplinare</strong>: psichiatra, psicologo, nutrizionista, internista o pediatra.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Intervento</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Riabilitazione nutrizionale</strong> (indispensabile)</td>
+<td><strong>piano alimentare</strong> strutturato, flessibile ma definito nell&#39;apporto calorico, con <strong>aumento graduale</strong>; obiettivo di aumento di peso di circa <strong>0,5-1 kg a settimana</strong> in ospedale e <strong>0,25-0,5 kg</strong> in ambulatorio; obiettivo finale un peso sano e, nelle donne, la <strong>ripresa del ciclo</strong> mestruale (nei pazienti molto oppositivi almeno la normalizzazione dei <strong>parametri biochimici</strong>). <strong>Integratori</strong>, pasti piccoli e frequenti (anche <strong>omogeneizzati</strong>)</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr25" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q981" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q981" title="Chiesto allo scritto: 1 quesito">Psicoterapia</a></strong> (sempre <strong>insieme</strong> alla riabilitazione nutrizionale: la psicoterapia da sola non funziona in un cervello denutrito)</td>
+<td><strong>adolescenti</strong>: la <strong>terapia familiare basata sulla famiglia</strong> (FBT o metodo <strong>Maudsley</strong>) è la <strong>prima scelta</strong>; per il docente Alinovi la terapia <strong>familiare</strong> è &quot;<strong>la chiave</strong>&quot;<br><strong>adulti</strong>: <strong>CBT-E</strong> (CBT potenziata), MANTRA, gestione clinica specialistica di supporto, psicoterapia <strong>psicodinamica</strong> focale<br>la terapia di <strong>gruppo</strong> è poco efficace nell&#39;AN</td>
+</tr>
+<tr>
+<td><strong>Farmaci</strong></td>
+<td><strong>poco efficaci</strong> sui sintomi centrali: <strong><a class="qref" id="qr26" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q981" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q981" title="Chiesto allo scritto: 1 quesito">nessun</a></strong> farmaco ha un&#39;indicazione specifica. L&#39;<strong><a class="qref" id="qr27" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q981" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q981" title="Chiesto allo scritto: 1 quesito">olanzapina</a></strong> a basse dosi (2,5-10 mg) può aiutare l&#39;aumento di peso e ridurre ansia e rimuginio (off-label). Gli <strong>antidepressivi</strong> si usano solo per la <strong>comorbidità</strong> (depressione, DOC) e funzionano poco nel sottopeso. La ciproeptadina (oressizzante) è citata negli appunti, con prove scarse. Supplementi di <strong>calcio</strong> e <strong>vitamina D</strong>; la terapia <strong>ormonale</strong> <strong>non</strong> previene l&#39;osteoporosi</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Benzodiazepine e terapie farmacologiche</p><p>Gli appunti indicano un uso frequente di benzodiazepine nell&#39;AN. Si possono usare <strong>brevemente</strong> per l&#39;<strong>ansia prima dei pasti</strong>, ma non sono una terapia del disturbo. Inoltre gli antipsicotici tipici (aloperidolo) non sono raccomandati.</p>
+</aside>
+<h4 id="ricovero">Ricovero</h4>
+<p><strong>Indicazioni</strong> (le soglie variano fra adulti e adolescenti):</p>
+<ul>
+<li><strong>instabilità medica</strong>:<ul>
+<li><strong>bradicardia</strong> (sotto 40 bpm nell&#39;adulto, sotto 50 nell&#39;adolescente);</li>
+<li><strong>ipotensione</strong> (sotto 90/45) o <strong>ipotensione ortostatica</strong> marcata;</li>
+<li><strong>ipotermia</strong> (sotto 35,5 °C);</li>
+<li><strong><a class="qref" id="qr28" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q985" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q985" title="Chiesto allo scritto: 1 quesito">squilibri elettrolitici</a></strong> (K⁺ sotto 3 mEq/l, ipofosfatemia);</li>
+<li><strong>sincope</strong>, aritmie, QTc lungo;</li>
+</ul>
+</li>
+<li><strong>BMI molto basso</strong> (per esempio sotto <strong>15</strong> nell&#39;adulto; gli appunti indicano sotto 14) o <strong>calo rapido</strong> (gli appunti indicano oltre il 20% del peso per un reparto di medicina e oltre il 30% per la psichiatria);</li>
+<li><strong>rifiuto totale</strong> del cibo o dell&#39;acqua;</li>
+<li><strong>fallimento</strong> del trattamento ambulatoriale;</li>
+<li><strong>rischio suicidario</strong>, sintomi psicotici o depressivi gravi, autolesionismo;</li>
+<li>dinamiche familiari tali da rendere necessario un <strong>allontanamento</strong> temporaneo.</li>
+</ul>
+<p><strong>Gestione in reparto</strong>:</p>
+<ul>
+<li><strong>alleanza</strong> fra la famiglia e l&#39;équipe (la paziente non vuole essere curata): fermezza, con <strong>rinforzi positivi</strong> (elogi e privilegi quando migliora) e <strong>negativi</strong> (limitare l&#39;attività fisica e l&#39;accesso ai lassativi);</li>
+<li><strong>pesare</strong> la paziente a orari <strong>regolari</strong> (in camice, dopo aver urinato), registrare <strong>entrate e uscite</strong> di liquidi, monitorare gli <strong>elettroliti</strong>;</li>
+<li><strong>sorvegliare</strong> la paziente nelle <strong>2 ore dopo il pasto</strong> (vomito, attività fisica);</li>
+<li>trattare la <strong>stipsi</strong> con <strong>emollienti</strong> e fibre, <strong>mai con lassativi</strong>;</li>
+<li>se l&#39;alimentazione volontaria non è possibile anche con il personale presente: <strong>sondino naso-gastrico</strong>; nei casi estremi <strong>nutrizione parenterale</strong> (con più rischi, poco indicata nelle pazienti oppositive).</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: TSO nell&#39;anoressia</p><p>Gli appunti affermano che &quot;<strong>non si può fare un TSO</strong> a una paziente anoressica&quot;, perché mancherebbero i criteri e perché le pazienti di solito accettano il ricovero. In realtà:</p>
+<ul>
+<li>la <strong>maggior parte</strong> delle pazienti accetta un ricovero <strong>volontario</strong>, e l&#39;approccio preferibile è sempre quello <strong>motivazionale</strong>;</li>
+<li>però, se ci sono i <strong>tre criteri</strong> del TSO (alterazioni psichiche che richiedono <strong>interventi urgenti</strong>, <strong>rifiuto</strong> delle cure, <strong>impossibilità</strong> di misure extraospedaliere), per esempio in una paziente in <strong>pericolo di vita</strong> che rifiuta l&#39;alimentazione, il TSO è <strong>legalmente possibile</strong> ed è usato, anche se raramente, soprattutto per avviare una nutrizione salvavita.</li>
+</ul>
+</aside>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Disturbi alimentari</p><p><strong>Frequenza all&#39;orale</strong>: <strong>molto frequente</strong> (anoressia 5, binge 4, x100). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li>Complicanza da dire: <strong>ipokaliemia</strong> con QT lungo. <strong>Fornaro</strong>: differenze AN, BN, BED; BED con stabilizzanti. <strong>De Bartolomeis</strong>: prima ciò che hanno in comune, poi le differenze. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<h2 id="bulimia-nervosa">Bulimia nervosa</h2>
+<ul>
+<li>È <strong>più frequente</strong> dell&#39;AN ma in genere <strong>meno grave</strong>.</li>
+<li>Esordio <strong>più tardivo</strong> (tarda adolescenza, giovane età adulta).</li>
+<li>Circa l&#39;<strong>1-3%</strong> delle giovani donne.</li>
+</ul>
+<p><strong>Eziopatogenesi</strong>:</p>
+<ul>
+<li><strong>biologica</strong>: alterazioni <strong>serotoninergiche</strong> (risposta agli SSRI), dei circuiti della <strong>ricompensa</strong> (dopamina, oppioidi) e del <strong>controllo degli impulsi</strong>;</li>
+<li><strong>sociale</strong>: <strong>successo</strong> e <strong>magrezza</strong> come valori imprescindibili e collegati;</li>
+<li><strong>familiare</strong>: famiglie <strong>burrascose</strong> e <strong>conflittuali</strong>, meno &quot;unite&quot; in apparenza;</li>
+<li><strong>psicodinamica</strong>: le pazienti si sentono <strong>abbandonate</strong> e <strong>rifiutate</strong>, hanno <strong>difficoltà di separazione</strong>, usano <strong>scissione</strong> e <strong>idealizzazione</strong>, hanno spesso storie <strong>traumatiche</strong>. La forte <strong>ambivalenza</strong> verso le figure significative si esprime nella dinamica <strong>ingestione/rigetto</strong> del cibo.</li>
+</ul>
+<h3 id="clinica-2">Clinica</h3>
+<p><strong>Le abbuffate</strong> (crisi bulimiche):</p>
+<ul>
+<li>assunzione <strong>furtiva</strong> e <strong>solitaria</strong>, <strong>rapida</strong> e <strong>vorace</strong>, a volte quasi senza masticare;</li>
+<li>soprattutto cibi <strong>dolci</strong> e ipercalorici; nei casi di <strong>perdita totale del controllo</strong> anche cibi disordinati o con <strong>associazioni disgustose</strong>;</li>
+<li>dopo l&#39;abbuffata: <strong>intensa tristezza</strong>, <strong>vergogna</strong>, <strong>colpa</strong> (&quot;<strong>angoscia post-abbuffata</strong>&quot;).</li>
+</ul>
+<p><strong>Le condotte compensatorie</strong>:</p>
+<ul>
+<li><strong><a class="qref" id="qr29" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q974" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q974" title="Chiesto allo scritto: 1 quesito">di eliminazione</a></strong>: <strong>vomito autoindotto</strong> (con le dita in gola o con oggetti come uno spazzolino: riduce il gonfiore e permette di continuare a mangiare senza paura di ingrassare), <strong>lassativi</strong>, <strong>diuretici</strong>, clisteri;</li>
+<li><strong>senza eliminazione</strong>: <strong>digiuno</strong>, <strong>esercizio fisico eccessivo</strong>.</li>
+</ul>
+<p><strong>Altri aspetti</strong>:</p>
+<ul>
+<li>le pazienti sono <strong>assillate</strong> dall&#39;<strong>aspetto</strong> e dal <strong>giudizio</strong> altrui, desiderano essere <strong>sessualmente attraenti</strong>, sono più <strong>attive sessualmente</strong> delle anoressiche, con relazioni a volte <strong>autodistruttive</strong>;</li>
+<li><strong><a class="qref" id="qr30" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q976" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q976 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q978" title="Chiesto allo scritto: 2 quesiti">impulsività</a></strong> generale.</li>
+</ul>
+<p><strong>Segni fisici</strong> (meno gravi che nell&#39;AN):</p>
+<ul>
+<li><strong>squilibri elettrolitici</strong>: <strong>ipokaliemia</strong> da vomito o lassativi, <strong>alcalosi metabolica ipocloremica</strong>;</li>
+<li><strong>sindrome di Mallory-Weiss</strong> (lacerazioni esofago-gastriche), raramente rottura esofagea (sindrome di <strong>Boerhaave</strong>) o <strong>dilatazione e rottura gastrica</strong> dopo un&#39;abbuffata;</li>
+<li><strong>erosione dello smalto</strong> e <strong>carie</strong>;</li>
+<li><strong>segno di Russell</strong>: <strong>calli</strong> ed escoriazioni sul <strong>dorso della mano</strong> e delle nocche, per lo sfregamento con gli incisivi nel provocare il vomito;</li>
+<li><strong>ipertrofia delle parotidi</strong> (&quot;<strong>faccia da criceto</strong>&quot;), con <strong>iperamilasemia</strong>;</li>
+<li>peso di solito <strong>normale</strong> o in lieve sovrappeso, mestruazioni spesso regolari.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Bulimia: &quot;i segni del vomito&quot; = &quot;<strong>R-P-D-K</strong>&quot;</p><p><strong>R</strong>ussell (calli sulle nocche), <strong>P</strong>arotidi ingrossate (faccia da criceto), <strong>D</strong>enti erosi, <strong>K</strong>alio (potassio) basso con alcalosi.</p>
+</aside>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: &quot;Facies a gatto&quot;</p><p>Gli appunti scrivono &quot;facies a gatto&quot;: l&#39;ipertrofia delle parotidi dà la classica &quot;<strong>faccia da criceto</strong>&quot; o da scoiattolo (<em>chipmunk face</em>).</p>
+</aside>
+<p><strong>Comorbidità</strong>:</p>
+<ul>
+<li><strong>disturbi dell&#39;umore</strong> (depressione, bipolare);</li>
+<li><strong>disturbi del controllo degli impulsi</strong>, <strong>uso di sostanze</strong> (alcol);</li>
+<li><strong><a class="qref" id="qr31" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q967" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q967 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q979 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q988" title="Chiesto allo scritto: 3 quesiti">disturbi di personalità</a></strong> (soprattutto del <strong><a class="qref" id="qr32" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q979" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q979 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q988" title="Chiesto allo scritto: 2 quesiti">cluster B</a></strong>: <strong>borderline</strong>);</li>
+<li><strong>disturbi dissociativi</strong>, autolesionismo.</li>
+</ul>
+<p><strong>Decorso</strong>: in genere <strong>cronico</strong> con <strong>recidive</strong> e <strong>remissioni</strong>, ma con prognosi <strong>migliore</strong> dell&#39;AN. Fra le pazienti in trattamento circa il <strong>50%</strong> va in remissione, con buona tenuta dei risultati a 5 anni, ma spesso con sintomi residui. Una minoranza ha forme aggressive che richiedono il ricovero.</p>
+<h3 id="criteri-dsm-5-2">Criteri DSM-5</h3>
+<ul>
+<li><strong>A.</strong> <strong>Abbuffate ricorrenti</strong>, ciascuna caratterizzata da:<ol>
+<li>mangiare in un <strong>periodo definito</strong> (per esempio entro 2 ore) una quantità di cibo <strong>chiaramente superiore</strong> a quella che la maggior parte delle persone mangerebbe nello stesso tempo e nelle stesse circostanze;</li>
+<li><strong>sensazione di perdere il controllo</strong> durante l&#39;episodio.</li>
+</ol>
+</li>
+<li><strong>B.</strong> <strong>Condotte compensatorie</strong> inappropriate e ricorrenti per prevenire l&#39;aumento di peso: <strong>vomito</strong> autoindotto, <strong>lassativi</strong>, <strong>diuretici</strong> o altri farmaci, <strong>digiuno</strong>, <strong>esercizio fisico</strong> eccessivo.</li>
+<li><strong>C.</strong> Abbuffate e condotte compensatorie si verificano <strong>in media almeno 1 volta alla settimana per 3 mesi</strong>.</li>
+<li><strong>D.</strong> I <strong>livelli di autostima</strong> sono <strong>indebitamente influenzati</strong> dalla <strong>forma</strong> e dal <strong>peso</strong> del corpo.</li>
+<li><strong>E.</strong> Il disturbo <strong>non</strong> si verifica <strong>esclusivamente</strong> durante episodi di <strong>anoressia nervosa</strong>.</li>
+</ul>
+<p><strong>Gravità</strong> (episodi compensatori a settimana): <strong>lieve</strong> 1-3, <strong>moderata</strong> 4-7, <strong><a class="qref" id="qr33" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q972" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q972" title="Chiesto allo scritto: 1 quesito">grave</a></strong> 8-13, <strong>estrema</strong> 14 o più.</p>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Frequenza delle abbuffate</p><p>Gli appunti indicano <strong>2 volte alla settimana</strong> negli ultimi 3 mesi: è il criterio del <strong>DSM-IV</strong>. Il <strong>DSM-5</strong> ha abbassato la soglia a <strong>almeno 1 volta alla settimana</strong> per <strong>3 mesi</strong>, sia per la bulimia sia per il BED.</p>
+</aside>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Bulimia: &quot;<strong>1 a settimana per 3 mesi</strong>&quot; + &quot;<strong>mangia, perde il controllo, compensa, si giudica dal peso</strong>&quot;</p></aside>
+<h3 id="diagnosi-differenziale-2">Diagnosi differenziale</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Condizione</th>
+<th>Distinzione</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Anoressia nervosa</strong> (sottotipo con abbuffate/eliminazione)</td>
+<td>se il peso è <strong>significativamente basso</strong>, la diagnosi è <strong>AN</strong>, non bulimia</td>
+</tr>
+<tr>
+<td><strong>Binge eating disorder</strong></td>
+<td><strong>niente</strong> condotte compensatorie regolari</td>
+</tr>
+<tr>
+<td><strong>Sindrome di Kleine-Levin</strong></td>
+<td><strong>adolescenti maschi</strong> con episodi di <strong>ipersonnia</strong>, <strong>iperfagia</strong>, <strong>ipersessualità</strong> e alterazioni cognitive, che durano giorni o settimane</td>
+</tr>
+<tr>
+<td><strong>Diabete</strong>, ipotalamopatie</td>
+<td><strong>iperfagia</strong> e <strong>polidipsia</strong> sono presenti anche nel diabete scompensato</td>
+</tr>
+<tr>
+<td>Depressione con caratteristiche atipiche, disturbo borderline</td>
+<td>abbuffate senza i criteri completi</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Il nome della sindrome</p><p>Gli appunti scrivono &quot;sindrome di <strong>Clein-Levine</strong>&quot;: il nome corretto è sindrome di <strong>Kleine-Levin</strong>.</p>
+</aside>
+<h3 id="terapia-2">Terapia</h3>
+<ul>
+<li><strong>Multidisciplinare</strong>: valutazione e terapia <strong>nutrizionale</strong> (pasti <strong>regolari</strong>, che riducono le abbuffate), psicoterapia, farmaci.</li>
+<li><strong>CBT (CBT-E)</strong>: <strong>prima scelta</strong>, anche <strong>da sola</strong>. Riduce le abbuffate e le condotte compensatorie e corregge le distorsioni su peso e alimentazione. Utili anche la psicoterapia <strong><a class="qref" id="qr34" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q976" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q976 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q977" title="Chiesto allo scritto: 2 quesiti">interpersonale</a></strong>, la terapia di <strong>gruppo</strong> (efficace nella bulimia) e la terapia <strong>familiare</strong> negli adolescenti.</li>
+<li><strong>Farmaci</strong>: <strong>fluoxetina 60 mg/die</strong> (dose più alta di quella antidepressiva), l&#39;<strong>unico</strong> con indicazione registrata. Nel discontrollo degli impulsi e nella comorbidità bipolare si usano stabilizzanti dell&#39;umore (valproato, carbamazepina, topiramato off-label).</li>
+<li>Il <strong>ricovero</strong> è raramente necessario (c&#39;è meno negazione del disturbo): serve per le <strong>complicanze mediche</strong> delle condotte di eliminazione, per <strong>discontrollo impulsivo</strong> grave, <strong>abuso di sostanze</strong> o <strong>tentativi di suicidio</strong>.</li>
+</ul>
+<aside class="callout c-attenzione"><p class="callout-title">Attenzione: Farmaci da evitare nella bulimia</p><ul>
+<li>Il <strong>bupropione</strong> è <strong>controindicato</strong> nei disturbi alimentari, per l&#39;alto rischio di <strong>crisi epilettiche</strong> (in presenza di squilibri elettrolitici).</li>
+<li>Le <strong>benzodiazepine</strong> sono <strong>sconsigliate</strong>, per la tendenza all&#39;<strong>abuso</strong>.</li>
+</ul>
+</aside>
+<h3 id="confronto-della-terapia-fra-anoressia-e-bulimia">Confronto della terapia fra anoressia e bulimia</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong>Anoressia nervosa</strong></th>
+<th><strong>Bulimia nervosa</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Riabilitazione nutrizionale</td>
+<td><strong>indispensabile</strong></td>
+<td>utile (regolarizzare i pasti)</td>
+</tr>
+<tr>
+<td>Psicoterapia</td>
+<td>sempre <strong>con</strong> la riabilitazione nutrizionale; <strong>FBT</strong> negli adolescenti</td>
+<td><strong>CBT</strong> anche <strong>da sola</strong></td>
+</tr>
+<tr>
+<td>Terapia di gruppo</td>
+<td>poco efficace</td>
+<td><strong>utile</strong></td>
+</tr>
+<tr>
+<td>Farmaci</td>
+<td><strong>nessuno</strong> registrato; olanzapina off-label</td>
+<td><strong>fluoxetina 60 mg</strong> (registrata)</td>
+</tr>
+<tr>
+<td>Benzodiazepine</td>
+<td>uso breve per l&#39;ansia dei pasti</td>
+<td><strong>controindicate</strong> (abuso)</td>
+</tr>
+<tr>
+<td>Ricovero</td>
+<td><strong>frequente</strong> (instabilità medica)</td>
+<td><strong>raro</strong> (complicanze, impulsività, suicidio)</td>
+</tr>
+</tbody></table>
+</div>
+<h2 id="disturbo-da-binge-eating-bed">Disturbo da binge eating (BED)</h2>
+<ul>
+<li>Introdotto come diagnosi autonoma nel <strong>DSM-5</strong>. È il <strong>DCA più frequente</strong> ed è spesso associato a <strong>obesità</strong>.</li>
+<li><strong>Abbuffate</strong> ricorrenti con <strong><a class="qref" id="qr35" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q971" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q971" title="Chiesto allo scritto: 1 quesito">perdita di controllo</a></strong>, ma <strong>senza</strong> condotte compensatorie regolari: per questo porta all&#39;<strong>aumento di peso</strong>.</li>
+<li><strong>Fattori scatenanti</strong> delle abbuffate: <strong>diete</strong> troppo restrittive, tentativo di <strong>calmare emozioni</strong> spiacevoli, stress, <strong>noia</strong>.</li>
+<li>Dopo un breve sollievo l&#39;abbuffata porta a <strong>umore depresso</strong>, <strong>vergogna</strong> e <strong>calo dell&#39;autostima</strong>.</li>
+<li>A differenza dell&#39;obesità &quot;comune&quot;, il nucleo è la <strong>perdita del controllo</strong>: non è chi mangia sempre tanto, ma chi ha <strong>episodi improvvisi e impulsivi</strong> in cui sente di <strong>non poter smettere</strong>.</li>
+</ul>
+<p><strong>Criteri DSM-5</strong>:</p>
+<ul>
+<li><strong>A.</strong> <strong>Abbuffate ricorrenti</strong> (grande quantità di cibo in un tempo definito + <strong>perdita di controllo</strong>).</li>
+<li><strong>B.</strong> Le abbuffate si associano ad <strong>almeno 3</strong> fra:<ol>
+<li>mangiare <strong>molto più rapidamente</strong> del normale;</li>
+<li>mangiare fino a sentirsi <strong>sgradevolmente pieni</strong>;</li>
+<li>mangiare grandi quantità <strong>senza avere fame</strong>;</li>
+<li>mangiare <strong>da soli</strong> per l&#39;<strong>imbarazzo</strong>;</li>
+<li>sentirsi <strong>disgustati</strong>, <strong>depressi</strong> o molto <strong>in colpa</strong> dopo.</li>
+</ol>
+</li>
+<li><strong>C.</strong> <strong>Marcato disagio</strong> per le abbuffate.</li>
+<li><strong>D.</strong> <strong>Almeno 1 volta alla settimana per 3 mesi</strong>.</li>
+<li><strong>E.</strong> <strong>Nessuna</strong> condotta compensatoria regolare, e non si verifica solo nel corso di bulimia o anoressia.</li>
+</ul>
+<p><strong>Gravità</strong> (abbuffate a settimana): lieve 1-3, moderata 4-7, grave 8-13, estrema 14 o più.</p>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Il BED è un disturbo alimentare, non d&#39;ansia</p><p>Gli appunti affermano che il BED &quot;rientra nella categoria dei disturbi d&#39;ansia&quot;. È invece un <strong>disturbo della nutrizione e dell&#39;alimentazione</strong> nel DSM-5. Si associa spesso all&#39;<strong>ansia</strong> e alla <strong>depressione</strong>, ma non è classificato fra i disturbi d&#39;ansia.</p>
+</aside>
+<p><strong>Diagnosi differenziale e continuum</strong>: AN, BN e BED condividono molti aspetti e possono <strong>trasformarsi</strong> l&#39;uno nell&#39;altro (per esempio pazienti con anoressia che un anno dopo tornano con un BED).</p>
+<ul>
+<li>L&#39;<strong>immagine corporea</strong> è alterata in tutte e tre, in modo diverso (&quot;chi continua a mangiare pensando di ingrassare è l&#39;altra faccia della medaglia di chi non mangia pensando di ingrassare&quot;).</li>
+<li>Le strategie per contrastare l&#39;aumento di peso sono simili (l&#39;anoressica fa <strong>attività fisica</strong> incessante; bulimica e paziente con BED possono <strong>vomitare</strong> usando lo spazzolino). In BN e BED è tipica la <strong>perdita dello smalto</strong> per il rigurgito acido.</li>
+</ul>
+<p><strong>Terapia</strong>:</p>
+<ul>
+<li><strong>CBT</strong> (prima scelta), psicoterapia interpersonale;</li>
+<li><strong>SSRI</strong>;</li>
+<li>la <strong>lisdexamfetamina</strong> è approvata negli Stati Uniti per il BED moderato-grave; il <strong>topiramato</strong> è usato off-label;</li>
+<li><strong>gestione del peso</strong> e delle comorbidità mediche (diabete, ipertensione); la chirurgia <strong>bariatrica</strong> richiede una valutazione psichiatrica.</li>
+</ul>
+<h2 id="disturbi-dell-alimentazione-dell-infanzia">Disturbi dell&#39;alimentazione dell&#39;infanzia</h2>
+<h3 id="disturbo-da-ruminazione">Disturbo da ruminazione</h3>
+<ul>
+<li><strong>Rigurgito ripetuto</strong> di piccole quantità di cibo, che viene <strong>rimasticato</strong>, <strong>rideglutito</strong> o <strong>sputato</strong>.</li>
+<li>Compare di solito <strong>15-30 minuti dopo il pasto</strong>, <strong>senza</strong> nausea, conati o dolore.</li>
+<li>Durata di <strong>almeno 1 mese</strong>; non dovuto a malattie gastrointestinali (reflusso, stenosi pilorica).</li>
+<li>Si osserva nei lattanti, nella <strong>disabilità intellettiva</strong> e negli adulti (spesso con ansia).</li>
+</ul>
+<h3 id="pica">Pica</h3>
+<ul>
+<li><strong>Ingestione persistente</strong> (per <strong>almeno 1 mese</strong>) di sostanze <strong>non nutritive</strong> e <strong>non alimentari</strong> (terra, gesso, carta, capelli, ghiaccio, amido), <strong>inappropriata</strong> al livello di sviluppo (oltre i <strong>2 anni</strong>) e non accettata culturalmente.</li>
+<li>Il nome deriva dal latino <em>pica</em>, la <strong>gazza</strong>, uccello che &quot;ruba&quot; e mangia oggetti non commestibili.</li>
+<li>Descritta nel <strong>10-30%</strong> dei bambini fra 1 e 6 anni, molto meno dopo i 10.</li>
+<li>Forme in <strong>gravidanza</strong> (<strong>geofagia</strong>, cioè mangiare terra; <strong>amilofagia</strong>, cioè mangiare amido), che di solito scompaiono dopo il parto.</li>
+<li>Cause associate:<ul>
+<li><strong>carenze</strong> di <strong>ferro</strong> e <strong>zinco</strong> (soprattutto la <strong>pagofagia</strong>, cioè il desiderio di mangiare <strong>ghiaccio</strong>, tipica della carenza di ferro): l&#39;integrazione fa scomparire il sintomo;</li>
+<li><strong>disabilità intellettiva</strong>, <strong><a class="qref" id="qr36" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q984" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q984" title="Chiesto allo scritto: 1 quesito">autismo</a></strong>;</li>
+<li><strong>trascuratezza</strong>, deprivazione affettiva, abbandono, maltrattamento.</li>
+</ul>
+</li>
+<li><strong>Complicanze</strong>: intossicazione da <strong>piombo</strong>, ostruzioni intestinali (<strong>bezoari</strong>), parassitosi.</li>
+</ul>
+<h3 id="disturbo-evitante-restrittivo-dell-assunzione-di-cibo-arfid">Disturbo evitante/restrittivo dell&#39;assunzione di cibo (ARFID)</h3>
+<ul>
+<li><strong><a class="qref" id="qr37" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q979" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q979" title="Chiesto allo scritto: 1 quesito">Evitamento</a></strong> o <strong>restrizione</strong> dell&#39;alimentazione che porta ad almeno uno fra:<ol>
+<li><strong>perdita di peso</strong> significativa (o mancata crescita nel bambino);</li>
+<li><strong>carenze nutrizionali</strong>;</li>
+<li><strong>dipendenza</strong> da <strong>nutrizione enterale</strong> o integratori;</li>
+<li>marcata <strong>interferenza</strong> con il funzionamento <strong>psicosociale</strong>.</li>
+</ol>
+</li>
+<li><strong>Motivi tipici</strong>: <strong>scarso interesse</strong> per il cibo, <strong>ipersensibilità sensoriale</strong> (consistenza, colore, odore: frequente nell&#39;<strong>autismo</strong>), <strong><a class="qref" id="qr38" href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q970" data-q="domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q970 domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html#q976" title="Chiesto allo scritto: 2 quesiti">paura</a></strong> di conseguenze negative (<strong>soffocamento</strong>, <strong>vomito</strong>, dolore).</li>
+<li><strong>Non</strong> è dovuto alla mancanza di cibo né a pratiche culturali e <strong>non</strong> c&#39;è preoccupazione per il <strong>peso</strong> o la <strong>forma</strong> del corpo (questo lo distingue dall&#39;AN).</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Ortoressia e ARFID</p><p>Gli appunti citano l&#39;<strong>ortoressia</strong> (ossessione per il cibo &quot;<strong>sano</strong>&quot;, con attenzione alla <strong>qualità</strong> più che alla quantità, evitamento ossessivo dei cibi non controllati e delle situazioni sociali in cui non si può controllare il cibo, convinzione quasi <strong>fideistica</strong> nelle proprie scelte) come esempio di ARFID.</p>
+<ul>
+<li>L&#39;ortoressia <strong>non</strong> è una diagnosi del DSM-5: è un concetto <strong>descrittivo</strong>, discusso in letteratura, che può sovrapporsi a DOC, anoressia o ARFID.</li>
+<li>L&#39;<strong>ARFID</strong> riguarda invece soprattutto <strong>disinteresse</strong>, <strong>avversione sensoriale</strong> o <strong>paura</strong> delle conseguenze del mangiare.</li>
+</ul>
+<p>La differenza con una scelta <strong>vegana</strong> è che quest&#39;ultima ha <strong>motivazioni etiche</strong> e non comporta né l&#39;ossessività né la compromissione.</p>
+</aside>
+</article><aside class="related" id="domande-correlate" aria-labelledby="rel-39">
+<p class="related-title" id="rel-39">Mettiti alla prova</p><ul><li><a href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html"><span>Scritti d'esame 2020-2026 (dal PDF)</span>Personalità, disturbi alimentari e neurosviluppo <em>(27 domande)</em></a></li><li><a href="../domande/autoverifica/disturbi-alimentari.html"><span>Autoverifica per capitolo</span>Disturbi della nutrizione e dell'alimentazione <em>(34 domande)</em></a></li></ul></aside><nav class="pager" aria-label="Capitoli">
+<a rel="prev" href="../psichiatria/sintomi-somatici.html"><span>← Precedente</span>Disturbo da sintomi somatici e disturbi correlati</a>
+<a rel="next" href="../psichiatria/disforia-genere.html"><span>Successivo →</span>Disforia di genere</a>
+</nav><script src="../assets/explain.js" defer></script></main>
+  <nav class="toc" aria-label="In questa pagina"><p>In questa pagina</p><ul><li><a href="#anoressia-nervosa">Anoressia nervosa</a></li><li><a href="#bulimia-nervosa">Bulimia nervosa</a></li><li><a href="#disturbo-da-binge-eating-bed">Disturbo da binge eating (BED)</a></li><li><a href="#disturbi-dell-alimentazione-dell-infanzia">Disturbi dell'alimentazione dell'infanzia</a></li></ul></nav>
+</div>
+<footer class="site-footer"><p>Materiale di studio rielaborato da appunti universitari (Neurobreak, Neuro 2Plus, Psyconion, Psichia 2Plus). Non è un consiglio clinico: verifica sempre su testi, linee guida e materiale della cattedra.</p></footer>
+</body>
+</html>

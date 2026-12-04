@@ -1,0 +1,1103 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Psicofarmaci · NeuroStudio</title>
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/search-index.js" defer></script>
+<script src="../assets/app.js" defer></script>
+<script src="../assets/cerca.js" defer></script>
+<script src="../assets/study.js" defer></script>
+<script src="../assets/schemi.js" defer></script>
+<script src="../assets/visite.js" defer></script>
+<script src="../assets/backup.js" defer></script>
+<script src="../assets/pdf.js" defer></script>
+</head>
+<body data-root="../" data-page="psichiatria/psicofarmaci.html">
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+<header class="topbar">
+  <button class="menu-btn" aria-expanded="false" aria-controls="sidebar">Menu</button>
+  <a class="brand" href="../index.html">NeuroStudio</a>
+  <div class="search">
+    <label for="q" class="sr-only">Cerca un argomento</label>
+    <input id="q" type="search" placeholder="Cerca… (es. Wernicke, SLA, litio)" autocomplete="off" spellcheck="false" aria-controls="risultati">
+    <ul id="risultati" class="results" hidden></ul>
+  </div>
+</header>
+<div class="shell">
+  <nav id="sidebar" class="sidebar" aria-label="Argomenti"><a class="nav-sim" href="../simulazione.html">Simulazione d'esame scritto</a><a class="nav-sim" href="../ripasso.html">Ripasso di oggi<span class="st-count"></span></a><a class="nav-sim" href="../ripasso-rapido.html">Ripasso rapido: mnemoniche</a><a class="nav-sim" href="../piano.html">Piano di studio</a><p class="nav-sec">Strumenti</p><ul><li><a href="../professori-eo.html">Professori ed E.O.</a></li><li><a href="../casi-clinici.html">Casi clinici</a></li><li><a href="../confronti.html">Tabelle di confronto</a></li><li><a href="../farmaci.html">Schede farmaci</a></li><li><a href="../fornarate.html">Fornarate</a></li><li><a href="../animazioni.html">Animazioni</a></li></ul><p class="nav-sec">Neurologia</p><ul><li><a href="../neurologia/sensibilita.html">Sensibilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/motilita.html">Motilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/sistema-nervoso-autonomo.html">Sistema nervoso autonomo</a></li><li><a href="../neurologia/funzioni-cognitive.html">Funzioni cognitive: afasie, aprassie, agnosie, memoria</a></li><li><a href="../neurologia/nervi-cranici-olfattivo-ottico.html">Nervi cranici I e II: olfatto e vista</a></li><li><a href="../neurologia/nervi-oculomotori-pupilla.html">Nervi oculomotori (III, IV, VI), pupilla e sguardo coniugato</a></li><li><a href="../neurologia/trigemino-faciale.html">Trigemino (V) e faciale (VII)</a></li><li><a href="../neurologia/nervo-stato-acustico.html">Nervo stato-acustico (VIII): udito, vertigine e nistagmo</a></li><li><a href="../neurologia/nervi-bulbari-sindromi-tronco.html">Nervi bulbari (IX-XII) e sindromi del tronco encefalico</a></li><li><a href="../neurologia/midollo-spinale.html">Midollo spinale e patologie correlate</a></li><li><a href="../neurologia/atassie.html">Atassie</a></li><li><a href="../neurologia/epilessie.html">Epilessie</a></li><li><a href="../neurologia/cefalee.html">Cefalee</a></li><li><a href="../neurologia/traumi-cranici.html">Traumi cranici</a></li><li><a href="../neurologia/coma-coscienza.html">Coma e alterazioni della coscienza</a></li><li><a href="../neurologia/patologia-cerebrovascolare.html">Patologia cerebrovascolare</a></li><li><a href="../neurologia/tumori-intracranici.html">Tumori intracranici</a></li><li><a href="../neurologia/liquor-ipertensione-idrocefalo.html">Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../neurologia/infezioni-snc.html">Infezioni del sistema nervoso centrale</a></li><li><a href="../neurologia/demenze.html">Demenze</a></li><li><a href="../neurologia/malattie-extrapiramidali.html">Malattie extrapiramidali</a></li><li><a href="../neurologia/malattie-motoneurone.html">Malattie del motoneurone</a></li><li><a href="../neurologia/malattie-demielinizzanti.html">Malattie demielinizzanti</a></li><li><a href="../neurologia/malformazioni-cranio-spinali.html">Malformazioni cranio-spinali</a></li><li><a href="../neurologia/neuropatie-periferiche.html">Neuropatie periferiche</a></li><li><a href="../neurologia/miopatie.html">Miopatie</a></li><li><a href="../neurologia/giunzione-neuromuscolare.html">Malattie della giunzione neuromuscolare</a></li><li><a href="../neurologia/sonno.html">Sonno e disturbi del sonno</a></li></ul><p class="nav-sec">Psichiatria</p><ul><li><a href="../psichiatria/esame-stato-mentale.html">Introduzione ed esame di stato mentale</a></li><li><a href="../psichiatria/difese-psicoterapia-tso.html">Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../psichiatria/schizofrenia-psicosi.html">Schizofrenia e altri disturbi psicotici</a></li><li><a href="../psichiatria/disturbi-depressivi.html">Disturbi depressivi</a></li><li><a href="../psichiatria/disturbo-bipolare-catatonia.html">Disturbo bipolare e catatonia</a></li><li><a href="../psichiatria/disturbi-ansia.html">Disturbi d'ansia</a></li><li><a href="../psichiatria/psicofarmaci.html" aria-current="page">Psicofarmaci</a></li><li><a href="../psichiatria/doc-correlati.html">Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../psichiatria/trauma-stress.html">Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../psichiatria/disturbi-dissociativi.html">Disturbi dissociativi</a></li><li><a href="../psichiatria/sintomi-somatici.html">Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../psichiatria/disturbi-alimentari.html">Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../psichiatria/disforia-genere.html">Disforia di genere</a></li><li><a href="../psichiatria/impulsi-condotta.html">Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../psichiatria/disturbi-sostanze.html">Disturbi correlati a sostanze</a></li><li><a href="../psichiatria/disturbi-neurocognitivi.html">Disturbi neurocognitivi: delirium</a></li><li><a href="../psichiatria/disturbi-personalita.html">Disturbi di personalità</a></li><li><a href="../psichiatria/disturbi-neurosviluppo.html">Disturbi del neurosviluppo: disabilità intellettiva, autismo, ADHD</a></li></ul><p class="nav-sec">Domande · Scritti d'esame 2020-2026</p><ul><li><a href="../domande/scritti/semeiotica-motoria-tono-riflessi-movimenti-anomali.html">Semeiotica motoria: tono, riflessi, movimenti anomali</a></li><li><a href="../domande/scritti/sensibilita-e-dolore.html">Sensibilità e dolore</a></li><li><a href="../domande/scritti/nervi-cranici.html">Nervi cranici</a></li><li><a href="../domande/scritti/vista-e-campo-visivo.html">Vista e campo visivo</a></li><li><a href="../domande/scritti/epilessia-e-crisi.html">Epilessia e crisi</a></li><li><a href="../domande/scritti/cefalee.html">Cefalee</a></li><li><a href="../domande/scritti/malattie-cerebrovascolari.html">Malattie cerebrovascolari</a></li><li><a href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html">Tumori, ipertensione endocranica, idrocefalo</a></li><li><a href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html">Traumi cranici e vertebro-midollari</a></li><li><a href="../domande/scritti/midollo-spinale-radici-e-plessi.html">Midollo spinale, radici e plessi</a></li><li><a href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html">Nervi periferici, muscolo e placca neuromuscolare</a></li><li><a href="../domande/scritti/infezioni-e-malattie-demielinizzanti.html">Infezioni e malattie demielinizzanti</a></li><li><a href="../domande/scritti/disturbi-del-movimento-malattie-degenerative-e-demenze.html">Disturbi del movimento, malattie degenerative e demenze</a></li><li><a href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html">Coscienza, sonno, funzioni corticali e neuroanatomia</a></li><li><a href="../domande/scritti/psicopatologia-generale-e-diagnosi-dsm-5.html">Psicopatologia generale e diagnosi (DSM-5)</a></li><li><a href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html">Schizofrenia, psicosi e antipsicotici</a></li><li><a href="../domande/scritti/disturbi-dell-umore.html">Disturbi dell'umore</a></li><li><a href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html">Ansia, DOC, trauma e disturbi somatici</a></li><li><a href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html">Personalità, disturbi alimentari e neurosviluppo</a></li><li><a href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html">Sostanze, delirium e psicofarmacologia</a></li></ul><p class="nav-sec">Domande · Autoverifica per capitolo</p><ul><li><a href="../domande/autoverifica/sensibilita.html">Autoverifica · Sensibilità</a></li><li><a href="../domande/autoverifica/motilita.html">Autoverifica · Motilità</a></li><li><a href="../domande/autoverifica/sistema-nervoso-autonomo.html">Autoverifica · Sistema nervoso autonomo</a></li><li><a href="../domande/autoverifica/funzioni-cognitive.html">Autoverifica · Funzioni cognitive</a></li><li><a href="../domande/autoverifica/nervi-cranici-olfattivo-ottico.html">Autoverifica · Nervi cranici I e II</a></li><li><a href="../domande/autoverifica/nervi-oculomotori-pupilla.html">Autoverifica · Nervi oculomotori e pupilla</a></li><li><a href="../domande/autoverifica/trigemino-faciale.html">Autoverifica · Trigemino e faciale</a></li><li><a href="../domande/autoverifica/nervo-stato-acustico.html">Autoverifica · Nervo VIII</a></li><li><a href="../domande/autoverifica/nervi-bulbari-sindromi-tronco.html">Autoverifica · Nervi bulbari e sindromi del tronco</a></li><li><a href="../domande/autoverifica/midollo-spinale.html">Autoverifica · Midollo spinale</a></li><li><a href="../domande/autoverifica/atassie.html">Autoverifica · Atassie</a></li><li><a href="../domande/autoverifica/epilessie.html">Autoverifica · Epilessie</a></li><li><a href="../domande/autoverifica/cefalee.html">Autoverifica · Cefalee</a></li><li><a href="../domande/autoverifica/traumi-cranici.html">Autoverifica · Traumi cranici</a></li><li><a href="../domande/autoverifica/coma-coscienza.html">Autoverifica · Coma e coscienza</a></li><li><a href="../domande/autoverifica/patologia-cerebrovascolare.html">Autoverifica · Patologia cerebrovascolare</a></li><li><a href="../domande/autoverifica/tumori-intracranici.html">Autoverifica · Tumori intracranici</a></li><li><a href="../domande/autoverifica/liquor-ipertensione-idrocefalo.html">Autoverifica · Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../domande/autoverifica/infezioni-snc.html">Autoverifica · Infezioni del sistema nervoso</a></li><li><a href="../domande/autoverifica/demenze.html">Autoverifica · Demenze</a></li><li><a href="../domande/autoverifica/malattie-extrapiramidali.html">Autoverifica · Malattie extrapiramidali</a></li><li><a href="../domande/autoverifica/malattie-motoneurone.html">Autoverifica · Malattie del motoneurone</a></li><li><a href="../domande/autoverifica/malattie-demielinizzanti.html">Autoverifica · Malattie demielinizzanti</a></li><li><a href="../domande/autoverifica/malformazioni-cranio-spinali.html">Autoverifica · Malformazioni cranio-spinali</a></li><li><a href="../domande/autoverifica/neuropatie-periferiche.html">Autoverifica · Neuropatie periferiche</a></li><li><a href="../domande/autoverifica/miopatie.html">Autoverifica · Miopatie</a></li><li><a href="../domande/autoverifica/giunzione-neuromuscolare.html">Autoverifica · Malattie della giunzione neuromuscolare</a></li><li><a href="../domande/autoverifica/esame-stato-mentale.html">Autoverifica · Introduzione ed esame di stato mentale</a></li><li><a href="../domande/autoverifica/difese-psicoterapia-tso.html">Autoverifica · Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../domande/autoverifica/schizofrenia-psicosi.html">Autoverifica · Schizofrenia e altri disturbi psicotici</a></li><li><a href="../domande/autoverifica/disturbi-depressivi.html">Autoverifica · Disturbi depressivi</a></li><li><a href="../domande/autoverifica/disturbo-bipolare-catatonia.html">Autoverifica · Disturbo bipolare e catatonia</a></li><li><a href="../domande/autoverifica/disturbi-ansia.html">Autoverifica · Disturbi d'ansia</a></li><li><a href="../domande/autoverifica/psicofarmaci.html">Autoverifica · Psicofarmaci</a></li><li><a href="../domande/autoverifica/doc-correlati.html">Autoverifica · Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../domande/autoverifica/trauma-stress.html">Autoverifica · Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../domande/autoverifica/disturbi-dissociativi.html">Autoverifica · Disturbi dissociativi</a></li><li><a href="../domande/autoverifica/sintomi-somatici.html">Autoverifica · Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../domande/autoverifica/disturbi-alimentari.html">Autoverifica · Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../domande/autoverifica/disforia-genere.html">Autoverifica · Disforia di genere</a></li><li><a href="../domande/autoverifica/impulsi-condotta.html">Autoverifica · Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../domande/autoverifica/disturbi-sostanze.html">Autoverifica · Disturbi correlati a sostanze</a></li><li><a href="../domande/autoverifica/disturbi-neurocognitivi.html">Autoverifica · Disturbi neurocognitivi: delirium</a></li><li><a href="../domande/autoverifica/disturbi-personalita.html">Autoverifica · Disturbi di personalità</a></li></ul></nav>
+  <main id="contenuto" tabindex="-1"><p class="crumb"><a href="../index.html">Home</a> › <a href="../index.html#psichiatria">Psichiatria</a> <a class="crumb-jump" href="#domande-correlate">Vai alle domande ↓</a></p><article id="testo"><h1 id="psicofarmaci">Psicofarmaci</h1>
+<aside class="callout c-esame"><p class="callout-title">All'esame: Fornaro e i farmaci</p><p>Secondo gli appunti il docente Fornaro insiste molto sui farmaci. Per ogni classe sappi dire <strong>meccanismo</strong>, <strong>indicazioni</strong>, <strong>effetti collaterali</strong>, <strong>monitoraggio</strong> e <strong>interazioni</strong>.</p>
+</aside>
+<h2 id="antipsicotici">Antipsicotici</h2><p class="qref-h"><a class="qref" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q799" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q799" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<p>Si chiamano anche &quot;<strong>neurolettici</strong>&quot;, dal greco: &quot;che afferrano il neurone&quot;, per l&#39;effetto di <strong>riduzione dell&#39;attività psicomotoria</strong> (non perché &quot;lisino&quot; le funzioni cognitive).</p>
+<h3 id="antipsicotici-tipici-prima-generazione">Antipsicotici tipici (prima generazione)</h3>
+<ul>
+<li>Il capostipite è la <strong>clorpromazina</strong>.</li>
+<li><strong>Meccanismo</strong>: <strong>antagonismo D2</strong>. L&#39;effetto antipsicotico si ottiene con un&#39;<strong>occupazione D2 di circa il 65-80%</strong>; oltre l&#39;<strong>80%</strong> compaiono gli EPS.</li>
+<li>Sono <strong>equivalenti</strong> fra loro per efficacia; cambia il profilo di effetti collaterali.</li>
+<li>Sono <strong>poco efficaci</strong> sui sintomi <strong>negativi</strong> e cognitivi, che anzi possono <strong>peggiorare</strong> (blocco D2 mesocorticale).</li>
+</ul>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Classe</th>
+<th>Farmaci</th>
+<th>Profilo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Fenotiazine alifatiche</strong> (bassa potenza)</td>
+<td><strong>clorpromazina</strong>, promazina, levomepromazina</td>
+<td><strong>sedative</strong> (H1), <strong>ipotensione</strong> (α1), <strong>anticolinergiche</strong>, meno EPS</td>
+</tr>
+<tr>
+<td><strong>Fenotiazine piperidiniche</strong></td>
+<td><strong>tioridazina</strong> (ritirata per l&#39;allungamento del <strong>QT</strong>)</td>
+<td>molto anticolinergica, pochi EPS</td>
+</tr>
+<tr>
+<td><strong>Fenotiazine piperaziniche</strong> (alta potenza)</td>
+<td><strong>flufenazina</strong>, <strong><a class="qref" id="qr1" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q833" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q833 domande/scritti/disturbi-dell-umore.html#q894" title="Chiesto allo scritto: 2 quesiti">perfenazina</a></strong></td>
+<td>blocco D2 potente, <strong>molti EPS</strong>, poco sedative</td>
+</tr>
+<tr>
+<td><strong>Tioxanteni</strong></td>
+<td>flupentixolo, zuclopentixolo, clorprotixene</td>
+<td>più anticolinergici, meno EPS</td>
+</tr>
+<tr>
+<td><strong>Butirrofenoni</strong></td>
+<td><strong><a class="qref" id="qr2" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q816" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q816 domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q817 domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q819 domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q831" title="Chiesto allo scritto: 4 quesiti">aloperidolo</a></strong></td>
+<td><strong>D2 potentissimo</strong>: molti EPS, poco sedativo e poco ipotensivo</td>
+</tr>
+<tr>
+<td><strong>Difenilbutilpiperidine</strong></td>
+<td><strong>pimozide</strong>, penfluridolo</td>
+<td>molto potenti, EPS e QT</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Potenza: &quot;<strong>alta potenza = alto Parkinson, bassa potenza = basso tutto il resto</strong>&quot;</p><p>Gli antipsicotici <strong>ad alta potenza</strong> (aloperidolo, flufenazina) danno <strong>molti EPS</strong> ma poca sedazione e ipotensione. Quelli <strong>a bassa potenza</strong> (clorpromazina) danno <strong>pochi EPS</strong> ma molta <strong><a class="qref" id="qr3" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q847" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q847" title="Chiesto allo scritto: 1 quesito">sedazione</a></strong>, <strong>ipotensione</strong> ed <strong>effetti anticolinergici</strong> (e il blocco anticolinergico <strong>protegge</strong> dagli EPS).</p>
+</aside>
+<p><strong>Aloperidolo</strong>:</p>
+<ul>
+<li><strong>indicazioni</strong>: psicosi acuta e agitazione, schizofrenia (dosi comuni 2-10 mg/die), <strong><a class="qref" id="qr4" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1000" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1000 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1005 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1008 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1017 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1023 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1027 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1034" title="Chiesto allo scritto: 8 quesiti">delirium</a></strong>, tic e Tourette, DOC grave in potenziamento, nausea e vomito;</li>
+<li><strong>effetti collaterali</strong>: <strong>EPS</strong>, <strong><a class="qref" id="qr5" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q804" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q804" title="Chiesto allo scritto: 1 quesito">discinesia tardiva</a></strong>, <strong><a class="qref" id="qr6" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q814" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q814 domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q832" title="Chiesto allo scritto: 2 quesiti">iperprolattinemia</a></strong>, sindrome neurolettica maligna, peggioramento dei sintomi negativi, <strong><a class="qref" id="qr7" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q832" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q832" title="Chiesto allo scritto: 1 quesito">allungamento del QT</a></strong> e torsioni di punta (rischio maggiore per via <strong>endovenosa</strong>, con dosi alte, con <strong>ipokaliemia</strong> e ipomagnesiemia).</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Aloperidolo endovena e in gravidanza</p><ul>
+<li>Gli appunti dicono che l&#39;uso EV dell&#39;aloperidolo è &quot;<strong>vietato</strong>&quot;. In Italia la via EV <strong>non è prevista in scheda tecnica</strong> (è <strong>fuori indicazione</strong>) ed è sconsigliata per il rischio di <strong>torsioni di punta</strong>. Nella pratica (per esempio nel delirium in terapia intensiva) si usa solo con <strong>monitoraggio ECG continuo</strong> e correzione degli elettroliti.</li>
+<li>Gli appunti lo definiscono &quot;<strong>controindicato in gravidanza</strong>&quot;. È uno degli antipsicotici con <strong>più dati</strong> in gravidanza, senza un chiaro effetto teratogeno; la scheda tecnica ne prevede l&#39;uso solo se il beneficio supera il rischio.</li>
+</ul>
+</aside>
+<p><strong>Prima di un antipsicotico</strong> (soprattutto dei tipici) bisogna controllare:</p>
+<ol>
+<li><strong>ECG</strong> con <strong>QTc</strong>: valori oltre <strong>450 ms</strong> nell&#39;uomo e <strong>470 ms</strong> nella donna sono già prolungati, e un QTc <strong>oltre 500 ms</strong> è ad alto rischio;</li>
+<li><strong>potassio</strong> e <strong>magnesio</strong>;</li>
+<li>anamnesi personale e <strong>familiare</strong> di <strong>QT lungo</strong> o di morte improvvisa;</li>
+<li><strong><a class="qref" id="qr8" href="../domande/scritti/disturbi-dell-umore.html#q907" data-q="domande/scritti/disturbi-dell-umore.html#q907" title="Chiesto allo scritto: 1 quesito">altri farmaci</a></strong> che allungano il QT.</li>
+</ol>
+<h3 id="effetti-collaterali-extrapiramidali-e-neurologici">Effetti collaterali extrapiramidali e neurologici</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Effetto</th>
+<th>Esordio</th>
+<th>Clinica</th>
+<th>Terapia</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Distonia acuta</strong></td>
+<td><strong>ore o giorni</strong> (soprattutto <strong>giovani maschi</strong>, alta potenza, prime dosi)</td>
+<td>spasmi improvvisi e dolorosi: <strong>crisi oculogire</strong>, <strong>torcicollo</strong>, <strong>trisma</strong>, <strong>opistotono</strong>, protrusione della lingua, <strong>laringospasmo</strong> (pericoloso)</td>
+<td><strong>anticolinergici</strong> IM o EV (<strong>biperidene</strong>) o antistaminici (difenidramina)</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr9" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q994" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q994 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1001" title="Chiesto allo scritto: 2 quesiti">Acatisia</a></strong></td>
+<td><strong>giorni o settimane</strong></td>
+<td><strong>irrequietezza soggettiva</strong> con bisogno di muoversi, cammina avanti e indietro, non sta seduto. <strong>Non</strong> va scambiata per <strong>agitazione psicotica</strong>: aumentare la dose la peggiora. Aumenta il rischio di <strong>suicidio</strong></td>
+<td><strong>ridurre la dose</strong> o cambiare farmaco, <strong><a class="qref" id="qr10" href="../domande/scritti/disturbi-dell-umore.html#q907" data-q="domande/scritti/disturbi-dell-umore.html#q907" title="Chiesto allo scritto: 1 quesito">propranololo</a></strong>, benzodiazepine, <strong><a class="qref" id="qr11" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q805" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q805" title="Chiesto allo scritto: 1 quesito">mirtazapina</a></strong> a basse dosi</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr12" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q838" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q838 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q994" title="Chiesto allo scritto: 2 quesiti">Parkinsonismo</a></strong></td>
+<td><strong>settimane</strong> (più spesso <strong>anziani</strong>, donne)</td>
+<td><strong>bradicinesia</strong>, <strong>rigidità</strong>, tremore (di solito <strong>simmetrico</strong>), ipomimia, <em>rabbit syndrome</em> (tremore periorale rapido)</td>
+<td>ridurre la dose, passare a un atipico, <strong>anticolinergici</strong> (con prudenza nell&#39;anziano)</td>
+</tr>
+<tr>
+<td><strong>Discinesia tardiva</strong></td>
+<td><strong>mesi o anni</strong></td>
+<td>movimenti involontari <strong>coreiformi</strong> della regione <strong>bucco-linguo-masticatoria</strong> (masticare, succhiare, sbuffare, <strong>protrudere la lingua</strong>); più di rado tronco e arti. Spesso <strong>irreversibile</strong>. Fattori di rischio: <strong>età avanzata</strong>, <strong><a class="qref" id="qr13" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q843" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q843" title="Chiesto allo scritto: 1 quesito">sesso femminile</a></strong>, lesioni cerebrali, <strong>alta potenza</strong>, lunga durata, comparsa precoce di EPS</td>
+<td><strong>prevenire</strong> (dose minima, atipici); <strong>inibitori del VMAT2</strong> (<strong>valbenazina</strong>, <strong>deutetrabenazina</strong>, tetrabenazina); passare alla <strong><a class="qref" id="qr14" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q798" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q798 domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q817 domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q818 domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q824 domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q830 domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q838 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1014" title="Chiesto allo scritto: 7 quesiti">clozapina</a></strong>. Gli <strong>anticolinergici peggiorano</strong> la discinesia tardiva</td>
+</tr>
+<tr>
+<td><strong>Sindrome neurolettica maligna (SNM)</strong></td>
+<td>di solito nelle <strong>prime 2 settimane</strong> o dopo un aumento di dose</td>
+<td><strong>rigidità &quot;a tubo di piombo&quot;</strong>, <strong>ipertermia</strong>, <strong>alterazione della coscienza</strong>, <strong>disautonomia</strong> (tachicardia, oscillazioni pressorie, sudorazione), <strong>CPK molto aumentate</strong> (almeno 4 volte il limite), leucocitosi, <strong>sideremia bassa</strong>, mioglobinuria e insufficienza renale. L&#39;ordine conta: prima stato mentale e rigidità, poi febbre e disautonomia. Rara (circa 0,01-0,02%), si risolve in 7-10 giorni dalla sospensione (di più con i <strong>depot</strong>); diagnosi <strong>di esclusione</strong> (infezioni del SNC, colpo di calore, catatonia maligna). Fattori di rischio: <strong>giovani maschi</strong>, <strong>disidratazione</strong>, alte dosi e aumenti rapidi, <strong>alta potenza</strong>, vie <strong>IM</strong>, associazione con il <strong><a class="qref" id="qr15" href="../domande/scritti/disturbi-dell-umore.html#q862" data-q="domande/scritti/disturbi-dell-umore.html#q862 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1006 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1012 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1028" title="Chiesto allo scritto: 4 quesiti">litio</a></strong>, catatonia</td>
+<td><strong>sospendere subito</strong> l&#39;antipsicotico, <strong>terapia intensiva</strong> di supporto (raffreddamento, idratazione), <strong><a class="qref" id="qr16" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1013" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1013 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1019 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1020" title="Chiesto allo scritto: 3 quesiti">benzodiazepine</a></strong>, <strong>dantrolene</strong>, <strong>bromocriptina</strong>; <strong>TEC</strong> nelle forme refrattarie</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Cronologia degli EPS: &quot;<strong>4 ore, 4 giorni, 4 settimane, 4 mesi</strong>&quot;</p><p><strong>Distonia acuta</strong> in ore, <strong>acatisia</strong> in giorni, <strong>parkinsonismo</strong> in settimane, <strong>discinesia tardiva</strong> in mesi.</p>
+<p>SNM: &quot;<strong>FEVER</strong>&quot; = <strong>F</strong>ever (febbre), <strong>E</strong>ncefalopatia, <strong>V</strong>ital signs instabili, <strong>E</strong>nzimi (CPK) aumentati, <strong>R</strong>igidità.</p>
+</aside>
+<p><strong>Perché compare la discinesia tardiva</strong> (ipotesi classica della <strong>supersensibilità dopaminergica</strong>): il blocco <strong>D2</strong> prolungato dello striato induce un&#39;<strong>up-regulation</strong> e una maggiore sensibilità dei recettori <strong>D2/D3</strong> postsinaptici → la via &quot;<strong>go</strong>&quot; prevale su quella &quot;<strong>stop</strong>&quot; → movimenti involontari che compaiono dopo <strong>mesi o anni</strong> e che spesso si <strong>smascherano</strong> proprio quando la dose si riduce o il farmaco si sospende (il blocco li copriva). L&#39;ipotesi <strong>non è confermata</strong>: negli studi umani post-mortem e di neuroimmagine il numero di recettori D2 non correla con la discinesia, e sono chiamati in causa anche il <strong>danno ossidativo</strong> e una plasticità striatale alterata. Il meccanismo spiega però la terapia: gli <strong>inibitori del VMAT2</strong> agiscono <strong>svuotando</strong> le vescicole di dopamina, cioè riducono lo stimolo <strong>senza</strong> bloccare il D2, mentre gli <strong>anticolinergici</strong> non la migliorano e possono <strong>peggiorarla</strong> (utili invece nella distonia acuta e nel parkinsonismo).</p>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: La TEC non è il primo salvavita nella SNM</p><p>Gli appunti indicano l&#39;elettroshock come &quot;<strong>il vero salvavita</strong>&quot;. Il trattamento di prima linea è la <strong>sospensione dell&#39;antipsicotico</strong> con il <strong>supporto intensivo</strong>, più benzodiazepine, dantrolene e/o bromocriptina. La <strong>TEC</strong> è molto efficace ma è riservata alle forme <strong>refrattarie</strong> o con <strong><a class="qref" id="qr17" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q837" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q837" title="Chiesto allo scritto: 1 quesito">catatonia</a></strong> marcata.</p>
+</aside>
+<h4 id="perche-compaiono-il-meccanismo-delle-tre-sindromi-ipertermiche">Perché compaiono: il meccanismo delle tre sindromi ipertermiche</h4>
+<p>In tutte e tre il calore non viene da un &quot;termostato&quot; ipotalamico spostato in alto, come nelle infezioni, ma dal <strong>muscolo</strong> che si contrae senza sosta: per questo gli <strong>antipiretici non funzionano</strong> e si raffredda per via fisica.</p>
+<ul>
+<li><strong><a class="qref" id="qr18" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1003" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1003" title="Chiesto allo scritto: 1 quesito">Sindrome neurolettica maligna</a></strong>: <strong>blocco acuto dei recettori D2</strong> (è il modello accettato, anche se alcuni dettagli restano discussi, per esempio il peso della scarica simpatoadrenergica diretta). Nello <strong>striato</strong> il blocco dà la <strong>rigidità</strong> &quot;a tubo di piombo&quot;, e il muscolo contratto produce calore e si lisa (<strong>CPK alte</strong>, <strong>mioglobinuria</strong>, danno renale); nell&#39;<strong>ipotalamo</strong> altera la termoregolazione (<strong>ipertermia</strong>); la perdita del freno dopaminergico sul <strong>simpatico</strong> dà la <strong>disautonomia</strong>; le vie mesocorticali spiegano l&#39;<strong>alterazione della coscienza</strong>. È una reazione <strong>idiosincrasica</strong>, quindi possibile anche a dosi normali. Lo stesso quadro nasce <strong>sospendendo bruscamente la levodopa</strong> nel Parkinson: conta la caduta del segnale dopaminergico, non il farmaco.</li>
+<li><strong><a class="qref" id="qr19" href="../domande/scritti/disturbi-dell-umore.html#q911" data-q="domande/scritti/disturbi-dell-umore.html#q911" title="Chiesto allo scritto: 1 quesito">Sindrome serotoninergica</a></strong>: <strong>eccesso di serotonina</strong> nella sinapsi, soprattutto sui recettori <strong>5-HT2A</strong> e <strong>5-HT1A</strong>. È <strong>dose-dipendente</strong> (più serotonina, quadro più grave) e nasce quasi sempre dall&#39;<strong><a class="qref" id="qr20" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q803" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q803" title="Chiesto allo scritto: 1 quesito">associazione</a></strong> di farmaci che agiscono in punti diversi: chi ne blocca la degradazione (IMAO, linezolid), chi la ricaptazione (SSRI, SNRI, tramadolo, destrometorfano), chi ne aumenta il rilascio (MDMA, anfetamine).</li>
+<li><strong>Ipertermia maligna</strong>: malattia <strong>genetica del muscolo</strong> (autosomica dominante, per lo più del recettore rianodinico <strong>RYR1</strong>). Gli anestetici alogenati e la succinilcolina tengono aperto il canale → il <strong>calcio</strong> si riversa nel citoplasma → contrazione e <strong>ipermetabolismo</strong>: consumo di ossigeno, <strong>CO₂</strong> in aumento, acidosi, calore, rabdomiolisi e <strong>iperkaliemia</strong>.</li>
+</ul>
+<p>Come si distinguono al letto del paziente:</p>
+<ul>
+<li>la <strong>sindrome neurolettica maligna</strong> si installa in <strong>1-3 giorni</strong>: prima stato mentale e <strong>rigidità</strong>, poi febbre e disautonomia; i riflessi sono normali o ridotti e <strong>non c&#39;è clono</strong>;</li>
+<li>la <strong>sindrome serotoninergica</strong> compare in <strong>poche ore</strong> (quasi sempre entro 24): l&#39;elemento chiave è l&#39;<strong>ipereccitabilità neuromuscolare</strong> (clono, iperreflessia, mioclonie), più marcata agli <strong>arti inferiori</strong>, con midriasi e <strong><a class="qref" id="qr21" href="../domande/scritti/disturbi-dell-umore.html#q920" data-q="domande/scritti/disturbi-dell-umore.html#q920" title="Chiesto allo scritto: 1 quesito">diarrea</a></strong>;</li>
+<li>l&#39;<strong>ipertermia maligna</strong> compare <strong>durante l&#39;anestesia</strong>: il primo segno è l&#39;aumento della <strong>CO₂ espirata</strong>, con rigidità (tipico lo <strong>spasmo del massetere</strong>) e acidosi.</li>
+</ul>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong>SNM</strong></th>
+<th><strong>Sindrome serotoninergica</strong></th>
+<th><strong>Ipertermia maligna</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Farmaci</td>
+<td><strong>antidopaminergici</strong> (o sospensione di levodopa)</td>
+<td><strong>serotoninergici</strong> (SSRI + IMAO, tramadolo, linezolid, triptani)</td>
+<td><strong>anestetici alogenati</strong>, <strong>succinilcolina</strong></td>
+</tr>
+<tr>
+<td>Esordio</td>
+<td><strong>giorni</strong></td>
+<td><strong>ore</strong> (entro 24)</td>
+<td><strong>minuti o ore</strong> durante l&#39;anestesia</td>
+</tr>
+<tr>
+<td>Muscoli</td>
+<td><strong>rigidità a tubo di piombo</strong>, <strong>bradicinesia</strong></td>
+<td><strong>clono</strong> (inducibile, spontaneo, <strong>oculare</strong>), <strong>iperreflessia</strong>, tremore, mioclonie</td>
+<td>rigidità marcata</td>
+</tr>
+<tr>
+<td>Altro</td>
+<td></td>
+<td><strong>diarrea</strong>, <strong>midriasi</strong>, agitazione</td>
+<td>ipercapnia, acidosi</td>
+</tr>
+<tr>
+<td>Antidoto</td>
+<td>dantrolene, bromocriptina</td>
+<td><strong>ciproeptadina</strong> (antagonista 5-HT2A)</td>
+<td><strong>dantrolene</strong></td>
+</tr>
+</tbody></table>
+</div>
+<figure class="schema"><svg role="img" aria-label="Sindrome neurolettica maligna, sindrome serotoninergica e ipertermia maligna a confronto." viewBox="0 0 680 297" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<rect x="101" y="4" width="191.33333333333334" height="30" rx="5" class="soft"/>
+<text x="196.66666666666669" y="23" font-weight="700" text-anchor="middle">Sindrome neurolettica maligna</text>
+<rect x="294.33333333333337" y="4" width="191.33333333333334" height="30" rx="5" class="soft"/>
+<text x="390.00000000000006" y="23" font-weight="700" text-anchor="middle">Sindrome serotoninergica</text>
+<rect x="487.6666666666667" y="4" width="191.33333333333334" height="30" rx="5" class="soft"/>
+<text x="583.3333333333334" y="23" font-weight="700" text-anchor="middle">Ipertermia maligna</text>
+<rect x="1" y="37" width="98" height="39" rx="5" class="box"/>
+<text x="8" y="54" font-weight="700">Causa</text>
+<rect x="101" y="37" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="108" y="54" font-size="11.5">antidopaminergici</text>
+<text x="108" y="68.5" font-size="11.5">(o sospensione di levodopa)</text>
+<rect x="294.33333333333337" y="37" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="301.33333333333337" y="54" font-size="11.5">serotoninergici (SSRI + IMAO,</text>
+<text x="301.33333333333337" y="68.5" font-size="11.5">tramadolo, linezolid, triptani)</text>
+<rect x="487.6666666666667" y="37" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="494.6666666666667" y="54" font-size="11.5">anestetici alogenati,</text>
+<text x="494.6666666666667" y="68.5" font-size="11.5">succinilcolina</text>
+<rect x="1" y="79" width="98" height="24.5" rx="5" class="box"/>
+<text x="8" y="96" font-weight="700">Esordio</text>
+<rect x="101" y="79" width="191.33333333333334" height="24.5" rx="5" class="box"/>
+<text x="108" y="96" class="red-t" font-size="11.5">giorni (prime 2 settimane)</text>
+<rect x="294.33333333333337" y="79" width="191.33333333333334" height="24.5" rx="5" class="box"/>
+<text x="301.33333333333337" y="96" class="red-t" font-size="11.5">ore (entro 24)</text>
+<rect x="487.6666666666667" y="79" width="191.33333333333334" height="24.5" rx="5" class="box"/>
+<text x="494.6666666666667" y="96" font-size="11.5">minuti-ore, in anestesia</text>
+<rect x="1" y="106.5" width="98" height="39" rx="5" class="box"/>
+<text x="8" y="123.5" font-weight="700">Muscoli</text>
+<rect x="101" y="106.5" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="108" y="123.5" font-size="11.5">rigidità "a tubo di piombo",</text>
+<text x="108" y="138" font-size="11.5">bradicinesia</text>
+<rect x="294.33333333333337" y="106.5" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="301.33333333333337" y="123.5" font-size="11.5">clono (anche oculare),</text>
+<text x="301.33333333333337" y="138" font-size="11.5">iperreflessia, mioclonie</text>
+<rect x="487.6666666666667" y="106.5" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="494.6666666666667" y="123.5" font-size="11.5">rigidità marcata</text>
+<rect x="1" y="148.5" width="98" height="39" rx="5" class="box"/>
+<text x="8" y="165.5" font-weight="700">In comune</text>
+<rect x="101" y="148.5" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="108" y="165.5" font-size="11.5">ipertermia, disautonomia,</text>
+<text x="108" y="180" font-size="11.5">alterazione della coscienza</text>
+<rect x="294.33333333333337" y="148.5" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="301.33333333333337" y="165.5" font-size="11.5">ipertermia, disautonomia,</text>
+<text x="301.33333333333337" y="180" font-size="11.5">agitazione</text>
+<rect x="487.6666666666667" y="148.5" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="494.6666666666667" y="165.5" font-size="11.5">ipertermia, ipercapnia</text>
+<rect x="1" y="190.5" width="98" height="39" rx="5" class="box"/>
+<text x="8" y="207.5" font-weight="700">Distintivi</text>
+<rect x="101" y="190.5" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="108" y="207.5" font-size="11.5">CPK molto alte, leucocitosi,</text>
+<text x="108" y="222" font-size="11.5">mioglobinuria</text>
+<rect x="294.33333333333337" y="190.5" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="301.33333333333337" y="207.5" font-size="11.5">diarrea, midriasi</text>
+<rect x="487.6666666666667" y="190.5" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="494.6666666666667" y="207.5" font-size="11.5">acidosi</text>
+<rect x="1" y="232.5" width="98" height="39" rx="5" class="box"/>
+<text x="8" y="249.5" font-weight="700">Terapia</text>
+<rect x="101" y="232.5" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="108" y="249.5" font-size="11.5">sospendere; dantrolene,</text>
+<text x="108" y="264" font-size="11.5">bromocriptina, BDZ; TEC</text>
+<rect x="294.33333333333337" y="232.5" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="301.33333333333337" y="249.5" font-size="11.5">sospendere; ciproeptadina,</text>
+<text x="301.33333333333337" y="264" font-size="11.5">BDZ</text>
+<rect x="487.6666666666667" y="232.5" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="494.6666666666667" y="249.5" font-size="11.5">dantrolene</text>
+<text x="4" y="288.5" font-weight="700" font-size="11.5">Chiave: lentezza e rigidità = SNM (giorni); clono e iperreflessia = serotoninergica (ore).</text>
+</svg><figcaption>Sindrome neurolettica maligna, sindrome serotoninergica e ipertermia maligna a confronto.</figcaption></figure>
+
+
+<h3 id="altri-effetti-degli-antipsicotici-dai-recettori">Altri effetti degli antipsicotici (dai recettori)</h3><p class="qref-h"><a class="qref" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q846" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q846" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Recettore bloccato</th>
+<th>Effetto</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>D2 tubero-infundibolare</strong></td>
+<td><strong>iperprolattinemia</strong>: galattorrea, amenorrea, ginecomastia, disfunzioni sessuali, osteoporosi</td>
+</tr>
+<tr>
+<td><strong>α1</strong></td>
+<td><strong>ipotensione ortostatica</strong>, vertigini, disturbi dell&#39;eiaculazione</td>
+</tr>
+<tr>
+<td><strong>H1</strong></td>
+<td><strong>sedazione</strong>, <strong>aumento dell&#39;appetito e del peso</strong></td>
+</tr>
+<tr>
+<td><strong>M1</strong> (muscarinici)</td>
+<td><strong>bocca secca</strong>, visione offuscata, <strong><a class="qref" id="qr22" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q798" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q798" title="Chiesto allo scritto: 1 quesito">stipsi</a></strong>, <strong>ritenzione urinaria</strong>, tachicardia, <strong><a class="qref" id="qr23" href="../domande/scritti/disturbi-dell-umore.html#q883" data-q="domande/scritti/disturbi-dell-umore.html#q883" title="Chiesto allo scritto: 1 quesito">deficit cognitivi</a></strong> e delirium nell&#39;anziano (ma protezione dagli EPS)</td>
+</tr>
+<tr>
+<td><strong>5-HT2C</strong> e H1</td>
+<td><strong><a class="qref" id="qr24" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1004" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1004" title="Chiesto allo scritto: 1 quesito">aumento di peso</a></strong> e alterazioni <strong>metaboliche</strong></td>
+</tr>
+<tr>
+<td>Canali cardiaci (hERG)</td>
+<td><strong>allungamento del QT</strong></td>
+</tr>
+</tbody></table>
+</div>
+<figure class="schema"><svg role="img" aria-label="Recettori bloccati dagli antipsicotici e relativi effetti: le quattro vie dopaminergiche e gli altri recettori." viewBox="0 0 680 306" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<circle cx="340" cy="160" r="52" class="soft"/><text x="340" y="156" font-weight="700" text-anchor="middle">antipsicotico</text><text x="340" y="172" class="mut" text-anchor="middle" font-size="11">blocca:</text>
+<line x1="240" y1="48" x2="296" y2="160" stroke="currentColor" opacity=".35"/><rect x="10" y="22" width="230" height="52" rx="6" class="box"/><text x="20" y="43" font-weight="700" font-size="11.5">D2 mesolimbica</text>
+<text x="20" y="60" class="acc-t" font-size="11.5">effetto antipsicotico (positivi)</text>
+<line x1="240" y1="120" x2="296" y2="160" stroke="currentColor" opacity=".35"/><rect x="10" y="94" width="230" height="52" rx="6" class="box"/><text x="20" y="115" font-weight="700" font-size="11.5">D2 mesocorticale</text>
+<text x="20" y="132" font-size="11.5">peggiora i sintomi negativi</text>
+<line x1="240" y1="192" x2="296" y2="160" stroke="currentColor" opacity=".35"/><rect x="10" y="166" width="230" height="52" rx="6" class="box"/><text x="20" y="187" font-weight="700" font-size="11.5">D2 nigrostriatale</text>
+<text x="20" y="204" class="red-t" font-size="11.5">EPS, discinesia tardiva</text>
+<line x1="240" y1="264" x2="296" y2="160" stroke="currentColor" opacity=".35"/><rect x="10" y="238" width="230" height="52" rx="6" class="box"/><text x="20" y="259" font-weight="700" font-size="11.5">D2 tubero-infundibolare</text>
+<text x="20" y="276" font-size="11.5">iperprolattinemia</text>
+<line x1="440" y1="29" x2="384" y2="160" stroke="currentColor" opacity=".35"/><rect x="440" y="8" width="230" height="42" rx="6" class="box"/><text x="450" y="25" font-weight="700" font-size="11.5">5-HT2A</text>
+<text x="450" y="41" class="acc-t" font-size="11.5">meno EPS (tipico degli atipici)</text>
+<line x1="440" y1="78" x2="384" y2="160" stroke="currentColor" opacity=".35"/><rect x="440" y="57" width="230" height="42" rx="6" class="box"/><text x="450" y="74" font-weight="700" font-size="11.5">H1</text>
+<text x="450" y="90" font-size="11.5">sedazione, aumento di peso</text>
+<line x1="440" y1="127" x2="384" y2="160" stroke="currentColor" opacity=".35"/><rect x="440" y="106" width="230" height="42" rx="6" class="box"/><text x="450" y="123" font-weight="700" font-size="11.5">M1</text>
+<text x="450" y="139" font-size="11.5">bocca secca, stipsi, confusione</text>
+<line x1="440" y1="176" x2="384" y2="160" stroke="currentColor" opacity=".35"/><rect x="440" y="155" width="230" height="42" rx="6" class="box"/><text x="450" y="172" font-weight="700" font-size="11.5">α1</text>
+<text x="450" y="188" font-size="11.5">ipotensione ortostatica</text>
+<line x1="440" y1="225" x2="384" y2="160" stroke="currentColor" opacity=".35"/><rect x="440" y="204" width="230" height="42" rx="6" class="box"/><text x="450" y="221" font-weight="700" font-size="11.5">5-HT2C</text>
+<text x="450" y="237" font-size="11.5">aumento di peso, metabolico</text>
+<line x1="440" y1="274" x2="384" y2="160" stroke="currentColor" opacity=".35"/><rect x="440" y="253" width="230" height="42" rx="6" class="box"/><text x="450" y="270" font-weight="700" font-size="11.5">canali hERG</text>
+<text x="450" y="286" class="red-t" font-size="11.5">allungamento del QT</text>
+</svg><figcaption>Recettori bloccati dagli antipsicotici e relativi effetti: le quattro vie dopaminergiche e gli altri recettori.</figcaption></figure>
+
+
+<p><strong>Iperprolattinemia, la catena completa</strong>: la <strong><a class="qref" id="qr25" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q824" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q824 domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q845 domande/scritti/disturbi-dell-umore.html#q881" title="Chiesto allo scritto: 3 quesiti">dopamina</a></strong> della via <strong>tubero-infundibolare</strong> è il <strong>freno</strong> fisiologico della prolattina → il blocco <strong>D2</strong> sui lattotropi dell&#39;ipofisi <strong>toglie il freno</strong> → <strong>prolattina alta</strong> → azione diretta sulla ghiandola mammaria (<strong>galattorrea</strong>, <strong>ginecomastia</strong>, tensione mammaria) e <strong>soppressione del GnRH</strong> → calo di <strong>LH e FSH</strong> → calo di <strong>estrogeni</strong> e <strong>testosterone</strong> → <strong>amenorrea</strong> e cicli anovulatori, <strong>calo della libido</strong>, disfunzione erettile, infertilità e, se l&#39;ipogonadismo si prolunga, <strong>osteoporosi</strong>. È marcata con <strong><a class="qref" id="qr26" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q803" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q803 domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q817 domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q832 domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q851" title="Chiesto allo scritto: 4 quesiti">risperidone</a></strong>, <strong><a class="qref" id="qr27" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q801" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q801 domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q816" title="Chiesto allo scritto: 2 quesiti">paliperidone</a></strong> e <strong>amisulpride</strong> (che occupano molto i D2 ipofisari, fuori dalla barriera ematoencefalica), minima con quetiapina e clozapina; l&#39;<strong><a class="qref" id="qr28" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q817" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q817" title="Chiesto allo scritto: 1 quesito">aripiprazolo</a></strong>, agonista parziale, la <strong>abbassa</strong> e può correggerla. Prima di attribuirla al farmaco si escludono <strong><a class="qref" id="qr29" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q996" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q996" title="Chiesto allo scritto: 1 quesito">gravidanza</a></strong>, <strong>ipotiroidismo</strong>, altri farmaci (metoclopramide) e il <strong>prolattinoma</strong> (valori molto alti o che non calano sospendendo: RM ipofisaria).</p>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Il blocco muscarinico: &quot;<strong>secco come un osso, cieco come un pipistrello, rosso come una barbabietola, matto come un cappellaio</strong>&quot;</p><p><em>Dry as a bone, blind as a bat, red as a beet, mad as a hatter, hot as a hare</em>: bocca secca, visione offuscata, vasodilatazione cutanea, confusione, ipertermia. Più stipsi e ritenzione urinaria.</p>
+</aside>
+<aside class="callout c-attenzione"><p class="callout-title">Attenzione: Antipsicotici e demenza</p><p>Negli <strong>anziani con demenza</strong> tutti gli antipsicotici <strong>aumentano la mortalità</strong> (ictus, polmoniti, eventi cardiovascolari). Vanno usati solo per disturbi del comportamento <strong>gravi</strong>, a <strong>dose minima</strong> e per il <strong>tempo minimo</strong>.</p>
+</aside>
+<h3 id="antipsicotici-atipici-seconda-generazione">Antipsicotici atipici (seconda generazione)</h3><p class="qref-h"><a class="qref" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q802" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q802 domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q854" title="Chiesto allo scritto: 2 quesiti">Allo scritto su questo argomento: 2 quesiti</a></p>
+<p><strong>Caratteristiche comuni</strong>:</p>
+<ul>
+<li><strong>antagonismo 5-HT2A</strong> più forte di quello <strong>D2</strong> (che è più debole o più &quot;veloce a staccarsi&quot;), da cui derivano <strong>meno EPS</strong> e meno iperprolattinemia (tranne con risperidone, paliperidone e amisulpride);</li>
+<li>alcuni sono <strong>agonisti parziali 5-HT1A</strong>, con effetti ansiolitici e antidepressivi;</li>
+<li>profilo <strong>multirecettoriale</strong>, da cui derivano effetti collaterali <strong>specifici di ogni molecola</strong>, soprattutto <strong><a class="qref" id="qr30" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1000" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1000" title="Chiesto allo scritto: 1 quesito">metabolici</a></strong>: <strong>aumento di peso</strong> (anche di 7-8 kg in poche settimane), <strong>iperglicemia</strong> e <strong>diabete</strong>, <strong>dislipidemia</strong>, fino alla <strong><a class="qref" id="qr31" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q832" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q832 domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q847" title="Chiesto allo scritto: 2 quesiti">sindrome metabolica</a></strong> con aumento del rischio cardiovascolare.</li>
+</ul>
+<p><strong>Monitoraggio metabolico</strong>: peso, BMI e circonferenza vita, pressione, glicemia o HbA1c e profilo lipidico <strong>al basale</strong>, a <strong>3 mesi</strong> e poi <strong>ogni anno</strong> (il peso più spesso nei primi mesi).</p>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Aumento di peso: &quot;<strong>Clo-Ola alto, Que-Ris medio, Ari-Zi-Lu basso</strong>&quot;</p><p><strong>Clozapina</strong> e <strong><a class="qref" id="qr32" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q817" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q817 domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q831 domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q847 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1014" title="Chiesto allo scritto: 4 quesiti">olanzapina</a></strong>: molto alto. <strong><a class="qref" id="qr33" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q817" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q817 domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q844" title="Chiesto allo scritto: 2 quesiti">Quetiapina</a></strong> e <strong>risperidone</strong>: moderato. <strong>Aripiprazolo</strong>, <strong>ziprasidone</strong>, <strong>lurasidone</strong> (e cariprazina): basso.</p>
+</aside>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Farmaco</th>
+<th>Meccanismo e caratteristiche</th>
+<th>Indicazioni</th>
+<th>Effetti collaterali principali</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Clozapina</strong> (dibenzodiazepina)</td>
+<td>antagonista multirecettoriale, <strong>D2 debole</strong>, 5-HT2A, α1, H1, M1, D4</td>
+<td><strong><a class="qref" id="qr34" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q848" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q848 domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q853" title="Chiesto allo scritto: 2 quesiti">schizofrenia resistente</a></strong> (dopo 2 antipsicotici a dose piena per almeno 6 settimane ciascuno), <strong>psicosi nel Parkinson</strong> (allucinazioni da levodopa o dopaminoagonisti), <strong>riduzione del rischio suicidario</strong> nella schizofrenia</td>
+<td><strong><a class="qref" id="qr35" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q818" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q818" title="Chiesto allo scritto: 1 quesito">agranulocitosi</a></strong> (circa 1%, soprattutto nei primi <strong>6 mesi</strong>), <strong>miocardite</strong> (prime 4-8 settimane: troponina e PCR) e cardiomiopatia, <strong>crisi epilettiche</strong> (dose-dipendenti), <strong>stipsi</strong> grave fino all&#39;<strong>ileo</strong>, <strong>scialorrea</strong> notturna, <strong>sedazione</strong>, <strong>ipotensione</strong> ortostatica, tachicardia, febbre iniziale, <strong>aumento di peso</strong> e sindrome metabolica. <strong>Quasi nessun EPS</strong></td>
+</tr>
+<tr>
+<td><strong>Olanzapina</strong></td>
+<td>simile alla clozapina</td>
+<td>schizofrenia, <strong><a class="qref" id="qr36" href="../domande/scritti/disturbi-dell-umore.html#q857" data-q="domande/scritti/disturbi-dell-umore.html#q857 domande/scritti/disturbi-dell-umore.html#q893 domande/scritti/disturbi-dell-umore.html#q903 domande/scritti/disturbi-dell-umore.html#q905" title="Chiesto allo scritto: 4 quesiti">mania</a></strong>, mantenimento del bipolare, agitazione (IM); con fluoxetina nella depressione bipolare</td>
+<td><strong>aumento di peso</strong> e <strong>trigliceridi</strong> (il più alto dopo la clozapina), sedazione</td>
+</tr>
+<tr>
+<td><strong>Quetiapina</strong></td>
+<td>D2 debolissimo, H1 (sedativa), metabolita norquetiapina (inibisce il NET)</td>
+<td>schizofrenia, <strong>mania</strong>, <strong><a class="qref" id="qr37" href="../domande/scritti/disturbi-dell-umore.html#q889" data-q="domande/scritti/disturbi-dell-umore.html#q889 domande/scritti/disturbi-dell-umore.html#q893" title="Chiesto allo scritto: 2 quesiti">depressione bipolare</a></strong>, potenziamento nella depressione unipolare; usata nel <strong>delirium</strong> e nel Parkinson</td>
+<td>sedazione, ipotensione, aumento di peso moderato; <strong>pochissimi EPS</strong></td>
+</tr>
+<tr>
+<td><strong>Risperidone</strong></td>
+<td>D2 e 5-HT2A potenti</td>
+<td>schizofrenia (anche in età evolutiva), mania, <strong><a class="qref" id="qr38" href="../domande/scritti/disturbi-dell-umore.html#q856" data-q="domande/scritti/disturbi-dell-umore.html#q856" title="Chiesto allo scritto: 1 quesito">aggressività</a></strong> nell&#39;autismo e nella demenza (uso limitato)</td>
+<td><strong>iperprolattinemia</strong> marcata, <strong>EPS dose-dipendenti</strong> (oltre 6 mg), aumento di peso moderato</td>
+</tr>
+<tr>
+<td><strong>Paliperidone</strong></td>
+<td>metabolita attivo del risperidone</td>
+<td>schizofrenia; <strong><a class="qref" id="qr39" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q816" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q816" title="Chiesto allo scritto: 1 quesito">long-acting</a></strong> mensile, trimestrale e semestrale</td>
+<td>come il risperidone</td>
+</tr>
+<tr>
+<td><strong>Ziprasidone</strong></td>
+<td></td>
+<td>schizofrenia, mania</td>
+<td><strong>QT</strong>; basso impatto metabolico</td>
+</tr>
+<tr>
+<td><strong>Amisulpride</strong> (benzamide)</td>
+<td>antagonista <strong>selettivo D2/D3</strong>: a basse dosi blocca gli autorecettori presinaptici (effetto sui <strong><a class="qref" id="qr40" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q850" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q850" title="Chiesto allo scritto: 1 quesito">sintomi negativi</a></strong>), ad alte dosi è antipsicotico</td>
+<td>schizofrenia</td>
+<td><strong>iperprolattinemia</strong> marcata, QT; escrezione <strong><a class="qref" id="qr41" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q832" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q832" title="Chiesto allo scritto: 1 quesito">renale</a></strong></td>
+</tr>
+<tr>
+<td><strong>Aripiprazolo</strong></td>
+<td><strong>agonista parziale D2</strong> e 5-HT1A, antagonista 5-HT2A: &quot;<strong>stabilizzatore dopaminergico</strong>&quot;, riduce l&#39;iperattività mesolimbica e sostiene quella mesocorticale. <strong>Nessuna</strong> affinità muscarinica, poca per α1 e H1</td>
+<td>schizofrenia (anche in età evolutiva), <strong>mania</strong> e mantenimento, potenziamento nella depressione; <strong>long-acting</strong> mensile (10-30 mg/die per os)</td>
+<td><strong>acatisia</strong>, nausea, insonnia, <strong>disturbi del controllo degli impulsi</strong> (gioco d&#39;azzardo); <strong>prolattina ridotta</strong> (può correggere l&#39;iperprolattinemia); basso impatto metabolico</td>
+</tr>
+<tr>
+<td><strong>Cariprazina</strong>, <strong>brexpiprazolo</strong></td>
+<td>agonisti parziali D2/D3</td>
+<td>schizofrenia (la cariprazina anche per i <strong>sintomi negativi</strong> e per il <strong>bipolare</strong>; il brexpiprazolo anche come potenziamento nella depressione maggiore)</td>
+<td>acatisia</td>
+</tr>
+<tr>
+<td><strong>Lurasidone</strong></td>
+<td></td>
+<td>schizofrenia, depressione bipolare</td>
+<td>acatisia, nausea; si assume <strong>con il cibo</strong>; poco impatto metabolico</td>
+</tr>
+<tr>
+<td><strong>Asenapina</strong></td>
+<td>sublinguale</td>
+<td>mania</td>
+<td>ipoestesia orale, sedazione</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Monitoraggio della clozapina</p><p>Gli appunti indicano controlli ematici &quot;ogni 8-10 giorni nei primi 6 mesi&quot; con soglia a 3000 globuli bianchi/mm³. Lo schema standard in Italia e in Europa è:</p>
+<ul>
+<li><strong>emocromo con formula</strong> prima dell&#39;inizio;</li>
+<li>poi <strong>ogni settimana per le prime 18 settimane</strong>;</li>
+<li>poi <strong>almeno ogni mese</strong> per tutta la durata della terapia.</li>
+</ul>
+<p>Ci si basa soprattutto sulla <strong>conta dei neutrofili</strong>: <strong><a class="qref" id="qr42" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q818" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q818" title="Chiesto allo scritto: 1 quesito">sospendere</a></strong> se i neutrofili scendono sotto <strong>1500/mm³</strong> (oppure i globuli bianchi sotto 3000/mm³). La <strong>titolazione</strong> parte da <strong>12,5 mg</strong> una o due volte al giorno e sale lentamente, fino a dosi di solito di <strong>200-450 mg/die</strong> (massimo 900). Va ricordato inoltre che il <strong>fumo</strong> (induttore del CYP1A2) <strong>abbassa</strong> i livelli di clozapina: se il paziente <strong>smette di fumare</strong>, i livelli <strong>salgono</strong> e si rischia la tossicità.</p>
+</aside>
+<figure class="schema"><svg role="img" aria-label="Clozapina: calendario dell'emocromo, finestre di rischio, indicazioni ed effetti." viewBox="0 0 680 296" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<line x1="60" y1="34" x2="60" y2="160" stroke="currentColor" opacity=".22" stroke-dasharray="3 3"/><text x="60" y="178" text-anchor="middle" font-size="11">0</text><line x1="140" y1="34" x2="140" y2="160" stroke="currentColor" opacity=".22" stroke-dasharray="3 3"/><text x="140" y="178" text-anchor="middle" font-size="11">4</text><line x1="220" y1="34" x2="220" y2="160" stroke="currentColor" opacity=".22" stroke-dasharray="3 3"/><text x="220" y="178" text-anchor="middle" font-size="11">8</text><line x1="420" y1="34" x2="420" y2="160" stroke="currentColor" opacity=".22" stroke-dasharray="3 3"/><text x="420" y="178" text-anchor="middle" font-size="11">18</text><line x1="470" y1="34" x2="470" y2="160" stroke="currentColor" opacity=".22" stroke-dasharray="3 3"/><text x="470" y="178" text-anchor="middle" font-size="11">26</text>
+<line x1="60" y1="162" x2="660" y2="162" stroke="currentColor" stroke-width="2"/><text x="660" y="178" class="mut" text-anchor="end" font-size="10.5">settimane →</text>
+<text x="10" y="24" font-weight="700" font-size="11.5">Emocromo con formula: prima di iniziare, poi</text>
+<rect x="60" y="34" width="360" height="30" rx="6" class="accf" opacity=".8"/><text x="240" y="54" class="bgf" font-weight="700" text-anchor="middle" font-size="11">ogni settimana per le prime 18 settimane</text>
+<rect x="420" y="34" width="240" height="30" rx="6" class="soft"/><text x="540" y="54" font-weight="700" text-anchor="middle" font-size="11">poi almeno ogni mese, sempre</text>
+<rect x="140" y="80" width="80" height="26" rx="6" class="redf" opacity=".7"/><text x="228" y="98" class="red-t" font-weight="700" font-size="11">miocardite: settimane 4-8 (troponina, PCR)</text>
+<rect x="60" y="118" width="410" height="26" rx="6" class="redf" opacity=".3"/><text x="70" y="136" class="red-t" font-weight="700" font-size="11">agranulocitosi (circa 1%): soprattutto nei primi 6 mesi</text>
+<rect x="10" y="196" width="210" height="92" rx="6" class="box"/><text x="20" y="214" font-weight="700" font-size="11">Indicazioni</text>
+<text x="20" y="229" font-size="11">schizofrenia resistente (dopo 2</text>
+<text x="20" y="244" font-size="11">antipsicotici a dose piena),</text>
+<text x="20" y="259" font-size="11">psicosi nel Parkinson,</text>
+<text x="20" y="274" font-size="11">riduzione del rischio suicidario</text>
+<rect x="235" y="196" width="210" height="92" rx="6" class="box"/><text x="245" y="214" font-weight="700" font-size="11">Altri effetti</text>
+<text x="245" y="229" font-size="11">crisi epilettiche (dose-dip.),</text>
+<text x="245" y="244" font-size="11">stipsi fino all'ileo, scialorrea</text>
+<text x="245" y="259" font-size="11">notturna, sedazione, ipotensione,</text>
+<text x="245" y="274" font-size="11">peso e sindrome metabolica</text>
+<rect x="460" y="196" width="210" height="92" rx="6" class="box"/><text x="470" y="214" font-weight="700" font-size="11">Regole</text>
+<text x="470" y="229" class="red-t" font-size="11">neutrofili &lt; 1500/mm³: sospendere</text>
+<text x="470" y="244" font-size="11">titolazione da 12,5 mg</text>
+<text x="470" y="259" font-size="11">il fumo ne abbassa i livelli</text>
+<text x="470" y="274" font-size="11">con il litio: guarda i neutrofili</text>
+</svg><figcaption>Clozapina: calendario dell'emocromo, finestre di rischio, indicazioni ed effetti.</figcaption></figure>
+
+
+<aside class="callout c-attenzione"><p class="callout-title">Attenzione: Clozapina e litio</p><p>Il <strong>litio</strong> provoca una <strong>leucocitosi neutrofila</strong> che può <strong>mascherare</strong> un calo dei neutrofili indotto dalla clozapina. Gli appunti lo descrivono al contrario (&quot;globuli bianchi normali ma neutrofili troppo bassi&quot;): il punto pratico è che con l&#39;associazione bisogna <strong>guardare i neutrofili</strong>, non solo i globuli bianchi.</p>
+</aside>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Antipsicotici e clozapina</p><p><strong>Frequenza all&#39;orale</strong>: <strong>molto frequente</strong> (14 + 8 racconti, x100). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li><strong>Fornaro</strong>: non il discorso tipici/atipici, ma i <strong>nomi dei recettori</strong> (H1, 5-HT2C, 5-HT3 antiemetico); clozapina: resistenza dopo <strong>due</strong> trial, effetti acuti e cronici, soglia epilettica.</li>
+<li><strong>De Bartolomeis</strong>: psicosi acuta → benzodiazepina + amisulpride o quetiapina; approfondisci l&#39;aripiprazolo. Una ricercatrice: scialorrea = rischio ab ingestis. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Monitoraggio della clozapina</p><p><strong>Nel sito</strong>: emocromo ogni settimana per <strong><a class="qref" id="qr43" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q818" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q818" title="Chiesto allo scritto: 1 quesito">18 settimane</a></strong>, poi mensile.</p>
+<p><strong>Alle E.O.</strong>: un resoconto riporta &quot;18 <strong>mesi</strong>&quot; per Fornaro.</p>
+<p><strong>Cosa fare</strong>: quasi certamente è un errore di trascrizione: di&#39; 18 settimane.</p>
+</aside>
+<h3 id="antipsicotici-long-acting-iniettabili-lai">Antipsicotici long-acting iniettabili (LAI)</h3>
+<p><strong>Vantaggi</strong>:</p>
+<ul>
+<li>livelli plasmatici <strong>stabili</strong>, senza picchi, quindi meno effetti collaterali;</li>
+<li><strong>aderenza garantita</strong> e verificabile (molti pazienti non hanno insight): meno ricadute e ricoveri.</li>
+</ul>
+<p>La psichiatria moderna li propone <strong>presto</strong>, non solo come seconda scelta.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Generazione</th>
+<th>Farmaco</th>
+<th>Intervallo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Prima</td>
+<td><strong><a class="qref" id="qr44" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q816" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q816" title="Chiesto allo scritto: 1 quesito">aloperidolo decanoato</a></strong>, <strong>flufenazina decanoato</strong>, zuclopentixolo decanoato</td>
+<td>2-4 settimane</td>
+</tr>
+<tr>
+<td>Seconda</td>
+<td><strong>risperidone</strong></td>
+<td>ogni 2 settimane (esistono formulazioni mensili)</td>
+</tr>
+<tr>
+<td></td>
+<td><strong><a class="qref" id="qr45" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q816" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q816" title="Chiesto allo scritto: 1 quesito">paliperidone palmitato</a></strong></td>
+<td><strong>mensile</strong>, <strong>trimestrale</strong>, <strong>semestrale</strong></td>
+</tr>
+<tr>
+<td></td>
+<td><strong>aripiprazolo</strong></td>
+<td><strong>mensile</strong> (esiste anche bimestrale)</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>olanzapina pamoato</strong></td>
+<td>2-4 settimane; poco usato per la <strong>sindrome post-iniezione</strong> (sedazione e delirium): serve un&#39;<strong>osservazione di 3 ore</strong> dopo l&#39;iniezione</td>
+</tr>
+</tbody></table>
+</div>
+<h2 id="stabilizzatori-dell-umore">Stabilizzatori dell&#39;umore</h2>
+<h3 id="litio">Litio</h3>
+<p><strong>Meccanismo</strong> (piccolo catione monovalente simile al sodio):</p>
+<ul>
+<li><strong>interferenza con i secondi messaggeri</strong>, il meccanismo più importante: inibisce l&#39;<strong>inositolo monofosfatasi</strong> (deplezione di inositolo e del ciclo del PIP2 legato alle proteine Gq) e la <strong>GSK-3β</strong>;</li>
+<li>modulazione di PKC, PLA2 e COX-2;</li>
+<li>azione sui neurotrasmettitori: ↑ serotonina, ↓ rilascio di dopamina, ↓ adenilato ciclasi stimolata dalla noradrenalina, potenziamento GABA, effetti bifasici sul glutammato;</li>
+<li>effetti <strong>neurotrofici</strong> e <strong>neuroprotettivi</strong> (↑ BDNF, Bcl-2).</li>
+</ul>
+<p><strong>Farmacocinetica</strong>:</p>
+<ul>
+<li>si usa il <strong>litio carbonato</strong> per os (esistono formulazioni a rilascio immediato e prolungato);</li>
+<li><strong><a class="qref" id="qr46" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1030" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1030" title="Chiesto allo scritto: 1 quesito">non è metabolizzato</a></strong> dal fegato (utilizzabile negli <strong>epatopatici</strong>) e viene <strong>eliminato quasi interamente dal rene</strong>, dove si comporta come il sodio;</li>
+<li><strong>steady state</strong> in circa <strong>5 giorni</strong>; effetto antimaniacale dopo circa <strong>1-2 settimane</strong>.</li>
+</ul>
+<p><strong><a class="qref" id="qr47" href="../domande/scritti/disturbi-dell-umore.html#q885" data-q="domande/scritti/disturbi-dell-umore.html#q885" title="Chiesto allo scritto: 1 quesito">Litiemia</a></strong> (prelievo <strong>12 ore dopo l&#39;ultima dose</strong>):</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Situazione</th>
+<th>Valore</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong><a class="qref" id="qr48" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q807" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q807" title="Chiesto allo scritto: 1 quesito">Mantenimento</a></strong></td>
+<td><strong><a class="qref" id="qr49" href="../domande/scritti/disturbi-dell-umore.html#q885" data-q="domande/scritti/disturbi-dell-umore.html#q885" title="Chiesto allo scritto: 1 quesito">0,6-0,8 mEq/l</a></strong> (fino a 1,0)</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr50" href="../domande/scritti/disturbi-dell-umore.html#q893" data-q="domande/scritti/disturbi-dell-umore.html#q893" title="Chiesto allo scritto: 1 quesito">Mania acuta</a></strong></td>
+<td><strong>0,8-1,2 mEq/l</strong></td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr51" href="../domande/scritti/disturbi-dell-umore.html#q885" data-q="domande/scritti/disturbi-dell-umore.html#q885 domande/scritti/disturbi-dell-umore.html#q890 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1028 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1029" title="Chiesto allo scritto: 4 quesiti">Tossicità</a></strong></td>
+<td><strong>oltre 1,5 mEq/l</strong> (anche più bassa negli anziani)</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Controlli</strong>: litiemia <strong>ogni 5-7 giorni</strong> dopo ogni cambio di dose fino a stabilità, poi ogni <strong>3 mesi</strong> nel primo anno, poi ogni <strong>3-6 mesi</strong>. <strong>Funzione renale</strong>, <strong>TSH</strong> e <strong>calcio</strong> al basale e poi ogni <strong>6 mesi</strong>; <strong>ECG</strong> basale (oltre i 40 anni o se cardiopatico); test di gravidanza.</p>
+<p><strong>Indicazioni</strong>:</p>
+<ul>
+<li><strong><a class="qref" id="qr52" href="../domande/scritti/disturbi-dell-umore.html#q861" data-q="domande/scritti/disturbi-dell-umore.html#q861 domande/scritti/disturbi-dell-umore.html#q864 domande/scritti/disturbi-dell-umore.html#q871 domande/scritti/disturbi-dell-umore.html#q900 domande/scritti/disturbi-dell-umore.html#q901 domande/scritti/disturbi-dell-umore.html#q910 domande/scritti/disturbi-dell-umore.html#q922 domande/scritti/disturbi-dell-umore.html#q924" title="Chiesto allo scritto: 8 quesiti">disturbo bipolare</a></strong>: trattamento della <strong>mania</strong> e dell&#39;ipomania e soprattutto <strong><a class="qref" id="qr53" href="../domande/scritti/disturbi-dell-umore.html#q893" data-q="domande/scritti/disturbi-dell-umore.html#q893" title="Chiesto allo scritto: 1 quesito">profilassi</a></strong> di <strong>entrambe le polarità</strong> (lo stabilizzatore di riferimento);</li>
+<li><strong>potenziamento</strong> nella <strong><a class="qref" id="qr54" href="../domande/scritti/disturbi-dell-umore.html#q863" data-q="domande/scritti/disturbi-dell-umore.html#q863" title="Chiesto allo scritto: 1 quesito">depressione resistente</a></strong>;</li>
+<li><strong>effetto anti-suicidario</strong> (riduzione del rischio di circa il 50%).</li>
+</ul>
+<p>Nella <strong>mania grave</strong> si associa a un <strong><a class="qref" id="qr55" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q805" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q805 domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q817 domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q823 domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q833" title="Chiesto allo scritto: 4 quesiti">antipsicotico</a></strong> (aripiprazolo, olanzapina, quetiapina), per coprire la latenza.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Effetti collaterali (frequenti, nel 65-90% dei pazienti)</th>
+<th>Dettagli</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Gastrointestinali</strong></td>
+<td>nausea, diarrea, <strong>sapore metallico</strong> (più frequenti all&#39;inizio)</td>
+</tr>
+<tr>
+<td><strong>Renali</strong></td>
+<td><strong>diabete insipido nefrogenico</strong> (<strong>poliuria e polidipsia</strong>: il litio interferisce con l&#39;AMPc a valle dell&#39;ADH e riduce l&#39;esposizione delle <strong>acquaporine-2</strong>). Si gestisce riducendo la dose, con la monosomministrazione serale o con l&#39;<strong>amiloride</strong>. Inoltre <strong>nefropatia tubulo-interstiziale cronica</strong> con calo del filtrato nel lungo termine: rivalutare la terapia se il filtrato scende molto (intorno a 30-60 ml/min, secondo il caso)</td>
+</tr>
+<tr>
+<td><strong>Neurologici</strong></td>
+<td><strong>tremore fine posturale</strong> delle mani (accentuato da ansia e caffeina: si riduce la dose, si usano formulazioni a rilascio prolungato, <strong>propranololo</strong>, si elimina il caffè); rallentamento psichico, difficoltà di concentrazione. Un <strong>tremore grossolano</strong> è un segno di <strong>tossicità</strong></td>
+</tr>
+<tr>
+<td><strong>Endocrini</strong></td>
+<td><strong>ipotiroidismo</strong> e <strong>gozzo</strong> (inibisce il rilascio di ormoni tiroidei e la captazione dello iodio), <strong><a class="qref" id="qr56" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q998" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q998 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1014" title="Chiesto allo scritto: 2 quesiti">iperparatiroidismo</a></strong> con <strong><a class="qref" id="qr57" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1014" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1014" title="Chiesto allo scritto: 1 quesito">ipercalcemia</a></strong></td>
+</tr>
+<tr>
+<td><strong>Metabolici</strong></td>
+<td><strong>aumento di peso</strong> (sete placata con bevande caloriche, appetito), edemi</td>
+</tr>
+<tr>
+<td><strong>Cutanei</strong></td>
+<td><strong>acne</strong>, <strong>psoriasi</strong> (peggioramento), alopecia, rash</td>
+</tr>
+<tr>
+<td><strong>Cardiaci</strong></td>
+<td>appiattimento o <strong>inversione dell&#39;onda T</strong>, disfunzione del nodo del seno, raramente aritmie</td>
+</tr>
+<tr>
+<td><strong>Ematologici</strong></td>
+<td><strong><a class="qref" id="qr58" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1012" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1012" title="Chiesto allo scritto: 1 quesito">leucocitosi</a></strong> neutrofila benigna</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Effetti del litio: &quot;<strong>LITHIUM</strong>&quot;</p><p><strong>L</strong>eucocitosi, <strong>I</strong>nsipido (diabete nefrogenico), <strong>T</strong>remore e <strong>T</strong>iroide (ipotiroidismo), <strong>H</strong>ypercalcemia (iperparatiroidismo), <strong>I</strong>ncremento ponderale, <strong>U</strong>pset gastrointestinale, <strong>M</strong>alformazioni (Ebstein).</p>
+</aside>
+<figure class="schema"><svg role="img" aria-label="Litiemia: range terapeutici e soglie di tossicità." viewBox="0 0 680 290" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<line x1="30" y1="36" x2="30" y2="185" stroke="currentColor" opacity=".22" stroke-dasharray="3 3"/><line x1="30" y1="180" x2="30" y2="190" stroke="currentColor"/><text x="30" y="204" text-anchor="middle" font-size="11">0</text>
+<line x1="620" y1="36" x2="620" y2="185" stroke="currentColor" opacity=".22" stroke-dasharray="3 3"/><line x1="620" y1="180" x2="620" y2="190" stroke="currentColor"/><text x="620" y="204" text-anchor="middle" font-size="11">4</text>
+<line x1="120" y1="36" x2="120" y2="185" stroke="currentColor" opacity=".22" stroke-dasharray="3 3"/><line x1="120" y1="180" x2="120" y2="190" stroke="currentColor"/><text x="120" y="204" text-anchor="middle" font-size="11">0,6</text>
+<line x1="190" y1="36" x2="190" y2="185" stroke="currentColor" opacity=".22" stroke-dasharray="3 3"/><line x1="190" y1="180" x2="190" y2="190" stroke="currentColor"/><text x="190" y="204" text-anchor="middle" font-size="11">0,8</text>
+<line x1="250" y1="36" x2="250" y2="185" stroke="currentColor" opacity=".22" stroke-dasharray="3 3"/><line x1="250" y1="180" x2="250" y2="190" stroke="currentColor"/><text x="250" y="204" text-anchor="middle" font-size="11">1,0</text>
+<line x1="310" y1="36" x2="310" y2="185" stroke="currentColor" opacity=".22" stroke-dasharray="3 3"/><line x1="310" y1="180" x2="310" y2="190" stroke="currentColor"/><text x="310" y="204" text-anchor="middle" font-size="11">1,2</text>
+<line x1="380" y1="36" x2="380" y2="185" stroke="currentColor" opacity=".22" stroke-dasharray="3 3"/><line x1="380" y1="180" x2="380" y2="190" stroke="currentColor"/><text x="380" y="204" text-anchor="middle" font-size="11">1,5</text>
+<line x1="500" y1="36" x2="500" y2="185" stroke="currentColor" opacity=".22" stroke-dasharray="3 3"/><line x1="500" y1="180" x2="500" y2="190" stroke="currentColor"/><text x="500" y="204" text-anchor="middle" font-size="11">2,5</text>
+<line x1="30" y1="185" x2="660" y2="185" stroke="currentColor" stroke-width="2"/><text x="660" y="220" class="mut" text-anchor="end" font-size="10.5">litiemia in mEq/l (12 ore dopo l'ultima dose); scala non lineare</text>
+<rect x="120" y="50" width="130" height="30" rx="6" class="accf" opacity=".55"/><text x="185" y="70" font-weight="700" text-anchor="middle" font-size="11">mantenimento</text><text x="256" y="70" font-size="10.5">0,6-0,8 (fino a 1,0)</text>
+<rect x="190" y="95" width="120" height="30" rx="6" class="accf" opacity=".9"/><text x="250" y="115" class="bgf" font-weight="700" text-anchor="middle" font-size="11">mania acuta</text><text x="316" y="115" font-size="10.5">0,8-1,2</text>
+<rect x="380" y="140" width="120" height="30" rx="6" class="redf" opacity=".45"/><text x="440" y="160" font-weight="700" text-anchor="middle" font-size="11">lieve-moderata</text>
+<rect x="500" y="140" width="160" height="30" rx="6" class="redf" opacity=".85"/><text x="560" y="160" class="bgf" font-weight="700" text-anchor="middle" font-size="11">grave</text>
+<line x1="620" y1="132" x2="620" y2="176" class="red" stroke-width="2.5"/><text x="620" y="126" class="red-t" font-weight="700" text-anchor="middle" font-size="10.5">dialisi &gt; 4</text>
+<text x="380" y="132" class="red-t" font-weight="700" font-size="11">tossicità &gt; 1,5</text>
+<text x="30" y="246" class="red-t" font-weight="700" font-size="11">Lieve-moderata (1,5-2,5)</text>
+<text x="30" y="261" font-size="11">tremore grossolano, vomito, diarrea,</text>
+<text x="30" y="276" font-size="11">atassia, disartria, confusione</text>
+<text x="250" y="246" class="red-t" font-weight="700" font-size="11">Grave (oltre 2,5)</text>
+<text x="250" y="261" font-size="11">coma, convulsioni, mioclonie,</text>
+<text x="250" y="276" font-size="11">aritmie, insufficienza renale acuta</text>
+<text x="470" y="246" font-weight="700" font-size="11">Alzano la litiemia</text>
+<text x="470" y="261" font-size="11">FANS, ACE-inibitori, sartani,</text>
+<text x="470" y="276" font-size="11">tiazidici, disidratazione</text>
+</svg><figcaption>Litiemia: range terapeutici e soglie di tossicità.</figcaption></figure>
+
+
+<p><strong>Intossicazione da litio</strong>:</p>
+<ul>
+<li><strong>cause</strong>: tutto ciò che riduce il sodio e l&#39;acqua (<strong>disidratazione</strong>, vomito, diarrea, febbre, diete iposodiche, sudorazione) e i <strong>farmaci</strong> che riducono l&#39;escrezione renale del litio: <strong>FANS</strong>, <strong>ACE-inibitori</strong> e sartani, <strong>diuretici tiazidici</strong>;</li>
+<li><strong>lieve-moderata</strong> (1,5-2,5 mEq/l): <strong>tremore grossolano</strong>, vomito, diarrea, <strong>atassia</strong>, <strong>disartria</strong>, confusione, astenia, visione offuscata;</li>
+<li><strong>grave</strong> (oltre 2,5 mEq/l): <strong>alterazione della coscienza</strong> fino al <strong>coma</strong>, <strong><a class="qref" id="qr59" href="../domande/scritti/disturbi-dell-umore.html#q885" data-q="domande/scritti/disturbi-dell-umore.html#q885" title="Chiesto allo scritto: 1 quesito">convulsioni</a></strong>, mioclonie e fascicolazioni, <strong>aritmie</strong>, <strong>insufficienza renale acuta</strong>;</li>
+<li><strong>terapia</strong>: sospendere il litio, <strong>idratazione</strong> con soluzione fisiologica e correzione degli elettroliti, irrigazione intestinale nel sovradosaggio con formulazioni a rilascio prolungato (il <strong>carbone attivo non lega il litio</strong>), <strong>emodialisi</strong> se la litiemia supera <strong>4 mEq/l</strong>, oppure oltre <strong>2,5</strong> con sintomi gravi o insufficienza renale.</li>
+</ul>
+<p><strong>Perché l&#39;intossicazione avviene, passo per passo</strong>: il litio è <strong>filtrato</strong> dal glomerulo e <strong>riassorbito nel tubulo prossimale insieme al sodio</strong>. Tutto ciò che rende il rene &quot;avido di sodio&quot; (<strong>disidratazione</strong>, vomito, diarrea, febbre, dieta iposodica, <strong>tiazidici</strong> che deplezionano il volume) o che riduce la <strong>perfusione renale</strong> (<strong>FANS</strong>, che bloccano le prostaglandine vasodilatatrici; <strong>ACE-inibitori</strong> e <strong>sartani</strong>) → <strong>più litio riassorbito</strong>, meno escreto → la litiemia <strong>sale a dose invariata</strong>. Il litio entra poi <strong><a class="qref" id="qr60" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1029" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1029" title="Chiesto allo scritto: 1 quesito">lentamente</a></strong> nel neurone e ne esce lentamente: per questo i sintomi <strong>neurologici</strong> compaiono in ritardo e possono <strong><a class="qref" id="qr61" href="../domande/scritti/disturbi-dell-umore.html#q858" data-q="domande/scritti/disturbi-dell-umore.html#q858" title="Chiesto allo scritto: 1 quesito">persistere</a></strong> quando la litiemia è già rientrata, e il valore di laboratorio <strong>non misura la gravità</strong> (si tratta il paziente, non il numero). Nell&#39;intossicazione <strong>acuta</strong> da sovradosaggio dominano prima <strong>vomito e diarrea</strong>; in quella <strong>cronica</strong> il quadro è <strong><a class="qref" id="qr62" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1020" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1020" title="Chiesto allo scritto: 1 quesito">neurologico</a></strong> (tremore grossolano, atassia, confusione) anche con litiemie poco sopra il range.</p>
+<p><strong>Interazioni</strong>: <strong>↑ litiemia</strong> con FANS, ACE-inibitori e sartani, tiazidici; rischio di <strong><a class="qref" id="qr63" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1020" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1020" title="Chiesto allo scritto: 1 quesito">neurotossicità</a></strong> (rara) con antipsicotici (riportata con l&#39;aloperidolo), anticonvulsivanti, SSRI e TCA (anche <strong>sindrome serotoninergica</strong>); potenzia i farmaci che rallentano il nodo del seno e prolunga l&#39;effetto dei <strong>bloccanti neuromuscolari</strong>.</p>
+<p><strong>Gravidanza</strong>: il litio attraversa la placenta e passa nel latte.</p>
+<ul>
+<li>Rischio di <strong>anomalia di Ebstein</strong> (tricuspide spostata in basso, atrio destro gigante e ventricolo destro piccolo, spesso con difetto settale). Le stime più recenti indicano un rischio <strong>minore</strong> di quanto si credesse.</li>
+<li>Nel 2° e 3° trimestre il volume di distribuzione aumenta, quindi la dose va <strong>aumentata</strong>. Vicino al parto e dopo va <strong>ridotta</strong> per evitare la tossicità.</li>
+<li>Fra gli stabilizzatori, quando serve, il <strong>litio</strong> (o la <strong><a class="qref" id="qr64" href="../domande/scritti/disturbi-dell-umore.html#q893" data-q="domande/scritti/disturbi-dell-umore.html#q893 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1029" title="Chiesto allo scritto: 2 quesiti">lamotrigina</a></strong>) è preferibile al valproato e alla carbamazepina.</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Lo steady state del litio</p><p>Gli appunti indicano uno steady state &quot;in 30 giorni&quot;. L&#39;emivita del litio è di circa <strong>24 ore</strong>: lo steady state si raggiunge in circa <strong>5 giorni</strong> (più tardi negli anziani e negli insufficienti renali). L&#39;effetto clinico pieno richiede però <strong>1-3 settimane</strong>.</p>
+</aside>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Litio</p><p><strong>Frequenza all&#39;orale</strong>: <strong>molto frequente</strong> (9 racconti). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li><strong>De Bartolomeis</strong>: indicazioni, controindicazioni, effetti collaterali e dosi sono il minimo indispensabile. <strong>Fornaro</strong>: gravidanza (<strong>Ebstein</strong>), danno renale tratto per tratto del nefrone, tiroide e paratiroidi; intossicazione = idratazione e dialisi. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<aside class="callout c-contraddizione"><p class="callout-title">Contraddizione con il sito: Litio e SIADH</p><p><strong>Nel sito</strong>: il litio dà <strong>diabete insipido nefrogenico</strong>, l&#39;opposto della SIADH.</p>
+<p><strong>Alle E.O.</strong>: un resoconto riporta una domanda di Fornaro sulla &quot;SIADH da litio&quot;.</p>
+<p><strong>Cosa fare</strong>: precisa che il litio dà diabete insipido nefrogenico; la SIADH è di SSRI e carbamazepina.</p>
+</aside>
+<h3 id="valproato">Valproato</h3>
+<ul>
+<li><strong>Meccanismo</strong>: blocco dei <strong>canali Na⁺</strong> voltaggio-dipendenti, aumento del <strong>GABA</strong>, inibizione delle HDAC.</li>
+<li><strong>Dosi</strong>: 1-2 g/die (in acuto spesso un carico di 20-30 mg/kg); livelli plasmatici <strong>50-100 µg/ml</strong> (fino a 125 nella mania).</li>
+<li><strong>Indicazioni</strong>: <strong>mania</strong> acuta (anche <strong>mista</strong> e con <strong>cicli rapidi</strong>), <strong>mantenimento</strong> del bipolare (seconda scelta rispetto al litio), epilessia, profilassi dell&#39;emicrania.</li>
+<li><strong>Effetti collaterali</strong>: tremore, sedazione, <strong>aumento di peso</strong>, <strong><a class="qref" id="qr65" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1004" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1004" title="Chiesto allo scritto: 1 quesito">alopecia</a></strong>, <strong><a class="qref" id="qr66" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1004" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1004" title="Chiesto allo scritto: 1 quesito">epatotossicità</a></strong>, <strong>pancreatite</strong>, <strong><a class="qref" id="qr67" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1004" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1004" title="Chiesto allo scritto: 1 quesito">trombocitopenia</a></strong>, iperammoniemia, iponatriemia, <strong><a class="qref" id="qr68" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1004" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1004" title="Chiesto allo scritto: 1 quesito">sindrome dell&#39;ovaio policistico</a></strong>, <strong><a class="qref" id="qr69" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1004" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1004" title="Chiesto allo scritto: 1 quesito">teratogenicità</a></strong> (difetti del tubo neurale, spina bifida, <strong>disturbi del neurosviluppo</strong>).</li>
+<li><strong>Interazioni</strong>: <strong>inibisce</strong> il metabolismo della <strong>lamotrigina</strong> (dose di lamotrigina <strong>dimezzata</strong>: rischio di Stevens-Johnson).</li>
+</ul>
+<aside class="callout c-attenzione"><p class="callout-title">Attenzione: Valproato e donne in età fertile</p><p>Il valproato <strong>non va usato</strong> nelle donne in età fertile, a meno che non ci siano alternative e sia attivo un <strong>programma di prevenzione della gravidanza</strong> (EMA).</p>
+</aside>
+<h3 id="carbamazepina-e-oxcarbazepina">Carbamazepina e oxcarbazepina</h3>
+<ul>
+<li><strong>Meccanismo</strong>: blocco dei <strong>canali Na⁺</strong>.</li>
+<li><strong><a class="qref" id="qr70" href="../domande/scritti/disturbi-dell-umore.html#q893" data-q="domande/scritti/disturbi-dell-umore.html#q893 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1014 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1022 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1024 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1025 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1029" title="Chiesto allo scritto: 6 quesiti">Carbamazepina</a></strong>: 400-1200 mg/die, livelli <strong>4-12 µg/ml</strong>. È un forte <strong>induttore del CYP3A4</strong> (riduce l&#39;efficacia di <strong>contraccettivi orali</strong>, valproato, lamotrigina, aloperidolo, antipsicotici e anticoagulanti) e induce anche il <strong>proprio</strong> metabolismo (<strong>autoinduzione</strong>).</li>
+<li><strong>Indicazioni</strong>: mania e profilassi (seconda o terza scelta); alcune prove di efficacia nei <strong>cicli rapidi</strong> e negli stati misti.</li>
+<li><strong>Effetti collaterali</strong>: <strong>iponatriemia</strong> (SIADH), sedazione, <strong>diplopia, vertigini, atassia</strong>, rash fino alla <strong>Stevens-Johnson</strong> (più frequente con l&#39;allele <strong>HLA-B*15:02</strong> negli asiatici), <strong>agranulocitosi</strong> e raramente <strong>anemia aplastica</strong>, epatotossicità, teratogenicità.</li>
+<li><strong>Oxcarbazepina</strong>: meno interazioni e meno tossicità ematologica, ma <strong>più iponatriemia</strong>.</li>
+</ul>
+<h3 id="lamotrigina">Lamotrigina</h3><p class="qref-h"><a class="qref" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1010" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1010" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<ul>
+<li>Blocca i canali <strong>Na⁺</strong> e riduce il rilascio di glutammato.</li>
+<li><strong>Prevenzione degli episodi depressivi</strong> nel bipolare (indicazione registrata: mantenimento nel <strong><a class="qref" id="qr71" href="../domande/scritti/disturbi-dell-umore.html#q871" data-q="domande/scritti/disturbi-dell-umore.html#q871 domande/scritti/disturbi-dell-umore.html#q900" title="Chiesto allo scritto: 2 quesiti">bipolare I</a></strong> con episodi soprattutto depressivi, anche in monoterapia; nel bipolare II è usata fuori indicazione); <strong>non</strong> è efficace nella mania.</li>
+<li><strong>Titolazione lenta</strong> (25 mg per 2 settimane, poi 50 mg per 2 settimane, poi aumenti graduali) per il rischio di <strong>rash</strong> e <strong>sindrome di Stevens-Johnson</strong>: dosi dimezzate con il valproato, raddoppiate con la carbamazepina.</li>
+<li>Buon profilo in <strong>gravidanza</strong>, poco impatto su peso e sessualità.</li>
+</ul>
+<h2 id="antidepressivi">Antidepressivi</h2>
+<h3 id="inibitori-delle-monoamino-ossidasi-imao">Inibitori delle monoamino-ossidasi (IMAO)</h3>
+<ul>
+<li><strong>Meccanismo</strong>: bloccano le MAO, gli enzimi che degradano le monoamine. L&#39;effetto antidepressivo dipende dall&#39;inibizione delle <strong>MAO-A</strong> (che degradano serotonina e noradrenalina, e la <strong><a class="qref" id="qr72" href="../domande/scritti/disturbi-dell-umore.html#q911" data-q="domande/scritti/disturbi-dell-umore.html#q911" title="Chiesto allo scritto: 1 quesito">tiramina</a></strong> a livello intestinale). Gli <strong>irreversibili</strong> richiedono la risintesi dell&#39;enzima (circa <strong><a class="qref" id="qr73" href="../domande/scritti/disturbi-dell-umore.html#q878" data-q="domande/scritti/disturbi-dell-umore.html#q878 domande/scritti/disturbi-dell-umore.html#q913" title="Chiesto allo scritto: 2 quesiti">2 settimane</a></strong>) per perdere l&#39;effetto.</li>
+</ul>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Farmaci</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Non selettivi irreversibili</strong></td>
+<td><strong>tranilcipromina</strong>, fenelzina, isocarbossazide</td>
+</tr>
+<tr>
+<td><strong>MAO-A selettivi reversibili</strong> (RIMA)</td>
+<td><strong>moclobemide</strong> (minore rischio con la tiramina)</td>
+</tr>
+<tr>
+<td><strong>MAO-B selettivi</strong></td>
+<td><strong>selegilina</strong>, rasagilina, safinamide (Parkinson)</td>
+</tr>
+</tbody></table>
+</div>
+<ul>
+<li><strong>Indicazioni</strong> (seconda scelta): <strong><a class="qref" id="qr74" href="../domande/scritti/disturbi-dell-umore.html#q875" data-q="domande/scritti/disturbi-dell-umore.html#q875 domande/scritti/disturbi-dell-umore.html#q925" title="Chiesto allo scritto: 2 quesiti">depressione atipica</a></strong>, depressione <strong><a class="qref" id="qr75" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q853" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q853" title="Chiesto allo scritto: 1 quesito">resistente</a></strong>, alcune forme di <strong>panico</strong> e fobia sociale. L&#39;effetto compare dopo 2-3 settimane e persiste 2-3 settimane dopo la sospensione.</li>
+<li><strong>Effetti collaterali</strong>:<ul>
+<li><strong>crisi ipertensiva da tiramina</strong> (<em>cheese reaction</em>): con formaggi stagionati, salumi, vino rosso, birra alla spina, fave, salsa di soia ed estratti di lievito la tiramina non viene degradata, libera noradrenalina e provoca <strong>cefalea occipitale</strong>, <strong>ipertensione grave</strong>, tachicardia, sudorazione, fino all&#39;<strong>emorragia cerebrale</strong>;</li>
+<li><strong>sindrome serotoninergica</strong> in associazione ad altri serotoninergici (SSRI, tramadolo, meperidina, triptani, destrometorfano);</li>
+<li>ipotensione ortostatica, insonnia, aumento di peso, disfunzioni sessuali, epatotossicità (idrazinici).</li>
+</ul>
+</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Disponibilità degli IMAO in Italia</p><p>Gli appunti affermano che &quot;oggi più nessun IMAO è disponibile in Italia&quot;. La disponibilità degli IMAO irreversibili è <strong>molto limitata</strong> e variabile nel tempo (a volte solo come farmaco importato o galenico); la <strong>moclobemide</strong> è stata in commercio più a lungo. Verifica la situazione attuale sul sito AIFA.</p>
+</aside>
+<aside class="callout c-attenzione"><p class="callout-title">Attenzione: Washout fra IMAO e SSRI</p><p>Per passare da un <strong>SSRI</strong> a un IMAO servono <strong>almeno 2 settimane</strong> di sospensione, ma con la <strong><a class="qref" id="qr76" href="../domande/scritti/disturbi-dell-umore.html#q922" data-q="domande/scritti/disturbi-dell-umore.html#q922" title="Chiesto allo scritto: 1 quesito">fluoxetina</a></strong> ne servono <strong>5</strong> (emivita lunga del metabolita norfluoxetina). Per passare da un IMAO irreversibile a un SSRI servono <strong>almeno 2 settimane</strong>.</p>
+</aside>
+<h3 id="antidepressivi-triciclici-tca">Antidepressivi triciclici (TCA)</h3><p class="qref-h"><a class="qref" href="../domande/scritti/disturbi-dell-umore.html#q899" data-q="domande/scritti/disturbi-dell-umore.html#q899" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<ul>
+<li><strong>Meccanismo</strong>: inibiscono la ricaptazione di <strong><a class="qref" id="qr77" href="../domande/scritti/disturbi-dell-umore.html#q886" data-q="domande/scritti/disturbi-dell-umore.html#q886 domande/scritti/disturbi-dell-umore.html#q917" title="Chiesto allo scritto: 2 quesiti">serotonina</a></strong> (SERT) e <strong><a class="qref" id="qr78" href="../domande/scritti/disturbi-dell-umore.html#q881" data-q="domande/scritti/disturbi-dell-umore.html#q881 domande/scritti/disturbi-dell-umore.html#q917" title="Chiesto allo scritto: 2 quesiti">noradrenalina</a></strong> (NET), e bloccano anche <strong>H1</strong>, <strong>α1</strong>, <strong>M1</strong>, 5-HT2 e i <strong>canali del sodio</strong> (effetto <strong>chinidino-simile</strong>).</li>
+<li><strong>Amine terziarie</strong>: amitriptilina, imipramina, <strong><a class="qref" id="qr79" href="../domande/scritti/disturbi-dell-umore.html#q892" data-q="domande/scritti/disturbi-dell-umore.html#q892" title="Chiesto allo scritto: 1 quesito">clomipramina</a></strong> (la più serotoninergica: <strong>DOC</strong>), più sedative e anticolinergiche. <strong>Amine secondarie</strong>: <strong>nortriptilina</strong>, desipramina, meglio tollerate.</li>
+<li><strong>Indicazioni</strong>: seconda scelta nella depressione, ma efficaci nelle forme <strong>gravi</strong> e <strong>melancoliche</strong>; <strong><a class="qref" id="qr80" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1025" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1025" title="Chiesto allo scritto: 1 quesito">dolore neuropatico</a></strong> e profilassi dell&#39;emicrania (amitriptilina), <strong>DOC</strong> (clomipramina), enuresi (imipramina).</li>
+</ul>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Effetti collaterali</th>
+<th>Causa</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Anticolinergici</strong>: bocca secca, stipsi, ritenzione urinaria, visione offuscata, tachicardia, confusione</td>
+<td>M1</td>
+</tr>
+<tr>
+<td><strong>Ipotensione ortostatica</strong>, cadute</td>
+<td>α1</td>
+</tr>
+<tr>
+<td><strong>Sedazione</strong>, aumento di peso</td>
+<td>H1</td>
+</tr>
+<tr>
+<td><strong>Cardiotossicità</strong>: allungamento di PR e QRS, QT, aritmie</td>
+<td>blocco dei canali Na⁺</td>
+</tr>
+<tr>
+<td>Riduzione della soglia convulsiva, disfunzioni sessuali</td>
+<td></td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Sovradosaggio</strong>: <strong><a class="qref" id="qr81" href="../domande/scritti/disturbi-dell-umore.html#q890" data-q="domande/scritti/disturbi-dell-umore.html#q890" title="Chiesto allo scritto: 1 quesito">letale</a></strong> anche a dosi pari a 10-20 volte la dose giornaliera (finestra terapeutica stretta: attenzione a prescrivere scorte limitate ai pazienti a rischio di suicidio).</p>
+<ul>
+<li><strong><a class="qref" id="qr82" href="../domande/scritti/disturbi-dell-umore.html#q869" data-q="domande/scritti/disturbi-dell-umore.html#q869" title="Chiesto allo scritto: 1 quesito">Quadro clinico</a></strong>: sindrome <strong>anticolinergica</strong>, <strong>convulsioni</strong>, <strong>coma</strong>, <strong>ipotensione</strong>, <strong>QRS largo</strong> e <strong>aritmie ventricolari</strong>.</li>
+<li><strong>Terapia</strong>: <strong>bicarbonato di sodio</strong> EV (supera il blocco dei canali del sodio se il QRS supera 100 ms), carbone attivo, monitoraggio cardiaco prolungato, protezione delle vie aeree.</li>
+</ul>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Tossicità dei TCA: &quot;le <strong>3 C</strong>&quot;</p><p><strong>C</strong>onvulsioni, <strong>C</strong>oma, <strong>C</strong>ardiotossicità (QRS largo), più la sindrome anticolinergica. Antidoto: <strong>bicarbonato</strong>.</p>
+</aside>
+<p><strong><a class="qref" id="qr83" href="../domande/scritti/disturbi-dell-umore.html#q863" data-q="domande/scritti/disturbi-dell-umore.html#q863" title="Chiesto allo scritto: 1 quesito">Controindicazioni</a></strong>: <strong><a class="qref" id="qr84" href="../domande/scritti/disturbi-dell-umore.html#q863" data-q="domande/scritti/disturbi-dell-umore.html#q863" title="Chiesto allo scritto: 1 quesito">infarto recente</a></strong> e disturbi di conduzione, <strong>glaucoma ad angolo chiuso</strong>, <strong><a class="qref" id="qr85" href="../domande/scritti/disturbi-dell-umore.html#q870" data-q="domande/scritti/disturbi-dell-umore.html#q870" title="Chiesto allo scritto: 1 quesito">ipertrofia prostatica</a></strong>, epilessia non controllata, <strong><a class="qref" id="qr86" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1007" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1007" title="Chiesto allo scritto: 1 quesito">demenza</a></strong> e anziani fragili (effetti anticolinergici), pazienti ad <strong>alto rischio suicidario</strong>. Monitoraggio dei livelli plasmatici utile per nortriptilina e imipramina.</p>
+<h3 id="inibitori-selettivi-della-ricaptazione-della-serotonina-ssri">Inibitori selettivi della ricaptazione della serotonina (SSRI)</h3>
+<ul>
+<li>Farmaci: <strong>sertralina</strong>, <strong>escitalopram</strong>, <strong>citalopram</strong>, <strong><a class="qref" id="qr87" href="../domande/scritti/disturbi-dell-umore.html#q880" data-q="domande/scritti/disturbi-dell-umore.html#q880 domande/scritti/disturbi-dell-umore.html#q914" title="Chiesto allo scritto: 2 quesiti">paroxetina</a></strong>, <strong>fluoxetina</strong> (con il metabolita norfluoxetina), <strong>fluvoxamina</strong>.</li>
+<li><strong>Meccanismo</strong>: inibiscono il <strong>SERT</strong>. Il ritardo dell&#39;effetto (2-4 settimane) si spiega così: all&#39;inizio la serotonina stimola gli <strong>autorecettori inibitori</strong> (5-HT1A somatodendritici nei nuclei del rafe, 5-HT1B/1D terminali), che <strong>riducono</strong> la scarica e il rilascio. Con il tempo questi autorecettori si <strong>desensibilizzano</strong> (<em>down-regulation</em>), il rilascio aumenta e compaiono gli effetti terapeutici.</li>
+<li><strong>Selettività</strong>: hanno poca affinità per α1, H1 e M1, quindi <strong>niente</strong> ipotensione né effetti anticolinergici (la <strong>paroxetina</strong> è un po&#39; anticolinergica). L&#39;<strong>escitalopram</strong> è il più <strong>selettivo</strong> per il SERT.</li>
+<li><strong>Indicazioni</strong> (prima scelta): <strong><a class="qref" id="qr88" href="../domande/scritti/disturbi-dell-umore.html#q872" data-q="domande/scritti/disturbi-dell-umore.html#q872 domande/scritti/disturbi-dell-umore.html#q879 domande/scritti/disturbi-dell-umore.html#q908" title="Chiesto allo scritto: 3 quesiti">depressione maggiore</a></strong>, <strong>panico</strong>, <strong>DAG</strong>, <strong>ansia sociale</strong>, <strong>DOC</strong> (a dosi più alte), <strong>PTSD</strong> (sertralina e paroxetina), <strong>bulimia</strong> (fluoxetina), <strong>disturbo disforico premestruale</strong>, disturbi del controllo degli impulsi.</li>
+<li><strong><a class="qref" id="qr89" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1023" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1023" title="Chiesto allo scritto: 1 quesito">Nell&#39;anziano</a></strong>, nei pazienti con politerapia e negli epatopatici si preferiscono <strong>sertralina</strong>, <strong>citalopram</strong> ed <strong>escitalopram</strong>, che hanno <strong>meno interazioni</strong> con il citocromo P450. <strong>Fluoxetina</strong>, <strong>paroxetina</strong> (CYP2D6) e <strong>fluvoxamina</strong> (CYP1A2 e 3A4) sono <strong>forti inibitori</strong> enzimatici.</li>
+</ul>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Effetti collaterali</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Gastrointestinali</strong> (nausea, diarrea)</td>
+<td>stimolazione <strong>5-HT3</strong>; più frequenti all&#39;inizio</td>
+</tr>
+<tr>
+<td><strong>Disfunzioni sessuali</strong> (calo della libido, eiaculazione ritardata, anorgasmia)</td>
+<td>molto frequenti e causa di abbandono</td>
+</tr>
+<tr>
+<td><strong>Attivazione</strong> iniziale (ansia, insonnia, agitazione)</td>
+<td>5-HT2C</td>
+</tr>
+<tr>
+<td>Cefalea, sudorazione, aumento di peso nel lungo termine (paroxetina)</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Sanguinamenti</strong> (epistassi, emorragie gastrointestinali)</td>
+<td>ridotta serotonina piastrinica; attenzione con <strong>FANS</strong> e anticoagulanti</td>
+</tr>
+<tr>
+<td><strong>Iponatriemia</strong> da SIADH</td>
+<td>soprattutto negli <strong>anziani</strong></td>
+</tr>
+<tr>
+<td><strong>Allungamento del QT</strong></td>
+<td><strong>citalopram</strong> (dose massima 20 mg oltre i 65 anni) ed escitalopram</td>
+</tr>
+<tr>
+<td><strong>Ideazione suicidaria</strong> sotto i 25 anni</td>
+<td>avvertenza &quot;black box&quot; FDA: monitorare nelle prime settimane e ai cambi di dose</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr90" href="../domande/scritti/disturbi-dell-umore.html#q903" data-q="domande/scritti/disturbi-dell-umore.html#q903 domande/scritti/disturbi-dell-umore.html#q910" title="Chiesto allo scritto: 2 quesiti">Viraggio</a></strong> maniacale</td>
+<td>nel bipolare</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr91" href="../domande/scritti/disturbi-dell-umore.html#q920" data-q="domande/scritti/disturbi-dell-umore.html#q920" title="Chiesto allo scritto: 1 quesito">Sindrome da sospensione</a></strong></td>
+<td>soprattutto con la <strong>paroxetina</strong></td>
+</tr>
+<tr>
+<td><strong>Sindrome serotoninergica</strong></td>
+<td>soprattutto in associazione con <strong>IMAO</strong>, linezolid, tramadolo, triptani, litio, iperico</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Sindrome da sospensione degli SSRI</strong>: il SERT bloccato a lungo porta a un <strong>adattamento</strong> del sistema serotoninergico (autorecettori desensibilizzati, recettori postsinaptici riassettati); togliendo il farmaco di colpo il tono serotoninergico crolla prima che il sistema si riadatti. Compare perciò <strong>1-4 giorni</strong> dopo la sospensione o una riduzione brusca (in media circa <strong>2 giorni</strong>) e dura in genere da pochi giorni a <strong>2-3 settimane</strong>. Il rischio è tanto maggiore quanto più <strong><a class="qref" id="qr92" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q810" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q810" title="Chiesto allo scritto: 1 quesito">breve</a></strong> è l&#39;emivita: massimo con <strong>paroxetina</strong> e <strong><a class="qref" id="qr93" href="../domande/scritti/disturbi-dell-umore.html#q920" data-q="domande/scritti/disturbi-dell-umore.html#q920" title="Chiesto allo scritto: 1 quesito">venlafaxina</a></strong>, minimo con la <strong>fluoxetina</strong>, che grazie alla norfluoxetina &quot;si scala da sola&quot;. <strong>Clinica</strong>: <strong><a class="qref" id="qr94" href="../domande/scritti/disturbi-dell-umore.html#q920" data-q="domande/scritti/disturbi-dell-umore.html#q920" title="Chiesto allo scritto: 1 quesito">vertigini</a></strong> e instabilità, nausea, sintomi <strong><a class="qref" id="qr95" href="../domande/scritti/disturbi-dell-umore.html#q920" data-q="domande/scritti/disturbi-dell-umore.html#q920" title="Chiesto allo scritto: 1 quesito">simil-influenzali</a></strong> (astenia, mialgie, brividi, sudorazione), <strong><a class="qref" id="qr96" href="../domande/scritti/disturbi-dell-umore.html#q920" data-q="domande/scritti/disturbi-dell-umore.html#q920" title="Chiesto allo scritto: 1 quesito">insonnia</a></strong> con sogni vividi, irritabilità e ansia, e le caratteristiche scosse elettriche parestesiche (&quot;<strong>brain zaps</strong>&quot;). <strong>Non è dipendenza</strong>: non c&#39;è craving né ricerca compulsiva del farmaco, e i sintomi si spengono <strong>in poche ore</strong> riprendendolo. Va distinta dalla <strong>ricaduta</strong> depressiva, che è più <strong><a class="qref" id="qr97" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q804" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q804" title="Chiesto allo scritto: 1 quesito">tardiva</a></strong> (settimane), si installa lentamente e riporta i sintomi <strong><a class="qref" id="qr98" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q843" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q843" title="Chiesto allo scritto: 1 quesito">affettivi</a></strong> di prima, non vertigini e parestesie. Prevenzione: riduzione <strong>graduale</strong> in settimane, o passaggio alla fluoxetina prima di scalare.</p>
+<p><strong>Sindrome serotoninergica</strong>:</p>
+<ul>
+<li><strong>esordio rapido</strong>: di solito entro <strong>6 ore</strong> e quasi sempre entro 24 dall&#39;inizio del farmaco, dall&#39;aumento di dose o dall&#39;aggiunta di un secondo serotoninergico; con la sospensione si risolve in circa 24 ore (di più con fluoxetina e IMAO, a lunga emivita);</li>
+<li><strong><a class="qref" id="qr99" href="../domande/scritti/disturbi-dell-umore.html#q859" data-q="domande/scritti/disturbi-dell-umore.html#q859" title="Chiesto allo scritto: 1 quesito">triade</a></strong>: alterazioni dello <strong>stato mentale</strong> (agitazione, confusione), <strong>iperattività autonomica</strong> (ipertermia, tachicardia, sudorazione, midriasi, diarrea con borborigmi vivaci), <strong>anomalie neuromuscolari</strong> (<strong>clono</strong>, <strong>iperreflessia</strong>, tremore, mioclonie, rigidità), tutte più marcate agli <strong>arti inferiori</strong>;</li>
+<li><strong>gravità</strong>: lieve (tremore, iperreflessia, tachicardia), moderata (clono, febbre), grave (<strong>ipertonia</strong> del tronco che può mascherare il clono, temperatura molto alta, rabdomiolisi, acidosi, CID);</li>
+<li><strong>diagnosi clinica</strong> con i <strong>criteri di Hunter</strong>: dopo un serotoninergico basta uno fra clono spontaneo, clono inducibile con agitazione o sudorazione, clono oculare con agitazione o sudorazione, tremore con iperreflessia, ipertonia con febbre e clono. Nessun esame di laboratorio è diagnostico;</li>
+<li><strong>terapia</strong>: <strong>sospendere</strong> i serotoninergici, supporto e raffreddamento, <strong>benzodiazepine</strong>, <strong>ciproeptadina</strong> (antagonista 5-HT2A); nei casi gravi sedazione, <strong>intubazione</strong> e paralisi farmacologica con un bloccante non depolarizzante. Per l&#39;ipotensione si usano vasopressori <strong>diretti</strong>, non quelli indiretti come l&#39;efedrina.</li>
+</ul>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: SSRI e altri antidepressivi</p><p><strong>Frequenza all&#39;orale</strong>: <strong>molto frequente</strong> (10 racconti). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li><strong>Iasevoli</strong>: dosi più alte nel DOC; NON dire piastrinopenia né calo ponderale. Mai con i triciclici. Prima di un SSRI escludi il bipolare.</li>
+<li>IMAO: nella cheese reaction di&#39; <strong>vino</strong>. Desvenlafaxina: per Fornaro gli effetti del blocco erano sbagliati. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<h3 id="snri">SNRI</h3><p class="qref-h"><a class="qref" href="../domande/scritti/disturbi-dell-umore.html#q898" data-q="domande/scritti/disturbi-dell-umore.html#q898" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<ul>
+<li>Farmaci: <strong>venlafaxina</strong> (serotoninergica a basse dosi, noradrenergica oltre 150 mg), <strong>desvenlafaxina</strong>, <strong><a class="qref" id="qr100" href="../domande/scritti/disturbi-dell-umore.html#q897" data-q="domande/scritti/disturbi-dell-umore.html#q897 domande/scritti/disturbi-dell-umore.html#q917" title="Chiesto allo scritto: 2 quesiti">duloxetina</a></strong> (anche <strong>dolore neuropatico</strong> diabetico, <strong>fibromialgia</strong>, incontinenza da sforzo), milnacipran.</li>
+<li><strong>Effetti collaterali</strong>: come gli SSRI, più quelli <strong>noradrenergici</strong>: <strong>aumento della pressione</strong> (venlafaxina ad alte dosi), sudorazione, tachicardia. La <strong>venlafaxina</strong> ha una sindrome da sospensione marcata; la <strong>duloxetina</strong> va evitata nelle epatopatie.</li>
+</ul>
+<h3 id="altri-antidepressivi">Altri antidepressivi</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Farmaco</th>
+<th>Meccanismo</th>
+<th>Indicazioni e note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Mirtazapina</strong> (NaSSA)</td>
+<td>antagonista <strong>α2</strong> (aumenta il rilascio di NA e 5-HT), antagonista 5-HT2A, 5-HT2C, 5-HT3 e <strong>H1</strong></td>
+<td>depressione con <strong>insonnia</strong>, <strong>ansia</strong>, <strong>inappetenza</strong>; <strong>sedazione</strong> e <strong>aumento di peso</strong>; niente disfunzioni sessuali né nausea</td>
+</tr>
+<tr>
+<td><strong>Mianserina</strong></td>
+<td>antagonista α2 e H1 (simile alla mirtazapina)</td>
+<td>depressione con ansia e insonnia; raramente <strong>agranulocitosi</strong></td>
+</tr>
+<tr>
+<td><strong>Trazodone</strong> (SARI)</td>
+<td>antagonista <strong>5-HT2A/2C</strong> e debole inibitore del SERT, H1 e α1</td>
+<td>depressione; a <strong><a class="qref" id="qr101" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q838" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q838 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1007" title="Chiesto allo scritto: 2 quesiti">basse dosi</a></strong> usato come <strong>ipnotico</strong> (off-label, senza dipendenza); rischio raro di <strong>priapismo</strong> e ipotensione</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr102" href="../domande/scritti/disturbi-dell-umore.html#q881" data-q="domande/scritti/disturbi-dell-umore.html#q881" title="Chiesto allo scritto: 1 quesito">Bupropione</a></strong> (NDRI)</td>
+<td>inibitore della ricaptazione di <strong>dopamina</strong> e <strong>noradrenalina</strong></td>
+<td>depressione (soprattutto con <strong>anedonia</strong>, astenia, ipersonnia), <strong>disassuefazione dal fumo</strong>, prevenzione della depressione stagionale; <strong>niente</strong> disfunzioni sessuali né aumento di peso. <strong>Riduce la soglia convulsiva</strong>: controindicato nell&#39;<strong>epilessia</strong>, nei <strong>disturbi alimentari</strong> (bulimia, anoressia) e nella sospensione brusca di alcol o benzodiazepine</td>
+</tr>
+<tr>
+<td><strong>Vortioxetina</strong></td>
+<td>inibitore del SERT con azioni multirecettoriali</td>
+<td>depressione, con un possibile beneficio sui <strong><a class="qref" id="qr103" href="../domande/scritti/disturbi-dell-umore.html#q858" data-q="domande/scritti/disturbi-dell-umore.html#q858" title="Chiesto allo scritto: 1 quesito">sintomi cognitivi</a></strong>; nausea frequente</td>
+</tr>
+<tr>
+<td><strong>Agomelatina</strong></td>
+<td>agonista <strong>MT1/MT2</strong> e antagonista 5-HT2C</td>
+<td>depressione; regolarizza il ritmo sonno-veglia; richiede il <strong>controllo delle transaminasi</strong></td>
+</tr>
+<tr>
+<td><strong>Esketamina</strong> spray nasale</td>
+<td>antagonista <strong>NMDA</strong></td>
+<td><strong>depressione resistente</strong>; effetto <strong>rapido</strong>; somministrazione in <strong>ambiente sanitario</strong> (dissociazione, sedazione, aumento della pressione, potenziale d&#39;abuso)</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Scegliere l&#39;antidepressivo dall&#39;effetto collaterale &quot;utile&quot;</p><ul>
+<li>Insonne e magro: <strong>mirtazapina</strong>.</li>
+<li>Sovrappeso, stanco, preoccupato per la sessualità o fumatore: <strong>bupropione</strong>.</li>
+<li>Dolore cronico: <strong>duloxetina</strong> (o amitriptilina).</li>
+<li>Anziano con molti farmaci: <strong>sertralina</strong> o <strong>escitalopram</strong>.</li>
+<li>Bisogno di dormire senza benzodiazepine: <strong>trazodone</strong> a basse dosi.</li>
+</ul>
+</aside>
+<figure class="schema"><svg role="img" aria-label="Le classi di antidepressivi: meccanismo, quando sceglierle ed effetti da ricordare." viewBox="0 0 680 368" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<rect x="101" y="4" width="191.33333333333334" height="30" rx="5" class="soft"/>
+<text x="196.66666666666669" y="23" font-weight="700" text-anchor="middle">Meccanismo</text>
+<rect x="294.33333333333337" y="4" width="191.33333333333334" height="30" rx="5" class="soft"/>
+<text x="390.00000000000006" y="23" font-weight="700" text-anchor="middle">Quando sceglierlo</text>
+<rect x="487.6666666666667" y="4" width="191.33333333333334" height="30" rx="5" class="soft"/>
+<text x="583.3333333333334" y="23" font-weight="700" text-anchor="middle">Effetti da ricordare</text>
+<rect x="1" y="37" width="98" height="53.5" rx="5" class="box"/>
+<text x="8" y="54" font-weight="700">IMAO</text>
+<rect x="101" y="37" width="191.33333333333334" height="53.5" rx="5" class="box"/>
+<text x="108" y="54" font-size="11.5">inibiscono le MAO</text>
+<rect x="294.33333333333337" y="37" width="191.33333333333334" height="53.5" rx="5" class="box"/>
+<text x="301.33333333333337" y="54" font-size="11.5">depressione atipica</text>
+<text x="301.33333333333337" y="68.5" font-size="11.5">o resistente</text>
+<rect x="487.6666666666667" y="37" width="191.33333333333334" height="53.5" rx="5" class="box"/>
+<text x="494.6666666666667" y="54" class="red-t" font-size="11.5">crisi ipertensiva da tiramina</text>
+<text x="494.6666666666667" y="68.5" font-size="11.5">("cheese reaction");</text>
+<text x="494.6666666666667" y="83" font-size="11.5">sindrome serotoninergica</text>
+<rect x="1" y="93.5" width="98" height="53.5" rx="5" class="box"/>
+<text x="8" y="110.5" font-weight="700">Triciclici</text>
+<rect x="101" y="93.5" width="191.33333333333334" height="53.5" rx="5" class="box"/>
+<text x="108" y="110.5" font-size="11.5">ricaptazione 5-HT e NA;</text>
+<text x="108" y="125" font-size="11.5">bloccano anche H1, M1,</text>
+<text x="108" y="139.5" font-size="11.5">α1 e canali Na⁺</text>
+<rect x="294.33333333333337" y="93.5" width="191.33333333333334" height="53.5" rx="5" class="box"/>
+<text x="301.33333333333337" y="110.5" font-size="11.5">dolore, cefalea tensiva;</text>
+<text x="301.33333333333337" y="125" font-size="11.5">clomipramina nel DOC</text>
+<rect x="487.6666666666667" y="93.5" width="191.33333333333334" height="53.5" rx="5" class="box"/>
+<text x="494.6666666666667" y="110.5" font-size="11.5">anticolinergici, ipotensione;</text>
+<text x="494.6666666666667" y="125" class="red-t" font-size="11.5">QRS largo: letali</text>
+<text x="494.6666666666667" y="139.5" class="red-t" font-size="11.5">in sovradosaggio</text>
+<rect x="1" y="150" width="98" height="53.5" rx="5" class="box"/>
+<text x="8" y="167" font-weight="700">SSRI</text>
+<rect x="101" y="150" width="191.33333333333334" height="53.5" rx="5" class="box"/>
+<text x="108" y="167" font-size="11.5">inibiscono il SERT</text>
+<rect x="294.33333333333337" y="150" width="191.33333333333334" height="53.5" rx="5" class="box"/>
+<text x="301.33333333333337" y="167" class="acc-t" font-size="11.5">prima scelta (anche ansia,</text>
+<text x="301.33333333333337" y="181.5" class="acc-t" font-size="11.5">DOC, PTSD)</text>
+<rect x="487.6666666666667" y="150" width="191.33333333333334" height="53.5" rx="5" class="box"/>
+<text x="494.6666666666667" y="167" font-size="11.5">nausea, disfunzioni sessuali,</text>
+<text x="494.6666666666667" y="181.5" font-size="11.5">iponatriemia (anziani),</text>
+<text x="494.6666666666667" y="196" font-size="11.5">sindrome da sospensione</text>
+<rect x="1" y="206.5" width="98" height="39" rx="5" class="box"/>
+<text x="8" y="223.5" font-weight="700">SNRI</text>
+<rect x="101" y="206.5" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="108" y="223.5" font-size="11.5">SERT + NET</text>
+<text x="108" y="238" font-size="11.5">(venlafaxina, duloxetina)</text>
+<rect x="294.33333333333337" y="206.5" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="301.33333333333337" y="223.5" font-size="11.5">depressione con dolore</text>
+<text x="301.33333333333337" y="238" font-size="11.5">(duloxetina: neuropatico)</text>
+<rect x="487.6666666666667" y="206.5" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="494.6666666666667" y="223.5" font-size="11.5">come gli SSRI; ipertensione</text>
+<text x="494.6666666666667" y="238" font-size="11.5">dose-dipendente (venlafaxina)</text>
+<rect x="1" y="248.5" width="98" height="39" rx="5" class="box"/>
+<text x="8" y="265.5" font-weight="700">Mirtazapina</text>
+<rect x="101" y="248.5" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="108" y="265.5" font-size="11.5">antagonista α2, 5-HT2,</text>
+<text x="108" y="280" font-size="11.5">5-HT3, H1 (NaSSA)</text>
+<rect x="294.33333333333337" y="248.5" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="301.33333333333337" y="265.5" font-size="11.5">con insonnia, ansia,</text>
+<text x="301.33333333333337" y="280" font-size="11.5">inappetenza</text>
+<rect x="487.6666666666667" y="248.5" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="494.6666666666667" y="265.5" font-size="11.5">sedazione, aumento di peso</text>
+<rect x="1" y="290.5" width="98" height="39" rx="5" class="box"/>
+<text x="8" y="307.5" font-weight="700">Bupropione</text>
+<rect x="101" y="290.5" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="108" y="307.5" font-size="11.5">ricaptazione DA e NA</text>
+<text x="108" y="322" font-size="11.5">(NDRI)</text>
+<rect x="294.33333333333337" y="290.5" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="301.33333333333337" y="307.5" font-size="11.5">anedonia, astenia;</text>
+<text x="301.33333333333337" y="322" font-size="11.5">smettere di fumare</text>
+<rect x="487.6666666666667" y="290.5" width="191.33333333333334" height="39" rx="5" class="box"/>
+<text x="494.6666666666667" y="307.5" class="red-t" font-size="11.5">abbassa la soglia convulsiva;</text>
+<text x="494.6666666666667" y="322" font-size="11.5">niente disfunzioni sessuali</text>
+<rect x="1" y="332.5" width="98" height="24.5" rx="5" class="box"/>
+<text x="8" y="349.5" font-weight="700">Trazodone</text>
+<rect x="101" y="332.5" width="191.33333333333334" height="24.5" rx="5" class="box"/>
+<text x="108" y="349.5" font-size="11.5">antagonista 5-HT2A (SARI)</text>
+<rect x="294.33333333333337" y="332.5" width="191.33333333333334" height="24.5" rx="5" class="box"/>
+<text x="301.33333333333337" y="349.5" font-size="11.5">insonnia (basse dosi)</text>
+<rect x="487.6666666666667" y="332.5" width="191.33333333333334" height="24.5" rx="5" class="box"/>
+<text x="494.6666666666667" y="349.5" font-size="11.5">priapismo, ipotensione</text>
+</svg><figcaption>Le classi di antidepressivi: meccanismo, quando sceglierle ed effetti da ricordare.</figcaption></figure>
+
+
+<h2 id="terapia-elettroconvulsivante-tec">Terapia elettroconvulsivante (TEC)</h2><p class="qref-h"><a class="qref" href="../domande/scritti/disturbi-dell-umore.html#q860" data-q="domande/scritti/disturbi-dell-umore.html#q860 domande/scritti/disturbi-dell-umore.html#q874" title="Chiesto allo scritto: 2 quesiti">Allo scritto su questo argomento: 2 quesiti</a></p>
+<ul>
+<li><strong>Tecnica</strong>: si induce una <strong>crisi convulsiva generalizzata</strong> con una breve stimolazione elettrica (bitemporale, bifrontale o unilaterale destra), sempre in <strong>anestesia generale</strong> con <strong>miorilassante</strong> e ossigenazione. In genere si fanno <strong>6-12 sedute</strong>, <strong>2-3 volte alla settimana</strong>.</li>
+<li><strong>Meccanismo</strong>: attivazione intensa dei sistemi neurotrasmettitoriali, aumento della <strong>neuroplasticità</strong> (BDNF, neurogenesi ippocampale), effetti sull&#39;asse HPA.</li>
+<li><strong>Indicazioni</strong>:<ul>
+<li><strong>depressione grave</strong> resistente o con <strong>alto rischio suicidario</strong>, <strong>depressione psicotica</strong>, rifiuto di cibo e acqua;</li>
+<li><strong>catatonia</strong> (di qualsiasi origine) e <strong>sindrome neurolettica maligna</strong>;</li>
+<li><strong>mania grave</strong> resistente;</li>
+<li>depressione grave quando i farmaci sono controindicati (anziani, pazienti con molte patologie, <strong>gravidanza</strong>);</li>
+<li>schizofrenia resistente alla clozapina (in associazione);</li>
+<li><strong>TEC di mantenimento</strong> (settimanale o mensile) nelle forme ricorrenti che hanno risposto.</li>
+</ul>
+</li>
+<li><strong>Farmaci da gestire</strong>:<ul>
+<li><strong>ridurre o sospendere il litio</strong> (rischio di delirium e crisi prolungate);</li>
+<li><strong>ridurre le benzodiazepine</strong> e gli antiepilettici (<strong>alzano la soglia</strong> convulsiva e rendono la TEC meno efficace);</li>
+<li>attenzione agli IMAO (interazioni anestesiologiche).</li>
+<li>Dopo la TEC si prosegue con la terapia farmacologica di <strong>mantenimento</strong>, perché altrimenti le ricadute sono frequenti.</li>
+</ul>
+</li>
+<li><strong>Effetti collaterali</strong>: <strong><a class="qref" id="qr104" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q999" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q999" title="Chiesto allo scritto: 1 quesito">amnesia</a></strong> (retrograda e anterograda, soprattutto per il periodo del trattamento; di solito transitoria), <strong>confusione</strong> per qualche ora, <strong>cefalea</strong>, mialgie, <strong>aritmie</strong> e oscillazioni pressorie durante la crisi, rischi anestesiologici.</li>
+<li><strong>Controindicazioni</strong> (relative: non ce ne sono di assolute): <strong>ipertensione endocranica</strong> e masse cerebrali, <strong>emorragia</strong> intracranica o ictus recenti, <strong>aneurisma</strong> cerebrale, <strong>infarto recente</strong> o cardiopatia instabile, <strong>distacco di retina</strong>, rischio anestesiologico elevato.</li>
+</ul>
+<h2 id="benzodiazepine-bdz">Benzodiazepine (BDZ)</h2><p class="qref-h"><a class="qref" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q995" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q995" title="Chiesto allo scritto: 1 quesito">Allo scritto su questo argomento: 1 quesito</a></p>
+<ul>
+<li><strong>Meccanismo</strong>: <strong>modulatori allosterici positivi</strong> del recettore <strong><a class="qref" id="qr105" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1018" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1018 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1034" title="Chiesto allo scritto: 2 quesiti">GABA-A</a></strong>. Si legano al sito fra le subunità <strong>α e γ2</strong>, diverso da quello del GABA, e <strong>aumentano la frequenza di apertura</strong> del canale del cloro (i barbiturici ne aumentano la <strong><a class="qref" id="qr106" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q816" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q816 domande/scritti/disturbi-dell-umore.html#q904 domande/scritti/disturbi-dell-umore.html#q913" title="Chiesto allo scritto: 3 quesiti">durata</a></strong>): si ha iperpolarizzazione e riduzione dell&#39;eccitabilità. Non attivano il recettore da sole, per questo sono <strong>più sicure</strong> dei barbiturici.</li>
+<li><strong><a class="qref" id="qr107" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q812" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q812" title="Chiesto allo scritto: 1 quesito">Sottotipi</a></strong>: le subunità <strong>α1</strong> mediano <strong>sedazione</strong>, amnesia e azione anticonvulsivante (gli <strong>ipnotici &quot;Z&quot;</strong>, come lo <strong>zolpidem</strong>, sono selettivi per α1); le <strong>α2-α3</strong> mediano l&#39;effetto <strong>ansiolitico</strong> e miorilassante.</li>
+</ul>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Emivita</th>
+<th>Farmaci</th>
+<th>Uso tipico</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Molto breve</strong> (meno di 5 ore)</td>
+<td><strong>midazolam</strong>, triazolam</td>
+<td>sedazione procedurale, insonnia di <strong>addormentamento</strong></td>
+</tr>
+<tr>
+<td><strong>Breve-intermedia</strong> (10-20 ore)</td>
+<td><strong><a class="qref" id="qr108" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1016" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1016 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1020" title="Chiesto allo scritto: 2 quesiti">lorazepam</a></strong>, <strong>alprazolam</strong>, oxazepam, lormetazepam</td>
+<td>ansia, delirium, astinenza alcolica nell&#39;epatopatico</td>
+</tr>
+<tr>
+<td><strong>Intermedia</strong> (20-40 ore)</td>
+<td><strong><a class="qref" id="qr109" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1016" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1016" title="Chiesto allo scritto: 1 quesito">clonazepam</a></strong></td>
+<td>panico, epilessia, mania, distonie</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr110" href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q816" data-q="domande/scritti/schizofrenia-psicosi-e-antipsicotici.html#q816 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1002" title="Chiesto allo scritto: 2 quesiti">Lunga</a></strong> (oltre 30 ore, con metaboliti attivi)</td>
+<td><strong><a class="qref" id="qr111" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1016" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1016 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1020" title="Chiesto allo scritto: 2 quesiti">diazepam</a></strong>, clordiazepossido, flurazepam, clordemetildiazepam, clobazam</td>
+<td>ansia generalizzata, <strong><a class="qref" id="qr112" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q997" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q997" title="Chiesto allo scritto: 1 quesito">astinenza alcolica</a></strong>, spasmi muscolari</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Nell&#39;epatopatico: &quot;<strong>LOT</strong>&quot;</p><p><strong>L</strong>orazepam, <strong>O</strong>xazepam, <strong>T</strong>emazepam: sono <strong>glucuronoconiugati</strong> direttamente, senza passare per l&#39;ossidazione epatica, e non hanno metaboliti attivi. Si preferiscono nell&#39;<strong>anziano</strong> e nell&#39;<strong>insufficienza epatica</strong> (per esempio nell&#39;astinenza alcolica del cirrotico).</p>
+</aside>
+<p><strong>Indicazioni</strong>:</p>
+<ol>
+<li><strong>Ansia</strong>: uso <strong>breve</strong> nel DAG e nel panico, in associazione agli antidepressivi nelle prime settimane (alprazolam e clonazepam nel panico).</li>
+<li><strong>Insonnia</strong> transitoria, per <strong>non più di 2-4 settimane</strong>: a breve emivita per l&#39;insonnia di <strong>addormentamento</strong>, a emivita più lunga per i <strong>risvegli</strong> precoci e notturni o se c&#39;è un&#39;ansia sottostante (con il rischio di sonnolenza il giorno dopo).</li>
+<li><strong>Miorilassamento</strong> (diazepam).</li>
+<li><strong><a class="qref" id="qr113" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1013" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1013" title="Chiesto allo scritto: 1 quesito">Crisi epilettiche</a></strong> e <strong>stato di male</strong>: <strong>lorazepam</strong> EV, <strong>diazepam</strong> EV o rettale, <strong>midazolam</strong> IM, buccale o intranasale (anche nei bambini).</li>
+<li><strong><a class="qref" id="qr114" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1007" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1007 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1015" title="Chiesto allo scritto: 2 quesiti">Agitazione</a></strong>: in associazione all&#39;antipsicotico nella psicosi acuta e nella <strong>mania</strong> (clonazepam, lorazepam, diazepam).</li>
+<li><strong>Catatonia</strong>: <strong>lorazepam</strong>.</li>
+<li><strong>Astinenza alcolica</strong> e <strong><a class="qref" id="qr115" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1034" title="Chiesto allo scritto: 2 quesiti">delirium tremens</a></strong>: <strong>diazepam</strong>, <strong>clordiazepossido</strong> o, nell&#39;epatopatico, <strong>lorazepam</strong> e oxazepam.</li>
+<li><strong>Premedicazione</strong> e sedazione per procedure (endoscopia, broncoscopia), sfruttando anche l&#39;<strong>amnesia anterograda</strong>.</li>
+</ol>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Benzodiazepine nel delirium</p><p>Gli appunti indicano il lorazepam &quot;insieme agli antipsicotici&quot; nel delirium. In generale nel delirium <strong>le benzodiazepine vanno evitate</strong>, perché possono <strong>peggiorarlo</strong>. Fanno <strong>eccezione</strong> il delirium da <strong><a class="qref" id="qr116" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1013 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1018 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1031" title="Chiesto allo scritto: 4 quesiti">astinenza</a></strong> da alcol o da benzodiazepine, le <strong>crisi epilettiche</strong> e i casi di agitazione grave non controllata con altri mezzi.</p>
+</aside>
+<p><strong>Effetti collaterali</strong>:</p>
+<ul>
+<li><strong>sedazione</strong> e sonnolenza diurna, <strong>rallentamento psicomotorio</strong>, difficoltà di concentrazione, <strong><a class="qref" id="qr117" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1007" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1007" title="Chiesto allo scritto: 1 quesito">confusione</a></strong> (anziani);</li>
+<li><strong>atassia</strong>, debolezza e <strong><a class="qref" id="qr118" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1007" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1007" title="Chiesto allo scritto: 1 quesito">cadute</a></strong> con <strong>fratture di femore</strong> negli anziani;</li>
+<li><strong>amnesia anterograda</strong>, visione offuscata;</li>
+<li>reazioni <strong>paradosse</strong> (agitazione, disinibizione: bambini, anziani, lesioni cerebrali);</li>
+<li><strong>depressione respiratoria</strong> con oppioidi, alcol, BPCO o apnee notturne;</li>
+<li><strong><a class="qref" id="qr119" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1011" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1011 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1016 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1018" title="Chiesto allo scritto: 3 quesiti">tolleranza</a></strong> e <strong><a class="qref" id="qr120" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1018" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1018 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1021" title="Chiesto allo scritto: 2 quesiti">dipendenza</a></strong>:<ul>
+<li>la tolleranza è dovuta all&#39;<strong>aumento del metabolismo</strong> e soprattutto all&#39;<strong>adattamento recettoriale</strong> del GABA-A (<em>down-regulation</em>). Si sviluppa rapidamente per l&#39;effetto <strong><a class="qref" id="qr121" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1013" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1013" title="Chiesto allo scritto: 1 quesito">sedativo</a></strong> e più lentamente (o poco) per quello <strong>ansiolitico</strong>. È meno marcata che con i barbiturici;</li>
+<li>la dipendenza <strong>psichica</strong> (ricerca del farmaco) può precedere quella <strong>fisica</strong>;</li>
+<li>è più frequente con le molecole a <strong>emivita breve</strong> e <strong>alta potenza</strong> (alprazolam, lorazepam), con le quali la sospensione causa <strong>insonnia</strong> e <strong>ansia di rimbalzo</strong>, anche più forti di prima.</li>
+</ul>
+</li>
+<li><strong>Sindrome da astinenza</strong>: ansia, <strong>insonnia</strong>, irritabilità, tremore, sudorazione, ipersensibilità sensoriale, fino a <strong>crisi epilettiche</strong> e <strong>delirium</strong>. Va prevenuta con la <strong>riduzione graduale</strong> (dopo più di 2-4 settimane di uso regolare), passando eventualmente a una molecola a <strong><a class="qref" id="qr122" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1002" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1002 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1015" title="Chiesto allo scritto: 2 quesiti">lunga emivita</a></strong> (sfruttando la <strong>tolleranza crociata</strong> fra sedativo-ipnotici).</li>
+</ul>
+<p><strong><a class="qref" id="qr123" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1026" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1026" title="Chiesto allo scritto: 1 quesito">Intossicazione</a></strong>:</p>
+<ul>
+<li><strong>da sole</strong> sono raramente letali; diventano <strong>pericolose</strong> con <strong><a class="qref" id="qr124" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009 domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1018" title="Chiesto allo scritto: 2 quesiti">alcol</a></strong>, <strong><a class="qref" id="qr125" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1009" title="Chiesto allo scritto: 1 quesito">oppioidi</a></strong>, TCA e altri sedativi (effetto <strong>sinergico</strong>);</li>
+<li><strong>clinica</strong>: sonnolenza, <strong>disartria</strong>, <strong>nistagmo</strong>, <strong>atassia</strong>, ipotensione, fino al <strong>coma</strong> e alla <strong>depressione respiratoria</strong>;</li>
+<li><strong>antidoto</strong>: <strong>flumazenil</strong>, solo <strong>EV</strong>: 0,2 mg in 15-30 secondi, ripetibile ogni minuto fino all&#39;effetto (in genere fino a 1 mg). Ha un&#39;<strong>emivita breve</strong> (circa 1 ora): la sedazione può <strong>ripresentarsi</strong>. È <strong>controindicato</strong> nei pazienti con <strong>dipendenza cronica</strong> da BDZ (scatena l&#39;astinenza e le crisi epilettiche) e nelle intossicazioni miste con <strong>TCA</strong> o altri farmaci proconvulsivanti.</li>
+</ul>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Flumazenil: quando usarlo</p><p>Gli appunti indicano di usare il flumazenil &quot;quando la frequenza respiratoria scende sotto 10/min&quot;. Nella pratica il primo intervento è il <strong>supporto</strong> delle <strong>vie aeree</strong> e della <strong>ventilazione</strong>. Il flumazenil si riserva di solito alla <strong>sedazione iatrogena</strong> in ambiente controllato (per esempio dopo una procedura) o ad alcuni casi selezionati, perché nelle <strong>intossicazioni miste</strong> e negli <strong>utilizzatori cronici</strong> può <strong>scatenare convulsioni</strong>.</p>
+</aside>
+<p><strong>Cautele e controindicazioni</strong>:</p>
+<ul>
+<li><strong>apnee notturne</strong>, <strong>BPCO</strong> grave e insufficienza respiratoria, <strong>miastenia</strong>;</li>
+<li><strong>alterazioni della coscienza</strong>;</li>
+<li><strong>insufficienza epatica</strong> grave (preferire le &quot;LOT&quot;);</li>
+<li><strong>anziani</strong> (rischio di cadute e delirium: criteri di Beers), <strong>gravidanza</strong> (soprattutto vicino al parto: sindrome del &quot;<strong>floppy infant</strong>&quot; e astinenza neonatale);</li>
+<li>storia di <strong>abuso</strong> di alcol o sostanze, <strong>associazione</strong> con altri sedativi (oppioidi, antistaminici, antiepilettici, miorilassanti);</li>
+<li><strong>intossicazione alcolica</strong> acuta (effetto sinergico; l&#39;<strong>astinenza</strong> invece è un&#39;<strong>indicazione</strong>);</li>
+<li><strong>PTSD</strong> (non migliorano gli esiti e possono ostacolare l&#39;elaborazione del trauma) e <strong>disturbi alimentari</strong> come la bulimia (rischio di abuso): sconsigliate.</li>
+</ul>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Benzodiazepine</p><p><strong>Frequenza all&#39;orale</strong>: <strong>molto frequente</strong> (7 racconti, x100). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li>Nell&#39;anziano l&#39;effetto più temuto è la <strong>caduta</strong>. <strong>Fornaro</strong>: il flumazenil &quot;serve nelle intossicazioni da benzodiazepine&quot;, basta questo. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<aside class="callout c-scritto"><p class="callout-title">Integrazione dagli scritti: Delorazepam</p><p>Il <strong><a class="qref" id="qr126" href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1002" data-q="domande/scritti/sostanze-delirium-e-psicofarmacologia.html#q1002" title="Chiesto allo scritto: 1 quesito">delorazepam</a></strong> è il nome internazionale del <strong>clordemetildiazepam</strong> (in commercio in Italia come gocce): è una delle benzodiazepine a <strong>emivita più lunga</strong> (oltre 80 ore, con accumulo), per questo poco adatta all&#39;anziano.</p>
+</aside>
+</article><aside class="related" id="domande-correlate" aria-labelledby="rel-34">
+<p class="related-title" id="rel-34">Mettiti alla prova</p><ul><li><a href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html"><span>Scritti d'esame 2020-2026 (dal PDF)</span>Schizofrenia, psicosi e antipsicotici <em>(57 domande)</em></a></li><li><a href="../domande/scritti/disturbi-dell-umore.html"><span>Scritti d'esame 2020-2026 (dal PDF)</span>Disturbi dell'umore <em>(71 domande)</em></a></li><li><a href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html"><span>Scritti d'esame 2020-2026 (dal PDF)</span>Sostanze, delirium e psicofarmacologia <em>(41 domande)</em></a></li><li><a href="../domande/autoverifica/psicofarmaci.html"><span>Autoverifica per capitolo</span>Psicofarmaci <em>(42 domande)</em></a></li></ul></aside><nav class="pager" aria-label="Capitoli">
+<a rel="prev" href="../psichiatria/disturbi-ansia.html"><span>← Precedente</span>Disturbi d'ansia</a>
+<a rel="next" href="../psichiatria/doc-correlati.html"><span>Successivo →</span>Disturbo ossessivo-compulsivo e disturbi correlati</a>
+</nav><script src="../assets/explain.js" defer></script></main>
+  <nav class="toc" aria-label="In questa pagina"><p>In questa pagina</p><ul><li><a href="#antipsicotici">Antipsicotici</a></li><li><a href="#stabilizzatori-dell-umore">Stabilizzatori dell'umore</a></li><li><a href="#antidepressivi">Antidepressivi</a></li><li><a href="#terapia-elettroconvulsivante-tec">Terapia elettroconvulsivante (TEC)</a></li><li><a href="#benzodiazepine-bdz">Benzodiazepine (BDZ)</a></li></ul></nav>
+</div>
+<footer class="site-footer"><p>Materiale di studio rielaborato da appunti universitari (Neurobreak, Neuro 2Plus, Psyconion, Psichia 2Plus). Non è un consiglio clinico: verifica sempre su testi, linee guida e materiale della cattedra.</p></footer>
+</body>
+</html>

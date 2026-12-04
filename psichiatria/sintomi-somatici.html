@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disturbo da sintomi somatici e disturbi correlati · NeuroStudio</title>
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/search-index.js" defer></script>
+<script src="../assets/app.js" defer></script>
+<script src="../assets/cerca.js" defer></script>
+<script src="../assets/study.js" defer></script>
+<script src="../assets/schemi.js" defer></script>
+<script src="../assets/visite.js" defer></script>
+<script src="../assets/backup.js" defer></script>
+<script src="../assets/pdf.js" defer></script>
+</head>
+<body data-root="../" data-page="psichiatria/sintomi-somatici.html">
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+<header class="topbar">
+  <button class="menu-btn" aria-expanded="false" aria-controls="sidebar">Menu</button>
+  <a class="brand" href="../index.html">NeuroStudio</a>
+  <div class="search">
+    <label for="q" class="sr-only">Cerca un argomento</label>
+    <input id="q" type="search" placeholder="Cerca… (es. Wernicke, SLA, litio)" autocomplete="off" spellcheck="false" aria-controls="risultati">
+    <ul id="risultati" class="results" hidden></ul>
+  </div>
+</header>
+<div class="shell">
+  <nav id="sidebar" class="sidebar" aria-label="Argomenti"><a class="nav-sim" href="../simulazione.html">Simulazione d'esame scritto</a><a class="nav-sim" href="../ripasso.html">Ripasso di oggi<span class="st-count"></span></a><a class="nav-sim" href="../ripasso-rapido.html">Ripasso rapido: mnemoniche</a><a class="nav-sim" href="../piano.html">Piano di studio</a><p class="nav-sec">Strumenti</p><ul><li><a href="../professori-eo.html">Professori ed E.O.</a></li><li><a href="../casi-clinici.html">Casi clinici</a></li><li><a href="../confronti.html">Tabelle di confronto</a></li><li><a href="../farmaci.html">Schede farmaci</a></li><li><a href="../fornarate.html">Fornarate</a></li><li><a href="../animazioni.html">Animazioni</a></li></ul><p class="nav-sec">Neurologia</p><ul><li><a href="../neurologia/sensibilita.html">Sensibilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/motilita.html">Motilità: fisiopatologia e semeiotica</a></li><li><a href="../neurologia/sistema-nervoso-autonomo.html">Sistema nervoso autonomo</a></li><li><a href="../neurologia/funzioni-cognitive.html">Funzioni cognitive: afasie, aprassie, agnosie, memoria</a></li><li><a href="../neurologia/nervi-cranici-olfattivo-ottico.html">Nervi cranici I e II: olfatto e vista</a></li><li><a href="../neurologia/nervi-oculomotori-pupilla.html">Nervi oculomotori (III, IV, VI), pupilla e sguardo coniugato</a></li><li><a href="../neurologia/trigemino-faciale.html">Trigemino (V) e faciale (VII)</a></li><li><a href="../neurologia/nervo-stato-acustico.html">Nervo stato-acustico (VIII): udito, vertigine e nistagmo</a></li><li><a href="../neurologia/nervi-bulbari-sindromi-tronco.html">Nervi bulbari (IX-XII) e sindromi del tronco encefalico</a></li><li><a href="../neurologia/midollo-spinale.html">Midollo spinale e patologie correlate</a></li><li><a href="../neurologia/atassie.html">Atassie</a></li><li><a href="../neurologia/epilessie.html">Epilessie</a></li><li><a href="../neurologia/cefalee.html">Cefalee</a></li><li><a href="../neurologia/traumi-cranici.html">Traumi cranici</a></li><li><a href="../neurologia/coma-coscienza.html">Coma e alterazioni della coscienza</a></li><li><a href="../neurologia/patologia-cerebrovascolare.html">Patologia cerebrovascolare</a></li><li><a href="../neurologia/tumori-intracranici.html">Tumori intracranici</a></li><li><a href="../neurologia/liquor-ipertensione-idrocefalo.html">Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../neurologia/infezioni-snc.html">Infezioni del sistema nervoso centrale</a></li><li><a href="../neurologia/demenze.html">Demenze</a></li><li><a href="../neurologia/malattie-extrapiramidali.html">Malattie extrapiramidali</a></li><li><a href="../neurologia/malattie-motoneurone.html">Malattie del motoneurone</a></li><li><a href="../neurologia/malattie-demielinizzanti.html">Malattie demielinizzanti</a></li><li><a href="../neurologia/malformazioni-cranio-spinali.html">Malformazioni cranio-spinali</a></li><li><a href="../neurologia/neuropatie-periferiche.html">Neuropatie periferiche</a></li><li><a href="../neurologia/miopatie.html">Miopatie</a></li><li><a href="../neurologia/giunzione-neuromuscolare.html">Malattie della giunzione neuromuscolare</a></li><li><a href="../neurologia/sonno.html">Sonno e disturbi del sonno</a></li></ul><p class="nav-sec">Psichiatria</p><ul><li><a href="../psichiatria/esame-stato-mentale.html">Introduzione ed esame di stato mentale</a></li><li><a href="../psichiatria/difese-psicoterapia-tso.html">Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../psichiatria/schizofrenia-psicosi.html">Schizofrenia e altri disturbi psicotici</a></li><li><a href="../psichiatria/disturbi-depressivi.html">Disturbi depressivi</a></li><li><a href="../psichiatria/disturbo-bipolare-catatonia.html">Disturbo bipolare e catatonia</a></li><li><a href="../psichiatria/disturbi-ansia.html">Disturbi d'ansia</a></li><li><a href="../psichiatria/psicofarmaci.html">Psicofarmaci</a></li><li><a href="../psichiatria/doc-correlati.html">Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../psichiatria/trauma-stress.html">Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../psichiatria/disturbi-dissociativi.html">Disturbi dissociativi</a></li><li><a href="../psichiatria/sintomi-somatici.html" aria-current="page">Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../psichiatria/disturbi-alimentari.html">Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../psichiatria/disforia-genere.html">Disforia di genere</a></li><li><a href="../psichiatria/impulsi-condotta.html">Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../psichiatria/disturbi-sostanze.html">Disturbi correlati a sostanze</a></li><li><a href="../psichiatria/disturbi-neurocognitivi.html">Disturbi neurocognitivi: delirium</a></li><li><a href="../psichiatria/disturbi-personalita.html">Disturbi di personalità</a></li><li><a href="../psichiatria/disturbi-neurosviluppo.html">Disturbi del neurosviluppo: disabilità intellettiva, autismo, ADHD</a></li></ul><p class="nav-sec">Domande · Scritti d'esame 2020-2026</p><ul><li><a href="../domande/scritti/semeiotica-motoria-tono-riflessi-movimenti-anomali.html">Semeiotica motoria: tono, riflessi, movimenti anomali</a></li><li><a href="../domande/scritti/sensibilita-e-dolore.html">Sensibilità e dolore</a></li><li><a href="../domande/scritti/nervi-cranici.html">Nervi cranici</a></li><li><a href="../domande/scritti/vista-e-campo-visivo.html">Vista e campo visivo</a></li><li><a href="../domande/scritti/epilessia-e-crisi.html">Epilessia e crisi</a></li><li><a href="../domande/scritti/cefalee.html">Cefalee</a></li><li><a href="../domande/scritti/malattie-cerebrovascolari.html">Malattie cerebrovascolari</a></li><li><a href="../domande/scritti/tumori-ipertensione-endocranica-idrocefalo.html">Tumori, ipertensione endocranica, idrocefalo</a></li><li><a href="../domande/scritti/traumi-cranici-e-vertebro-midollari.html">Traumi cranici e vertebro-midollari</a></li><li><a href="../domande/scritti/midollo-spinale-radici-e-plessi.html">Midollo spinale, radici e plessi</a></li><li><a href="../domande/scritti/nervi-periferici-muscolo-e-placca-neuromuscolare.html">Nervi periferici, muscolo e placca neuromuscolare</a></li><li><a href="../domande/scritti/infezioni-e-malattie-demielinizzanti.html">Infezioni e malattie demielinizzanti</a></li><li><a href="../domande/scritti/disturbi-del-movimento-malattie-degenerative-e-demenze.html">Disturbi del movimento, malattie degenerative e demenze</a></li><li><a href="../domande/scritti/coscienza-sonno-funzioni-corticali-e-neuroanatomia.html">Coscienza, sonno, funzioni corticali e neuroanatomia</a></li><li><a href="../domande/scritti/psicopatologia-generale-e-diagnosi-dsm-5.html">Psicopatologia generale e diagnosi (DSM-5)</a></li><li><a href="../domande/scritti/schizofrenia-psicosi-e-antipsicotici.html">Schizofrenia, psicosi e antipsicotici</a></li><li><a href="../domande/scritti/disturbi-dell-umore.html">Disturbi dell'umore</a></li><li><a href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html">Ansia, DOC, trauma e disturbi somatici</a></li><li><a href="../domande/scritti/personalita-disturbi-alimentari-e-neurosviluppo.html">Personalità, disturbi alimentari e neurosviluppo</a></li><li><a href="../domande/scritti/sostanze-delirium-e-psicofarmacologia.html">Sostanze, delirium e psicofarmacologia</a></li></ul><p class="nav-sec">Domande · Autoverifica per capitolo</p><ul><li><a href="../domande/autoverifica/sensibilita.html">Autoverifica · Sensibilità</a></li><li><a href="../domande/autoverifica/motilita.html">Autoverifica · Motilità</a></li><li><a href="../domande/autoverifica/sistema-nervoso-autonomo.html">Autoverifica · Sistema nervoso autonomo</a></li><li><a href="../domande/autoverifica/funzioni-cognitive.html">Autoverifica · Funzioni cognitive</a></li><li><a href="../domande/autoverifica/nervi-cranici-olfattivo-ottico.html">Autoverifica · Nervi cranici I e II</a></li><li><a href="../domande/autoverifica/nervi-oculomotori-pupilla.html">Autoverifica · Nervi oculomotori e pupilla</a></li><li><a href="../domande/autoverifica/trigemino-faciale.html">Autoverifica · Trigemino e faciale</a></li><li><a href="../domande/autoverifica/nervo-stato-acustico.html">Autoverifica · Nervo VIII</a></li><li><a href="../domande/autoverifica/nervi-bulbari-sindromi-tronco.html">Autoverifica · Nervi bulbari e sindromi del tronco</a></li><li><a href="../domande/autoverifica/midollo-spinale.html">Autoverifica · Midollo spinale</a></li><li><a href="../domande/autoverifica/atassie.html">Autoverifica · Atassie</a></li><li><a href="../domande/autoverifica/epilessie.html">Autoverifica · Epilessie</a></li><li><a href="../domande/autoverifica/cefalee.html">Autoverifica · Cefalee</a></li><li><a href="../domande/autoverifica/traumi-cranici.html">Autoverifica · Traumi cranici</a></li><li><a href="../domande/autoverifica/coma-coscienza.html">Autoverifica · Coma e coscienza</a></li><li><a href="../domande/autoverifica/patologia-cerebrovascolare.html">Autoverifica · Patologia cerebrovascolare</a></li><li><a href="../domande/autoverifica/tumori-intracranici.html">Autoverifica · Tumori intracranici</a></li><li><a href="../domande/autoverifica/liquor-ipertensione-idrocefalo.html">Autoverifica · Liquor, ipertensione endocranica e idrocefalo</a></li><li><a href="../domande/autoverifica/infezioni-snc.html">Autoverifica · Infezioni del sistema nervoso</a></li><li><a href="../domande/autoverifica/demenze.html">Autoverifica · Demenze</a></li><li><a href="../domande/autoverifica/malattie-extrapiramidali.html">Autoverifica · Malattie extrapiramidali</a></li><li><a href="../domande/autoverifica/malattie-motoneurone.html">Autoverifica · Malattie del motoneurone</a></li><li><a href="../domande/autoverifica/malattie-demielinizzanti.html">Autoverifica · Malattie demielinizzanti</a></li><li><a href="../domande/autoverifica/malformazioni-cranio-spinali.html">Autoverifica · Malformazioni cranio-spinali</a></li><li><a href="../domande/autoverifica/neuropatie-periferiche.html">Autoverifica · Neuropatie periferiche</a></li><li><a href="../domande/autoverifica/miopatie.html">Autoverifica · Miopatie</a></li><li><a href="../domande/autoverifica/giunzione-neuromuscolare.html">Autoverifica · Malattie della giunzione neuromuscolare</a></li><li><a href="../domande/autoverifica/esame-stato-mentale.html">Autoverifica · Introduzione ed esame di stato mentale</a></li><li><a href="../domande/autoverifica/difese-psicoterapia-tso.html">Autoverifica · Meccanismi di difesa, psicoterapie e TSO</a></li><li><a href="../domande/autoverifica/schizofrenia-psicosi.html">Autoverifica · Schizofrenia e altri disturbi psicotici</a></li><li><a href="../domande/autoverifica/disturbi-depressivi.html">Autoverifica · Disturbi depressivi</a></li><li><a href="../domande/autoverifica/disturbo-bipolare-catatonia.html">Autoverifica · Disturbo bipolare e catatonia</a></li><li><a href="../domande/autoverifica/disturbi-ansia.html">Autoverifica · Disturbi d'ansia</a></li><li><a href="../domande/autoverifica/psicofarmaci.html">Autoverifica · Psicofarmaci</a></li><li><a href="../domande/autoverifica/doc-correlati.html">Autoverifica · Disturbo ossessivo-compulsivo e disturbi correlati</a></li><li><a href="../domande/autoverifica/trauma-stress.html">Autoverifica · Disturbi correlati a eventi traumatici e stressanti</a></li><li><a href="../domande/autoverifica/disturbi-dissociativi.html">Autoverifica · Disturbi dissociativi</a></li><li><a href="../domande/autoverifica/sintomi-somatici.html">Autoverifica · Disturbo da sintomi somatici e disturbi correlati</a></li><li><a href="../domande/autoverifica/disturbi-alimentari.html">Autoverifica · Disturbi della nutrizione e dell'alimentazione</a></li><li><a href="../domande/autoverifica/disforia-genere.html">Autoverifica · Disforia di genere</a></li><li><a href="../domande/autoverifica/impulsi-condotta.html">Autoverifica · Disturbi da comportamento dirompente, del controllo degli impulsi e della condotta</a></li><li><a href="../domande/autoverifica/disturbi-sostanze.html">Autoverifica · Disturbi correlati a sostanze</a></li><li><a href="../domande/autoverifica/disturbi-neurocognitivi.html">Autoverifica · Disturbi neurocognitivi: delirium</a></li><li><a href="../domande/autoverifica/disturbi-personalita.html">Autoverifica · Disturbi di personalità</a></li></ul></nav>
+  <main id="contenuto" tabindex="-1"><p class="crumb"><a href="../index.html">Home</a> › <a href="../index.html#psichiatria">Psichiatria</a> <a class="crumb-jump" href="#domande-correlate">Vai alle domande ↓</a></p><article id="testo"><h1 id="disturbo-da-sintomi-somatici-e-disturbi-correlati">Disturbo da sintomi somatici e disturbi correlati</h1>
+<p>Nel DSM-IV si chiamavano <strong>disturbi somatoformi</strong>. Il DSM-5 li ha riorganizzati: hanno in comune la presenza di <strong><a class="qref" id="qr1" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q930" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q930" title="Chiesto allo scritto: 1 quesito">sintomi somatici</a></strong> (o la paura di averli) associati a <strong><a class="qref" id="qr2" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q926" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q926 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q928" title="Chiesto allo scritto: 2 quesiti">disagio</a></strong> e <strong><a class="qref" id="qr3" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q928" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q928 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q948" title="Chiesto allo scritto: 2 quesiti">compromissione</a></strong> significativi, e soprattutto a <strong>pensieri, sentimenti e comportamenti anomali</strong> in risposta a quei sintomi.</p>
+<ul>
+<li>Conta <strong>come</strong> il paziente vive e interpreta i sintomi, non solo i sintomi in sé.</li>
+<li><strong>Non</strong> è una <strong><a class="qref" id="qr4" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q963" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q963" title="Chiesto allo scritto: 1 quesito">simulazione</a></strong>: il paziente <strong>non</strong> finge, soffre davvero e non riconosce la componente psichica.</li>
+<li>Il DSM-5 <strong>non</strong> richiede più che i sintomi siano &quot;<strong>medicalmente inspiegabili</strong>&quot;: possono coesistere con una <strong>malattia reale</strong>, se la reazione è <strong>sproporzionata</strong>.</li>
+</ul>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Disturbo</th>
+<th>Nucleo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong><a class="qref" id="qr5" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q930" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q930" title="Chiesto allo scritto: 1 quesito">Disturbo da sintomi somatici</a></strong></td>
+<td>sintomi <strong>presenti</strong> + reazione <strong>eccessiva</strong></td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr6" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q935" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q935" title="Chiesto allo scritto: 1 quesito">Disturbo da ansia di malattia</a></strong></td>
+<td><strong>paura</strong> di avere una malattia grave, con sintomi <strong>assenti o lievi</strong></td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr7" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q953" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q953" title="Chiesto allo scritto: 1 quesito">Disturbo da sintomi neurologici funzionali</a></strong> (di conversione)</td>
+<td>deficit <strong>motori o sensitivi</strong> non compatibili con una malattia neurologica</td>
+</tr>
+<tr>
+<td><strong>Fattori psicologici che influenzano altre condizioni mediche</strong></td>
+<td>per esempio l&#39;ansia che peggiora l&#39;asma</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr8" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q939" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q939 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q963" title="Chiesto allo scritto: 2 quesiti">Disturbo fittizio</a></strong></td>
+<td>sintomi <strong>prodotti intenzionalmente</strong> per assumere il <strong>ruolo di malato</strong></td>
+</tr>
+</tbody></table>
+</div>
+<h2 id="disturbo-da-sintomi-somatici">Disturbo da sintomi somatici</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Dato</th>
+<th>Valore</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Prevalenza</td>
+<td>circa <strong>5-7%</strong> nella popolazione generale, fino al <strong>5-15%</strong> fra chi si rivolge ai servizi sanitari</td>
+</tr>
+<tr>
+<td>Sesso</td>
+<td>più frequente nelle <strong>donne</strong></td>
+</tr>
+<tr>
+<td>Esordio</td>
+<td>spesso prima dei <strong>30 anni</strong></td>
+</tr>
+<tr>
+<td>Comorbidità</td>
+<td><strong>ansia</strong> e <strong>depressione</strong> (sono spesso la ragione per cui il paziente arriva dallo psichiatra), <strong>disturbi di personalità</strong>; frequente <strong>abuso di farmaci</strong> (analgesici, benzodiazepine)</td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Eziologia</strong>:</p>
+<ul>
+<li><strong>interpretazione errata</strong> di sensazioni corporee normali o parafisiologiche (la tensione addominale vissuta come dolore): <strong>amplificazione somatosensoriale</strong>;</li>
+<li><strong>apprendimento sociale</strong>: il paziente impara il <strong>ruolo di malato</strong> che gli permette di evitare impegni spiacevoli;</li>
+<li><strong>variante di altri disturbi</strong>: la somatizzazione fa parte dei disturbi d&#39;ansia e dell&#39;umore;</li>
+<li><strong>trasformazione</strong> di sentimenti <strong>aggressivi</strong> o <strong>ostili</strong> in sintomi somatici, attraverso la <strong>repressione</strong> e lo <strong><a class="qref" id="qr9" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q956" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q956" title="Chiesto allo scritto: 1 quesito">spostamento</a></strong>;</li>
+<li><strong>alessitimia</strong> (difficoltà a riconoscere e dire le emozioni) e storie di <strong>traumi</strong> o malattie in famiglia.</li>
+</ul>
+<p><strong>Clinica</strong>:</p>
+<ul>
+<li>sintomi somatici (spesso <strong>multipli</strong>: dolore, affaticamento, disturbi gastrointestinali), che possono cambiare nel tempo, con episodi che durano <strong>mesi o anni</strong>;</li>
+<li><strong>preoccupazione</strong> sproporzionata per la loro <strong>gravità</strong>, interpretazioni <strong>catastrofiche</strong>, ansia elevata, <strong>molto tempo ed energia</strong> dedicati ai sintomi;</li>
+<li><strong>richieste continue</strong> di visite, esami e <strong>rassicurazioni</strong>, che però calmano solo per poco;</li>
+<li>la convinzione <strong>non è delirante</strong>, ma l&#39;insight può essere scarso.</li>
+</ul>
+<p><strong>Criteri DSM-5</strong>:</p>
+<ul>
+<li><strong>A.</strong> <strong>Uno o più sintomi somatici</strong> che causano disagio o alterano in modo significativo la vita quotidiana.</li>
+<li><strong>B.</strong> <strong>Pensieri, sentimenti o comportamenti eccessivi</strong> legati ai sintomi, con <strong>almeno uno</strong> fra:<ol>
+<li>pensieri <strong>sproporzionati e persistenti</strong> sulla <strong>gravità</strong> dei sintomi;</li>
+<li><strong>ansia persistentemente elevata</strong> per la salute o per i sintomi;</li>
+<li><strong>tempo ed energie eccessivi</strong> dedicati ai sintomi o alla salute.</li>
+</ol>
+</li>
+<li><strong>C.</strong> Lo stato sintomatico è <strong>persistente</strong>, di solito <strong>oltre 6 mesi</strong> (anche se il singolo sintomo può cambiare).</li>
+</ul>
+<p><strong><a class="qref" id="qr10" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q934" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q934 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q965" title="Chiesto allo scritto: 2 quesiti">Specificatori</a></strong>: <strong>con dolore predominante</strong>, <strong>persistente</strong>, gravità (lieve, moderata, grave).</p>
+<p><strong>Terapia</strong>:</p>
+<ul>
+<li><strong>un solo medico di riferimento</strong>, con <strong>visite programmate</strong> e regolari (non solo &quot;al bisogno&quot;), che <strong><a class="qref" id="qr11" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q937" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q937" title="Chiesto allo scritto: 1 quesito">riconosce</a></strong> la sofferenza del paziente senza contestarla;</li>
+<li><strong>evitare esami e interventi inutili</strong>, che rinforzano il disturbo e espongono a rischi iatrogeni;</li>
+<li><strong>CBT</strong> (la più efficace), psicoterapia individuale o di gruppo;</li>
+<li><strong>antidepressivi</strong> (gli <strong>SNRI</strong> e gli TCA se c&#39;è dolore) e, con cautela, ansiolitici per i sintomi associati.</li>
+</ul>
+<aside class="callout c-eo"><p class="callout-title">Esperienze orali: Somatoformi</p><p><strong>Frequenza all&#39;orale</strong>: <strong>molto frequente</strong> (conversione 9, fittizio 7, x100). <a href="../professori-eo.html#frequenza-degli-argomenti-all-orale">Classifica completa</a></p>
+<ul>
+<li><strong>Fornaro</strong>: se dici <strong>benzamidi sostituite</strong> (levosulpiride) è contentissimo; conversione con la belle indifférence. <strong>Iasevoli</strong>: la simulazione non è una patologia psichiatrica. Vedi <a href="../professori-eo.html">Professori ed E.O.</a>.</li>
+</ul>
+</aside>
+<h2 id="disturbo-da-ansia-di-malattia">Disturbo da ansia di malattia</h2>
+<p>È una <strong>nuova diagnosi</strong> del DSM-5: raccoglie circa il <strong>25%</strong> dei pazienti che prima si chiamavano &quot;<strong>ipocondriaci</strong>&quot; (gli altri, quelli con sintomi somatici rilevanti, rientrano nel disturbo da sintomi somatici).</p>
+<ul>
+<li><strong>Clinica</strong>: più che lamentare sintomi, il paziente è <strong>preoccupato dall&#39;idea di avere o contrarre una malattia grave</strong>.<ul>
+<li>I sintomi sono <strong>assenti</strong> o <strong>lievi</strong>; se c&#39;è una malattia reale, la preoccupazione è <strong>sproporzionata</strong>.</li>
+<li>Grande <strong>frequentatore di siti internet</strong> medici, da cui seleziona le informazioni <strong>peggiori</strong> (&quot;cybercondria&quot;).</li>
+<li><strong>Ripete</strong> esami e visite con medici diversi: si <strong>tranquillizza</strong> per poco, poi il dubbio ritorna.</li>
+<li>Paradossalmente <strong>non segue</strong> le terapie, per <strong><a class="qref" id="qr12" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q964" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q964" title="Chiesto allo scritto: 1 quesito">paura</a></strong> degli effetti collaterali.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Criteri DSM-5</strong>:</p>
+<ul>
+<li><strong>A.</strong> <strong>Preoccupazione</strong> di avere o contrarre una <strong>malattia grave</strong>.</li>
+<li><strong>B.</strong> Sintomi somatici <strong>assenti</strong> o <strong>lievi</strong>; se c&#39;è una condizione medica, la preoccupazione è chiaramente <strong>eccessiva</strong>.</li>
+<li><strong>C.</strong> <strong>Alto livello di ansia</strong> per la salute; il soggetto si allarma facilmente.</li>
+<li><strong>D.</strong> <strong>Comportamenti eccessivi</strong> (controlli continui del corpo, ricerca di informazioni e rassicurazioni) <strong>oppure evitamento disadattivo</strong> (evita medici e ospedali).</li>
+<li><strong>E.</strong> Durata di <strong>almeno 6 mesi</strong> (la malattia temuta può cambiare).</li>
+<li><strong>F.</strong> Non meglio spiegato da altri disturbi (DAG, panico, DOC, dismorfismo, disturbo delirante di tipo somatico).</li>
+</ul>
+<p><strong>Specificatori</strong>: tipo <strong>&quot;richiedente assistenza&quot;</strong> (<em>care-seeking</em>) o tipo <strong>&quot;evitante l&#39;assistenza&quot;</strong> (<em>care-avoidant</em>).</p>
+<p><strong>Diagnosi differenziale con il disturbo delirante di tipo somatico</strong>: nel delirio la convinzione è <strong>incrollabile</strong> e <strong>impermeabile</strong> a qualsiasi prova contraria; nell&#39;ansia di malattia il paziente <strong>si rassicura</strong>, anche se solo per poco.</p>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Il delirio ipocondriaco</p><p>Gli appunti descrivono il disturbo delirante ipocondriaco come &quot;<strong>bizzarro e poco strutturato</strong>&quot;. Il disturbo delirante di tipo somatico ha di solito un delirio <strong>non bizzarro</strong> e <strong>ben sistematizzato</strong>. Ciò che lo distingue dall&#39;ansia di malattia è la <strong>certezza assoluta</strong> e l&#39;assenza di critica, non la bizzarria.</p>
+</aside>
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: Sintomi somatici vs ansia di malattia: &quot;<strong>ho dei sintomi</strong>&quot; vs &quot;<strong>ho paura di essere malato</strong>&quot;</p><ul>
+<li>Nel <strong>disturbo da sintomi somatici</strong> il paziente <strong>ha dei sintomi</strong> e ci si <strong>concentra</strong> in modo eccessivo.</li>
+<li>Nel <strong>disturbo da ansia di malattia</strong> <strong>non ha</strong> (quasi) <strong>sintomi</strong>, ma ha <strong>paura</strong> di una malattia.</li>
+</ul>
+</aside>
+<h2 id="disturbo-da-sintomi-neurologici-funzionali-disturbo-di-conversione">Disturbo da sintomi neurologici funzionali (disturbo di conversione)</h2>
+<p><strong><a class="qref" id="qr13" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q928" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q928" title="Chiesto allo scritto: 1 quesito">Uno o più sintomi</a></strong> che alterano le <strong>funzioni motorie volontarie o sensitive</strong> e <strong>suggeriscono</strong> una malattia neurologica, ma con <strong>reperti clinici incompatibili</strong> con le malattie neurologiche note.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tipi di sintomi</th>
+<th>Esempi</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Motori</strong></td>
+<td><strong>debolezza</strong> o <strong>paralisi</strong>, <strong>disturbi del movimento</strong> (tremore, distonia, mioclono, disturbi della marcia), <strong>disturbi della deglutizione</strong> (globo), <strong>afonia</strong> e disturbi del linguaggio</td>
+</tr>
+<tr>
+<td><strong>Sensitivi</strong></td>
+<td><strong>anestesia</strong> o perdita di sensibilità, <strong>cecità</strong>, <strong>sordità</strong></td>
+</tr>
+<tr>
+<td><strong>Crisi non epilettiche psicogene</strong> (PNES, pseudocrisi)</td>
+<td>episodi simili a crisi epilettiche</td>
+</tr>
+<tr>
+<td><strong>Misti</strong></td>
+<td></td>
+</tr>
+</tbody></table>
+</div>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Dato</th>
+<th>Valore</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Frequenza</td>
+<td>comune nei servizi di <strong>neurologia</strong> (circa il 10-30% delle visite ambulatoriali per sintomi in parte o del tutto funzionali)</td>
+</tr>
+<tr>
+<td>Sesso</td>
+<td><strong>F:M circa 2-3:1</strong></td>
+</tr>
+<tr>
+<td>Età</td>
+<td>di solito dalla <strong>tarda adolescenza</strong> alla prima età adulta, ma possibile a qualsiasi età</td>
+</tr>
+<tr>
+<td>Fattori</td>
+<td>più frequente nei gruppi <strong>socioeconomici bassi</strong>, nelle aree <strong>rurali</strong>, con livello di istruzione basso; spesso dopo uno <strong><a class="qref" id="qr14" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q932" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q932 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q936 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q938" title="Chiesto allo scritto: 3 quesiti">stress</a></strong> o un <strong>trauma</strong> fisico minore</td>
+</tr>
+<tr>
+<td>Decorso</td>
+<td>esordio spesso <strong>improvviso</strong>; le forme <strong>acute</strong> possono risolversi <strong>spontaneamente</strong> in poche settimane, ma molte diventano <strong>croniche</strong></td>
+</tr>
+</tbody></table>
+</div>
+<p><strong>Eziopatogenesi</strong>:</p>
+<ul>
+<li><strong>lettura psicodinamica</strong> classica (un tempo si parlava di <strong>isteria</strong>): un <strong>conflitto inconscio</strong> inaccettabile viene <strong>&quot;convertito&quot;</strong> in un sintomo fisico, spesso <strong>simbolico</strong>:<ul>
+<li><strong>vantaggio primario</strong>: il conflitto resta <strong>fuori dalla coscienza</strong> e l&#39;angoscia si riduce;</li>
+<li><strong>vantaggio secondario</strong>: il paziente ottiene <strong>attenzioni</strong> e considerazione, i &quot;vantaggi&quot; della malattia, <strong>evita responsabilità</strong>;</li>
+</ul>
+</li>
+<li><strong>modello attuale</strong>: un disturbo della <strong>funzione</strong> cerebrale (attenzione, aspettative e controllo del movimento), non della struttura; i fattori psicologici sono <strong>frequenti</strong> ma <strong>non obbligatori</strong>.<ul>
+<li><strong>Catena ipotetica</strong> (modello dell&#39;<strong>elaborazione predittiva</strong>, oggi il più seguito, ma resta un&#39;<strong>ipotesi</strong>): un&#39;<strong>aspettativa</strong> di malattia (un trauma fisico minore, una malattia vista in altri, un episodio precedente) + <strong>attenzione</strong> puntata sul corpo + <strong>arousal</strong> elevato → il cervello attribuisce alla propria <strong>predizione</strong> un peso eccessivo rispetto ai segnali sensoriali reali → il movimento non viene vissuto come <strong>volontario</strong> e si perde il <strong>senso di agentività</strong> (&quot;non sono io che muovo il braccio&quot;), pur con <strong>vie motorie integre</strong>.</li>
+<li>Da qui i <strong>segni positivi</strong>: ciò che è <strong>automatico</strong> o avviene <strong>nella distrazione</strong> funziona (il tallone spinge nel <strong>segno di Hoover</strong>, il tremore si adegua o scompare), ciò che è <strong>volontario</strong> e osservato fallisce; e si spiega perché i sintomi <strong>fluttuano</strong> e <strong>migrano</strong> da un sistema all&#39;altro senza alcuna lesione.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Criteri DSM-5</strong>:</p>
+<ul>
+<li><strong>A.</strong> Uno o più sintomi di <strong>alterazione della funzione motoria volontaria o sensitiva</strong>.</li>
+<li><strong>B.</strong> I reperti clinici mostrano un&#39;<strong>incompatibilità</strong> fra il sintomo e le condizioni neurologiche o mediche note.</li>
+<li><strong>C.</strong> Non meglio spiegato da un altro disturbo medico o mentale.</li>
+<li><strong>D.</strong> Disagio o compromissione significativi, o necessità di valutazione medica.</li>
+</ul>
+<p>Specificatori: tipo di sintomo; <strong>acuto</strong> (meno di 6 mesi) o <strong>persistente</strong>; <strong>con o senza fattore stressante psicologico</strong>.</p>
+<aside class="callout c-correzione"><p class="callout-title">Correzione / aggiornamento: Il nome e i criteri del disturbo di conversione</p><ul>
+<li>Gli appunti lo chiamano &quot;disturbo da sintomi neurologici <strong>focali</strong>&quot;: il nome corretto è disturbo da sintomi neurologici <strong><a class="qref" id="qr15" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q953" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q953" title="Chiesto allo scritto: 1 quesito">funzionali</a></strong>.</li>
+<li>Il rapporto <strong>F:M</strong> si stima oggi intorno a <strong>2-3:1</strong> (non 5:1).</li>
+<li>Il DSM-5 <strong>non</strong> richiede più di identificare un <strong>conflitto</strong> o uno <strong>stress</strong> psicologico né di escludere la <strong>simulazione</strong>: la diagnosi si fa sulla base di <strong>segni positivi</strong> di incoerenza clinica, non solo per esclusione.</li>
+</ul>
+</aside>
+<p><strong>Segni positivi all&#39;esame neurologico</strong> (la diagnosi <strong>non</strong> è solo di esclusione):</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Segno</th>
+<th>Significato</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Segno di Hoover</strong></td>
+<td>quando il paziente flette l&#39;anca <strong>sana</strong> contro resistenza, l&#39;arto &quot;paralizzato&quot; <strong>spinge</strong> il tallone verso il basso (l&#39;estensione involontaria è conservata)</td>
+</tr>
+<tr>
+<td><strong>Debolezza &quot;a cedimento&quot;</strong> (<em>give-way</em>)</td>
+<td>la forza è normale per un istante e poi cede di colpo</td>
+</tr>
+<tr>
+<td><strong>Tremore che si &quot;trascina&quot;</strong> (<em>entrainment</em>)</td>
+<td>il tremore cambia frequenza e si adegua al ritmo imposto dall&#39;arto opposto; scompare con la distrazione</td>
+</tr>
+<tr>
+<td><strong>Campo visivo &quot;a tubo&quot;</strong> (tubolare)</td>
+<td>il campo visivo resta della stessa larghezza a qualsiasi distanza, cosa fisicamente impossibile</td>
+</tr>
+<tr>
+<td><strong>Anestesia non anatomica</strong></td>
+<td>deficit che si fermano esattamente sulla <strong>linea mediana</strong> o &quot;a guanto&quot; con limiti netti</td>
+</tr>
+<tr>
+<td>Andatura <strong>bizzarra</strong></td>
+<td>variabile, &quot;in equilibrio&quot; acrobatico pur senza cadere</td>
+</tr>
+</tbody></table>
+</div>
+<aside class="callout c-clinica"><p class="callout-title">Perla clinica: Crisi psicogene non epilettiche (PNES)</p><p><strong>Indizi</strong>: crisi <strong>lunghe</strong> (oltre 2 minuti) e <strong>fluttuanti</strong>, <strong>occhi chiusi</strong> con resistenza all&#39;apertura, movimenti <strong>asincroni</strong>, scuotimento del capo <strong>&quot;no-no&quot;</strong>, <strong>movimenti del bacino</strong>, pianto durante o dopo, ricordo dell&#39;episodio, assenza di morso laterale della lingua e di desaturazione importante.</p>
+<p><strong>Prolattina</strong> sierica <strong>non</strong> aumentata (aumenta invece entro circa 20 minuti dopo una crisi tonico-clonica).</p>
+<p><strong>Gold standard</strong>: la <strong>video-EEG</strong>. Fino al 10-20% dei pazienti con PNES ha <strong>anche</strong> un&#39;epilessia.</p>
+</aside>
+<aside class="callout c-attenzione"><p class="callout-title">Attenzione: Belle indifférence</p><p>L&#39;<strong><a class="qref" id="qr16" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q953" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q953" title="Chiesto allo scritto: 1 quesito">indifferenza</a></strong> verso un sintomo grave (<em>belle indifférence</em>) è descritta classicamente nella conversione, ma è <strong>poco specifica</strong>: si osserva anche in pazienti con lesioni neurologiche reali. Non basta per la diagnosi.</p>
+</aside>
+<p><strong>Terapia</strong>:</p>
+<ul>
+<li><strong>spiegare</strong> la diagnosi in modo chiaro e <strong>non colpevolizzante</strong> (&quot;i sintomi sono reali; il sistema nervoso è integro, ma non funziona come dovrebbe&quot;);</li>
+<li><strong>fisioterapia</strong> specifica per i sintomi motori;</li>
+<li><strong>CBT</strong>;</li>
+<li><strong>psicoterapia psicodinamica</strong> (proposta negli appunti);</li>
+<li>trattare ansia e depressione in comorbidità; evitare esami ripetuti.</li>
+</ul>
+<h2 id="disturbo-fittizio">Disturbo fittizio</h2>
+<ul>
+<li>Il soggetto <strong>falsifica intenzionalmente</strong> sintomi fisici o psichici, oppure <strong>induce</strong> lesioni o malattie, per assumere il <strong>ruolo di malato</strong>.</li>
+<li><strong>Non</strong> ci sono <strong>vantaggi esterni evidenti</strong> (denaro, risarcimenti, evitamento del servizio militare o di una pena): il bisogno è <strong><a class="qref" id="qr17" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q963" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q963" title="Chiesto allo scritto: 1 quesito">psicologico</a></strong> (essere accudito, ricevere attenzione).</li>
+<li>La regola da ricordare: &quot;<strong>il paziente sa cosa sta facendo, ma non sa perché lo fa</strong>&quot;.</li>
+</ul>
+<p><strong>Quadri frequenti</strong>:</p>
+<ul>
+<li><strong><a class="qref" id="qr18" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q953" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q953" title="Chiesto allo scritto: 1 quesito">neurologici</a></strong> (crisi convulsive, coma);</li>
+<li><strong>psichiatrici</strong> (sintomi schizofrenici, lutti inventati);</li>
+<li><strong>dermatologici</strong> (lesioni autoprovocate);</li>
+<li><strong>febbre di origine sconosciuta</strong> (termometri manipolati, iniezione di materiale contaminato);</li>
+<li><strong>ematologici</strong> (anemie inspiegabili da salassi);</li>
+<li><strong>ipoglicemie</strong> da insulina (peptide C basso con insulina alta).</li>
+</ul>
+<p>Il paziente racconta <strong>anamnesi variopinte</strong>, mostra una <strong>notevole conoscenza</strong> medica e <strong>&quot;peregrina&quot;</strong> da un ospedale all&#39;altro, dove viene ricoverato e sottoposto a <strong>esami ripetuti e costosi</strong>. Nei casi estremi accetta interventi chirurgici inutili fino all&#39;<strong>&quot;addome a carta geografica&quot;</strong> per le cicatrici. È noto anche come <strong>sindrome di Münchhausen</strong>, dal barone protagonista di racconti inverosimili.</p>
+<p><strong>Disturbo fittizio provocato ad altri</strong> (sindrome di <strong>Münchhausen per procura</strong>):</p>
+<ul>
+<li>un <strong>genitore</strong>, più spesso la <strong>madre</strong>, <strong>provoca o falsifica</strong> sintomi in un <strong>bambino</strong>, di solito sotto i <strong>6 anni</strong>;</li>
+<li>quadri più frequenti: <strong>gastrointestinali</strong> (vomito, diarrea), <strong>emorragici</strong>, apnee, intossicazioni;</li>
+<li>la madre appare <strong>molto premurosa</strong> e <strong>collaborativa</strong> e di solito <strong>non insospettisce</strong> il personale; a volte ci sono <strong>fratelli morti</strong> o più volte ricoverati;</li>
+<li>è una forma grave di <strong>maltrattamento infantile</strong>: la diagnosi va fatta all&#39;<strong>autore</strong> (il genitore), e c&#39;è l&#39;obbligo di <strong>segnalazione</strong> all&#39;autorità giudiziaria.</li>
+</ul>
+<p><strong>Criteri DSM-5</strong> (disturbo fittizio provocato a sé):</p>
+<ul>
+<li><strong>A.</strong> <strong>Falsificazione</strong> di segni o sintomi fisici o psicologici, o <strong>induzione</strong> di lesioni o malattie, associata a un <strong>inganno</strong> identificato.</li>
+<li><strong>B.</strong> Il soggetto si presenta agli altri come <strong><a class="qref" id="qr19" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q939" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q939" title="Chiesto allo scritto: 1 quesito">malato</a></strong>, menomato o ferito.</li>
+<li><strong>C.</strong> Il comportamento ingannevole è evidente anche <strong>in assenza di vantaggi esterni</strong> ovvi.</li>
+<li><strong>D.</strong> Non è meglio spiegato da un altro disturbo mentale (per esempio un disturbo delirante).</li>
+</ul>
+<h2 id="schema-di-confronto">Schema di confronto</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong>Sintomi</strong></th>
+<th><strong>Produzione</strong></th>
+<th><strong>Motivazione</strong></th>
+<th><strong>È un disturbo mentale?</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Disturbo da sintomi somatici</strong></td>
+<td>reali (vissuti), con preoccupazione eccessiva</td>
+<td><strong>inconscia</strong></td>
+<td>inconscia</td>
+<td>sì</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr20" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q930" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q930 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q935" title="Chiesto allo scritto: 2 quesiti">Ansia di malattia</a></strong></td>
+<td>assenti o lievi</td>
+<td></td>
+<td><strong>paura</strong> inconscia</td>
+<td>sì</td>
+</tr>
+<tr>
+<td><strong><a class="qref" id="qr21" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q928" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q928 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q930 domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q953" title="Chiesto allo scritto: 3 quesiti">Conversione</a></strong></td>
+<td>deficit neurologici funzionali</td>
+<td><strong>inconscia</strong></td>
+<td>inconscia (vantaggio <strong>primario</strong>)</td>
+<td>sì</td>
+</tr>
+<tr>
+<td><strong>Disturbo fittizio</strong></td>
+<td><strong>falsificati</strong> o <strong>indotti</strong></td>
+<td><strong>consapevole</strong></td>
+<td><strong>inconscia</strong>: assumere il <strong>ruolo di malato</strong></td>
+<td>sì</td>
+</tr>
+<tr>
+<td><strong>Simulazione</strong> (<em>malingering</em>)</td>
+<td><strong>falsificati</strong></td>
+<td><strong>consapevole</strong></td>
+<td><strong>consapevole</strong>, con <strong><a class="qref" id="qr22" href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q963" data-q="domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html#q963" title="Chiesto allo scritto: 1 quesito">vantaggio esterno</a></strong> (denaro, assenza dal lavoro, evitare una pena, droghe)</td>
+<td><strong>no</strong> (è un problema da segnalare clinicamente, non un disturbo)</td>
+</tr>
+</tbody></table>
+</div>
+<figure class="schema"><svg role="img" aria-label="Sintomi somatici, ansia di malattia, conversione, disturbo fittizio e simulazione: volontarietà e scopo." viewBox="0 0 680 244" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor">
+<defs><marker id="so-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="accf"/></marker></defs>
+<rect x="190" y="8" width="300" height="34" rx="6" class="soft"/><text x="340" y="30" font-weight="700" text-anchor="middle">Il sintomo è prodotto volontariamente?</text>
+<path d="M260 42 L160 70" fill="none" class="acc" stroke-width="2" marker-end="url(#so-a)"/><text x="196" y="60" class="acc-t" font-size="11">no</text>
+<path d="M420 42 L520 70" fill="none" class="acc" stroke-width="2" marker-end="url(#so-a)"/><text x="474" y="60" class="acc-t" font-size="11">sì</text>
+<rect x="10" y="74" width="320" height="30" rx="6" class="box"/><text x="170" y="94" font-weight="700" text-anchor="middle" font-size="11.5">Tutto inconscio: sono disturbi mentali</text>
+<rect x="10" y="114" width="102" height="64" rx="6" class="box"/><text x="16" y="131" font-weight="700" font-size="10.5">Sintomi somatici</text>
+<text x="16" y="146" font-size="10.5">sintomi reali,</text>
+<text x="16" y="161" font-size="10.5">ansia eccessiva</text>
+<rect x="118" y="114" width="102" height="64" rx="6" class="box"/><text x="124" y="131" font-weight="700" font-size="10.5">Ansia di malattia</text>
+<text x="124" y="146" font-size="10.5">paura di malattia;</text>
+<text x="124" y="161" font-size="10.5">sintomi lievi</text>
+<rect x="226" y="114" width="102" height="64" rx="6" class="box"/><text x="232" y="131" font-weight="700" font-size="10.5">Conversione</text>
+<text x="232" y="146" font-size="10.5">deficit neurologici</text>
+<text x="232" y="161" font-size="10.5">funzionali</text>
+<rect x="350" y="74" width="320" height="30" rx="6" class="soft"/><text x="510" y="94" font-weight="700" text-anchor="middle" font-size="11.5">Per quale scopo?</text>
+<path d="M450 104 L425 120" fill="none" class="acc" stroke-width="2" marker-end="url(#so-a)"/><path d="M570 104 L595 120" fill="none" class="acc" stroke-width="2" marker-end="url(#so-a)"/>
+<rect x="350" y="124" width="155" height="82" rx="6" class="box"/><text x="358" y="141" font-weight="700" font-size="10.5">Disturbo fittizio</text>
+<text x="358" y="156" font-size="10.5">scopo inconscio:</text>
+<text x="358" y="171" font-size="10.5">il ruolo di malato</text>
+<text x="358" y="186" font-size="10.5">(anche indotto su altri)</text>
+<rect x="515" y="124" width="155" height="82" rx="6" class="box" stroke-dasharray="4 3"/><text x="523" y="141" class="red-t" font-weight="700" font-size="10.5">Simulazione</text>
+<text x="523" y="156" font-size="10.5">vantaggio esterno</text>
+<text x="523" y="171" font-size="10.5">(denaro, evitare una pena)</text>
+<text x="523" y="186" class="mut" font-size="10.5">non è un disturbo mentale</text>
+<text x="10" y="232" font-weight="700" font-size="11.5">"Sa cosa fa? Sa perché lo fa?" Conversione: no e no. Fittizio: sì, ma no. Simulazione: sì e sì.</text>
+</svg><figcaption>Sintomi somatici, ansia di malattia, conversione, disturbo fittizio e simulazione: volontarietà e scopo.</figcaption></figure>
+
+
+<aside class="callout c-mnemo"><p class="callout-title">Mnemonica: &quot;Sa cosa fa? Sa perché lo fa?&quot;</p><ul>
+<li><strong>Conversione e sintomi somatici</strong>: <strong>no</strong> e <strong>no</strong>.</li>
+<li><strong>Disturbo fittizio</strong>: <strong>sì</strong>, ma <strong>no</strong>.</li>
+<li><strong>Simulazione</strong>: <strong>sì</strong> e <strong>sì</strong> (per un vantaggio esterno).</li>
+</ul>
+</aside>
+</article><aside class="related" id="domande-correlate" aria-labelledby="rel-38">
+<p class="related-title" id="rel-38">Mettiti alla prova</p><ul><li><a href="../domande/scritti/ansia-doc-trauma-e-disturbi-somatici.html"><span>Scritti d'esame 2020-2026 (dal PDF)</span>Ansia, DOC, trauma e disturbi somatici <em>(41 domande)</em></a></li><li><a href="../domande/autoverifica/sintomi-somatici.html"><span>Autoverifica per capitolo</span>Disturbo da sintomi somatici e disturbi correlati <em>(35 domande)</em></a></li></ul></aside><nav class="pager" aria-label="Capitoli">
+<a rel="prev" href="../psichiatria/disturbi-dissociativi.html"><span>← Precedente</span>Disturbi dissociativi</a>
+<a rel="next" href="../psichiatria/disturbi-alimentari.html"><span>Successivo →</span>Disturbi della nutrizione e dell'alimentazione</a>
+</nav><script src="../assets/explain.js" defer></script></main>
+  <nav class="toc" aria-label="In questa pagina"><p>In questa pagina</p><ul><li><a href="#disturbo-da-sintomi-somatici">Disturbo da sintomi somatici</a></li><li><a href="#disturbo-da-ansia-di-malattia">Disturbo da ansia di malattia</a></li><li><a href="#disturbo-da-sintomi-neurologici-funzionali-disturbo-di-conversione">Disturbo da sintomi neurologici funzionali (disturbo di conversione)</a></li><li><a href="#disturbo-fittizio">Disturbo fittizio</a></li><li><a href="#schema-di-confronto">Schema di confronto</a></li></ul></nav>
+</div>
+<footer class="site-footer"><p>Materiale di studio rielaborato da appunti universitari (Neurobreak, Neuro 2Plus, Psyconion, Psichia 2Plus). Non è un consiglio clinico: verifica sempre su testi, linee guida e materiale della cattedra.</p></footer>
+</body>
+</html>
