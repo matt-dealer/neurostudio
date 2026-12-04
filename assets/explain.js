@@ -63,7 +63,8 @@
   const markIn = range => [...main.querySelectorAll('mark.hl')].find(m => range.intersectsNode(m));
 
   // Avvolge in <mark> ogni porzione di nodo di testo compresa nel range.
-  function wrapRange(range, id) {
+  // anc: evidenziazione creata solo per agganciare una spiegazione, invisibile.
+  function wrapRange(range, id, anc) {
     const walker = document.createTreeWalker(range.commonAncestorContainer, NodeFilter.SHOW_TEXT);
     const nodes = [];
     if (range.commonAncestorContainer.nodeType === 3) nodes.push(range.commonAncestorContainer);
@@ -74,7 +75,7 @@
       if (end <= start || !n.data.slice(start, end).trim() || n.parentElement.closest('script')) return;
       const mid = n.splitText(start); mid.splitText(end - start);
       const m = document.createElement('mark');
-      m.className = 'hl'; m.dataset.id = id;
+      m.className = anc ? 'hl xp-anc' : 'hl'; m.dataset.id = id;
       mid.replaceWith(m); m.append(mid);
     });
   }
@@ -122,14 +123,17 @@
 
   // Ripristino: le evidenziazioni che si sovrappongono a una già applicata vengono scartate
   // (prima erano possibili e annidavano i <mark>, alterando la pagina).
+  // Una volta sola: le evidenziazioni salvate prima, che hanno spiegazioni, diventano invisibili.
+  const migrate = !store.get(HL_KEY + ':anc');
   const kept = load().filter(h => {
     const s = document.getElementById(h.section);
     const r = s && findRange(s, h.text);
     if (!r || markIn(r)) return false;
-    wrapRange(r, h.id);
+    if (migrate && h.notes?.length) h.anc = true;
+    wrapRange(r, h.id, h.anc);
     return true;
   });
-  save(kept);
+  save(kept); store.set(HL_KEY + ':anc', '1');
 
   // ---------- spiegazioni salvate nella pagina ----------
   // Ogni spiegazione è legata a un'evidenziazione e compare sotto il blocco che la contiene.
@@ -325,7 +329,7 @@
   if (coarse) bar.classList.add('xp-touch');
 
   function showBar(rect, opts) {
-    bar.querySelector('[data-a="hl"]').hidden = !!opts.id;
+    bar.querySelector('[data-a="hl"]').hidden = !!opts.id && !opts.anc;
     bar.querySelector('[data-a="rm"]').hidden = !opts.id;
     bar.hidden = false;
     if (coarse) return; // posizione fissa in basso, dal CSS
@@ -356,7 +360,7 @@
     const id = mark.dataset.id;
     const h = load().find(h => h.id === id);
     current = { text: h ? h.text : mark.textContent, section: sectionOf(mark).id, id };
-    showBar(mark.getBoundingClientRect(), { id });
+    showBar(mark.getBoundingClientRect(), { id, anc: mark.classList.contains('xp-anc') });
   }
   document.addEventListener('mouseup', onPick);
   document.addEventListener('touchend', onPick);
@@ -384,7 +388,7 @@
     const a = e.target.dataset.a;
     if (!a || !current) return;
     if (a === 'hl') {
-      highlight(current);
+      highlight(current, false);
       getSelection().removeAllRanges();
     } else if (a === 'rm') {
       if (load().find(h => h.id === current.id)?.notes?.length && !armed(e.target, 'Ha spiegazioni salvate: clicca di nuovo')) return;
@@ -396,15 +400,26 @@
   document.addEventListener('keydown', e => { if (e.key === 'Escape') bar.hidden = true; });
 
   // Crea l'evidenziazione (una sola volta) e restituisce il suo id.
-  function highlight(c) {
-    if (c.id) return c.id;
-    const r = c.range?.startContainer.isConnected ? c.range : findRange(document.getElementById(c.section), c.text);
-    if (!r) return null;
-    const hit = markIn(r);
-    if (hit) return (c.id = hit.dataset.id);
-    c.id = Date.now().toString(36);
-    wrapRange(r, c.id);
-    save([...load(), { id: c.id, section: c.section, text: c.text }]);
+  // anc = true: solo aggancio per una spiegazione, il testo non resta colorato.
+  // Evidenziare esplicitamente un aggancio lo rende visibile.
+  function highlight(c, anc) {
+    if (!c.id) {
+      const r = c.range?.startContainer.isConnected ? c.range : findRange(document.getElementById(c.section), c.text);
+      if (!r) return null;
+      const hit = markIn(r);
+      if (hit) c.id = hit.dataset.id;
+      else {
+        c.id = Date.now().toString(36);
+        wrapRange(r, c.id, anc);
+        save([...load(), { id: c.id, section: c.section, text: c.text, ...(anc && { anc: true }) }]);
+        return c.id;
+      }
+    }
+    if (!anc) {
+      const list = load(), h = list.find(h => h.id === c.id);
+      if (h?.anc) { delete h.anc; save(list); }
+      main.querySelectorAll(`mark.hl[data-id="${c.id}"]`).forEach(m => m.classList.remove('xp-anc'));
+    }
     return c.id;
   }
 
@@ -501,7 +516,7 @@
     $('.xp-savebox').hidden = false; $('.xp-saved').textContent = '';
   }
   function saveNote(a) {
-    const id = last && a && highlight(ctx);
+    const id = last && a && highlight(ctx, true);
     if (!id) { $('.xp-saved').textContent = 'Non riesco a ritrovare il passo nella pagina.'; return; }
     const list = load(), h = list.find(h => h.id === id);
     (h.notes ||= []).push({ q: last.q, a });

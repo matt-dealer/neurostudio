@@ -290,7 +290,7 @@ mark.hl{background:#ffe58a;color:inherit;border-radius:2px;padding:0 1px;cursor:
 .xp-answer{margin-top:1rem}.xp-answer h4{color:var(--accent);margin:.8rem 0 .3rem}
 .xp-wait{color:var(--muted);font-style:italic}.xp-err{color:var(--attenzione)}
 .xp-foot{margin-top:1.5rem}.xp-forget{font-size:.78rem!important;color:var(--muted)!important}
-@media print{.xp-bar,.xp-panel{display:none}mark.hl{background:#ffe58a}}
+@media print{.xp-bar,.xp-panel{display:none}mark.hl:not(.xp-anc){background:#ffe58a}}
 .xp-builtin .xp-key,.xp-builtin .xp-foot{display:none}
 .xp-note{margin:.6rem 0 1rem;padding:.6rem 1rem;border:1px solid var(--line);border-left:4px solid #e0b400;border-radius:0 10px 10px 0;background:var(--bg);font-size:.92rem}
 .xp-note-head{display:flex;justify-content:space-between;gap:.6rem;align-items:flex-start;color:var(--accent)}
@@ -558,3 +558,5 @@ mark.hl.hl-cur { background: #f59e0b; outline: 2px solid #b45309; }
 /* Telefono e tablet: la barra "Evidenzia / Spiegami" sta in basso, lontano dal menu di sistema "Copia". */
 .xp-bar.xp-touch { position: fixed; top: auto !important; left: 50% !important; bottom: calc(14px + env(safe-area-inset-bottom)); transform: translateX(-50%); padding: 6px; gap: 6px; z-index: 90; }
 .xp-bar.xp-touch button { font-size: 1rem; padding: .6rem .9rem; min-height: 44px; }
+/* aggancio di una spiegazione: il testo resta normale (non per i risultati della ricerca) */
+mark.hl.xp-anc:not(.hl-cur){background:none!important;color:inherit!important;padding:0;cursor:text}
