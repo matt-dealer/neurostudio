@@ -19,14 +19,14 @@
 
   // Assegna ogni capitolo (o parte di capitolo) a un giorno di studio, in proporzione al peso (lunghezza × difficoltà).
   function planFor(m, exam, g, r, start) {
-    const todo = CAPITOLI.filter((c) => c.m === m && !st.done[c.u]);
-    // I capitoli segnati oggi restano nella giornata di oggi (spuntati): il resto parte da domani.
-    const doneToday = CAPITOLI.filter((c) => c.m === m && st.done[c.u] === TODAY);
+    // Il piano si calcola come a inizio giornata: i capitoli segnati oggi restano al loro posto (spuntati),
+    // così segnarne uno non fa scivolare in avanti quelli dei giorni dopo. Da domani escono dal piano.
+    const todo = CAPITOLI.filter((c) => c.m === m && (!st.done[c.u] || st.done[c.u] === TODAY));
     const review = [];
     for (let d = Math.max(TODAY, exam - r); d < exam; d++) review.push(d);
     const study = [];
-    for (let d = Math.max(start, doneToday.length ? TODAY + 1 : TODAY); d < exam - r; d++) if (g === 7 || (g === 6 ? wd(d) !== 0 : wd(d) !== 0 && wd(d) !== 6)) study.push(d);
-    const items = doneToday.map((c) => ({ d: TODAY, c, part: '', done: true }));
+    for (let d = start; d < exam - r; d++) if (g === 7 || (g === 6 ? wd(d) !== 0 : wd(d) !== 0 && wd(d) !== 6)) study.push(d);
+    const items = [];
     if (todo.length && !study.length) return { items, todo, review, study, tight: true };
     const total = todo.reduce((a, c) => a + c.w, 0), target = total / Math.max(1, study.length);
     // Pezzi di circa mezza giornata: i capitoli si dividono solo se servono più giorni (le parti nello stesso giorno si riuniscono).
@@ -51,10 +51,10 @@
       for (let i = a; i < b; i++) items.push({ d, c: pieces[i].c });
     });
     // Le parti finite nello stesso giorno si uniscono; le altre si numerano per giorno.
-    const result = items.filter((i) => i.done);
+    const result = [];
     for (const c of todo) {
-      const days = [...new Set(items.filter((i) => !i.done && i.c === c).map((i) => i.d))];
-      days.forEach((d, i) => result.push({ d, c, part: days.length > 1 ? `${i + 1}/${days.length}` : '' }));
+      const days = [...new Set(items.filter((i) => i.c === c).map((i) => i.d))];
+      days.forEach((d, i) => result.push({ d, c, part: days.length > 1 ? `${i + 1}/${days.length}` : '', done: st.done[c.u] === TODAY }));
     }
     return { items: result, todo, review, study, tight: false };
   }
