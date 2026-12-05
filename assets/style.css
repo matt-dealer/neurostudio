@@ -128,6 +128,7 @@ blockquote { margin: 1em 0; padding: 4px 16px; border-left: 4px solid var(--line
 .c-contraddizione { border-color: var(--contr); background: var(--contr-bg); } .c-contraddizione .callout-title { color: var(--contr); }
 .c-scritto { border-color: var(--esame); background: var(--esame-bg); } .c-scritto .callout-title { color: var(--esame); }
 .c-argeo { border-color: var(--eo); background: var(--eo-bg); border-left-width: 6px; } .c-argeo .callout-title { color: var(--eo); }
+.c-basi { border-color: var(--accent); background: var(--accent-soft); } .c-basi .callout-title { color: var(--accent); }
 
 /* soluzioni delle domande: nascoste finché non si apre */
 article details { margin: .3em 0 1.4em; padding: 8px 14px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }

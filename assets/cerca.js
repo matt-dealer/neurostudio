@@ -32,13 +32,15 @@
   const synOf = new Map();
   for (const g of SYN) { const n = g.map(norm); for (const k of n) synOf.set(k, [...new Set([...(synOf.get(k) || []), ...n])]); }
 
-  // Ogni termine diventa una regex sul testo normalizzato; le sigle brevi valgono solo come parola intera.
-  const altRe = (a) => (/\s/.test(a) ? reEsc(a)
-    : a.length <= 3 ? `(?<![a-z0-9])${reEsc(a)}(?![a-z0-9])` : `${reEsc(stem(a))}[a-z0-9]*`);
+  // Ogni termine diventa una regex sul testo normalizzato, ancorata all'inizio di parola
+  // ("laterale" non trova "collaterale"); le sigle brevi valgono solo come parola intera.
+  const B = '(?<![a-z0-9])';
+  const altRe = (a) => (/\s/.test(a) ? B + reEsc(a)
+    : a.length <= 3 ? `${B}${reEsc(a)}(?![a-z0-9])` : `${B}${reEsc(stem(a))}[a-z0-9]*`);
   function parse(q) {
     const terms = [], excl = [];
     for (const m of norm(q).matchAll(/"([^"]+)"|(-?)([^\s"]+)/g)) {
-      if (m[1]) { if (m[1].trim()) terms.push({ w: m[1].trim(), re: new RegExp(reEsc(m[1].trim()), 'g') }); continue; }
+      if (m[1]) { if (m[1].trim()) terms.push({ w: m[1].trim(), re: new RegExp(B + reEsc(m[1].trim()), 'g') }); continue; }
       const w = m[3].replace(/^[^a-z0-9]+|[^a-z0-9]+$/g, '');
       if (!w) continue;
       const alts = synOf.get(w) || [w];
@@ -47,6 +49,29 @@
     return { terms, excl };
   }
   const has = (re, s) => { re.lastIndex = 0; return re.test(s); };
+  // Occorrenze valide: con un solo termine tutte; con più termini solo quelle che stanno
+  // in un gruppo dove compaiono tutti i termini entro NEAR parole di distanza.
+  const NEAR = 7;
+  function nearSpans(nrm, terms) {
+    const ms = [];
+    // matchAll riparte dal lastIndex lasciato da has(): va azzerato.
+    terms.forEach((t, i) => { t.re.lastIndex = 0; for (const m of nrm.matchAll(t.re))if (m[0]) ms.push({ s: m.index, e: m.index + m[0].length, t: i }); });
+    if (terms.length < 2 || !ms.length) return ms;
+    ms.sort((a, b) => a.s - b.s);
+    // Indice di parola di ogni occorrenza, contando le parole in un solo passaggio.
+    const wre = /[a-z0-9]+/g;
+    let w = 0, k = 0, m;
+    while (k < ms.length && (m = wre.exec(nrm))) { while (k < ms.length && ms[k].s < m.index + m[0].length) ms[k++].w = w; w++; }
+    while (k < ms.length) ms[k++].w = w;
+    const ok = new Set();
+    for (let i = 0; i < ms.length; i++) {
+      const seen = new Set();
+      let j = i;
+      for (; j < ms.length && ms[j].w - ms[i].w <= NEAR; j++) seen.add(ms[j].t);
+      if (seen.size === terms.length) for (let x = i; x < j; x++) ok.add(ms[x]);
+    }
+    return ms.filter((x) => ok.has(x));
+  }
   const count = (re, s) => { re.lastIndex = 0; return (s.match(re) || []).length; };
 
   // Dati: titoli subito, testo completo (capitoli e soluzioni delle domande) al primo uso.
@@ -81,9 +106,11 @@
     for (const r of map.values()) {
       const all = `${r.nt} ${r.n}`;
       if (!terms.every((t) => has(t.re, all)) || excl.some((t) => has(t.re, all))) continue;
+      const near = terms.length > 1 ? nearSpans(all, terms).length : 0;
+      if (terms.length > 1 && !near) continue;
       const inTitle = terms.filter((t) => has(t.re, r.nt)).length;
       r.k = kind(r.u);
-      r.score = inTitle * 15 + terms.reduce((a, t) => a + Math.min(count(t.re, r.n), 20), 0)
+      r.score = inTitle * 15 + (terms.length > 1 ? Math.min(near, 20 * terms.length) : Math.min(count(terms[0].re, r.n), 20))
         + (r.k === 'teoria' ? 3 : r.k === 'domande' ? 0 : 1) + (inTitle === terms.length && !r.u.includes('#') ? 10 : 0);
       list.push(r);
     }
@@ -93,18 +120,16 @@
 
   // Evidenzia nel testo originale le posizioni trovate in quello normalizzato (stessa lunghezza per l'italiano).
   function markText(orig, nrm, terms) {
-    const spans = [];
-    for (const t of terms) for (const m of nrm.matchAll(t.re)) if (m[0]) spans.push([m.index, m.index + m[0].length]);
-    spans.sort((a, b) => a[0] - b[0]);
+    const spans = nearSpans(nrm, terms);
     let out = '', p = 0;
-    for (const [s, e] of spans) { if (s < p) continue; out += `${esc(orig.slice(p, s))}<mark>${esc(orig.slice(s, e))}</mark>`; p = e; }
+    for (const { s, e } of spans) { if (s < p) continue; out += `${esc(orig.slice(p, s))}<mark>${esc(orig.slice(s, e))}</mark>`; p = e; }
     return out + esc(orig.slice(p));
   }
   function snippet(r, terms, size = 120) {
     if (!r.x || r.x.length !== r.n.length) return '';
-    let i = -1;
-    for (const t of terms) { t.re.lastIndex = 0; const m = t.re.exec(r.n); if (m && (i < 0 || m.index < i)) i = m.index; }
-    if (i < 0) return '';
+    const first = nearSpans(r.n, terms)[0];
+    if (!first) return '';
+    const i = first.s;
     let a = Math.max(0, i - 60);
     if (a) a = r.x.indexOf(' ', a) + 1 || a;
     const b = Math.min(r.x.length, i + size);
@@ -218,7 +243,7 @@
       history.replaceState(null, '', `?${u}`);
     };
     page.innerHTML = `<form class="cerca-form" role="search"><label for="cq" class="sr-only">Cerca</label><input id="cq" type="search" value="${esc(st.q)}" placeholder="Cerca nel sito…" autocomplete="off"><button type="submit" class="btn-plain">Cerca</button></form>
-<p class="cerca-help">Suggerimenti: <code>"rombo di tuono"</code> cerca la frase esatta · <code>-psichiatria</code> esclude una parola · sigle (SLA, ESA, TSO) e nomi commerciali (Tavor, Depakin) trovano anche la forma estesa · singolare e plurale sono equivalenti · <kbd>/</kbd> porta alla ricerca da qualsiasi pagina.</p>
+<p class="cerca-help">Suggerimenti: <code>"rombo di tuono"</code> cerca la frase esatta · <code>-psichiatria</code> esclude una parola · sigle (SLA, ESA, TSO) e nomi commerciali (Tavor, Depakin) trovano anche la forma estesa · singolare e plurale sono equivalenti · con più parole contano solo i punti in cui compaiono tutte a non più di 7 parole l'una dall'altra · <kbd>/</kbd> porta alla ricerca da qualsiasi pagina.</p>
 <div id="cerca-out" aria-live="polite"></div>`;
     const form = page.querySelector('form'), inp = page.querySelector('#cq'), res = page.querySelector('#cerca-out');
     form.addEventListener('submit', (e) => { e.preventDefault(); st.q = inp.value.trim(); st.p = 1; sync(); draw(); });
@@ -265,13 +290,20 @@ ${TEXT ? '' : '<p class="sr-msg">Carico il testo dei capitoli…</p>'}
       });
       const nodes = [];
       while (walker.nextNode()) nodes.push(walker.currentNode);
+      // Testo di tutti i nodi in una stringa, così la distanza fra le parole vale anche fra nodi diversi
+      // (grassetto, link); un nodo che cambia lunghezza normalizzando diventa spazi e non viene marcato.
+      const starts = [];
+      let all = '';
       for (const node of nodes) {
-        const text = node.nodeValue, n = norm(text);
-        if (n.length !== text.length) continue;
-        const spans = [];
-        for (const t of terms) for (const m of n.matchAll(t.re)) if (m[0]) spans.push([m.index, m.index + m[0].length]);
-        if (!spans.length) continue;
-        spans.sort((a, b) => a[0] - b[0]);
+        const t = node.nodeValue, n = norm(t);
+        starts.push(all.length + 1);
+        all += ` ${n.length === t.length ? n : ' '.repeat(t.length)}`;
+      }
+      const found = nearSpans(all, terms);
+      nodes.forEach((node, ni) => {
+        const text = node.nodeValue, a = starts[ni], z = a + text.length;
+        const spans = found.filter((x) => x.s >= a && x.e <= z).map((x) => [x.s - a, x.e - a]);
+        if (!spans.length) return;
         const frag = document.createDocumentFragment();
         let p = 0;
         for (const [s, e] of spans) {
@@ -286,7 +318,7 @@ ${TEXT ? '' : '<p class="sr-msg">Carico il testo dei capitoli…</p>'}
         }
         frag.append(text.slice(p));
         node.replaceWith(frag);
-      }
+      });
     }
     if (marks.length) {
       const anchor = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
