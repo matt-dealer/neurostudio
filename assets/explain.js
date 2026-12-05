@@ -48,7 +48,7 @@
   // a chi non ha fatto l'accesso. La aggiorna il proprietario con il pulsante in fondo al menu.
   let baked = [], bakedAll = [];
   const BAKED_RE = /<script type="application\/json" id="spiegazioni-testo">[\s\S]*?<\/script>/;
-  const pick = p => ({ id: p.id, page: p.page, section: p.section, text: p.text, q: p.q || '', a: p.a, t: p.t || 0 });
+  const pick = p => ({ id: p.id, page: p.page, section: p.section, text: p.text, q: p.q || '', a: p.a, t: p.t || 0, ...(p.k && { k: p.k }) });
   fetch(ROOT + 'index.html', { cache: 'no-store' }).then(r => r.ok ? r.text() : '').then(src => {
     const m = src.match(BAKED_RE);
     const list = m ? JSON.parse(m[0].replace(/^[^>]*>/, '').replace(/<\/script>$/, '')) : [];
@@ -150,12 +150,13 @@
       box.className = 'xp-note';
       box.innerHTML = h.notes.map((n, i) => `
         <details data-k="${h.id}:${i}"${n.closed ? '' : ' open'}>
-        <summary class="xp-note-head"><strong>💬 Spiegazione su «${esc(h.text.trim().slice(0, 80))}${h.text.trim().length > 80 ? '…' : ''}»</strong></summary>
+        <summary class="xp-note-head"><strong>${n.k ? '✏️ Testo aggiunto' : '💬 Spiegazione'} su «${esc(h.text.trim().slice(0, 80))}${h.text.trim().length > 80 ? '…' : ''}»</strong></summary>
         ${n.q ? `<p class="xp-note-q">Domanda: ${esc(n.q)}</p>` : ''}
         <div class="xp-note-a">${md(n.a)}</div>
         <div class="xp-note-tools">
           <button type="button" data-cut="${h.id}:${i}">✂️ Elimina parte selezionata</button>
           <button type="button" data-del="${h.id}:${i}">🗑 Elimina spiegazione</button>
+          ${owner && n.k ? `<button type="button" data-edit="${h.id}:${i}">✏️ Modifica</button>` : ''}
           ${owner ? (n.pub
             ? `<span class="xp-pubok">🌐 Visibile a tutti</span><button type="button" data-pub="${h.id}:${i}">🔄 Aggiorna la versione pubblica</button><button type="button" data-unpub="${h.id}:${i}">🚫 Ritira dalla pagina pubblica</button>`
             : `<button type="button" data-pub="${h.id}:${i}">🌐 Pubblica per tutti</button>`) : ''}
@@ -187,7 +188,7 @@
       const t = p.text.trim(), q = typeof p.q === 'string' ? p.q : '';
       const box = document.createElement('div');
       box.className = 'xp-note xp-pub';
-      box.innerHTML = `<details open><summary class="xp-note-head"><strong>📌 Spiegazione su «${esc(t.slice(0, 80))}${t.length > 80 ? '…' : ''}»</strong></summary>
+      box.innerHTML = `<details open><summary class="xp-note-head"><strong>${p.k ? '📌 Nota' : '📌 Spiegazione'} su «${esc(t.slice(0, 80))}${t.length > 80 ? '…' : ''}»</strong></summary>
         ${q ? `<p class="xp-note-q">Domanda: ${esc(q)}</p>` : ''}
         <div class="xp-note-a">${md(p.a)}</div>
         ${owner ? `<div class="xp-note-tools"><button type="button" data-unpubid="${esc(p.id)}">🚫 Ritira dalla pagina pubblica</button></div>` : ''}</details>`;
@@ -261,6 +262,8 @@
     }
   };
 
+  const pubNote = (h, n) => shared.doc(`${SHARED}/${n.pub ||= sharedId(h.id)}`)
+    .set({ page: PAGE, section: h.section, text: h.text, q: n.q || '', a: n.a, t: Date.now(), ...(n.k && { k: n.k }) });
   // Pubblica, aggiorna o ritira (solo proprietario; il db rifiuta comunque le scritture degli altri).
   main.addEventListener('click', async e => {
     const btn = e.target.closest?.('[data-pub], [data-unpub], [data-unpubid]');
@@ -280,8 +283,7 @@
         await shared.doc(`${SHARED}/${n.pub}`).delete();
         delete n.pub;
       } else {
-        n.pub ||= sharedId(h.id);
-        await shared.doc(`${SHARED}/${n.pub}`).set({ page: PAGE, section: h.section, text: h.text, q: n.q || '', a: n.a, t: Date.now() });
+        await pubNote(h, n);
       }
       save(list); renderNotes();
     } catch (err) {
@@ -313,12 +315,18 @@
     }
     save(list); renderNotes();
   });
+  main.addEventListener('click', e => {
+    const btn = e.target.closest?.('[data-edit]');
+    if (!btn || !owner) return;
+    const [id, i] = btn.dataset.edit.split(':'), h = load().find(h => h.id === id);
+    if (h) openPanel({ text: h.text, section: h.section, id }, true, { id, i: +i });
+  });
   renderNotes();
 
   // ---------- barra flottante ----------
   const bar = document.createElement('div');
   bar.className = 'xp-bar'; bar.hidden = true;
-  bar.innerHTML = '<button type="button" data-a="hl">🖍 Evidenzia</button><button type="button" data-a="ask">❓ Spiegami</button><button type="button" data-a="rm" hidden>🗑 Rimuovi</button><button type="button" data-a="x" aria-label="Chiudi" title="Chiudi">✕</button>';
+  bar.innerHTML = '<button type="button" data-a="hl">🖍 Evidenzia</button><button type="button" data-a="ask">❓ Spiegami</button><button type="button" data-a="add" hidden>✏️ Aggiungi testo</button><button type="button" data-a="rm" hidden>🗑 Rimuovi</button><button type="button" data-a="x" aria-label="Chiudi" title="Chiudi">✕</button>';
   document.body.append(bar);
   let current = null; // {text, section, range?, id?}
 
@@ -331,6 +339,7 @@
   function showBar(rect, opts) {
     bar.querySelector('[data-a="hl"]').hidden = !!opts.id && !opts.anc;
     bar.querySelector('[data-a="rm"]').hidden = !opts.id;
+    bar.querySelector('[data-a="add"]').hidden = !owner || !shared; // solo il proprietario
     bar.hidden = false;
     if (coarse) return; // posizione fissa in basso, dal CSS
     const top = rect.top + scrollY - bar.offsetHeight - 8;
@@ -395,6 +404,7 @@
       removeHighlight(current.id);
     }
     else if (a === 'ask') openPanel(current);
+    else if (a === 'add') openPanel(current, true);
     bar.hidden = true;
   });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') bar.hidden = true; });
@@ -448,7 +458,8 @@
     <blockquote class="xp-quote"></blockquote>
     <label for="xp-q">Domanda (facoltativa)</label>
     <textarea id="xp-q" rows="3" placeholder="Es. «Fammi un esempio pratico» oppure «Che differenza c'è con…?»"></textarea>
-    <div class="xp-actions"><button type="button" class="xp-send">Chiedi a Claude</button><a class="xp-ext" target="_blank" rel="noopener">Apri in Claude.ai ↗</a></div>
+    <div class="xp-actions xp-askact"><button type="button" class="xp-send">Chiedi a Claude</button><a class="xp-ext" target="_blank" rel="noopener">Apri in Claude.ai ↗</a></div>
+    <div class="xp-writebox" hidden><div class="xp-actions"><button type="button" class="xp-savewrite">📌 Salva e pubblica</button></div><p class="xp-wait xp-wmsg" aria-live="polite"></p></div>
     <div class="xp-key" hidden>
       <p>Per ricevere la risposta direttamente qui serve una chiave API Anthropic (resta salvata solo in questo browser). In alternativa usa «Apri in Claude.ai».</p>
       <input type="password" class="xp-keyin" placeholder="sk-ant-..." autocomplete="off">
@@ -479,14 +490,24 @@
     };
   }
 
-  function openPanel(c) {
-    ctx = c;
+  // write: testo scritto dal proprietario invece della domanda a Claude; edit: {id, i} della nota da modificare.
+  let editing = null;
+  function openPanel(c, write = false, edit = null) {
+    ctx = c; editing = edit;
+    const q = $('#xp-q');
+    q.dataset.ph ??= q.placeholder;
+    $('.xp-head strong').textContent = write ? (edit ? 'Modifica il testo aggiunto' : 'Aggiungi testo') : 'Chiedi una spiegazione';
+    $('label[for="xp-q"]').textContent = write ? 'Testo da aggiungere (**grassetto**, elenchi con «- »)' : 'Domanda (facoltativa)';
+    q.placeholder = write ? 'Compare sotto il paragrafo, visibile a tutti' : q.dataset.ph;
+    q.rows = write ? 8 : 3;
+    $('.xp-askact').hidden = write; $('.xp-foot').hidden = write; $('.xp-writebox').hidden = !write; $('.xp-wmsg').textContent = '';
     $('.xp-quote').textContent = c.text.trim();
     $('#xp-q').value = '';
     $('.xp-answer').innerHTML = '';
     $('.xp-savebox').hidden = true;
     $('.xp-key').hidden = true;
     updateExtLink();
+    if (edit) $('#xp-q').value = load().find(h => h.id === edit.id)?.notes?.[edit.i]?.a || '';
     panel.hidden = false;
     $('#xp-q').focus();
   }
@@ -535,6 +556,20 @@
   $('.xp-savesel').addEventListener('mousedown', e => e.preventDefault()); // non perdere la selezione
   $('.xp-savesel').onclick = () => saveNote(selectedPart());
   $('.xp-saveall').onclick = () => saveNote(last?.a);
+  // Testo del proprietario: si salva come una spiegazione e si pubblica subito per tutti.
+  $('.xp-savewrite').onclick = async () => {
+    const a = $('#xp-q').value.trim(), msg = $('.xp-wmsg');
+    if (!a) { msg.textContent = 'Scrivi prima il testo.'; return; }
+    const id = editing ? editing.id : highlight(ctx, true);
+    const list = load(), h = id && list.find(h => h.id === id);
+    const n = !h ? null : editing ? h.notes?.[editing.i] : (h.notes ||= [])[h.notes.push({ q: '', a, k: 'nota' }) - 1];
+    if (!n) { msg.textContent = 'Non riesco a ritrovare il passo nella pagina.'; return; }
+    n.a = a;
+    save(list); renderNotes();
+    msg.textContent = '⏳ Pubblico…';
+    try { await pubNote(h, n); save(list); renderNotes(); panel.hidden = true; }
+    catch { msg.textContent = 'Salvato in questo browser, ma la pubblicazione non è riuscita: usa «🌐 Pubblica per tutti» sotto il paragrafo.'; }
+  };
 
   async function askBuiltin() {
     const out = $('.xp-answer');
