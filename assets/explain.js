@@ -54,11 +54,11 @@
     const list = m ? JSON.parse(m[0].replace(/^[^>]*>/, '').replace(/<\/script>$/, '')) : [];
     bakedAll = Array.isArray(list) ? list.filter(p => p && typeof p.id === 'string') : [];
     baked = bakedAll.filter(p => p.page === PAGE);
-    renderNotes(); updateBake();
+    modsChanged(); renderNotes(); updateBake();
   }).catch(() => {});
   const sharedId = (hid) => `${PAGE.replace(/[^\w-]+/g, '-')}-${String(hid).replace(/[^\w-]/g, '')}-${Date.now().toString(36)}`;
   const sectionOf = node => (node.nodeType === 1 ? node : node.parentElement)?.closest('article#testo');
-  const allowed = node => { const s = sectionOf(node); return s && !(node.nodeType === 1 ? node : node.parentElement).closest('.quiz, .xp-bar, .xp-panel, .xp-note'); };
+  const allowed = node => { const s = sectionOf(node); return s && !s.isContentEditable && !(node.nodeType === 1 ? node : node.parentElement).closest('.quiz, .xp-bar, .xp-panel, .xp-note'); };
   const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const markIn = range => [...main.querySelectorAll('mark.hl')].find(m => range.intersectsNode(m));
 
@@ -121,6 +121,135 @@
     renderNotes();
   }
 
+  // ---------- modifica diretta del testo (solo proprietario) ----------
+  // Ogni sezione si divide in blocchi: i suoi figli come sono nel file. Una modifica è un elenco di pezzi
+  // {at, after, del, ins}: dal blocco n. at si tolgono i blocchi con le impronte del e si mettono i blocchi
+  // ins (HTML); after è l'impronta del blocco precedente. Se il file cambia e le impronte non tornano più,
+  // il pezzo non si applica. Si salvano in "spiegazioni" con k:'mod' e si inseriscono nel testo come le note.
+  const BOXES = 'article#testo';
+  const fnv = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36) + '.' + s.length.toString(36); };
+  const BLOCKS = new Map(); // sezione -> {els, hs}: blocchi originali e loro impronte
+  main.querySelectorAll(BOXES).forEach(c => { if (c.id) { const els = [...c.children]; BLOCKS.set(c, { els, hs: els.map(e => fnv(e.outerHTML)) }); } });
+  const isMod = p => p.k === 'mod';
+  let modSig = '', modEdit = null;
+  function modEl(html) {
+    const t = document.createElement('template'); t.innerHTML = String(html);
+    t.content.querySelectorAll('script, style, iframe, object, embed, link, meta, base').forEach(e => e.remove());
+    t.content.querySelectorAll('*').forEach(e => [...e.attributes].forEach(a => {
+      if (/^on/i.test(a.name) || /^\s*javascript:/i.test(a.value) || a.name === 'contenteditable') e.removeAttribute(a.name);
+    }));
+    return t.content.firstElementChild;
+  }
+  function modsOf(id) {
+    let rec = null; // la versione nel db, se c'è, prevale su quella inserita nel testo
+    for (const p of [...baked, ...published]) if (isMod(p) && p.section === id) rec = p;
+    try { const l = rec ? JSON.parse(rec.a) : []; return Array.isArray(l) ? l : []; } catch { return []; }
+  }
+  function applyMods() {
+    BLOCKS.forEach((b, c) => {
+      if (modEdit?.c === c) return;
+      c.querySelectorAll(':scope > [data-mod]').forEach(e => e.remove());
+      b.els.forEach((e, i) => { if (!e.isConnected) i ? b.els[i - 1].after(e) : c.prepend(e); });
+      // dal fondo, così gli indici dei pezzi precedenti restano validi
+      modsOf(c.id).filter(k => k && Array.isArray(k.del) && Array.isArray(k.ins) && k.at >= 0 && k.at + k.del.length <= b.els.length)
+        .sort((x, y) => y.at - x.at).forEach(k => {
+          if ((k.at ? b.hs[k.at - 1] : null) !== (k.after ?? null) || k.del.some((h, j) => b.hs[k.at + j] !== h)) return;
+          const nodes = k.ins.map(modEl).filter(Boolean);
+          nodes.forEach(n => { n.dataset.mod = '1'; });
+          const next = b.els[k.at + k.del.length];
+          if (k.at) b.els[k.at - 1].after(...nodes); else if (next) next.before(...nodes); else c.append(...nodes);
+          k.del.forEach((_, j) => b.els[k.at + j].remove());
+        });
+    });
+  }
+  // Evidenziazioni che non hanno ancora il loro <mark> (testo arrivato con una modifica, o appena cambiato).
+  function rewrap() {
+    load().forEach(h => {
+      if (main.querySelector(`mark.hl[data-id="${h.id}"]`)) return;
+      const s = document.getElementById(h.section), r = s && s !== modEdit?.c && findRange(s, h.text);
+      if (r && !markIn(r)) wrapRange(r, h.id, h.anc);
+    });
+  }
+  function modsChanged(force) {
+    const sig = JSON.stringify([...baked, ...published].filter(isMod).map(p => [p.id, p.a]));
+    if (!force && sig === modSig) return;
+    modSig = sig; applyMods(); rewrap();
+  }
+  const modbar = document.createElement('div');
+  modbar.className = 'xp-modbar'; modbar.hidden = true;
+  modbar.innerHTML = '<span>📝 Scrivi o cancella direttamente nel riquadro tratteggiato.</span><button type="button" data-m="save">💾 Salva e pubblica</button><button type="button" data-m="orig">↺ Testo originale</button><button type="button" data-m="x">Annulla</button><span class="xp-modmsg" aria-live="polite"></span>';
+  document.body.append(modbar);
+  const modcss = document.createElement('style');
+  modcss.textContent = '.xp-modbar{position:fixed;z-index:95;left:50%;bottom:calc(12px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;flex-wrap:wrap;align-items:center;gap:6px;width:max-content;max-width:calc(100vw - 24px);padding:6px 8px;border-radius:10px;background:#fff8e6;color:#3b2f00;border:1px solid #d9a400;box-shadow:0 4px 16px rgba(0,0,0,.2);font-size:.9rem}.xp-modbar[hidden]{display:none}.xp-modbar button{font:inherit;padding:.35rem .7rem;border:1px solid #d9a400;border-radius:7px;background:#fff;color:#3b2f00;cursor:pointer}.xp-modEdit{outline:2px dashed #d9a400;outline-offset:6px}@media print{.xp-modbar{display:none}}';
+  document.head.append(modcss);
+  const cleanBlock = e => {
+    const x = e.cloneNode(true);
+    [x, ...x.querySelectorAll('*')].forEach(y => { y.removeAttribute('contenteditable'); y.removeAttribute('data-mod'); });
+    x.querySelectorAll('mark.hl').forEach(m => m.replaceWith(...m.childNodes));
+    return x.outerHTML;
+  };
+  function startEdit(c) {
+    if (modEdit || !owner || !shared || !BLOCKS.has(c)) return;
+    c.querySelectorAll('.xp-note').forEach(n => n.remove());
+    c.querySelectorAll('mark.hl').forEach(m => m.replaceWith(...m.childNodes));
+    c.normalize();
+    const b = BLOCKS.get(c), orig = new Set(b.els);
+    // elementi aggiunti da altri script: non si modificano e non si salvano
+    const foreign = new Set([...c.children].filter(e => !orig.has(e) && !e.dataset.mod));
+    const lock = [...foreign, ...c.querySelectorAll(':scope > .quiz')];
+    lock.forEach(e => { e.contentEditable = 'false'; });
+    modEdit = { c, foreign, lock, nodes: new Set(c.childNodes), before: new Map([...c.children].map(e => [e, e.outerHTML])), inner: new Map(b.els.map(e => [e, e.innerHTML])) };
+    c.contentEditable = 'true'; c.classList.add('xp-modEdit');
+    modbar.querySelector('.xp-modmsg').textContent = ''; modbar.hidden = false;
+  }
+  // Confronta la sezione con i blocchi originali: i blocchi originali intatti fanno da punti fermi.
+  function editHunks() {
+    const { c, foreign, before } = modEdit, b = BLOCKS.get(c), idx = new Map(b.els.map((e, i) => [e, i]));
+    c.childNodes.forEach(n => { if (n.nodeType === 3 && n.data.trim()) { const p = document.createElement('p'); n.replaceWith(p); p.append(n); } });
+    const hunks = []; let p = 0, ins = [];
+    const flush = i => { if (i > p || ins.length) hunks.push({ at: p, after: p ? b.hs[p - 1] : null, del: b.hs.slice(p, i), ins }); ins = []; p = i + 1; };
+    [...c.children].filter(e => !foreign.has(e)).forEach(e => {
+      const i = idx.get(e);
+      if (i !== undefined && i >= p && before.get(e) === e.outerHTML) flush(i);
+      else if (e.textContent.trim() || e.matches('hr, img, svg, figure, table') || e.querySelector('img, svg')) ins.push(cleanBlock(e));
+    });
+    flush(b.els.length);
+    return hunks;
+  }
+  function stopEdit() {
+    const { c, lock, nodes, inner } = modEdit, b = BLOCKS.get(c);
+    [...c.childNodes].forEach(n => { if (!nodes.has(n)) n.remove(); });
+    lock.forEach(e => e.removeAttribute('contenteditable'));
+    b.els.forEach(e => { if (e.innerHTML !== inner.get(e)) e.innerHTML = inner.get(e); });
+    c.removeAttribute('contenteditable'); c.classList.remove('xp-modEdit');
+    modEdit = null; modbar.hidden = true;
+    modsChanged(true); renderNotes();
+  }
+  async function saveEdit(hunks, btn) {
+    const c = modEdit.c, id = `mod-${PAGE}-${c.id}`.replace(/[^\w-]+/g, '-');
+    const rec = { page: PAGE, section: c.id, text: '', q: '', a: JSON.stringify(hunks), t: Date.now(), k: 'mod' };
+    const msg = modbar.querySelector('.xp-modmsg');
+    btn.disabled = true; msg.textContent = '⏳ Pubblico…';
+    try { await shared.doc(`${SHARED}/${id}`).set(rec); }
+    catch (err) {
+      btn.disabled = false;
+      msg.textContent = err?.code === 'invalid_argument' || err?.code === 'not_writer' ? 'Solo il proprietario può salvare' : 'Non salvato: riprova';
+      return;
+    }
+    btn.disabled = false;
+    published = published.filter(p => p.id !== id).concat({ id, ...rec });
+    publishedAll = publishedAll.filter(p => p.id !== id).concat({ id, ...rec });
+    stopEdit(); updateBake();
+  }
+  modbar.addEventListener('mousedown', e => e.preventDefault()); // il cursore resta nel testo
+  modbar.addEventListener('click', e => {
+    const btn = e.target.closest('button'), m = btn?.dataset.m;
+    if (!m || !modEdit || btn.disabled) return;
+    if (m === 'x') stopEdit();
+    else if (m === 'save') saveEdit(editHunks(), btn);
+    else if (m === 'orig' && armed(btn, 'Clicca di nuovo: torna il testo originale della sezione')) saveEdit([], btn);
+  });
+
   // Ripristino: le evidenziazioni che si sovrappongono a una già applicata vengono scartate
   // (prima erano possibili e annidavano i <mark>, alterando la pagina).
   // Una volta sola: le evidenziazioni salvate prima, che hanno spiegazioni, diventano invisibili.
@@ -128,7 +257,8 @@
   const kept = load().filter(h => {
     const s = document.getElementById(h.section);
     const r = s && findRange(s, h.text);
-    if (!r || markIn(r)) return false;
+    if (!r) return true; // forse sta in un testo modificato, che arriva dopo: lo riprende rewrap()
+    if (markIn(r)) return false;
     if (migrate && h.notes?.length) h.anc = true;
     wrapRange(r, h.id, h.anc);
     return true;
@@ -142,6 +272,7 @@
     return el;
   }
   function renderNotes() {
+    if (modEdit) return;
     main.querySelectorAll('.xp-note').forEach(n => n.remove());
     load().forEach(h => {
       const m = h.notes?.length && main.querySelector(`mark.hl[data-id="${h.id}"]`);
@@ -182,7 +313,7 @@
     published.forEach(p => all.set(p.id, p));
     for (const p of [...all.values()].sort((a, b) => (a.t || 0) - (b.t || 0))) {
       if (typeof p.section !== 'string' || typeof p.text !== 'string' || typeof p.a !== 'string') continue;
-      if (owner && mine.has(p.id)) continue;
+      if (isMod(p) || (owner && mine.has(p.id))) continue;
       const s = document.getElementById(p.section), r = s && findRange(s, p.text);
       if (!r) continue;
       const t = p.text.trim(), q = typeof p.q === 'string' ? p.q : '';
@@ -205,7 +336,7 @@
     db.collection(SHARED).onSnapshot(snap => {
       publishedAll = snap.docs.map(d => ({ id: d.id, ...d.data() }));
       published = publishedAll.filter(p => p.page === PAGE).sort((a, b) => (a.t || 0) - (b.t || 0));
-      renderNotes(); updateBake();
+      modsChanged(); renderNotes(); updateBake();
     }, () => {});
     if (owner) {
       renderNotes();
@@ -326,7 +457,7 @@
   // ---------- barra flottante ----------
   const bar = document.createElement('div');
   bar.className = 'xp-bar'; bar.hidden = true;
-  bar.innerHTML = '<button type="button" data-a="hl">🖍 Evidenzia</button><button type="button" data-a="ask">❓ Spiegami</button><button type="button" data-a="add" hidden>✏️ Aggiungi testo</button><button type="button" data-a="rm" hidden>🗑 Rimuovi</button><button type="button" data-a="x" aria-label="Chiudi" title="Chiudi">✕</button>';
+  bar.innerHTML = '<button type="button" data-a="hl">🖍 Evidenzia</button><button type="button" data-a="ask">❓ Spiegami</button><button type="button" data-a="add" hidden>✏️ Aggiungi testo</button><button type="button" data-a="mod" hidden>📝 Modifica il testo</button><button type="button" data-a="rm" hidden>🗑 Rimuovi</button><button type="button" data-a="x" aria-label="Chiudi" title="Chiudi">✕</button>';
   document.body.append(bar);
   let current = null; // {text, section, range?, id?}
 
@@ -340,6 +471,7 @@
     bar.querySelector('[data-a="hl"]').hidden = !!opts.id && !opts.anc;
     bar.querySelector('[data-a="rm"]').hidden = !opts.id;
     bar.querySelector('[data-a="add"]').hidden = !owner || !shared; // solo il proprietario
+    bar.querySelector('[data-a="mod"]').hidden = !owner || !shared || !BLOCKS.has(document.getElementById(current?.section));
     bar.hidden = false;
     if (coarse) return; // posizione fissa in basso, dal CSS
     const top = rect.top + scrollY - bar.offsetHeight - 8;
@@ -405,6 +537,7 @@
     }
     else if (a === 'ask') openPanel(current);
     else if (a === 'add') openPanel(current, true);
+    else if (a === 'mod') startEdit(document.getElementById(current.section));
     bar.hidden = true;
   });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') bar.hidden = true; });
