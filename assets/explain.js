@@ -327,8 +327,52 @@
       blockOf(el).after(box);
     }
   }
+  // Siti GitHub (senza Claude): il proprietario salva con un token GitHub, inserito aprendo la pagina con
+  // «?modifica» (lasciarlo vuoto lo toglie). Ogni scrittura aggiorna il blocco «spiegazioni-testo» di
+  // index.html nel repository; il sito pubblico si aggiorna dopo circa un minuto.
+  function ghStore(file, onList) {
+    const KEY = 'gh-edit-token';
+    if (!/\.github\.io$/.test(location.hostname)) return null;
+    if (new URLSearchParams(location.search).has('modifica')) {
+      const t = prompt('Token GitHub per modificare il sito (lascia vuoto per uscire):', '');
+      if (t !== null) { if (t.trim()) localStorage.setItem(KEY, t.trim()); else localStorage.removeItem(KEY); }
+      history.replaceState(null, '', location.pathname + location.hash);
+    }
+    const token = localStorage.getItem(KEY), repo = location.pathname.split('/')[1];
+    if (!token || !repo) return null;
+    const base = 'https://api.github.com/repos/' + location.hostname.split('.')[0] + '/' + repo;
+    const hdr = a => ({ Accept: a, Authorization: 'Bearer ' + token, 'X-GitHub-Api-Version': '2022-11-28' });
+    const fail = r => { const e = new Error('GitHub ' + r.status); e.code = [401, 403, 404].includes(r.status) ? 'not_writer' : 'net'; throw e; };
+    const b64 = s => { const u = new TextEncoder().encode(s); let r = ''; for (let i = 0; i < u.length; i += 0x8000) r += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000)); return btoa(r); };
+    let queue = Promise.resolve(); // una scrittura alla volta: ognuna parte dalla versione lasciata dalla precedente
+    const write = (msg, change) => (queue = queue.catch(() => {}).then(async () => {
+      const meta = await fetch(base + '/contents/' + file, { headers: hdr('application/vnd.github.object'), cache: 'no-store' });
+      if (!meta.ok) fail(meta);
+      const sha = (await meta.json()).sha;
+      const blob = await fetch(base + '/git/blobs/' + sha, { headers: hdr('application/vnd.github.raw'), cache: 'no-store' });
+      if (!blob.ok) fail(blob);
+      const src = await blob.text(), m = src.match(BAKED_RE);
+      const old = m ? JSON.parse(m[0].replace(/^[^>]*>/, '').replace(/<\/script>$/, '')) : [];
+      const list = change(Array.isArray(old) ? old.filter(p => p && typeof p.id === 'string') : []);
+      const block = '<scr' + 'ipt type="application/json" id="spiegazioni-testo">' + JSON.stringify(list).replace(/</g, '\\u003c') + '</scr' + 'ipt>';
+      const low = src.toLowerCase(), end = low.indexOf('</ht' + 'ml>', low.lastIndexOf('<!doc' + 'type html>')), at = low.lastIndexOf('</bo' + 'dy>', end);
+      const doc = m ? src.replace(BAKED_RE, () => block) : at < 0 ? src : src.slice(0, at) + block + '\n' + src.slice(at);
+      if (doc === src) { const e = new Error('blocco non trovato'); e.code = 'net'; throw e; }
+      const put = await fetch(base + '/contents/' + file, { method: 'PUT', headers: hdr('application/vnd.github+json'), body: JSON.stringify({ message: msg, content: b64(doc), sha }) });
+      if (!put.ok) fail(put);
+      onList(list);
+    }));
+    return { doc: path => { const id = path.split('/').pop(); return {
+      set: rec => write('Dal sito: ' + id, l => l.filter(p => p.id !== id).concat([Object.assign({ id }, rec)])),
+      delete: () => write('Dal sito, tolto: ' + id, l => l.filter(p => p.id !== id))
+    }; } };
+  }
   setTimeout(async () => {
-    if (!window.claude?.use) return;
+    if (!window.claude?.use) {
+      shared = ghStore('index.html', list => { bakedAll = list; baked = list.filter(p => p.page === PAGE); modsChanged(); renderNotes(); });
+      if (shared) { owner = true; renderNotes(); }
+      return;
+    }
     const [db, user] = await Promise.all([window.claude.use('db'), window.claude.use('user')]).catch(() => [null, null]);
     if (!db) return;
     shared = db;
