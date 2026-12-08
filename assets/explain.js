@@ -16,7 +16,12 @@
     del: k => { try { localStorage.removeItem(k); } catch {} }
   };
   const load = () => JSON.parse(store.get(HL_KEY) || '[]');
-  const save = list => store.set(HL_KEY, JSON.stringify(list));
+  // Su claude.ai localStorage non sopravvive al ricaricamento: la lista va anche nel tuo spazio privato del db
+  // (data/users/<id>), che la riporta al prossimo avvio e sugli altri dispositivi.
+  let cloudHl = null, cloudT = null;
+  const cloudPush = () => { clearTimeout(cloudT); cloudT = null; cloudHl?.set({ json: store.get(HL_KEY) || '[]', t: Date.now() }).catch(() => {}); };
+  const save = list => { store.set(HL_KEY, JSON.stringify(list)); if (cloudHl) { clearTimeout(cloudT); cloudT = setTimeout(cloudPush, 800); } };
+  addEventListener('pagehide', () => { if (cloudT) cloudPush(); });
 
   // Claude integrato (solo quando la pagina gira su claude.ai); null altrove.
   // window.claude può comparire dopo il primo avvio dello script: lo si richiede anche al momento della domanda.
@@ -377,6 +382,19 @@
     if (!db) return;
     shared = db;
     owner = (await user?.isOwner().catch(() => false)) ?? false;
+    const uid = await user?.id().catch(() => null);
+    if (uid) {
+      const doc = db.collection('data/users/' + uid).doc(('hl-' + PAGE).replace(/[^\w-]+/g, '-'));
+      const snap = await doc.get().catch(() => null);
+      const val = snap && (typeof snap.data === 'function' ? snap.data() : snap);
+      let remote = [];
+      try { remote = val?.json ? JSON.parse(val.json) : []; } catch { remote = []; }
+      // quelle dell'account prevalgono; si aggiungono quelle che stanno solo in questo browser
+      const ids = new Set((Array.isArray(remote) ? remote : []).map(h => h?.id));
+      const merged = [...(Array.isArray(remote) ? remote.filter(h => h && h.id) : []), ...load().filter(h => !ids.has(h.id))];
+      cloudHl = doc;
+      save(merged); rewrap(); renderNotes();
+    }
     db.collection(SHARED).onSnapshot(snap => {
       publishedAll = snap.docs.map(d => ({ id: d.id, ...d.data() }));
       published = publishedAll.filter(p => p.page === PAGE).sort((a, b) => (a.t || 0) - (b.t || 0));
