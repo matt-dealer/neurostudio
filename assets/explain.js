@@ -90,13 +90,18 @@
     const walker = document.createTreeWalker(section, NodeFilter.SHOW_TEXT, {
       acceptNode: n => n.parentElement.closest('script, .quiz, .xp-note') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
     });
-    const nodes = []; let full = '';
-    while (walker.nextNode()) { nodes.push([walker.currentNode, full.length]); full += walker.currentNode.data; }
-    const at = full.indexOf(text);
+    // Si confronta senza spazi: selezionando una tabella il browser mette tabulazioni e a capo tra le celle,
+    // che nel testo della pagina non ci sono.
+    const map = []; let full = '';
+    while (walker.nextNode()) {
+      const n = walker.currentNode;
+      for (let i = 0; i < n.data.length; i++) if (!/\s/.test(n.data[i])) { full += n.data[i]; map.push([n, i]); }
+    }
+    const t = String(text).replace(/\s+/g, '');
+    const at = t ? full.indexOf(t) : -1;
     if (at < 0) return null;
-    const pos = off => { for (let i = nodes.length - 1; i >= 0; i--) if (nodes[i][1] <= off) return [nodes[i][0], off - nodes[i][1]]; };
-    const r = document.createRange();
-    r.setStart(...pos(at)); r.setEnd(...pos(at + text.length));
+    const r = document.createRange(), end = map[at + t.length - 1];
+    r.setStart(...map[at]); r.setEnd(end[0], end[1] + 1);
     return r;
   }
 
