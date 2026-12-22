@@ -124,6 +124,8 @@ blockquote { margin: 1em 0; padding: 4px 16px; border-left: 4px solid var(--line
 .c-esame { border-color: var(--esame); background: var(--esame-bg); } .c-esame .callout-title { color: var(--esame); }
 .c-attenzione { border-color: var(--attenzione); background: var(--attenzione-bg); } .c-attenzione .callout-title { color: var(--attenzione); }
 .c-correzione { border-color: var(--correzione); background: var(--correzione-bg); } .c-correzione .callout-title { color: var(--correzione); }
+.c-verifica { border-color: var(--attenzione); background: var(--attenzione-bg); } .c-verifica .callout-title { color: var(--attenzione); }
+.c-memoria { border-color: var(--eo); background: var(--eo-bg); } .c-memoria .callout-title { color: var(--eo); }
 .c-eo { border-color: var(--eo); background: var(--eo-bg); } .c-eo .callout-title { color: var(--eo); }
 .c-contraddizione { border-color: var(--contr); background: var(--contr-bg); } .c-contraddizione .callout-title { color: var(--contr); }
 .c-scritto { border-color: var(--esame); background: var(--esame-bg); } .c-scritto .callout-title { color: var(--esame); }
