@@ -132,5 +132,37 @@
     document.getElementById('testo')?.after(box);
   }
 
-  cards(); navBadge(); dueList();
+  // --- ultima pagina di studio aperta (per «Riprendi da dove eri» in home) ---
+  const LAST = 'neurostudio-ultima';
+  if (/^(neurologia|psichiatria|domande)\//.test(PAGE)) {
+    try { localStorage.setItem(LAST, JSON.stringify({ u: PAGE, t: document.title.replace(/ · NeuroStudio$/, '') })); } catch { /* storage non disponibile */ }
+  }
+
+  // --- home: riquadro «Oggi» (da ripassare, progressi per materia, ultima pagina) ---
+  function oggi() {
+    const box = document.querySelector('#oggi .oggi-body'), dataEl = document.getElementById('oggi-dati');
+    if (!box || !dataEl) return;
+    let G; try { G = JSON.parse(dataEl.textContent); } catch { return; }
+    const s = load(), entries = Object.entries(s);
+    let last = null; try { last = JSON.parse(localStorage.getItem(LAST)); } catch { /* niente */ }
+    const due = entries.filter(([, e]) => isDue(e)).length;
+    const prog = Object.entries(G).map(([id, g]) => {
+      const pre = new Set(g.p);
+      const mine = entries.filter(([k]) => pre.has(k.split('#')[0]));
+      return { id, name: g.name, n: g.n, known: mine.filter(([, e]) => e.b > 0).length, seen: mine.length };
+    });
+    if (!entries.length && !last) return; // resta il testo iniziale
+    const pct = (a, b) => (b ? Math.round(a / b * 100) : 0);
+    box.innerHTML = `<div class="oggi-due"><strong>${due}</strong><span>${due === 1 ? 'domanda' : 'domande'} da ripassare oggi</span>${due ? `<a class="btn-sim" href="${root}ripasso.html">Ripassa ora</a>` : '<span class="oggi-ok">Per oggi hai finito ✓</span>'}</div>`
+      + `<div class="oggi-prog">${prog.map((g) => `<div class="oggi-row"><span class="oggi-name">${g.name}</span><span class="st-meter" role="img" aria-label="${g.known} su ${g.n} domande che sai"><i style="width:${pct(g.known, g.n)}%"></i></span><span class="oggi-num">${g.known}/${g.n} le sai</span></div>`).join('')}</div>`
+      + (last && last.u ? `<p class="oggi-last">Riprendi da dove eri: <a href="${root}${encodeURI(last.u)}"></a></p>` : '');
+    const a = box.querySelector('.oggi-last a');
+    if (a) a.textContent = `${last.t || last.u} →`;
+    prog.forEach((g) => {
+      const el = document.querySelector(`.subject-prog[data-g="${g.id}"]`);
+      if (el && g.seen) el.innerHTML = `<span class="st-meter"><i style="width:${pct(g.known, g.n)}%"></i></span>${g.known}/${g.n} domande che sai`;
+    });
+  }
+
+  cards(); navBadge(); dueList(); oggi();
 })();
