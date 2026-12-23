@@ -45,3 +45,13 @@ const openFromHash = () => {
 };
 openFromHash();
 window.addEventListener('hashchange', openFromHash);
+
+// Capitoli con riquadri "Primo studio": un pulsante li nasconde per il ripasso (scelta ricordata).
+if (document.querySelector('#testo .c-studio')) {
+  const KEY = 'neurostudio-ripasso', b = document.createElement('button');
+  const set = (on) => { html.classList.toggle('solo-ripasso', on); b.textContent = on ? 'Mostra Primo studio' : 'Nascondi Primo studio'; b.setAttribute('aria-pressed', String(on)); };
+  b.type = 'button'; b.className = 'studio-btn';
+  try { set(localStorage.getItem(KEY) === '1'); } catch { set(false); }
+  b.addEventListener('click', () => { const on = !html.classList.contains('solo-ripasso'); set(on); try { localStorage.setItem(KEY, on ? '1' : '0'); } catch { /* storage non disponibile */ } });
+  document.querySelector('#testo h1')?.after(b);
+}

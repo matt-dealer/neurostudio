@@ -131,6 +131,10 @@ blockquote { margin: 1em 0; padding: 4px 16px; border-left: 4px solid var(--line
 .c-scritto { border-color: var(--esame); background: var(--esame-bg); } .c-scritto .callout-title { color: var(--esame); }
 .c-argeo { border-color: var(--eo); background: var(--eo-bg); border-left-width: 6px; } .c-argeo .callout-title { color: var(--eo); }
 .c-basi { border-color: var(--accent); background: var(--accent-soft); } .c-basi .callout-title { color: var(--accent); }
+.c-studio { border-color: var(--text); background: var(--surface); box-shadow: 0 0 0 1px var(--line); font-size: 1.02rem; line-height: 1.7; } .c-studio .callout-title { color: var(--text); }
+.c-studio > p { margin: .55em 0; }
+html.solo-ripasso .c-studio { display: none; }
+.studio-btn { display: block; margin: -4px 0 10px; font: inherit; font-size: .85rem; padding: 3px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--text); cursor: pointer; }
 
 /* soluzioni delle domande: nascoste finché non si apre */
 article details { margin: .3em 0 1.4em; padding: 8px 14px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
